@@ -1004,11 +1004,49 @@
                 'No current source checks have been published.';
             panel.append(sources);
             const engine = document.createElement('p');
-            engine.textContent = feed.seam_execution?.status === 'executed' ?
+            engine.textContent = feed.seam_execution?.engine === 'SEAM_Event_Runtime' ?
+                'SEAM event engine processed ' + feed.seam_execution.manifold_entries + ' captured records: ' +
+                feed.seam_execution.signature_matches + ' signature matches, ' + feed.seam_execution.cluster_count + ' native clusters. ' + feed.prediction_status :
+                feed.seam_execution?.status === 'executed' ?
                 'SEAM executed against ' + feed.seam_execution.manifold_entries + ' Manifold entries; ' +
                 feed.seam_execution.resolved_operators + ' operators resolved. ' + feed.prediction_status :
                 'SEAM execution status: unavailable. ' + (feed.prediction_status || '');
             panel.append(engine);
+            if (feed.seam_execution?.engine === 'SEAM_Event_Runtime') {
+                const native = document.createElement('details');
+                native.open = true;
+                const caption = document.createElement('summary');
+                caption.textContent = 'SEAM native event candidates (' + (feed.native_clusters || []).length + ')';
+                caption.style.cssText = 'margin:16px 0;font-weight:bold;cursor:pointer;';
+                native.append(caption);
+                const explanation = document.createElement('p');
+                explanation.textContent = 'Engine lock states and coherence are native outputs, not calibrated probabilities or official warnings. Candidate identities apply to this capture.';
+                native.append(explanation);
+                const cards = document.createElement('div');
+                cards.style.cssText = 'display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:10px;max-height:600px;overflow:auto;margin:12px 0;';
+                for (const cluster of feed.native_clusters || []) {
+                    const card = document.createElement('article');
+                    card.style.cssText = 'padding:14px;background:#ffffff;color:#172033;border:1px solid #94a3b8;border-radius:8px;';
+                    const title = document.createElement('strong');
+                    title.textContent = (cluster.primary_regime || 'Unresolved regime').replaceAll('_', ' ') + ' — ' + cluster.cluster_id;
+                    const state = document.createElement('p');
+                    state.textContent = 'Lock: ' + (cluster.lock_state ?? 'unresolved') + ' | Coherence: ' + (cluster.seam_phi ?? 'unresolved');
+                    const location = document.createElement('p');
+                    location.textContent = cluster.latitude != null && cluster.longitude != null ?
+                        'Reference coordinates: ' + cluster.latitude + ', ' + cluster.longitude : 'Location unresolved';
+                    const counts = document.createElement('p');
+                    counts.textContent = 'Signature members: ' + (cluster.event_count ?? cluster.child_event_ids?.length ?? 'unresolved');
+                    card.append(title, state, location, counts);
+                    cards.append(card);
+                }
+                native.append(cards);
+                const download = document.createElement('a');
+                download.href = './public/data/SEAM_Event_List.xml';
+                download.textContent = 'Download the complete SEAM event list (XML)';
+                download.style.color = '#174ea6';
+                native.append(download);
+                panel.append(native);
+            }
             const rows = feed.official_observations || [];
             const detail = document.createElement('details');
             detail.open = true;
