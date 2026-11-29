@@ -1107,7 +1107,7 @@
                     feedLoaded = true;
                     snapshotTime = live.generated_utc;
                     renderOfficialObservations(live);
-                    addLog(`📡 Live feed: ${allEvents.length} events (${live.generated_utc})`, 'info');
+                    addLog(`📡 Live feed: ${(live.native_clusters || []).length} native candidates; ${allEvents.length} reconciled predictions (${live.generated_utc})`, 'info');
                 } catch (e) {
                     document.getElementById('officialObservations').textContent = 'Official observation feed unavailable. No current source check was received.';
                     console.warn('Published live feed unavailable; falling back to repository data', e);
@@ -1173,8 +1173,8 @@
                 }
 
                 if (allEvents.length === 0) {
-                    container.innerHTML = '<div class="empty-state">No events in the published feed.</div>';
-                    document.getElementById('feedStatus').textContent = 'No current prediction evidence is available. An empty feed does not establish that conditions are safe.';
+                    container.innerHTML = '<div class="empty-state">No reconciled physical predictions in this publication.</div>';
+                    document.getElementById('feedStatus').textContent = 'Native event candidates and source observations are listed below. No reconciled physical predictions are published; this does not establish that conditions are safe.';
                     loading.style.display = 'none';
                     return;
                 }
