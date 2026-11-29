@@ -285,7 +285,7 @@
             border-left: 4px solid #ff6b6b;
         }
         footer {
-            position: fixed;
+            position: static;
             bottom: 20px;
             left: 20px;
             font-size: 11px;
@@ -321,8 +321,8 @@
             <div id="loading" class="loading" style="display:none;">Loading events...</div>
             <div id="error" class="error" style="display:none;"></div>
             <div id="feedStatus" role="status" style="padding:14px;margin-bottom:14px;background:#fff4d6;color:#302200;border-radius:8px;">Checking source freshness…</div>
-            <section id="officialObservations" aria-label="Official observations" style="padding:16px;margin-bottom:16px;background:#f1f5f9;color:#172033;border-radius:8px;">Checking official observation feeds…</section>
             <div id="eventsContainer"></div>
+            <section id="officialObservations" aria-label="Official observations" style="padding:16px;margin-bottom:16px;background:#f1f5f9;color:#172033;border-radius:8px;">Checking official observation feeds…</section>
         </div>
 
         <div class="right-panel">
@@ -332,7 +332,7 @@
     </div>
     </div>
 
-    <footer style="padding: 10px 20px; text-align: center; font-size: 10px; color: #666; border-top: 1px solid rgba(255,255,255,0.1);">Continuum Database • 30-Day Event Tracker</footer>
+    <footer style="padding: 10px 20px; text-align: center; font-size: 12px; color: #cbd5e1; border-top: 1px solid rgba(255,255,255,0.1);">Continuum Database • Engine Event List</footer>
 
     <script>
         const REPO = 'jlanjou-SEAM/Continuum-Event-Forcast';
@@ -1012,41 +1012,6 @@
                 feed.seam_execution.resolved_operators + ' operators resolved. ' + feed.prediction_status :
                 'SEAM execution status: unavailable. ' + (feed.prediction_status || '');
             panel.append(engine);
-            if (feed.seam_execution?.engine === 'SEAM_Event_Runtime') {
-                const native = document.createElement('details');
-                native.open = true;
-                const caption = document.createElement('summary');
-                caption.textContent = 'SEAM native event candidates (' + (feed.native_clusters || []).length + ')';
-                caption.style.cssText = 'margin:16px 0;font-weight:bold;cursor:pointer;';
-                native.append(caption);
-                const explanation = document.createElement('p');
-                explanation.textContent = 'Engine lock states and coherence are native outputs, not calibrated probabilities or official warnings. Candidate identities apply to this capture.';
-                native.append(explanation);
-                const cards = document.createElement('div');
-                cards.style.cssText = 'display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:10px;max-height:600px;overflow:auto;margin:12px 0;';
-                for (const cluster of feed.native_clusters || []) {
-                    const card = document.createElement('article');
-                    card.style.cssText = 'padding:14px;background:#ffffff;color:#172033;border:1px solid #94a3b8;border-radius:8px;';
-                    const title = document.createElement('strong');
-                    title.textContent = (cluster.primary_regime || 'Unresolved regime').replaceAll('_', ' ') + ' — ' + cluster.cluster_id;
-                    const state = document.createElement('p');
-                    state.textContent = 'Lock: ' + (cluster.lock_state ?? 'unresolved') + ' | Coherence: ' + (cluster.seam_phi ?? 'unresolved');
-                    const location = document.createElement('p');
-                    location.textContent = cluster.latitude != null && cluster.longitude != null ?
-                        'Reference coordinates: ' + cluster.latitude + ', ' + cluster.longitude : 'Location unresolved';
-                    const counts = document.createElement('p');
-                    counts.textContent = 'Signature members: ' + (cluster.event_count ?? cluster.child_event_ids?.length ?? 'unresolved');
-                    card.append(title, state, location, counts);
-                    cards.append(card);
-                }
-                native.append(cards);
-                const download = document.createElement('a');
-                download.href = './public/data/SEAM_Event_List.xml';
-                download.textContent = 'Download the complete SEAM event list (XML)';
-                download.style.color = '#174ea6';
-                native.append(download);
-                panel.append(native);
-            }
             const rows = feed.official_observations || [];
             const detail = document.createElement('details');
             detail.open = true;
@@ -1083,193 +1048,99 @@
             detail.append(list); panel.append(detail);
         }
 
+        function eventValue(event, selector) {
+            const element = event.querySelector(selector);
+            return element && element.getAttribute('status') !== 'unresolved' && element.textContent.trim()
+                ? element.textContent.trim() : 'Unresolved';
+        }
+
+        function createNativeListCard(event) {
+            const card = document.createElement('article');
+            card.dataset.eventId = event.getAttribute('id');
+            card.dataset.recordKind = event.getAttribute('recordKind');
+            card.style.cssText = 'background:#f8fafc;color:#172033;border:1px solid #94a3b8;border-radius:10px;padding:18px;overflow-wrap:anywhere;';
+            const heading = document.createElement('h2');
+            heading.style.cssText = 'font-size:20px;margin:0 0 10px;color:#172033;';
+            heading.textContent = eventValue(event, 'phenomenon');
+            card.append(heading);
+            const row = (label, value) => {
+                const p = document.createElement('p');
+                p.style.margin = '7px 0';
+                const strong = document.createElement('strong');
+                strong.textContent = label + ': ';
+                p.append(strong, document.createTextNode(value)); card.append(p);
+            };
+            const observed = event.getAttribute('recordKind') === 'historical-observation';
+            row('Record', observed ? 'Source-reported observation' : 'Native engine candidate');
+            row('ID', event.getAttribute('id'));
+            row('Status', eventValue(event, 'eventStatus'));
+            row('Location', eventValue(event, 'eventLocation > cityOrLocality'));
+            row('Coordinates', eventValue(event, 'eventLocation > latitude') + ', ' + eventValue(event, 'eventLocation > longitude'));
+            if (observed) {
+                row('Observed UTC', event.querySelector('observation')?.getAttribute('utc') || 'Unresolved');
+                row('Magnitude', eventValue(event, 'observation > magnitude'));
+                row('Depth (km)', eventValue(event, 'observation > depth'));
+                row('Provider event ID', eventValue(event, 'observation > sourceRef'));
+            } else {
+                row('Native lock', eventValue(event, 'progression > state'));
+                row('Coherence', eventValue(event, 'progression > coherence'));
+                row('Trend', eventValue(event, 'progression > trendDirection'));
+                row('Cluster', eventValue(event, 'clusterRef'));
+            }
+            const details = document.createElement('details');
+            const summary = document.createElement('summary');
+            summary.textContent = 'Complete engine event record';
+            const pre = document.createElement('pre');
+            pre.style.cssText = 'white-space:pre-wrap;font-size:12px;max-height:350px;overflow:auto;';
+            pre.textContent = new XMLSerializer().serializeToString(event);
+            details.append(summary, pre); card.append(details);
+            return card;
+        }
+
         async function loadAndRender() {
             const loading = document.getElementById('loading');
             const error = document.getElementById('error');
             const container = document.getElementById('eventsContainer');
-            document.getElementById('officialObservations').textContent = 'Checking official observation feeds…';
-
-            loading.style.display = 'block';
-            error.style.display = 'none';
-
+            const status = document.getElementById('feedStatus');
+            loading.style.display = 'block'; error.style.display = 'none';
             try {
-                let allEvents = [];
-                let feedLoaded = false;
-                let snapshotTime = null;
-
-                // Prefer the same-origin feed produced and deployed by the pipeline.
-                try {
-                    const liveResponse = await fetch(`${LIVE_FEED_FILE}?t=${Date.now()}`, { cache: 'no-store' });
-                    if (!liveResponse.ok) throw new Error(`HTTP ${liveResponse.status}`);
-                    const live = await liveResponse.json();
-                    if (live.schema !== 'SEAM_LIVE_FEED_V1') throw new Error('Unsupported live-feed schema');
-                    allEvents = Object.values(live.events || {});
-                    feedLoaded = true;
-                    snapshotTime = live.generated_utc;
-                    renderOfficialObservations(live);
-                    addLog(`📡 Live feed: ${(live.native_clusters || []).length} native candidates; ${allEvents.length} reconciled predictions (${live.generated_utc})`, 'info');
-                } catch (e) {
-                    document.getElementById('officialObservations').textContent = 'Official observation feed unavailable. No current source check was received.';
-                    console.warn('Published live feed unavailable; falling back to repository data', e);
+                const response = await fetch('./public/data/SEAM_Event_List.xml?t=' + Date.now(), {cache:'no-store'});
+                if (!response.ok) throw new Error('Event list HTTP ' + response.status);
+                const xml = new DOMParser().parseFromString(await response.text(), 'application/xml');
+                if (xml.querySelector('parsererror') || xml.documentElement.tagName !== 'seamEventList' || !xml.querySelector('seamEventList > events')) {
+                    throw new Error('Invalid engine event list');
                 }
-
-                // Try tracker first - with cache busting to ensure fresh data
-                try {
-                    if (feedLoaded) throw new Error('published feed already loaded');
-                    const trackerUrl = `https://raw.githubusercontent.com/${REPO}/${BRANCH}/${TRACKER_FILE}?t=${Date.now()}`;
-                    const trackerResponse = await fetch(trackerUrl, { cache: 'no-store' });
-                    if (trackerResponse.ok) {
-                        const tracker = await trackerResponse.json();
-                        const trackerEvents = Object.values(tracker.events || {});
-                        if (trackerEvents.length > 0) {
-                            allEvents = trackerEvents;
-                            snapshotTime = tracker.generated_utc;
-                            addLog(`📊 Loaded ${allEvents.length} events from tracker (30-day history)`, 'info');
-                        }
-                    }
-                } catch (e) {
-                    console.log('Tracker not available, trying manifold...');
-                }
-
-                // If tracker empty, use manifold - with cache busting to ensure fresh data
-                if (!feedLoaded && allEvents.length === 0) {
-                    const manifoldUrl = `https://raw.githubusercontent.com/${REPO}/${BRANCH}/${MANIFOLD_FILE}?t=${Date.now()}`;
-                    const manifoldResponse = await fetch(manifoldUrl, { cache: 'no-store' });
-                    if (!manifoldResponse.ok) throw new Error(`HTTP ${manifoldResponse.status}`);
-
-                    const manifold = await manifoldResponse.json();
-                    const manifoldEvents = manifold.manifold_events || manifold.matches || [];
-
-                    // Convert manifold events to tracker format - ONLY if they have location
-                    allEvents = manifoldEvents
-                        .filter(e => e.latitude !== null && e.latitude !== undefined && e.longitude !== null && e.longitude !== undefined)
-                        .map(e => ({
-                        event_id: e.event_id,
-                        signature_class: e.signature_class,
-                        primary_regime: e.primary_regime,
-                        first_detected_utc: e.timestamp_utc,
-                        status: 'active',
-                        location: {
-                            best_effort_lat: e.latitude,
-                            best_effort_lon: e.longitude,
-                            region: e.spatial_region || null,
-                            country: null,
-                            state_province: null,
-                            county_district: null,
-                            city: null
-                        },
-                        signal_summary: e.signal_summary,
-                        source_refs: e.source_refs || [],
-                        projected_event_time: e.projected_event_time,
-                        confidence_history: [{
-                            timestamp_utc: e.timestamp_utc,
-                            seam_phi: e.seam_phi,
-                            phase: getPhase(e.seam_phi),
-                            magnitude: e.magnitude
-                        }]
-                    }));
-
-                    addLog(`📊 Loaded ${allEvents.length} events from LIVE MANIFOLD (127 signatures)`, 'warning');
-                }
-
-                if (allEvents.length === 0) {
-                    container.innerHTML = '<div class="empty-state">No reconciled physical predictions in this publication.</div>';
-                    document.getElementById('feedStatus').textContent = 'Native event candidates and source observations are listed below. No reconciled physical predictions are published; this does not establish that conditions are safe.';
-                    loading.style.display = 'none';
-                    return;
-                }
-
-                // Monitor all events 50%+ confidence with valid location
-                const AGE_THRESHOLD_MS = EVIDENCE_MAX_AGE_MS;
-                const CONFIDENCE_THRESHOLD = 0.50; // Monitor 50%+ confidence (WARNING+)
-                const now = new Date();
-
-                const allCritical = allEvents.filter(evt => {
-                    if (!evt.location || evt.location.best_effort_lat == null || evt.location.best_effort_lon == null) {
-                        return false;
-                    }
-                    if (evt.confidence_history && evt.confidence_history.length > 0) {
-                        const lastConf = evt.confidence_history[evt.confidence_history.length - 1].seam_phi;
-                        return lastConf >= CONFIDENCE_THRESHOLD;
-                    }
-                    return false;
-                });
-
-                // Every active event is shown. Evidence age is displayed per event instead of hiding it.
-                const criticalEvents = allCritical.filter(evt => eventIsActive(evt)).sort((a, b) => {
-                    return b.confidence_history.at(-1).seam_phi - a.confidence_history.at(-1).seam_phi;
-                });
-                const staleEvents = [];
-                const evidenceDates = allEvents.map(predictionEvidenceTime).filter(t => t !== null);
-                const latestEvidence = evidenceDates.length ? new Date(Math.max(...evidenceDates)).toISOString() : 'unavailable';
-                document.getElementById('feedStatus').textContent =
-                    `${criticalEvents.length ? 'Recent prediction evidence available.' : 'Current forecast unavailable: no fresh prediction evidence.'} ` +
-                    `Last prediction evidence: ${latestEvidence}. Snapshot written: ${snapshotTime || 'unavailable'}. ` +
-                    'The refresh clock checks the file; it does not run the prediction engine.';
-
-                addLog(`⚠️ ${criticalEvents.length} active events | 📋 ${staleEvents.length} stale (no recent update)`, 'warning');
-
-                if (criticalEvents.length === 0 && staleEvents.length === 0) {
-                    container.innerHTML = '<div class="empty-state">No recent qualifying prediction evidence is available.</div>';
-                    addLog('No recent qualifying prediction evidence', 'info');
-                    loading.style.display = 'none';
-                    return;
-                }
-
-                container.innerHTML = criticalEvents.length ? '' : '<div class="empty-state">Previous records are historical, not current forecasts. See the history log.</div>';
-
-                // CLEAR LOG AND REBUILD
-                const logContainer = document.getElementById('logContainer');
-                logContainer.innerHTML = '';
-                logEntries = [];
-
-                // Render ACTIVE events in main display
-                criticalEvents.forEach((evt, idx) => {
-                    const lastConf = evt.confidence_history[evt.confidence_history.length - 1].seam_phi;
-                    const phase = getPhase(lastConf);
-                    const card = createEventCard(evt, phase);
-                    container.appendChild(card);
-
-                    const deltaStr = evt.identification_to_alert_minutes ? ` Δ${evt.identification_to_alert_minutes}m` : '';
-                    let historyStr = '';
-                    if (evt.confidence_history && evt.confidence_history.length > 1) {
-                        const recentConf = evt.confidence_history.slice(-3).map(h => `${(h.seam_phi*100).toFixed(0)}%`).join('←');
-                        historyStr = ` [${recentConf}]`;
-                    }
-
-                    const phaseEmoji = lastConf >= 0.97 ? '🔴' : lastConf >= 0.90 ? '🔴' : lastConf >= 0.75 ? '🟠' : lastConf >= 0.50 ? '🟡' : '⚪';
-                    const formattedId = evt.formatted_id || `${evt.signature_class.substring(0,3)}_${evt.location.best_effort_lat?.toFixed(0)}_${evt.location.best_effort_lon?.toFixed(0)}`;
-                    const evidenceTime = predictionEvidenceTime(evt);
-                    const evidenceAgeHours = evidenceTime === null ? null : Math.floor((now - evidenceTime) / (60*60*1000));
-                    const ageStr = evidenceTime === null ? ' [no evidence time]' : hasFreshEvidence(evt, now.getTime()) ? ' [NEW/UPDATED]' : ` [last evidence ${new Date(evidenceTime).toISOString().slice(0,10)}, ${evidenceAgeHours}h old]`;
-                    addLog(`${phaseEmoji} ACTIVE ${formattedId} ${(lastConf*100).toFixed(0)}%${historyStr}${deltaStr}${ageStr}`, phase);
-                });
-
-                // Add stale events to log panel (right column)
-                if (staleEvents.length > 0) {
-                    addLog(`📋 HISTORICAL RECORDS — not current forecasts`, 'info');
-                    staleEvents.forEach(evt => {
-                        const lastConf = evt.confidence_history[evt.confidence_history.length - 1].seam_phi;
-                        const ageMs = predictionEvidenceTime(evt) === null ? NaN : now - predictionEvidenceTime(evt);
-                        const ageHours = Math.floor(ageMs / (60*60*1000));
-                        const formattedId = evt.formatted_id || `${evt.signature_class.substring(0,3)}_${evt.location.best_effort_lat?.toFixed(0)}_${evt.location.best_effort_lon?.toFixed(0)}`;
-                        addLog(`  └─ ${formattedId} ${(lastConf*100).toFixed(0)}% (evidence age: ${Number.isFinite(ageHours) ? ageHours + "h" : "unknown"})`, 'watch');
-                    });
-                }
-
-                // Show summary of refresh
-                addLog(`📊 ${criticalEvents.length} active at ${now.toLocaleTimeString()}`, 'info');
-
-                loading.style.display = 'none';
-
+                const events = Array.from(xml.querySelectorAll('seamEventList > events > event'));
+                const fragment = document.createDocumentFragment();
+                for (const event of events) fragment.append(createNativeListCard(event));
+                container.replaceChildren(fragment);
+                const candidates = events.filter(e => e.getAttribute('recordKind') === 'native-cluster-candidate').length;
+                const observations = events.filter(e => e.getAttribute('recordKind') === 'historical-observation').length;
+                const captured = xml.documentElement.getAttribute('manifoldUtc');
+                const age = Date.now() - Date.parse(captured);
+                const freshness = Number.isFinite(age) && age >= -300000 && age < 30 * 60000 ? 'Current capture' : 'Capture update delayed';
+                status.textContent = `${events.length} engine event-list records: ${candidates} native candidates and ${observations} source observations. ${freshness}: ${captured || 'unknown'}. Native coherence is not a probability; unresolved fields remain unresolved. `;
+                const download = document.createElement('a');
+                download.href = './public/data/SEAM_Event_List.xml';
+                download.textContent = 'Download event list (XML)';
+                download.style.color = '#174ea6'; status.append(download);
+                if (!events.length) container.textContent = 'The engine returned an empty event list.';
+                addLog(`Engine event list: ${events.length} records (${candidates} candidates, ${observations} observations)`, 'info');
             } catch (err) {
-                console.error('loadAndRender error:', err);
-                container.innerHTML = '';
-                document.getElementById('feedStatus').textContent = 'Current feed unavailable. Previous cards have been cleared.';
-                error.style.display = 'block';
-                error.innerHTML = `<strong>Error loading events:</strong> ${err.message}<br/><small>${err.stack}</small>`;
+                container.replaceChildren();
+                status.textContent = 'Engine event list unavailable. Previous results have been cleared.';
+                error.style.display = 'block'; error.textContent = err.message;
+                addLog(err.message, 'error');
+            } finally {
                 loading.style.display = 'none';
-                addLog(`❌ ${err.message}`, 'error');
+            }
+            // Supplementary official observations do not supply the engine results.
+            try {
+                const response = await fetch(`${LIVE_FEED_FILE}?t=${Date.now()}`, {cache:'no-store'});
+                if (!response.ok) throw new Error('Official observations unavailable');
+                renderOfficialObservations(await response.json());
+            } catch (_) {
+                document.getElementById('officialObservations').textContent = 'Supplementary official observations unavailable.';
             }
         }
 
