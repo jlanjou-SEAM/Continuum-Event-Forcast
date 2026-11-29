@@ -1054,46 +1054,69 @@
                 ? element.textContent.trim() : 'Unresolved';
         }
 
+        function activityETA(event) {
+            // Only an explicit expected-activity timestamp is an ETA.
+            const value = eventValue(event, 'expectedActivityUtc');
+            const time = /(?:Z|[+-]\d{2}:\d{2})$/.test(value) ? Date.parse(value) : NaN;
+            return Number.isFinite(time) ? time : null;
+        }
+
+        function eventPriority(event) {
+            const state = eventValue(event, 'progression > state').toUpperCase();
+            const rating = eventValue(event, 'progression > publicRating').toUpperCase();
+            const ranks = {'HARD LOCK':5, LOCKED:5, CRITICAL:4, TARGET:3, FOLLOW:2, MONITOR:1,
+                WARNING:4, WATCH:3, ADVISORY:2, NORMAL:1};
+            return {locked: state === 'HARD LOCK' || state === 'LOCKED',
+                severity: ranks[rating] ?? ranks[state] ?? 0, eta: activityETA(event)};
+        }
+
+        function compareEventPriority(a, b) {
+            const x = eventPriority(a), y = eventPriority(b);
+            return Number(y.locked) - Number(x.locked) || y.severity - x.severity ||
+                (x.eta ?? Infinity) - (y.eta ?? Infinity) ||
+                a.getAttribute('id').localeCompare(b.getAttribute('id'));
+        }
+
         function createNativeListCard(event) {
             const card = document.createElement('article');
             card.dataset.eventId = event.getAttribute('id');
             card.dataset.recordKind = event.getAttribute('recordKind');
-            card.style.cssText = 'background:#f8fafc;color:#172033;border:1px solid #94a3b8;border-radius:10px;padding:18px;overflow-wrap:anywhere;';
-            const heading = document.createElement('h2');
-            heading.style.cssText = 'font-size:20px;margin:0 0 10px;color:#172033;';
-            heading.textContent = eventValue(event, 'phenomenon');
-            card.append(heading);
-            const row = (label, value) => {
-                const p = document.createElement('p');
-                p.style.margin = '7px 0';
-                const strong = document.createElement('strong');
-                strong.textContent = label + ': ';
-                p.append(strong, document.createTextNode(value)); card.append(p);
+            const priority = eventPriority(event);
+            card.style.cssText = 'background:#f8fafc;color:#172033;border:1px solid #94a3b8;border-top:4px solid '+
+                (priority.locked ? '#b91c1c' : priority.severity >= 3 ? '#b45309' : '#475569')+
+                ';border-radius:8px;padding:12px;overflow-wrap:anywhere;font-size:16px;line-height:1.35;';
+            const line = (parent, text, style='') => {
+                const el = document.createElement('div'); el.textContent = text; el.style.cssText=style; parent.append(el); return el;
             };
             const observed = event.getAttribute('recordKind') === 'historical-observation';
-            row('Record', observed ? 'Source-reported observation' : 'Native engine candidate');
-            row('ID', event.getAttribute('id'));
-            row('Status', eventValue(event, 'eventStatus'));
-            row('Location', eventValue(event, 'eventLocation > cityOrLocality'));
-            row('Coordinates', eventValue(event, 'eventLocation > latitude') + ', ' + eventValue(event, 'eventLocation > longitude'));
-            if (observed) {
-                row('Observed UTC', event.querySelector('observation')?.getAttribute('utc') || 'Unresolved');
-                row('Magnitude', eventValue(event, 'observation > magnitude'));
-                row('Depth (km)', eventValue(event, 'observation > depth'));
-                row('Provider event ID', eventValue(event, 'observation > sourceRef'));
-            } else {
-                row('Native lock', eventValue(event, 'progression > state'));
-                row('Coherence', eventValue(event, 'progression > coherence'));
-                row('Trend', eventValue(event, 'progression > trendDirection'));
-                row('Cluster', eventValue(event, 'clusterRef'));
-            }
-            const details = document.createElement('details');
-            const summary = document.createElement('summary');
-            summary.textContent = 'Complete engine event record';
-            const pre = document.createElement('pre');
-            pre.style.cssText = 'white-space:pre-wrap;font-size:12px;max-height:350px;overflow:auto;';
-            pre.textContent = new XMLSerializer().serializeToString(event);
-            details.append(summary, pre); card.append(details);
+            const header = document.createElement('div');
+            header.style.cssText='display:flex;justify-content:space-between;gap:12px;font-weight:bold;';
+            line(header, eventValue(event, 'progression > state') === 'Unresolved' ?
+                (observed ? 'OBSERVATION' : 'STATE UNRESOLVED') : eventValue(event, 'progression > state'));
+            line(header, 'Coherence: '+eventValue(event, 'progression > coherence'));
+            card.append(header);
+            const title=eventValue(event, 'name');
+            line(card, title !== 'Unresolved' ? title : (event.getAttribute('regime') || 'Event').replaceAll('_',' '), 'font-size:20px;font-weight:bold;margin:4px 0;');
+            line(card, eventValue(event, 'phenomenon'));
+            const places=['cityOrLocality','stateOrProvince','country'].map(k=>eventValue(event,'eventLocation > '+k)).filter(x=>x!=='Unresolved');
+            line(card, places.length ? [...new Set(places)].join(', ') : 'Location unresolved', 'font-weight:bold;margin-top:4px;');
+            line(card, eventValue(event,'eventLocation > latitude')+', '+eventValue(event,'eventLocation > longitude'));
+            const columns=document.createElement('div');
+            columns.style.cssText='display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;border-top:1px solid #cbd5e1;margin-top:8px;padding-top:8px;';
+            const forecast=document.createElement('div'), official=document.createElement('div');
+            line(forecast,'EXPECTED ACTIVITY','font-weight:bold;');
+            line(forecast,priority.eta === null ? 'ETA unresolved' : new Date(priority.eta).toLocaleString(undefined,{timeZoneName:'short'}),'font-weight:bold;');
+            line(forecast,'Trend: '+eventValue(event,'progression > trendDirection'));
+            line(official,observed ? 'OBSERVED ACTIVITY' : 'EVENT STATUS','font-weight:bold;');
+            const stamp=event.querySelector('observation')?.getAttribute('utc');
+            line(official,stamp && Number.isFinite(Date.parse(stamp)) ? new Date(stamp).toLocaleString(undefined,{timeZoneName:'short'}) : eventValue(event,'eventStatus'));
+            if(observed) line(official,'Magnitude: '+eventValue(event,'observation > magnitude')+' · Depth: '+eventValue(event,'observation > depth')+' km');
+            columns.append(forecast,official);card.append(columns);
+            const details=document.createElement('details'); details.style.marginTop='8px';
+            const summary=document.createElement('summary'); summary.textContent=event.getAttribute('id')+' · Details';
+            const pre=document.createElement('pre'); pre.style.cssText='white-space:pre-wrap;font-size:16px;max-height:350px;overflow:auto;';
+            pre.textContent=new XMLSerializer().serializeToString(event);
+            details.append(summary,pre);card.append(details);
             return card;
         }
 
@@ -1110,7 +1133,7 @@
                 if (xml.querySelector('parsererror') || xml.documentElement.tagName !== 'seamEventList' || !xml.querySelector('seamEventList > events')) {
                     throw new Error('Invalid engine event list');
                 }
-                const events = Array.from(xml.querySelectorAll('seamEventList > events > event'));
+                const events = Array.from(xml.querySelectorAll('seamEventList > events > event')).sort(compareEventPriority);
                 const fragment = document.createDocumentFragment();
                 for (const event of events) fragment.append(createNativeListCard(event));
                 container.replaceChildren(fragment);
