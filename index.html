@@ -1071,6 +1071,9 @@
         }
 
         function compareEventPriority(a, b) {
+            const stages = {forecast_pending: 0, forecast_confirmed: 1, official_only: 2};
+            const stageOrder = (stages[eventValue(a, 'lifecycle')] ?? 3) - (stages[eventValue(b, 'lifecycle')] ?? 3);
+            if (stageOrder) return stageOrder;
             const x = eventPriority(a), y = eventPriority(b);
             return Number(y.locked) - Number(x.locked) || y.severity - x.severity ||
                 (x.eta ?? Infinity) - (y.eta ?? Infinity) ||
@@ -1089,6 +1092,9 @@
                 const el = document.createElement('div'); el.textContent = text; el.style.cssText=style; parent.append(el); return el;
             };
             const observed = event.getAttribute('recordKind') === 'historical-observation';
+            const lifecycle = eventValue(event, 'lifecycle');
+            const labels = {forecast_pending:'FORECAST PENDING', forecast_confirmed:'FORECAST CONFIRMED · ACTUAL', official_only:'OFFICIAL-ONLY · ACTUAL'};
+            line(card, labels[lifecycle] || 'UNRESOLVED CANDIDATE', 'font-weight:bold;color:#174ea6;margin-bottom:6px;');
             const header = document.createElement('div');
             header.style.cssText='display:flex;justify-content:space-between;gap:12px;font-weight:bold;';
             line(header, eventValue(event, 'progression > state') === 'Unresolved' ?
@@ -1104,11 +1110,12 @@
             const columns=document.createElement('div');
             columns.style.cssText='display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;border-top:1px solid #cbd5e1;margin-top:8px;padding-top:8px;';
             const forecast=document.createElement('div'), official=document.createElement('div');
-            line(forecast,'EXPECTED ACTIVITY','font-weight:bold;');
-            line(forecast,priority.eta === null ? 'ETA unresolved' : new Date(priority.eta).toLocaleString(undefined,{timeZoneName:'short'}),'font-weight:bold;');
+            line(forecast,lifecycle === 'official_only' ? 'SEAM FORECAST' : 'EXPECTED ACTIVITY','font-weight:bold;');
+            line(forecast,lifecycle === 'official_only' ? 'No linked prior forecast' : priority.eta === null ? 'ETA unresolved' : new Date(priority.eta).toLocaleString(undefined,{timeZoneName:'short'}),'font-weight:bold;');
             line(forecast,'Trend: '+eventValue(event,'progression > trendDirection'));
-            line(official,observed ? 'OBSERVED ACTIVITY' : 'EVENT STATUS','font-weight:bold;');
-            const stamp=event.querySelector('observation')?.getAttribute('utc');
+            line(official,observed || lifecycle === 'forecast_confirmed' ? 'ACTUAL ACTIVITY' : 'EVENT STATUS','font-weight:bold;');
+            const actualTime = eventValue(event, 'actualActivityUtc');
+            const stamp=actualTime !== 'Unresolved' ? actualTime : event.querySelector('observation')?.getAttribute('utc');
             line(official,stamp && Number.isFinite(Date.parse(stamp)) ? new Date(stamp).toLocaleString(undefined,{timeZoneName:'short'}) : eventValue(event,'eventStatus'));
             if(observed) line(official,'Magnitude: '+eventValue(event,'observation > magnitude')+' · Depth: '+eventValue(event,'observation > depth')+' km');
             columns.append(forecast,official);card.append(columns);
@@ -1137,18 +1144,31 @@
                 const fragment = document.createDocumentFragment();
                 for (const event of events) fragment.append(createNativeListCard(event));
                 container.replaceChildren(fragment);
-                const candidates = events.filter(e => e.getAttribute('recordKind') === 'native-cluster-candidate').length;
-                const observations = events.filter(e => e.getAttribute('recordKind') === 'historical-observation').length;
+                const pending = events.filter(e => eventValue(e,'lifecycle') === 'forecast_pending').length;
+                const confirmed = events.filter(e => eventValue(e,'lifecycle') === 'forecast_confirmed').length;
+                const officialOnly = events.filter(e => eventValue(e,'lifecycle') === 'official_only').length;
                 const captured = xml.documentElement.getAttribute('manifoldUtc');
                 const age = Date.now() - Date.parse(captured);
                 const freshness = Number.isFinite(age) && age >= -300000 && age < 30 * 60000 ? 'Current capture' : 'Capture update delayed';
-                status.textContent = `${events.length} engine event-list records: ${candidates} native candidates and ${observations} source observations. ${freshness}: ${captured || 'unknown'}. Native coherence is not a probability; unresolved fields remain unresolved. `;
+                status.textContent = `Forecast pending: ${pending} · Forecast confirmed: ${confirmed} · Official-only events: ${officialOnly}. ${freshness}: ${captured || 'unknown'}. Official-only means no linked prior forecast in the retained registry. `;
                 const download = document.createElement('a');
                 download.href = './public/data/SEAM_Event_List.xml';
                 download.textContent = 'Download event list (XML)';
                 download.style.color = '#174ea6'; status.append(download);
                 if (!events.length) container.textContent = 'The engine returned an empty event list.';
-                addLog(`Engine event list: ${events.length} records (${candidates} candidates, ${observations} observations)`, 'info');
+                const candidateNodes = xml.querySelectorAll('unresolvedCandidates > event');
+                if (candidateNodes.length) {
+                    const diagnostics = document.createElement('details');
+                    diagnostics.style.cssText='grid-column:1/-1;background:#f1f5f9;color:#172033;padding:12px;border-radius:8px;';
+                    const summary = document.createElement('summary');
+                    summary.textContent = `${candidateNodes.length} unresolved native candidates — not event forecasts`;
+                    diagnostics.append(summary);
+                    const detail = document.createElement('div');
+                    detail.style.cssText='display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:12px;margin-top:12px;';
+                    for (const event of candidateNodes) detail.append(createNativeListCard(event));
+                    diagnostics.append(detail);container.append(diagnostics);
+                }
+                addLog(`Lifecycle: ${pending} pending, ${confirmed} confirmed, ${officialOnly} official-only`, 'info');
             } catch (err) {
                 container.replaceChildren();
                 status.textContent = 'Engine event list unavailable. Previous results have been cleared.';
