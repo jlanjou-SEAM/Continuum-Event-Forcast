@@ -994,6 +994,27 @@
             return card;
         }
 
+        function addExpiredToHistory(expiredRows) {
+            const history = document.getElementById('pastEvents');
+            const title = document.getElementById('pastEventsTitle');
+            history.querySelectorAll('[data-official-history]').forEach(node => node.remove());
+            const baseCount = history.children.length;
+            const sorted = [...expiredRows].sort((a, b) => Date.parse(b.expires_utc) - Date.parse(a.expires_utc));
+            for (const row of sorted) {
+                const details = document.createElement('details');
+                details.dataset.officialHistory = '1';
+                details.style.cssText = 'background:#f8fafc;color:#172033;border:1px solid #94a3b8;border-radius:6px;padding:10px;margin-bottom:8px;font-size:16px;';
+                const summary = document.createElement('summary');
+                summary.style.cursor = 'pointer';
+                summary.textContent = (row.provider || '') + ' — ' + (row.title || row.kind) + ' · expired ' + new Date(row.expires_utc).toLocaleString();
+                const body = document.createElement('p');
+                body.textContent = (row.area || '') + ' · ' + (row.issued_utc ? 'Issued: ' + new Date(row.issued_utc).toLocaleString() : 'Issued: not supplied');
+                details.append(summary, body);
+                history.append(details);
+            }
+            if (title) title.textContent = `Past events (${baseCount + sorted.length})`;
+        }
+
         function renderOfficialObservations(feed) {
             const panel = document.getElementById('officialObservations');
             panel.replaceChildren();
@@ -1005,7 +1026,7 @@
             panel.append(heading);
             const note = document.createElement('p');
             note.textContent = 'Published: ' + (Number.isFinite(stamp) ? new Date(stamp).toLocaleString() : 'unknown') +
-                '. These are source-reported earthquakes; they are not SEAM predictions. Regional weather advisories are not events and are not listed.';
+                '. These are source-reported earthquakes and weather alerts; they are not SEAM predictions.';
             panel.append(note);
             const sources = document.createElement('p');
             sources.style.margin = '10px 0';
@@ -1022,13 +1043,19 @@
                 feed.seam_execution.resolved_operators + ' operators resolved. ' + feed.prediction_status :
                 'SEAM execution status: unavailable. ' + (feed.prediction_status || '');
             panel.append(engine);
-            // Regional weather advisories are not events (no observation supports them), so only observed earthquakes are listed.
-            const rows = (feed.official_observations || []).filter(row => row.kind === 'observed_earthquake');
+            // An alert whose expiry has passed is history: it moves to the right-hand history column.
+            const allRows = feed.official_observations || [];
+            const isExpiredAlert = row => row.kind === 'official_alert' && Number.isFinite(Date.parse(row.expires_utc)) && Date.parse(row.expires_utc) <= Date.now();
+            const rows = allRows.filter(row => !isExpiredAlert(row));
+            const expiredRows = allRows.filter(isExpiredAlert);
+            addExpiredToHistory(expiredRows);
+            const expiredHidden = expiredRows.length;
             const detail = document.createElement('details');
             detail.open = true;
             const summary = document.createElement('summary');
             summary.style.cssText = 'cursor:pointer;margin:12px 0;font-weight:bold;';
-            summary.textContent = 'Showing ' + rows.length + ' observed earthquakes';
+            summary.textContent = 'Showing ' + rows.length + ' of ' + (feed.official_observation_count || 0) + ' source records'
+                + (expiredHidden ? '; ' + expiredHidden + ' expired alerts moved to history' : '');
             detail.append(summary);
             const list = document.createElement('div');
             list.style.cssText = 'max-height:480px;overflow:auto;display:grid;gap:8px;';
