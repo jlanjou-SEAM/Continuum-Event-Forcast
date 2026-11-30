@@ -1,0 +1,99 @@
+<?xml version='1.0' encoding='utf-8'?>
+<event id="official:recorded-feed:ci41583008" regime="seismic" recordKind="historical-observation" idStatus="provider-identity">
+      <phenomenon>Earthquake</phenomenon>
+      <eventStatus>reported-observation</eventStatus>
+      <localization level="observed-point">
+        <expectation centerRole="epicenter">
+          <region status="unresolved" />
+          <latitude unit="degrees" status="unresolved" />
+          <longitude unit="degrees" status="unresolved" />
+          <radius unit="km" status="unresolved" />
+        </expectation>
+        <eventLocation coordinateRole="epicenter">
+          <region status="unresolved" />
+          <country status="unresolved" />
+          <stateOrProvince status="unresolved" />
+          <cityOrLocality>2 km NW of Vandenberg Village, CA</cityOrLocality>
+          <latitude>34.7195</latitude>
+          <longitude>-120.48267</longitude>
+        </eventLocation>
+      </localization>
+      <progression>
+        <state status="unresolved" />
+        <publicRating status="unresolved" />
+        <coherence scale="0-1" status="unresolved" />
+        <reinforcementAcceleration status="unresolved" />
+        <trendDirection status="unresolved" />
+        <pointOfNoReturn status="unresolved" />
+        <history status="unavailable" />
+      </progression>
+      <track status="unresolved">
+        <direction status="unresolved" />
+        <speed status="unresolved" />
+        <observedUtc status="unresolved" />
+      </track>
+      <observation utc="2026-11-30T00:29:56.250000Z">
+        <magnitude type="ml">1.82</magnitude>
+        <depth unit="km">5.44</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/394/payload_text/@decoded/features/151">ci41583008</sourceRef>
+        <retainedOccurrenceCount>2</retainedOccurrenceCount>
+        <retainedReferences>
+          <sourcePath>/entries/394/payload_text/@decoded/features/151</sourcePath>
+          <sourcePath>/entries/394/payload_json/features/151</sourcePath>
+        </retainedReferences>
+      </observation>
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41583008" snapshotUtc="2026-11-30T13:24:37.468470+00:00">
+        <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
+        <officialRecords>
+          <record provider="USGS" eventId="ci41583008" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-11-30T13:23:35.212256Z" occurredUtc="2026-11-30T00:29:56.250000+00:00">
+            <title>M 1.8 - 2 km NW of Vandenberg Village, CA</title>
+            <latitude>34.7195</latitude>
+            <longitude>-120.48267</longitude>
+            <depthKm>5.44</depthKm>
+            <magnitude>1.82</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/ci41583008</providerUrl>
+            <sourcePath>/entries/394/payload_text/@decoded/features/151</sourcePath>
+            <sourcePath>/entries/394/payload_json/features/151</sourcePath>
+          </record>
+          <record provider="USGS" eventId="ci41583008" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-11-30T05:39:09.006057Z" occurredUtc="2026-11-30T00:29:56.250000+00:00">
+            <title>M 1.8 - 2 km NW of Vandenberg Village, CA</title>
+            <latitude>34.7195</latitude>
+            <longitude>-120.48267</longitude>
+            <depthKm>5.44</depthKm>
+            <magnitude>1.82</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/ci41583008</providerUrl>
+            <sourcePath>/entries/391/payload_text/@decoded/features/63</sourcePath>
+            <sourcePath>/entries/391/payload_json/features/63</sourcePath>
+          </record>
+          <record provider="USGS" eventId="ci41583008" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-11-30T04:14:30.485986Z" occurredUtc="2026-11-30T00:29:56.250000+00:00">
+            <title>M 1.8 - 2 km NW of Vandenberg Village, CA</title>
+            <latitude>34.7195</latitude>
+            <longitude>-120.48267</longitude>
+            <depthKm>5.44</depthKm>
+            <magnitude>1.82</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/ci41583008</providerUrl>
+            <sourcePath>/entries/394/payload_text/@decoded/features/40</sourcePath>
+            <sourcePath>/entries/394/payload_json/features/40</sourcePath>
+          </record>
+          <record provider="USGS" eventId="ci41583008" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-11-30T03:03:28.117504Z" occurredUtc="2026-11-30T00:29:56.250000+00:00">
+            <title>M 1.8 - 2 km NW of Vandenberg Village, CA</title>
+            <latitude>34.7195</latitude>
+            <longitude>-120.48267</longitude>
+            <depthKm>5.44</depthKm>
+            <magnitude>1.82</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/ci41583008</providerUrl>
+            <sourcePath>/entries/394/payload_text/@decoded/features/24</sourcePath>
+            <sourcePath>/entries/394/payload_json/features/24</sourcePath>
+          </record>
+        </officialRecords>
+        <seamClusters />
+        <matchBasis>No resolved native identity match in this capture</matchBasis>
+        <independence>Native and official sides use the same captured provider evidence; not independent detections.</independence>
+      </clusteredRecord>
+      <lifecycle>official_only</lifecycle>
+    <displayState>past</displayState></event>
+    

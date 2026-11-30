@@ -328,14 +328,16 @@
             <div id="loading" class="loading" style="display:none;">Loading events...</div>
             <div id="error" class="error" style="display:none;"></div>
             <div id="feedStatus" role="status" style="padding:14px;margin-bottom:14px;background:#fff4d6;color:#302200;border-radius:8px;">Checking source freshness…</div>
-            <h2 style="font-size:20px;margin-bottom:12px;">Upcoming events</h2>
+            <h2 style="font-size:20px;margin-bottom:12px;">Current / active events</h2>
+            <div id="activeEvents" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin-bottom:20px;"></div>
+            <h2 style="font-size:20px;margin-bottom:12px;">Upcoming forecasts</h2>
             <div id="eventsContainer"></div>
             <div id="reviewEvents" style="margin-top:16px;"></div>
-            <section id="officialObservations" aria-label="Official observations" style="padding:16px;margin-bottom:16px;background:#f1f5f9;color:#172033;border-radius:8px;">Checking official observation feeds…</section>
+            <details id="sourceDiagnostics" style="margin-top:16px;"><summary>Supplementary source diagnostics</summary><section id="officialObservations" aria-label="Official observations" style="padding:16px;margin-bottom:16px;background:#f1f5f9;color:#172033;border-radius:8px;">Open to load supplementary source observations.</section></details>
         </div>
 
         <div class="right-panel">
-            <h2 id="pastEventsTitle" style="font-size:20px;color:#e2e8f0;margin-bottom:12px;">Past events</h2>
+            <h2 id="pastEventsTitle" style="font-size:20px;color:#e2e8f0;margin-bottom:12px;">History</h2>
             <div id="pastEvents" style="overflow-y:auto;max-height:75vh;"></div>
             <details style="margin-top:16px;"><summary>Processing log</summary><div id="logContainer" style="max-height:200px;overflow-y:auto;"></div></details>
         </div>
@@ -1182,106 +1184,98 @@
             return card;
         }
 
-        function actualEventTime(event) {
-            const values=[eventValue(event,'actualActivityUtc'),event.querySelector('observation')?.getAttribute('utc'),
-                ...[...event.querySelectorAll('clusteredRecord > officialRecords > record')].map(r=>r.getAttribute('occurredUtc'))];
-            return values.map(v=>Date.parse(v)).find(t=>Number.isFinite(t)) ?? null;
+        let displayedIndexVersion = null;
+        let historyPage = 0;
+        let currentIndex = null;
+        let loadingHistory = false;
+
+        async function loadEventRecord(row) {
+            const response=await fetch(row.record_url,{cache:'no-store'});
+            if(!response.ok)throw new Error('Event record HTTP '+response.status);
+            const xml=new DOMParser().parseFromString(await response.text(),'application/xml');
+            if(xml.querySelector('parsererror') || xml.documentElement.tagName!=='event' || xml.documentElement.getAttribute('id')!==row.id)throw new Error('Invalid event record');
+            return xml.documentElement;
         }
 
-        function eventPlacement(event, now=Date.now()) {
-            const actual=actualEventTime(event);
-            if (actual!==null) return actual<=now ? 'past' : 'review';
-            if(event.getAttribute('recordKind')==='historical-observation' || eventValue(event,'lifecycle')==='forecast_confirmed') return 'past';
-            const eta=activityETA(event);
-            return eta!==null && eta>now && (event.getAttribute('recordKind')==='seam-forecast' || eventValue(event,'lifecycle')==='forecast_pending') ? 'upcoming' : 'review';
-        }
-
-        function pastEventRow(event) {
-            const details=document.createElement('details');details.dataset.eventId=event.getAttribute('id');
-            details.style.cssText='background:#f8fafc;color:#172033;border:1px solid #94a3b8;border-radius:6px;padding:10px;margin-bottom:8px;font-size:16px;';
+        function compactHistoryRow(row) {
+            const details=document.createElement('details');details.dataset.eventId=row.id;
+            details.style.cssText='background:#f8fafc;color:#172033;border:1px solid #94a3b8;border-radius:6px;padding:8px;margin-bottom:6px;font-size:16px;';
             const summary=document.createElement('summary');summary.style.cursor='pointer';
-            const official=event.querySelector('clusteredRecord > officialRecords > record');
-            const title=official?.querySelector('title')?.textContent || eventValue(event,'eventLocation > cityOrLocality');
-            const stamp=actualEventTime(event);
-            summary.textContent=title+' · '+(stamp===null?'Occurrence time unresolved':new Date(stamp).toLocaleString(undefined,{timeZoneName:'short'}));
-            details.append(summary,createNativeListCard(event));return details;
+            summary.textContent=row.title+' · '+(row.occurred_utc ? new Date(row.occurred_utc).toLocaleString(undefined,{timeZoneName:'short'}) : 'Occurrence time unresolved');
+            const body=document.createElement('div');details.append(summary,body);
+            let loaded=false,busy=false;
+            details.addEventListener('toggle',async()=>{
+                if(!details.open||loaded||busy)return;
+                busy=true;body.textContent='Loading event details…';
+                try{body.replaceChildren(createNativeListCard(await loadEventRecord(row)));loaded=true;}
+                catch(error){body.textContent=error.message+' Close and reopen to retry.';}
+                finally{busy=false;}
+            });
+            return details;
+        }
+
+        async function loadMoreHistory() {
+            if(loadingHistory||!currentIndex||historyPage>=currentIndex.history.pages.length)return;
+            loadingHistory=true;
+            const version=currentIndex.generated_utc;
+            const panel=document.getElementById('pastEvents');
+            const button=panel.querySelector('button');if(button)button.disabled=true;
+            try{
+                const response=await fetch(currentIndex.history.pages[historyPage],{cache:'no-store'});
+                if(!response.ok)throw new Error('History HTTP '+response.status);
+                const data=await response.json();
+                if(currentIndex.generated_utc!==version)return;
+                if(!Array.isArray(data.events)||data.events.some(r=>r.state!=='past'))throw new Error('Invalid history page');
+                if(button)button.remove();
+                panel.append(...data.events.map(compactHistoryRow));historyPage++;
+                if(historyPage<currentIndex.history.pages.length){
+                    const more=document.createElement('button');more.textContent='Load 50 more past events';
+                    more.style.cssText='font-size:16px;padding:8px;cursor:pointer;';more.addEventListener('click',loadMoreHistory);panel.append(more);
+                }
+            }catch(error){addLog(error.message,'error');if(button)button.disabled=false;else{const retry=document.createElement('button');retry.textContent='Retry history';retry.addEventListener('click',loadMoreHistory);panel.append(retry);}}
+            finally{loadingHistory=false;}
         }
 
         async function loadAndRender() {
-            const loading = document.getElementById('loading');
-            const error = document.getElementById('error');
-            const container = document.getElementById('eventsContainer');
-            const status = document.getElementById('feedStatus');
-            loading.style.display = 'block'; error.style.display = 'none';
-            try {
-                const response = await fetch('./public/data/SEAM_Event_List.xml?t=' + Date.now(), {cache:'no-store'});
-                if (!response.ok) throw new Error('Event list HTTP ' + response.status);
-                const xml = new DOMParser().parseFromString(await response.text(), 'application/xml');
-                if (xml.querySelector('parsererror') || xml.documentElement.tagName !== 'seamEventList' || !xml.querySelector('seamEventList > events')) {
-                    throw new Error('Invalid engine event list');
+            const loading=document.getElementById('loading'),error=document.getElementById('error');
+            const active=document.getElementById('activeEvents'),upcoming=document.getElementById('eventsContainer');
+            const history=document.getElementById('pastEvents'),status=document.getElementById('feedStatus');
+            error.style.display='none';
+            try{
+                const response=await fetch('./public/data/events_index.json?t='+Date.now(),{cache:'no-store'});
+                if(!response.ok)throw new Error('Event index HTTP '+response.status);
+                const index=await response.json();
+                if(index.schema!=='SEAM_EVENT_INDEX_V1'||!Array.isArray(index.events)||index.events.some(r=>!['active','upcoming'].includes(r.state)))throw new Error('Invalid current-event index');
+                const age=Date.now()-Date.parse(index.capture_utc);
+                status.textContent=`${index.counts.active} active · ${index.counts.upcoming} upcoming · ${index.counts.past} past. `+
+                    (Number.isFinite(age)&&age>=-300000&&age<30*60000?'Current capture: ':'Capture update delayed: ')+(index.capture_utc||'unknown');
+                if(index.generated_utc===displayedIndexVersion)return;
+                loading.style.display='block';
+                const records=await Promise.all(index.events.map(async row=>({row,event:await loadEventRecord(row)})));
+                active.replaceChildren();upcoming.replaceChildren();history.replaceChildren();
+                currentIndex=index;historyPage=0;
+                for(const state of ['active','upcoming']){
+                    const panel=state==='active'?active:upcoming;
+                    const selected=records.filter(r=>r.row.state===state).sort((a,b)=>compareEventPriority(a.event,b.event));
+                    panel.append(...selected.map(r=>createNativeListCard(r.event)));
+                    if(!selected.length)panel.textContent=state==='active'?'No current active events recorded.':'No upcoming forecast events recorded.';
                 }
-                const events = Array.from(xml.querySelectorAll('seamEventList > events > event')).sort(compareEventPriority);
-                const upcoming=events.filter(e=>eventPlacement(e)==='upcoming');
-                const past=events.filter(e=>eventPlacement(e)==='past').sort((a,b)=>(actualEventTime(b)??-Infinity)-(actualEventTime(a)??-Infinity));
-                const review=events.filter(e=>eventPlacement(e)==='review');
-                const fragment = document.createDocumentFragment();
-                for (const event of upcoming) fragment.append(createNativeListCard(event));
-                container.replaceChildren(fragment);
-                if(!upcoming.length)container.textContent='No explicitly upcoming events are recorded in the current event list.';
-                document.getElementById('pastEvents').replaceChildren(...past.map(pastEventRow));
-                document.getElementById('pastEventsTitle').textContent=`Past events (${past.length})`;
-                const reviewPanel=document.getElementById('reviewEvents');reviewPanel.replaceChildren();
-                if(review.length){
-                    const details=document.createElement('details'),summary=document.createElement('summary');
-                    summary.textContent=`${review.length} records awaiting timing or status resolution`;
-                    details.append(summary,...review.map(createNativeListCard));reviewPanel.append(details);
-                }
-                const pending = events.filter(e => eventValue(e,'lifecycle') === 'forecast_pending').length;
-                const confirmed = events.filter(e => eventValue(e,'lifecycle') === 'forecast_confirmed').length;
-                const officialOnly = events.filter(e => eventValue(e,'lifecycle') === 'official_only').length;
-                const captured = xml.documentElement.getAttribute('manifoldUtc');
-                const age = Date.now() - Date.parse(captured);
-                const freshness = Number.isFinite(age) && age >= -300000 && age < 30 * 60000 ? 'Current capture' : 'Capture update delayed';
-                const linked = events.filter(e=>e.querySelector('clusteredRecord > seamClusters > cluster')).length;
-                status.textContent = `${upcoming.length} upcoming · ${past.length} past events · ${review.length} awaiting resolution. ${freshness}: ${captured || 'unknown'}. Past records are on the right, newest occurrence first. `;
-                const download = document.createElement('a');
-                download.href = './public/data/SEAM_Event_List.xml';
-                download.textContent = 'Download event list (XML)';
-                download.style.color = '#174ea6'; status.append(download);
-                if (!events.length) container.textContent = 'The engine returned an empty event list.';
-                const candidateNodes = xml.querySelectorAll('unresolvedCandidates > event');
-                if (candidateNodes.length) {
-                    const diagnostics = document.createElement('details');
-                    diagnostics.style.cssText='grid-column:1/-1;background:#f1f5f9;color:#172033;padding:12px;border-radius:8px;';
-                    const summary = document.createElement('summary');
-                    summary.textContent = `${candidateNodes.length} unresolved native candidates — not event forecasts`;
-                    diagnostics.append(summary);
-                    const detail = document.createElement('div');
-                    detail.style.cssText='display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:12px;margin-top:12px;';
-                    for (const event of candidateNodes) detail.append(createNativeListCard(event));
-                    diagnostics.append(detail);reviewPanel.append(diagnostics);
-                }
-                addLog(`Registry: ${events.length} identities; ${linked} with source-linked SEAM clusters`, 'info');
-            } catch (err) {
-                container.replaceChildren();
-                document.getElementById('pastEvents').replaceChildren();
-                document.getElementById('pastEventsTitle').textContent='Past events — unavailable';
-                document.getElementById('reviewEvents').replaceChildren();
-                status.textContent = 'Engine event list unavailable. Previous results have been cleared.';
-                error.style.display = 'block'; error.textContent = err.message;
-                addLog(err.message, 'error');
-            } finally {
-                loading.style.display = 'none';
-            }
-            // Supplementary official observations do not supply the engine results.
-            try {
-                const response = await fetch(`${LIVE_FEED_FILE}?t=${Date.now()}`, {cache:'no-store'});
-                if (!response.ok) throw new Error('Official observations unavailable');
-                renderOfficialObservations(await response.json());
-            } catch (_) {
-                document.getElementById('officialObservations').textContent = 'Supplementary official observations unavailable.';
-            }
+                document.getElementById('pastEventsTitle').textContent=`History (${index.counts.past})`;
+                document.getElementById('reviewEvents').textContent=index.unresolved_count ? `${index.unresolved_count} unresolved records retained outside the current-event cards.` : '';
+                await loadMoreHistory();displayedIndexVersion=index.generated_utc;
+                addLog(`Index: ${index.counts.active} active, ${index.counts.upcoming} upcoming, ${index.counts.past} past`,'info');
+            }catch(err){
+                active.replaceChildren();upcoming.replaceChildren();history.replaceChildren();displayedIndexVersion=null;
+                status.textContent='Event index unavailable. Previous results cleared.';
+                error.style.display='block';error.textContent=err.message;
+            }finally{loading.style.display='none';}
         }
+
+        document.getElementById('sourceDiagnostics').addEventListener('toggle',async function(){
+            if(!this.open)return;
+            try{const response=await fetch(`${LIVE_FEED_FILE}?t=${Date.now()}`,{cache:'no-store'});if(!response.ok)throw new Error('Source diagnostics unavailable');renderOfficialObservations(await response.json());}
+            catch(error){document.getElementById('officialObservations').textContent=error.message;}
+        });
 
         // Update clock and countdown
         const REFRESH_INTERVAL = 60000; // Poll the published snapshot; backend refreshes independently.

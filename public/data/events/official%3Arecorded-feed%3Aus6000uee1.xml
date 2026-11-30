@@ -1,0 +1,88 @@
+<?xml version='1.0' encoding='utf-8'?>
+<event id="official:recorded-feed:us6000uee1" regime="seismic" recordKind="historical-observation" idStatus="provider-identity">
+      <phenomenon>Earthquake</phenomenon>
+      <eventStatus>reported-observation</eventStatus>
+      <localization level="observed-point">
+        <expectation centerRole="epicenter">
+          <region status="unresolved" />
+          <latitude unit="degrees" status="unresolved" />
+          <longitude unit="degrees" status="unresolved" />
+          <radius unit="km" status="unresolved" />
+        </expectation>
+        <eventLocation coordinateRole="epicenter">
+          <region status="unresolved" />
+          <country status="unresolved" />
+          <stateOrProvince status="unresolved" />
+          <cityOrLocality>78 km NNW of Thang, India</cityOrLocality>
+          <latitude>35.598</latitude>
+          <longitude>76.535</longitude>
+        </eventLocation>
+      </localization>
+      <progression>
+        <state status="unresolved" />
+        <publicRating status="unresolved" />
+        <coherence scale="0-1" status="unresolved" />
+        <reinforcementAcceleration status="unresolved" />
+        <trendDirection status="unresolved" />
+        <pointOfNoReturn status="unresolved" />
+        <history status="unavailable" />
+      </progression>
+      <track status="unresolved">
+        <direction status="unresolved" />
+        <speed status="unresolved" />
+        <observedUtc status="unresolved" />
+      </track>
+      <observation utc="2026-11-30T02:48:30.339000Z">
+        <magnitude type="mww">5.1</magnitude>
+        <depth unit="km">37.861</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/394/payload_text/@decoded/features/126">us6000uee1</sourceRef>
+        <retainedOccurrenceCount>2</retainedOccurrenceCount>
+        <retainedReferences>
+          <sourcePath>/entries/394/payload_text/@decoded/features/126</sourcePath>
+          <sourcePath>/entries/394/payload_json/features/126</sourcePath>
+        </retainedReferences>
+      </observation>
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us6000uee1" snapshotUtc="2026-11-30T13:24:37.468470+00:00">
+        <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
+        <officialRecords>
+          <record provider="USGS" eventId="us6000uee1" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-11-30T13:23:35.212256Z" occurredUtc="2026-11-30T02:48:30.339000+00:00">
+            <title>M 5.1 - 78 km NNW of Thang, India</title>
+            <latitude>35.598</latitude>
+            <longitude>76.535</longitude>
+            <depthKm>37.861</depthKm>
+            <magnitude>5.1</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee1</providerUrl>
+            <sourcePath>/entries/394/payload_text/@decoded/features/126</sourcePath>
+            <sourcePath>/entries/394/payload_json/features/126</sourcePath>
+          </record>
+          <record provider="USGS" eventId="us6000uee1" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-11-30T05:39:09.006057Z" occurredUtc="2026-11-30T02:48:30.339000+00:00">
+            <title>M 5.1 - 78 km NNW of Thang, India</title>
+            <latitude>35.598</latitude>
+            <longitude>76.535</longitude>
+            <depthKm>37.861</depthKm>
+            <magnitude>5.1</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee1</providerUrl>
+            <sourcePath>/entries/391/payload_text/@decoded/features/39</sourcePath>
+            <sourcePath>/entries/391/payload_json/features/39</sourcePath>
+          </record>
+          <record provider="USGS" eventId="us6000uee1" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-11-30T04:14:30.485986Z" occurredUtc="2026-11-30T02:48:26.112000+00:00">
+            <title>M 5.1 - 71 km NNW of Thang, India</title>
+            <latitude>35.5322</latitude>
+            <longitude>76.5215</longitude>
+            <depthKm>10</depthKm>
+            <magnitude>5.1</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee1</providerUrl>
+            <sourcePath>/entries/394/payload_text/@decoded/features/16</sourcePath>
+            <sourcePath>/entries/394/payload_json/features/16</sourcePath>
+          </record>
+        </officialRecords>
+        <seamClusters />
+        <matchBasis>No resolved native identity match in this capture</matchBasis>
+        <independence>Native and official sides use the same captured provider evidence; not independent detections.</independence>
+      </clusteredRecord>
+      <lifecycle>official_only</lifecycle>
+    <displayState>past</displayState></event>
+    
