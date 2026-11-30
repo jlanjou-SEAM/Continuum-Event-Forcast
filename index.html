@@ -1249,17 +1249,12 @@
                 download.textContent = 'Download event list (XML)';
                 download.style.color = '#174ea6'; status.append(download);
                 if (!events.length) container.textContent = 'The engine returned an empty event list.';
-                // Show only candidates whose native coherence clears the display floor; the rest are noise at this snapshot.
-                const CANDIDATE_MIN_COHERENCE = 0.6;
-                const allCandidates = Array.from(xml.querySelectorAll('unresolvedCandidates > event'));
-                const candidateNodes = allCandidates.filter(e => parseFloat(e.querySelector('progression > coherence')?.textContent) >= CANDIDATE_MIN_COHERENCE);
-                const hiddenCandidates = allCandidates.length - candidateNodes.length;
-                if (allCandidates.length) {
+                const candidateNodes = xml.querySelectorAll('unresolvedCandidates > event');
+                if (candidateNodes.length) {
                     const diagnostics = document.createElement('details');
                     diagnostics.style.cssText='grid-column:1/-1;background:#f1f5f9;color:#172033;padding:12px;border-radius:8px;';
                     const summary = document.createElement('summary');
-                    summary.textContent = `${candidateNodes.length} unresolved native candidates shown (coherence ≥ ${CANDIDATE_MIN_COHERENCE}) — not event forecasts`
-                        + (hiddenCandidates ? `; ${hiddenCandidates} lower-coherence candidates hidden` : '');
+                    summary.textContent = `${candidateNodes.length} unresolved native candidates — not event forecasts`;
                     diagnostics.append(summary);
                     const detail = document.createElement('div');
                     detail.style.cssText='display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:12px;margin-top:12px;';
