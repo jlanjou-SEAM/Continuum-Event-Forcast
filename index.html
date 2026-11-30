@@ -82,7 +82,8 @@
             min-height: 0;
         }
         .left-panel {
-            flex: 0 0 80%;
+            flex: 1 1 65%;
+            min-width: 0;
             overflow-y: auto;
         }
         #eventsContainer {
@@ -93,7 +94,8 @@
             padding: 0;
         }
         .right-panel {
-            flex: 0 0 20%;
+            flex: 0 0 32%;
+            min-width: 280px;
             background: #1e1e2e;
             border-radius: 8px;
             border-left: 4px solid #ffa500;
@@ -291,6 +293,11 @@
             font-size: 11px;
             color: #666;
         }
+        @media (max-width: 900px) {
+            .main-content { flex-direction: column; }
+            .right-panel { flex: 1 1 auto; min-width: 0; }
+            #eventsContainer { grid-template-columns: 1fr; }
+        }
     </style>
 </head>
 <body>
@@ -321,13 +328,16 @@
             <div id="loading" class="loading" style="display:none;">Loading events...</div>
             <div id="error" class="error" style="display:none;"></div>
             <div id="feedStatus" role="status" style="padding:14px;margin-bottom:14px;background:#fff4d6;color:#302200;border-radius:8px;">Checking source freshness…</div>
+            <h2 style="font-size:20px;margin-bottom:12px;">Upcoming events</h2>
             <div id="eventsContainer"></div>
+            <div id="reviewEvents" style="margin-top:16px;"></div>
             <section id="officialObservations" aria-label="Official observations" style="padding:16px;margin-bottom:16px;background:#f1f5f9;color:#172033;border-radius:8px;">Checking official observation feeds…</section>
         </div>
 
         <div class="right-panel">
-            <div class="log-title">📋 Live Log</div>
-            <div id="logContainer" style="flex: 1; overflow-y: auto;"></div>
+            <h2 id="pastEventsTitle" style="font-size:20px;color:#e2e8f0;margin-bottom:12px;">Past events</h2>
+            <div id="pastEvents" style="overflow-y:auto;max-height:75vh;"></div>
+            <details style="margin-top:16px;"><summary>Processing log</summary><div id="logContainer" style="max-height:200px;overflow-y:auto;"></div></details>
         </div>
     </div>
     </div>
@@ -1172,6 +1182,31 @@
             return card;
         }
 
+        function actualEventTime(event) {
+            const values=[eventValue(event,'actualActivityUtc'),event.querySelector('observation')?.getAttribute('utc'),
+                ...[...event.querySelectorAll('clusteredRecord > officialRecords > record')].map(r=>r.getAttribute('occurredUtc'))];
+            return values.map(v=>Date.parse(v)).find(t=>Number.isFinite(t)) ?? null;
+        }
+
+        function eventPlacement(event, now=Date.now()) {
+            const actual=actualEventTime(event);
+            if (actual!==null) return actual<=now ? 'past' : 'review';
+            if(event.getAttribute('recordKind')==='historical-observation' || eventValue(event,'lifecycle')==='forecast_confirmed') return 'past';
+            const eta=activityETA(event);
+            return eta!==null && eta>now && (event.getAttribute('recordKind')==='seam-forecast' || eventValue(event,'lifecycle')==='forecast_pending') ? 'upcoming' : 'review';
+        }
+
+        function pastEventRow(event) {
+            const details=document.createElement('details');details.dataset.eventId=event.getAttribute('id');
+            details.style.cssText='background:#f8fafc;color:#172033;border:1px solid #94a3b8;border-radius:6px;padding:10px;margin-bottom:8px;font-size:16px;';
+            const summary=document.createElement('summary');summary.style.cursor='pointer';
+            const official=event.querySelector('clusteredRecord > officialRecords > record');
+            const title=official?.querySelector('title')?.textContent || eventValue(event,'eventLocation > cityOrLocality');
+            const stamp=actualEventTime(event);
+            summary.textContent=title+' · '+(stamp===null?'Occurrence time unresolved':new Date(stamp).toLocaleString(undefined,{timeZoneName:'short'}));
+            details.append(summary,createNativeListCard(event));return details;
+        }
+
         async function loadAndRender() {
             const loading = document.getElementById('loading');
             const error = document.getElementById('error');
@@ -1186,9 +1221,21 @@
                     throw new Error('Invalid engine event list');
                 }
                 const events = Array.from(xml.querySelectorAll('seamEventList > events > event')).sort(compareEventPriority);
+                const upcoming=events.filter(e=>eventPlacement(e)==='upcoming');
+                const past=events.filter(e=>eventPlacement(e)==='past').sort((a,b)=>(actualEventTime(b)??-Infinity)-(actualEventTime(a)??-Infinity));
+                const review=events.filter(e=>eventPlacement(e)==='review');
                 const fragment = document.createDocumentFragment();
-                for (const event of events) fragment.append(createNativeListCard(event));
+                for (const event of upcoming) fragment.append(createNativeListCard(event));
                 container.replaceChildren(fragment);
+                if(!upcoming.length)container.textContent='No explicitly upcoming events are recorded in the current event list.';
+                document.getElementById('pastEvents').replaceChildren(...past.map(pastEventRow));
+                document.getElementById('pastEventsTitle').textContent=`Past events (${past.length})`;
+                const reviewPanel=document.getElementById('reviewEvents');reviewPanel.replaceChildren();
+                if(review.length){
+                    const details=document.createElement('details'),summary=document.createElement('summary');
+                    summary.textContent=`${review.length} records awaiting timing or status resolution`;
+                    details.append(summary,...review.map(createNativeListCard));reviewPanel.append(details);
+                }
                 const pending = events.filter(e => eventValue(e,'lifecycle') === 'forecast_pending').length;
                 const confirmed = events.filter(e => eventValue(e,'lifecycle') === 'forecast_confirmed').length;
                 const officialOnly = events.filter(e => eventValue(e,'lifecycle') === 'official_only').length;
@@ -1196,7 +1243,7 @@
                 const age = Date.now() - Date.parse(captured);
                 const freshness = Number.isFinite(age) && age >= -300000 && age < 30 * 60000 ? 'Current capture' : 'Capture update delayed';
                 const linked = events.filter(e=>e.querySelector('clusteredRecord > seamClusters > cluster')).length;
-                status.textContent = `${events.length} event identities · ${linked} with linked SEAM clusters · ${events.length-linked} without a resolved native match. ${freshness}: ${captured || 'unknown'}. Occurrence and capture times are shown separately. `;
+                status.textContent = `${upcoming.length} upcoming · ${past.length} past events · ${review.length} awaiting resolution. ${freshness}: ${captured || 'unknown'}. Past records are on the right, newest occurrence first. `;
                 const download = document.createElement('a');
                 download.href = './public/data/SEAM_Event_List.xml';
                 download.textContent = 'Download event list (XML)';
@@ -1212,11 +1259,14 @@
                     const detail = document.createElement('div');
                     detail.style.cssText='display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:12px;margin-top:12px;';
                     for (const event of candidateNodes) detail.append(createNativeListCard(event));
-                    diagnostics.append(detail);container.append(diagnostics);
+                    diagnostics.append(detail);reviewPanel.append(diagnostics);
                 }
                 addLog(`Registry: ${events.length} identities; ${linked} with source-linked SEAM clusters`, 'info');
             } catch (err) {
                 container.replaceChildren();
+                document.getElementById('pastEvents').replaceChildren();
+                document.getElementById('pastEventsTitle').textContent='Past events — unavailable';
+                document.getElementById('reviewEvents').replaceChildren();
                 status.textContent = 'Engine event list unavailable. Previous results have been cleared.';
                 error.style.display = 'block'; error.textContent = err.message;
                 addLog(err.message, 'error');
