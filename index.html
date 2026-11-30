@@ -1062,7 +1062,8 @@
         }
 
         function eventPriority(event) {
-            const state = eventValue(event, 'progression > state').toUpperCase();
+            const linkedState = eventValue(event, 'clusteredRecord > seamClusters > cluster > state');
+            const state = (linkedState !== 'Unresolved' ? linkedState : eventValue(event, 'progression > state')).toUpperCase();
             const rating = eventValue(event, 'progression > publicRating').toUpperCase();
             const ranks = {'HARD LOCK':5, LOCKED:5, CRITICAL:4, TARGET:3, FOLLOW:2, MONITOR:1,
                 WARNING:4, WATCH:3, ADVISORY:2, NORMAL:1};
@@ -1071,9 +1072,6 @@
         }
 
         function compareEventPriority(a, b) {
-            const stages = {forecast_pending: 0, forecast_confirmed: 1, official_only: 2};
-            const stageOrder = (stages[eventValue(a, 'lifecycle')] ?? 3) - (stages[eventValue(b, 'lifecycle')] ?? 3);
-            if (stageOrder) return stageOrder;
             const x = eventPriority(a), y = eventPriority(b);
             return Number(y.locked) - Number(x.locked) || y.severity - x.severity ||
                 (x.eta ?? Infinity) - (y.eta ?? Infinity) ||
@@ -1081,6 +1079,7 @@
         }
 
         function createNativeListCard(event) {
+            if (event.querySelector('clusteredRecord') || event.getAttribute('recordKind') === 'historical-observation') return createClusteredRecordCard(event);
             const card = document.createElement('article');
             card.dataset.eventId = event.getAttribute('id');
             card.dataset.recordKind = event.getAttribute('recordKind');
@@ -1127,6 +1126,52 @@
             return card;
         }
 
+        function createClusteredRecordCard(event) {
+            const card=document.createElement('article');
+            card.dataset.eventId=event.getAttribute('id');card.dataset.recordKind=event.getAttribute('recordKind');
+            const native=[...event.querySelectorAll('clusteredRecord > seamClusters > cluster')].sort((a,b)=>b.getAttribute('snapshotUtc').localeCompare(a.getAttribute('snapshotUtc')));
+            const official=[...event.querySelectorAll('clusteredRecord > officialRecords > record')].sort((a,b)=>b.getAttribute('capturedUtc').localeCompare(a.getAttribute('capturedUtc')));
+            const n=native[0],o=official[0];
+            const value=(node,path)=>node ? eventValue(node,path) : 'Unresolved';
+            const format=time=>time && Number.isFinite(Date.parse(time)) ? new Date(time).toLocaleString(undefined,{timeZoneName:'short'}) : 'Unresolved';
+            const line=(parent,text,style='')=>{const el=document.createElement('div');el.textContent=text;el.style.cssText=style;parent.append(el);return el;};
+            card.style.cssText='background:#f8fafc;color:#172033;border:1px solid #94a3b8;border-top:4px solid '+(n ? '#17656b' : '#475569')+';border-radius:8px;padding:12px;font-size:16px;line-height:1.35;overflow-wrap:anywhere;';
+            line(card,n ? 'SEAM + OFFICIAL · LINKED EVENT' : 'OFFICIAL RECORD · NO RESOLVED SEAM MATCH','font-weight:bold;color:#174ea6;');
+            const title=value(o,'title');
+            line(card,title!=='Unresolved' ? title : eventValue(event,'phenomenon'),'font-size:20px;font-weight:bold;margin:5px 0;');
+            if(title==='Unresolved')line(card,eventValue(event,'eventLocation > cityOrLocality'),'font-weight:bold;');
+            const id=event.querySelector('clusteredRecord')?.getAttribute('eventId') || eventValue(event,'observation > sourceRef');
+            line(card,id);
+            const columns=document.createElement('div');columns.style.cssText='display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;border-top:1px solid #cbd5e1;margin-top:8px;padding-top:8px;';
+            const left=document.createElement('div'),right=document.createElement('div');
+            line(left,'SEAM CLUSTER','font-weight:bold;');
+            if(n){
+                line(left,n.getAttribute('id'));
+                line(left,'State: '+value(n,'state'));
+                line(left,'Coherence: '+value(n,'coherence'));
+                line(left,'Coordinates: '+value(n,'latitude')+', '+value(n,'longitude'));
+                line(left,'Captured: '+format(value(n,'firstCapturedUtc')));
+                line(left,n.getAttribute('linkedMemberCount')+' linked native records in this capture');
+                line(left,'Magnitude / depth: not extracted');
+            }else line(left,'No source-linked native cluster retained');
+            line(right,'OFFICIAL EVENT','font-weight:bold;');
+            line(right,'Occurred: '+format(o?.getAttribute('occurredUtc') || event.querySelector('observation')?.getAttribute('utc')));
+            line(right,'Coordinates: '+(o ? value(o,'latitude')+', '+value(o,'longitude') : eventValue(event,'eventLocation > latitude')+', '+eventValue(event,'eventLocation > longitude')));
+            line(right,'Magnitude: '+(o ? value(o,'magnitude') : eventValue(event,'observation > magnitude')));
+            line(right,'Depth: '+(o ? value(o,'depthKm') : eventValue(event,'observation > depth'))+' km');
+            line(right,'Review: '+value(o,'reviewStatus'));
+            line(right,official.length ? official.length+' retained feed representations' : 'Retained source observation');
+            const url=o?.querySelector('providerUrl')?.textContent;
+            if(url){try{const parsed=new URL(url);if(['http:','https:'].includes(parsed.protocol)){const link=document.createElement('a');link.href=parsed.href;link.textContent='Official source';link.style.color='#174ea6';right.append(link);}}catch(_){}}
+            columns.append(left,right);card.append(columns);
+            if(n)line(card,'Same source event; feed copies are not independent detections.','margin-top:8px;');
+            const details=document.createElement('details'),summary=document.createElement('summary'),pre=document.createElement('pre');
+            summary.textContent='Complete clustered record and provenance';
+            pre.style.cssText='white-space:pre-wrap;font-size:16px;max-height:350px;overflow:auto;';
+            pre.textContent=new XMLSerializer().serializeToString(event);details.append(summary,pre);details.style.marginTop='8px';card.append(details);
+            return card;
+        }
+
         async function loadAndRender() {
             const loading = document.getElementById('loading');
             const error = document.getElementById('error');
@@ -1150,7 +1195,8 @@
                 const captured = xml.documentElement.getAttribute('manifoldUtc');
                 const age = Date.now() - Date.parse(captured);
                 const freshness = Number.isFinite(age) && age >= -300000 && age < 30 * 60000 ? 'Current capture' : 'Capture update delayed';
-                status.textContent = `Forecast pending: ${pending} · Forecast confirmed: ${confirmed} · Official-only events: ${officialOnly}. ${freshness}: ${captured || 'unknown'}. Official-only means no linked prior forecast in the retained registry. `;
+                const linked = events.filter(e=>e.querySelector('clusteredRecord > seamClusters > cluster')).length;
+                status.textContent = `${events.length} event identities · ${linked} with linked SEAM clusters · ${events.length-linked} without a resolved native match. ${freshness}: ${captured || 'unknown'}. Occurrence and capture times are shown separately. `;
                 const download = document.createElement('a');
                 download.href = './public/data/SEAM_Event_List.xml';
                 download.textContent = 'Download event list (XML)';
@@ -1168,7 +1214,7 @@
                     for (const event of candidateNodes) detail.append(createNativeListCard(event));
                     diagnostics.append(detail);container.append(diagnostics);
                 }
-                addLog(`Lifecycle: ${pending} pending, ${confirmed} confirmed, ${officialOnly} official-only`, 'info');
+                addLog(`Registry: ${events.length} identities; ${linked} with source-linked SEAM clusters`, 'info');
             } catch (err) {
                 container.replaceChildren();
                 status.textContent = 'Engine event list unavailable. Previous results have been cleared.';
