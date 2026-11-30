@@ -1017,8 +1017,21 @@
         function renderOfficialObservations(feed) {
             const panel=document.getElementById('officialObservations');panel.replaceChildren();
             const stamp=document.createElement('p');stamp.textContent='Published: '+new Date(feed.generated_utc).toLocaleString(undefined,{timeZoneName:'short'});panel.append(stamp);
-            const records=feed.official_observations||[];
-            const count=document.createElement('p');count.textContent=`${feed.official_observation_count || records.length} source records reported; ${records.length} included in this published feed.`;panel.append(count);
+            const now=Date.now();
+            const all=feed.official_observations||[];
+            const records=all.filter(row=>{
+                if(row.kind!=='official_alert')return false;
+                const end=Date.parse(row.ends_utc||row.expires_utc);
+                const start=Date.parse(row.effective_utc||row.issued_utc);
+                return Number.isFinite(end)&&end>now&&Number.isFinite(start)&&start<=now;
+            });
+            const count=document.createElement('p');count.textContent=`${records.length} currently valid advisories / warnings in this published feed. Completed observations and expired notices are excluded.`;panel.append(count);
+            let archived=document.getElementById('expiredOfficialHistory');
+            if(!archived){archived=document.createElement('details');archived.id='expiredOfficialHistory';document.getElementById('pastEvents').after(archived);}
+            const expired=all.filter(row=>row.kind==='official_alert'&&Number.isFinite(Date.parse(row.ends_utc||row.expires_utc))&&Date.parse(row.ends_utc||row.expires_utc)<=now);
+            archived.replaceChildren();archived.hidden=!expired.length;
+            const heading=document.createElement('summary');heading.textContent=`Expired official notices (${expired.length})`;archived.append(heading);
+            for(const row of expired){const item=document.createElement('p');item.textContent=(row.title||'Official notice')+' · '+(row.area||'')+' · Ended: '+new Date(row.ends_utc||row.expires_utc).toLocaleString();archived.append(item);}
             let shown=0;
             const list=document.createElement('div');list.style.cssText='display:grid;gap:8px;margin-top:12px;';panel.append(list);
             const more=document.createElement('button');more.textContent='Show more official records';more.style.cssText='font-size:16px;padding:8px;margin-top:8px;';
@@ -1031,6 +1044,7 @@
                     const area=document.createElement('div');area.textContent=row.area||'';article.append(area);
                     const time=document.createElement('div');const value=row.observed_utc||row.issued_utc;
                     time.textContent=(row.observed_utc?'Observed: ':'Issued: ')+(value?new Date(value).toLocaleString(undefined,{timeZoneName:'short'}):'Unresolved');article.append(time);
+                    const expiry=document.createElement('div');expiry.textContent='Valid until: '+new Date(row.ends_utc||row.expires_utc).toLocaleString(undefined,{timeZoneName:'short'});article.append(expiry);
                     if(row.url){try{const parsed=new URL(row.url);if(['http:','https:'].includes(parsed.protocol)){const link=document.createElement('a');link.href=parsed.href;link.textContent='Official source';link.style.color='#174ea6';article.append(link);}}catch(_){}}
                     list.append(article);
                 }
@@ -1233,7 +1247,7 @@
                 const age=Date.now()-Date.parse(index.capture_utc);
                 status.textContent=`${index.counts.active} active · ${index.counts.upcoming} upcoming · ${index.counts.past} past. `+
                     (Number.isFinite(age)&&age>=-300000&&age<30*60000?'Current capture: ':'Capture update delayed: ')+(index.capture_utc||'unknown');
-                if(index.generated_utc===displayedIndexVersion)return;
+                if(index.generated_utc===displayedIndexVersion){await loadOfficialPane();return;}
                 loading.style.display='block';
                 const records=await Promise.all(index.events.map(async row=>({row,event:await loadEventRecord(row)})));
                 active.replaceChildren();upcoming.replaceChildren();history.replaceChildren();
@@ -1242,7 +1256,7 @@
                     const panel=state==='active'?active:upcoming;
                     const selected=records.filter(r=>r.row.state===state && r.row.origin==='seam').sort((a,b)=>compareEventPriority(a.event,b.event));
                     panel.append(...selected.map(r=>createNativeListCard(r.event)));
-                    if(!selected.length)panel.textContent=state==='active'?'No current active events recorded.':'No upcoming forecast events recorded.';
+                    if(!selected.length)panel.textContent=state==='active'?'SEAM current-event resolution is incomplete; no resolved active events were published.':'SEAM forecast resolution is incomplete; no resolved forecasts were published. This does not mean no events are occurring.';
                 }
                 document.getElementById('officialCurrentEvents').replaceChildren(...records.filter(r=>r.row.origin==='official').map(r=>createNativeListCard(r.event)));
                 document.getElementById('pastEventsTitle').textContent=`History (${index.counts.past})`;
