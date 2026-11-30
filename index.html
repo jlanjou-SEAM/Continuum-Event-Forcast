@@ -1022,12 +1022,17 @@
                 feed.seam_execution.resolved_operators + ' operators resolved. ' + feed.prediction_status :
                 'SEAM execution status: unavailable. ' + (feed.prediction_status || '');
             panel.append(engine);
-            const rows = feed.official_observations || [];
+            // Hide official alerts whose expiry has passed; the snapshot can be older than the expiry time.
+            const allRows = feed.official_observations || [];
+            const isExpiredAlert = row => row.kind === 'official_alert' && Number.isFinite(Date.parse(row.expires_utc)) && Date.parse(row.expires_utc) <= Date.now();
+            const rows = allRows.filter(row => !isExpiredAlert(row));
+            const expiredHidden = allRows.length - rows.length;
             const detail = document.createElement('details');
             detail.open = true;
             const summary = document.createElement('summary');
             summary.style.cssText = 'cursor:pointer;margin:12px 0;font-weight:bold;';
-            summary.textContent = 'Showing ' + rows.length + ' of ' + (feed.official_observation_count || 0) + ' source records';
+            summary.textContent = 'Showing ' + rows.length + ' of ' + (feed.official_observation_count || 0) + ' source records'
+                + (expiredHidden ? '; ' + expiredHidden + ' expired alerts hidden' : '');
             detail.append(summary);
             const list = document.createElement('div');
             list.style.cssText = 'max-height:480px;overflow:auto;display:grid;gap:8px;';
