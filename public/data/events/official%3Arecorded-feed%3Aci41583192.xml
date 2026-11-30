@@ -14,8 +14,8 @@
           <country status="unresolved" />
           <stateOrProvince status="unresolved" />
           <cityOrLocality>5 km SSW of Redlands, CA</cityOrLocality>
-          <latitude>34.01067</latitude>
-          <longitude>-117.19867</longitude>
+          <latitude>34.01083</latitude>
+          <longitude>-117.19517</longitude>
         </eventLocation>
       </localization>
       <progression>
@@ -32,19 +32,30 @@
         <speed status="unresolved" />
         <observedUtc status="unresolved" />
       </track>
-      <observation utc="2026-11-30T08:36:49.980000Z">
+      <observation utc="2026-11-30T08:36:49.910000Z">
         <magnitude type="ml">0.84</magnitude>
-        <depth unit="km">3.74</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/394/payload_text/@decoded/features/48">ci41583192</sourceRef>
+        <depth unit="km">3.72</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/393/payload_text/@decoded/features/156">ci41583192</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/394/payload_text/@decoded/features/48</sourcePath>
-          <sourcePath>/entries/394/payload_json/features/48</sourcePath>
+          <sourcePath>/entries/393/payload_text/@decoded/features/156</sourcePath>
+          <sourcePath>/entries/393/payload_json/features/156</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41583192" snapshotUtc="2026-11-30T13:24:37.468470+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41583192" snapshotUtc="2026-11-30T22:39:09.321893+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="ci41583192" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-11-30T22:38:14.967554Z" occurredUtc="2026-11-30T08:36:49.910000+00:00">
+            <title>M 0.8 - 5 km SSW of Redlands, CA</title>
+            <latitude>34.01083</latitude>
+            <longitude>-117.19517</longitude>
+            <depthKm>3.72</depthKm>
+            <magnitude>0.84</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/ci41583192</providerUrl>
+            <sourcePath>/entries/393/payload_text/@decoded/features/156</sourcePath>
+            <sourcePath>/entries/393/payload_json/features/156</sourcePath>
+          </record>
           <record provider="USGS" eventId="ci41583192" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-11-30T13:23:35.212256Z" occurredUtc="2026-11-30T08:36:49.980000+00:00">
             <title>M 0.8 - 5 km SSW of Redlands, CA</title>
             <latitude>34.01067</latitude>

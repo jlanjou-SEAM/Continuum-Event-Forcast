@@ -35,16 +35,27 @@
       <observation utc="2026-11-30T10:33:59.363000Z">
         <magnitude type="mb">5.3</magnitude>
         <depth unit="km">10</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/394/payload_text/@decoded/features/25">us6000uehk</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/393/payload_text/@decoded/features/127">us6000uehk</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/394/payload_text/@decoded/features/25</sourcePath>
-          <sourcePath>/entries/394/payload_json/features/25</sourcePath>
+          <sourcePath>/entries/393/payload_text/@decoded/features/127</sourcePath>
+          <sourcePath>/entries/393/payload_json/features/127</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us6000uehk" snapshotUtc="2026-11-30T13:24:37.468470+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us6000uehk" snapshotUtc="2026-11-30T22:39:09.321893+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="us6000uehk" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-11-30T22:38:14.967554Z" occurredUtc="2026-11-30T10:33:59.363000+00:00">
+            <title>M 5.3 - northern Mid-Atlantic Ridge</title>
+            <latitude>23.8036</latitude>
+            <longitude>-46.3452</longitude>
+            <depthKm>10</depthKm>
+            <magnitude>5.3</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/us6000uehk</providerUrl>
+            <sourcePath>/entries/393/payload_text/@decoded/features/127</sourcePath>
+            <sourcePath>/entries/393/payload_json/features/127</sourcePath>
+          </record>
           <record provider="USGS" eventId="us6000uehk" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-11-30T13:23:35.212256Z" occurredUtc="2026-11-30T10:33:59.363000+00:00">
             <title>M 5.3 - northern Mid-Atlantic Ridge</title>
             <latitude>23.8036</latitude>

@@ -35,18 +35,40 @@
       <observation utc="2026-11-30T03:07:41.480000Z">
         <magnitude type="mww">7.4</magnitude>
         <depth unit="km">10</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/394/payload_text/@decoded/features/124">us6000uee5</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/393/payload_text/@decoded/features/264">us6000uee5</sourceRef>
         <retainedOccurrenceCount>4</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/394/payload_text/@decoded/features/124</sourcePath>
-          <sourcePath>/entries/394/payload_json/features/124</sourcePath>
-          <sourcePath>/entries/396/payload_text/@decoded/features/0</sourcePath>
-          <sourcePath>/entries/396/payload_json/features/0</sourcePath>
+          <sourcePath>/entries/393/payload_text/@decoded/features/264</sourcePath>
+          <sourcePath>/entries/393/payload_json/features/264</sourcePath>
+          <sourcePath>/entries/395/payload_text/@decoded/features/2</sourcePath>
+          <sourcePath>/entries/395/payload_json/features/2</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us6000uee5" snapshotUtc="2026-11-30T13:24:37.468470+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us6000uee5" snapshotUtc="2026-11-30T22:39:09.321893+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="us6000uee5" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-11-30T22:38:14.967554Z" occurredUtc="2026-11-30T03:07:41.480000+00:00">
+            <title>M 7.4 - 295 km ESE of Attu Station, Alaska</title>
+            <latitude>51.7693</latitude>
+            <longitude>177.1494</longitude>
+            <depthKm>10</depthKm>
+            <magnitude>7.4</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee5</providerUrl>
+            <sourcePath>/entries/393/payload_text/@decoded/features/264</sourcePath>
+            <sourcePath>/entries/393/payload_json/features/264</sourcePath>
+          </record>
+          <record provider="USGS" eventId="us6000uee5" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/significant_day.geojson" capturedUtc="2026-11-30T22:38:14.967781Z" occurredUtc="2026-11-30T03:07:41.480000+00:00">
+            <title>M 7.4 - 295 km ESE of Attu Station, Alaska</title>
+            <latitude>51.7693</latitude>
+            <longitude>177.1494</longitude>
+            <depthKm>10</depthKm>
+            <magnitude>7.4</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee5</providerUrl>
+            <sourcePath>/entries/395/payload_text/@decoded/features/2</sourcePath>
+            <sourcePath>/entries/395/payload_json/features/2</sourcePath>
+          </record>
           <record provider="USGS" eventId="us6000uee5" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-11-30T13:23:35.212256Z" occurredUtc="2026-11-30T03:07:41.480000+00:00">
             <title>M 7.4 - 295 km ESE of Attu Station, Alaska</title>
             <latitude>51.7693</latitude>
@@ -149,7 +171,7 @@
             <member nativeEventId="SEAM — Systemic Empirical Atomic Mode — Systemic Empirical Atomic Mode-94111fa8354b9bf96a509d78" sourceFile="seismic/2026/11/30/USGS-EQ-SIG-DAY/20261130T041430.486175Z_b7b7bb710246444b.geojson" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/significant_day.geojson" capturedUtc="2026-11-30T04:14:30.486175Z" />
           </cluster>
         </seamClusters>
-        <matchBasis>Exact source-file lineage and first-feature coordinates</matchBasis>
+        <matchBasis>No resolved native identity match in this capture</matchBasis>
         <independence>Native and official sides use the same captured provider evidence; not independent detections.</independence>
       </clusteredRecord>
       <lifecycle>official_only</lifecycle>

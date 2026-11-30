@@ -35,18 +35,27 @@
       <observation utc="2026-11-30T13:04:14.480000Z">
         <magnitude type="md">1.1</magnitude>
         <depth unit="km">5.98999977111816</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/394/payload_text/@decoded/features/0">nc75471861</sourceRef>
-        <retainedOccurrenceCount>4</retainedOccurrenceCount>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/393/payload_text/@decoded/features/97">nc75471861</sourceRef>
+        <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/394/payload_text/@decoded/features/0</sourcePath>
-          <sourcePath>/entries/394/payload_json/features/0</sourcePath>
-          <sourcePath>/entries/395/payload_text/@decoded/features/0</sourcePath>
-          <sourcePath>/entries/395/payload_json/features/0</sourcePath>
+          <sourcePath>/entries/393/payload_text/@decoded/features/97</sourcePath>
+          <sourcePath>/entries/393/payload_json/features/97</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="nc75471861" snapshotUtc="2026-11-30T13:24:37.468470+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="nc75471861" snapshotUtc="2026-11-30T22:39:09.321893+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="nc75471861" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-11-30T22:38:14.967554Z" occurredUtc="2026-11-30T13:04:14.480000+00:00">
+            <title>M 1.1 - 8 km ESE of Cloverdale, CA</title>
+            <latitude>38.7801666259766</latitude>
+            <longitude>-122.934501647949</longitude>
+            <depthKm>5.98999977111816</depthKm>
+            <magnitude>1.1</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/nc75471861</providerUrl>
+            <sourcePath>/entries/393/payload_text/@decoded/features/97</sourcePath>
+            <sourcePath>/entries/393/payload_json/features/97</sourcePath>
+          </record>
           <record provider="USGS" eventId="nc75471861" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-11-30T13:23:35.212256Z" occurredUtc="2026-11-30T13:04:14.480000+00:00">
             <title>M 1.1 - 8 km ESE of Cloverdale, CA</title>
             <latitude>38.7801666259766</latitude>
@@ -84,7 +93,7 @@
             <member nativeEventId="SEAM — Systemic Empirical Atomic Mode — Systemic Empirical Atomic Mode-9afc36cf7297bf4255dc9ecb" sourceFile="seismic/2026/11/30/USGS-EQ-ALL-DAY/20261130T132335.212256Z_9991f3dce0524051.geojson" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-11-30T13:23:35.212256Z" />
           </cluster>
         </seamClusters>
-        <matchBasis>Exact source-file lineage and first-feature coordinates</matchBasis>
+        <matchBasis>No resolved native identity match in this capture</matchBasis>
         <independence>Native and official sides use the same captured provider evidence; not independent detections.</independence>
       </clusteredRecord>
       <lifecycle>official_only</lifecycle>

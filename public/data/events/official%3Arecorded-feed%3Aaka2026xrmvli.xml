@@ -35,16 +35,27 @@
       <observation utc="2026-11-30T05:45:46.894000Z">
         <magnitude type="ml">2.9</magnitude>
         <depth unit="km">28.4</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/394/payload_text/@decoded/features/83">aka2026xrmvli</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/393/payload_text/@decoded/features/207">aka2026xrmvli</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/394/payload_text/@decoded/features/83</sourcePath>
-          <sourcePath>/entries/394/payload_json/features/83</sourcePath>
+          <sourcePath>/entries/393/payload_text/@decoded/features/207</sourcePath>
+          <sourcePath>/entries/393/payload_json/features/207</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026xrmvli" snapshotUtc="2026-11-30T13:24:37.468470+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026xrmvli" snapshotUtc="2026-11-30T22:39:09.321893+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="aka2026xrmvli" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-11-30T22:38:14.967554Z" occurredUtc="2026-11-30T05:45:46.894000+00:00">
+            <title>M 2.9 - 111 km SE of Akhiok, Alaska</title>
+            <latitude>56.141</latitude>
+            <longitude>-153.082</longitude>
+            <depthKm>28.4</depthKm>
+            <magnitude>2.9</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xrmvli</providerUrl>
+            <sourcePath>/entries/393/payload_text/@decoded/features/207</sourcePath>
+            <sourcePath>/entries/393/payload_json/features/207</sourcePath>
+          </record>
           <record provider="USGS" eventId="aka2026xrmvli" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-11-30T13:23:35.212256Z" occurredUtc="2026-11-30T05:45:46.894000+00:00">
             <title>M 2.9 - 111 km SE of Akhiok, Alaska</title>
             <latitude>56.141</latitude>
