@@ -13,9 +13,9 @@
           <region status="unresolved" />
           <country status="unresolved" />
           <stateOrProvince status="unresolved" />
-          <cityOrLocality>108 km ESE of Pangai, Tonga</cityOrLocality>
-          <latitude>-20.2195</latitude>
-          <longitude>-173.4125</longitude>
+          <cityOrLocality>121 km ESE of Pangai, Tonga</cityOrLocality>
+          <latitude>-20.4245</latitude>
+          <longitude>-173.3939</longitude>
         </eventLocation>
       </localization>
       <progression>
@@ -32,19 +32,30 @@
         <speed status="unresolved" />
         <observedUtc status="unresolved" />
       </track>
-      <observation utc="2026-11-30T23:29:37.147000Z">
-        <magnitude type="mb">4.8</magnitude>
+      <observation utc="2026-11-30T23:29:37.093000Z">
+        <magnitude type="mb">4.9</magnitude>
         <depth unit="km">10</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/394/payload_text/@decoded/features/41">us6000ueny</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/393/payload_text/@decoded/features/240">us6000ueny</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/394/payload_text/@decoded/features/41</sourcePath>
-          <sourcePath>/entries/394/payload_json/features/41</sourcePath>
+          <sourcePath>/entries/393/payload_text/@decoded/features/240</sourcePath>
+          <sourcePath>/entries/393/payload_json/features/240</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us6000ueny" snapshotUtc="2026-12-01T04:00:47.874651+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us6000ueny" snapshotUtc="2026-12-01T22:24:30.805951+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="us6000ueny" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-01T22:23:25.316321Z" occurredUtc="2026-11-30T23:29:37.093000+00:00">
+            <title>M 4.9 - 121 km ESE of Pangai, Tonga</title>
+            <latitude>-20.4245</latitude>
+            <longitude>-173.3939</longitude>
+            <depthKm>10</depthKm>
+            <magnitude>4.9</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueny</providerUrl>
+            <sourcePath>/entries/393/payload_text/@decoded/features/240</sourcePath>
+            <sourcePath>/entries/393/payload_json/features/240</sourcePath>
+          </record>
           <record provider="USGS" eventId="us6000ueny" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-01T03:59:41.783746Z" occurredUtc="2026-11-30T23:29:37.147000+00:00">
             <title>M 4.8 - 108 km ESE of Pangai, Tonga</title>
             <latitude>-20.2195</latitude>

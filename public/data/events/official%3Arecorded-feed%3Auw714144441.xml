@@ -35,16 +35,27 @@
       <observation utc="2026-11-30T22:37:57.940000Z">
         <magnitude type="md">0.04</magnitude>
         <depth unit="km">0.08</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/394/payload_text/@decoded/features/48">uw714144441</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/393/payload_text/@decoded/features/249">uw714144441</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/394/payload_text/@decoded/features/48</sourcePath>
-          <sourcePath>/entries/394/payload_json/features/48</sourcePath>
+          <sourcePath>/entries/393/payload_text/@decoded/features/249</sourcePath>
+          <sourcePath>/entries/393/payload_json/features/249</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="uw714144441" snapshotUtc="2026-12-01T04:00:47.874651+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="uw714144441" snapshotUtc="2026-12-01T22:24:30.805951+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="uw714144441" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-01T22:23:25.316321Z" occurredUtc="2026-11-30T22:37:57.940000+00:00">
+            <title>M 0.0 - 4 km NE of Ashford, Washington</title>
+            <latitude>46.7806666666667</latitude>
+            <longitude>-121.985</longitude>
+            <depthKm>0.08</depthKm>
+            <magnitude>0.04</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/uw714144441</providerUrl>
+            <sourcePath>/entries/393/payload_text/@decoded/features/249</sourcePath>
+            <sourcePath>/entries/393/payload_json/features/249</sourcePath>
+          </record>
           <record provider="USGS" eventId="uw714144441" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-01T03:59:41.783746Z" occurredUtc="2026-11-30T22:37:57.940000+00:00">
             <title>M 0.0 - 4 km NE of Ashford, Washington</title>
             <latitude>46.7806666666667</latitude>
@@ -63,4 +74,4 @@
       </clusteredRecord>
       <lifecycle>official_only</lifecycle>
     <displayState>past</displayState></event>
-  
+    

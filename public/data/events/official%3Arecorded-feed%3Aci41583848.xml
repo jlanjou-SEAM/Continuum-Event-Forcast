@@ -14,8 +14,8 @@
           <country status="unresolved" />
           <stateOrProvince status="unresolved" />
           <cityOrLocality>15 km SW of Olancha, CA</cityOrLocality>
-          <latitude>36.174</latitude>
-          <longitude>-118.11333</longitude>
+          <latitude>36.17267</latitude>
+          <longitude>-118.1085</longitude>
         </eventLocation>
       </localization>
       <progression>
@@ -32,19 +32,30 @@
         <speed status="unresolved" />
         <observedUtc status="unresolved" />
       </track>
-      <observation utc="2026-12-01T02:12:32.490000Z">
+      <observation utc="2026-12-01T02:12:32.520000Z">
         <magnitude type="ml">1</magnitude>
-        <depth unit="km">2.13</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/394/payload_text/@decoded/features/21">ci41583848</sourceRef>
+        <depth unit="km">3.46</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/393/payload_text/@decoded/features/214">ci41583848</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/394/payload_text/@decoded/features/21</sourcePath>
-          <sourcePath>/entries/394/payload_json/features/21</sourcePath>
+          <sourcePath>/entries/393/payload_text/@decoded/features/214</sourcePath>
+          <sourcePath>/entries/393/payload_json/features/214</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41583848" snapshotUtc="2026-12-01T04:00:47.874651+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41583848" snapshotUtc="2026-12-01T22:24:30.805951+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="ci41583848" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-01T22:23:25.316321Z" occurredUtc="2026-12-01T02:12:32.520000+00:00">
+            <title>M 1.0 - 15 km SW of Olancha, CA</title>
+            <latitude>36.17267</latitude>
+            <longitude>-118.1085</longitude>
+            <depthKm>3.46</depthKm>
+            <magnitude>1</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/ci41583848</providerUrl>
+            <sourcePath>/entries/393/payload_text/@decoded/features/214</sourcePath>
+            <sourcePath>/entries/393/payload_json/features/214</sourcePath>
+          </record>
           <record provider="USGS" eventId="ci41583848" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-01T03:59:41.783746Z" occurredUtc="2026-12-01T02:12:32.490000+00:00">
             <title>M 1.0 - 15 km SW of Olancha, CA</title>
             <latitude>36.174</latitude>

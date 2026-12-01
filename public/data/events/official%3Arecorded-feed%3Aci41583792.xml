@@ -35,16 +35,27 @@
       <observation utc="2026-11-30T23:15:21.490000Z">
         <magnitude type="ml">2.21</magnitude>
         <depth unit="km">20.9</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/394/payload_text/@decoded/features/43">ci41583792</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/393/payload_text/@decoded/features/242">ci41583792</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/394/payload_text/@decoded/features/43</sourcePath>
-          <sourcePath>/entries/394/payload_json/features/43</sourcePath>
+          <sourcePath>/entries/393/payload_text/@decoded/features/242</sourcePath>
+          <sourcePath>/entries/393/payload_json/features/242</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41583792" snapshotUtc="2026-12-01T04:00:47.874651+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41583792" snapshotUtc="2026-12-01T22:24:30.805951+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="ci41583792" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-01T22:23:25.316321Z" occurredUtc="2026-11-30T23:15:21.490000+00:00">
+            <title>M 2.2 - 6 km SW of Port Hueneme, CA</title>
+            <latitude>34.10683</latitude>
+            <longitude>-119.2445</longitude>
+            <depthKm>20.9</depthKm>
+            <magnitude>2.21</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/ci41583792</providerUrl>
+            <sourcePath>/entries/393/payload_text/@decoded/features/242</sourcePath>
+            <sourcePath>/entries/393/payload_json/features/242</sourcePath>
+          </record>
           <record provider="USGS" eventId="ci41583792" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-01T03:59:41.783746Z" occurredUtc="2026-11-30T23:15:21.490000+00:00">
             <title>M 2.2 - 6 km SW of Port Hueneme, CA</title>
             <latitude>34.10683</latitude>
