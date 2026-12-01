@@ -13,9 +13,9 @@
           <region status="unresolved" />
           <country status="unresolved" />
           <stateOrProvince status="unresolved" />
-          <cityOrLocality>9 km W of Calipatria, CA</cityOrLocality>
-          <latitude>33.118</latitude>
-          <longitude>-115.61033</longitude>
+          <cityOrLocality>9 km N of Westmorland, CA</cityOrLocality>
+          <latitude>33.11717</latitude>
+          <longitude>-115.61083</longitude>
         </eventLocation>
       </localization>
       <progression>
@@ -32,19 +32,30 @@
         <speed status="unresolved" />
         <observedUtc status="unresolved" />
       </track>
-      <observation utc="2026-11-30T14:41:35.380000Z">
-        <magnitude type="ml">1.83</magnitude>
-        <depth unit="km">7.6</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/393/payload_text/@decoded/features/78">ci41583464</sourceRef>
+      <observation utc="2026-11-30T14:41:35.360000Z">
+        <magnitude type="ml">1.84</magnitude>
+        <depth unit="km">7.49</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/394/payload_text/@decoded/features/130">ci41583464</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/393/payload_text/@decoded/features/78</sourcePath>
-          <sourcePath>/entries/393/payload_json/features/78</sourcePath>
+          <sourcePath>/entries/394/payload_text/@decoded/features/130</sourcePath>
+          <sourcePath>/entries/394/payload_json/features/130</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41583464" snapshotUtc="2026-11-30T22:39:09.321893+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41583464" snapshotUtc="2026-12-01T04:00:47.874651+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="ci41583464" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-01T03:59:41.783746Z" occurredUtc="2026-11-30T14:41:35.360000+00:00">
+            <title>M 1.8 - 9 km N of Westmorland, CA</title>
+            <latitude>33.11717</latitude>
+            <longitude>-115.61083</longitude>
+            <depthKm>7.49</depthKm>
+            <magnitude>1.84</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/ci41583464</providerUrl>
+            <sourcePath>/entries/394/payload_text/@decoded/features/130</sourcePath>
+            <sourcePath>/entries/394/payload_json/features/130</sourcePath>
+          </record>
           <record provider="USGS" eventId="ci41583464" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-11-30T22:38:14.967554Z" occurredUtc="2026-11-30T14:41:35.380000+00:00">
             <title>M 1.8 - 9 km W of Calipatria, CA</title>
             <latitude>33.118</latitude>

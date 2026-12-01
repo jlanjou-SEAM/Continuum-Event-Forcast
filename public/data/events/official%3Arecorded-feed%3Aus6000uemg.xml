@@ -14,8 +14,8 @@
           <country status="unresolved" />
           <stateOrProvince status="unresolved" />
           <cityOrLocality>South Sandwich Islands region</cityOrLocality>
-          <latitude>-58.2301</latitude>
-          <longitude>-26.1739</longitude>
+          <latitude>-58.2571</latitude>
+          <longitude>-26.2283</longitude>
         </eventLocation>
       </localization>
       <progression>
@@ -32,21 +32,30 @@
         <speed status="unresolved" />
         <observedUtc status="unresolved" />
       </track>
-      <observation utc="2026-11-30T21:52:35.625000Z">
+      <observation utc="2026-11-30T21:52:37.421000Z">
         <magnitude type="mb">5</magnitude>
-        <depth unit="km">105.418</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/393/payload_text/@decoded/features/5">us6000uemg</sourceRef>
-        <retainedOccurrenceCount>4</retainedOccurrenceCount>
+        <depth unit="km">122.991</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/394/payload_text/@decoded/features/55">us6000uemg</sourceRef>
+        <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/393/payload_text/@decoded/features/5</sourcePath>
-          <sourcePath>/entries/393/payload_json/features/5</sourcePath>
-          <sourcePath>/entries/394/payload_text/@decoded/features/5</sourcePath>
-          <sourcePath>/entries/394/payload_json/features/5</sourcePath>
+          <sourcePath>/entries/394/payload_text/@decoded/features/55</sourcePath>
+          <sourcePath>/entries/394/payload_json/features/55</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us6000uemg" snapshotUtc="2026-11-30T22:39:09.321893+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us6000uemg" snapshotUtc="2026-12-01T04:00:47.874651+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="us6000uemg" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-01T03:59:41.783746Z" occurredUtc="2026-11-30T21:52:37.421000+00:00">
+            <title>M 5.0 - South Sandwich Islands region</title>
+            <latitude>-58.2571</latitude>
+            <longitude>-26.2283</longitude>
+            <depthKm>122.991</depthKm>
+            <magnitude>5</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/us6000uemg</providerUrl>
+            <sourcePath>/entries/394/payload_text/@decoded/features/55</sourcePath>
+            <sourcePath>/entries/394/payload_json/features/55</sourcePath>
+          </record>
           <record provider="USGS" eventId="us6000uemg" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-11-30T22:38:14.967554Z" occurredUtc="2026-11-30T21:52:35.625000+00:00">
             <title>M 5.0 - South Sandwich Islands region</title>
             <latitude>-58.2301</latitude>
