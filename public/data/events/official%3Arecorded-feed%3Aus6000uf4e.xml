@@ -1,0 +1,79 @@
+<?xml version='1.0' encoding='utf-8'?>
+<event id="official:recorded-feed:us6000uf4e" regime="seismic" recordKind="historical-observation" idStatus="provider-identity">
+      <phenomenon>Earthquake</phenomenon>
+      <eventStatus>reported-observation</eventStatus>
+      <localization level="observed-point">
+        <expectation centerRole="epicenter">
+          <region status="unresolved" />
+          <latitude unit="degrees" status="unresolved" />
+          <longitude unit="degrees" status="unresolved" />
+          <radius unit="km" status="unresolved" />
+        </expectation>
+        <eventLocation coordinateRole="epicenter">
+          <region status="unresolved" />
+          <country status="unresolved" />
+          <stateOrProvince status="unresolved" />
+          <cityOrLocality>West Chile Rise</cityOrLocality>
+          <latitude>-36.3028</latitude>
+          <longitude>-97.5884</longitude>
+        </eventLocation>
+      </localization>
+      <progression>
+        <state status="unresolved" />
+        <publicRating status="unresolved" />
+        <coherence scale="0-1" status="unresolved" />
+        <reinforcementAcceleration status="unresolved" />
+        <trendDirection status="unresolved" />
+        <pointOfNoReturn status="unresolved" />
+        <history status="unavailable" />
+      </progression>
+      <track status="unresolved">
+        <direction status="unresolved" />
+        <speed status="unresolved" />
+        <observedUtc status="unresolved" />
+      </track>
+      <observation utc="2026-12-02T16:51:04.571000Z">
+        <magnitude type="mww">5.1</magnitude>
+        <depth unit="km">10</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/394/payload_text/@decoded/features/3">us6000uf4e</sourceRef>
+        <retainedOccurrenceCount>4</retainedOccurrenceCount>
+        <retainedReferences>
+          <sourcePath>/entries/394/payload_text/@decoded/features/3</sourcePath>
+          <sourcePath>/entries/394/payload_json/features/3</sourcePath>
+          <sourcePath>/entries/395/payload_text/@decoded/features/3</sourcePath>
+          <sourcePath>/entries/395/payload_json/features/3</sourcePath>
+        </retainedReferences>
+      </observation>
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us6000uf4e" snapshotUtc="2026-12-02T17:40:37.356932+00:00">
+        <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
+        <officialRecords>
+          <record provider="USGS" eventId="us6000uf4e" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-02T17:39:39.082877Z" occurredUtc="2026-12-02T16:51:04.571000+00:00">
+            <title>M 5.1 - West Chile Rise</title>
+            <latitude>-36.3028</latitude>
+            <longitude>-97.5884</longitude>
+            <depthKm>10</depthKm>
+            <magnitude>5.1</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf4e</providerUrl>
+            <sourcePath>/entries/394/payload_text/@decoded/features/3</sourcePath>
+            <sourcePath>/entries/394/payload_json/features/3</sourcePath>
+          </record>
+          <record provider="USGS" eventId="us6000uf4e" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_hour.geojson" capturedUtc="2026-12-02T17:39:39.082147Z" occurredUtc="2026-12-02T16:51:04.571000+00:00">
+            <title>M 5.1 - West Chile Rise</title>
+            <latitude>-36.3028</latitude>
+            <longitude>-97.5884</longitude>
+            <depthKm>10</depthKm>
+            <magnitude>5.1</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf4e</providerUrl>
+            <sourcePath>/entries/395/payload_text/@decoded/features/3</sourcePath>
+            <sourcePath>/entries/395/payload_json/features/3</sourcePath>
+          </record>
+        </officialRecords>
+        <seamClusters />
+        <matchBasis>No resolved native identity match in this capture</matchBasis>
+        <independence>Native and official sides use the same captured provider evidence; not independent detections.</independence>
+      </clusteredRecord>
+      <lifecycle>official_only</lifecycle>
+    <displayState>past</displayState></event>
+    

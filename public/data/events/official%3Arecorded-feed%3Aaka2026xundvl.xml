@@ -35,16 +35,27 @@
       <observation utc="2026-12-01T20:54:50.012000Z">
         <magnitude type="ml">2.1</magnitude>
         <depth unit="km">28.9</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/393/payload_text/@decoded/features/7">aka2026xundvl</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/394/payload_text/@decoded/features/234">aka2026xundvl</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/393/payload_text/@decoded/features/7</sourcePath>
-          <sourcePath>/entries/393/payload_json/features/7</sourcePath>
+          <sourcePath>/entries/394/payload_text/@decoded/features/234</sourcePath>
+          <sourcePath>/entries/394/payload_json/features/234</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026xundvl" snapshotUtc="2026-12-01T22:24:30.805951+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026xundvl" snapshotUtc="2026-12-02T17:40:37.356932+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="aka2026xundvl" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-02T17:39:39.082877Z" occurredUtc="2026-12-01T20:54:50.012000+00:00">
+            <title>M 2.1 - 4 km WSW of Sterling, Alaska</title>
+            <latitude>60.523</latitude>
+            <longitude>-150.84</longitude>
+            <depthKm>28.9</depthKm>
+            <magnitude>2.1</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xundvl</providerUrl>
+            <sourcePath>/entries/394/payload_text/@decoded/features/234</sourcePath>
+            <sourcePath>/entries/394/payload_json/features/234</sourcePath>
+          </record>
           <record provider="USGS" eventId="aka2026xundvl" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-01T22:23:25.316321Z" occurredUtc="2026-12-01T20:54:50.012000+00:00">
             <title>M 2.1 - 4 km WSW of Sterling, Alaska</title>
             <latitude>60.523</latitude>

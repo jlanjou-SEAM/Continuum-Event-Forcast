@@ -1,0 +1,91 @@
+<?xml version='1.0' encoding='utf-8'?>
+<event id="official:recorded-feed:aka2026xvdqji" regime="seismic" recordKind="historical-observation" idStatus="provider-identity">
+      <phenomenon>Earthquake</phenomenon>
+      <eventStatus>reported-observation</eventStatus>
+      <localization level="observed-point">
+        <expectation centerRole="epicenter">
+          <region status="unresolved" />
+          <latitude unit="degrees" status="unresolved" />
+          <longitude unit="degrees" status="unresolved" />
+          <radius unit="km" status="unresolved" />
+        </expectation>
+        <eventLocation coordinateRole="epicenter">
+          <region status="unresolved" />
+          <country status="unresolved" />
+          <stateOrProvince status="unresolved" />
+          <cityOrLocality>9 km NW of Point MacKenzie, Alaska</cityOrLocality>
+          <latitude>61.414</latitude>
+          <longitude>-150.122</longitude>
+        </eventLocation>
+      </localization>
+      <progression>
+        <state status="unresolved" />
+        <publicRating status="unresolved" />
+        <coherence scale="0-1" status="unresolved" />
+        <reinforcementAcceleration status="unresolved" />
+        <trendDirection status="unresolved" />
+        <pointOfNoReturn status="unresolved" />
+        <history status="unavailable" />
+      </progression>
+      <track status="unresolved">
+        <direction status="unresolved" />
+        <speed status="unresolved" />
+        <observedUtc status="unresolved" />
+      </track>
+      <observation utc="2026-12-02T05:09:15.116000Z">
+        <magnitude type="ml">4.8</magnitude>
+        <depth unit="km">38.1</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/394/payload_text/@decoded/features/134">aka2026xvdqji</sourceRef>
+        <retainedOccurrenceCount>4</retainedOccurrenceCount>
+        <retainedReferences>
+          <sourcePath>/entries/394/payload_text/@decoded/features/134</sourcePath>
+          <sourcePath>/entries/394/payload_json/features/134</sourcePath>
+          <sourcePath>/entries/396/payload_text/@decoded/features/0</sourcePath>
+          <sourcePath>/entries/396/payload_json/features/0</sourcePath>
+        </retainedReferences>
+      </observation>
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026xvdqji" snapshotUtc="2026-12-02T17:40:37.356932+00:00">
+        <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
+        <officialRecords>
+          <record provider="USGS" eventId="aka2026xvdqji" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-02T17:39:39.082877Z" occurredUtc="2026-12-02T05:09:15.116000+00:00">
+            <title>M 4.8 - 9 km NW of Point MacKenzie, Alaska</title>
+            <latitude>61.414</latitude>
+            <longitude>-150.122</longitude>
+            <depthKm>38.1</depthKm>
+            <magnitude>4.8</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xvdqji</providerUrl>
+            <sourcePath>/entries/394/payload_text/@decoded/features/134</sourcePath>
+            <sourcePath>/entries/394/payload_json/features/134</sourcePath>
+          </record>
+          <record provider="USGS" eventId="aka2026xvdqji" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/significant_day.geojson" capturedUtc="2026-12-02T17:39:39.083143Z" occurredUtc="2026-12-02T05:09:15.116000+00:00">
+            <title>M 4.8 - 9 km NW of Point MacKenzie, Alaska</title>
+            <latitude>61.414</latitude>
+            <longitude>-150.122</longitude>
+            <depthKm>38.1</depthKm>
+            <magnitude>4.8</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xvdqji</providerUrl>
+            <sourcePath>/entries/396/payload_text/@decoded/features/0</sourcePath>
+            <sourcePath>/entries/396/payload_json/features/0</sourcePath>
+          </record>
+        </officialRecords>
+        <seamClusters>
+          <cluster id="CLUSTER-000049" snapshotUtc="2026-12-02T17:40:37.356932+00:00" nativeMemberCount="1" linkedMemberCount="1">
+            <state>FOLLOW</state>
+            <coherence>0.6981</coherence>
+            <latitude>61.414</latitude>
+            <longitude>-150.122</longitude>
+            <firstCapturedUtc>2026-12-02T17:39:39.083143+00:00</firstCapturedUtc>
+            <lastCapturedUtc>2026-12-02T17:39:39.083143+00:00</lastCapturedUtc>
+            <magnitude status="unresolved" />
+            <depthKm status="unresolved" />
+            <member nativeEventId="SEAM — Systemic Empirical Atomic Mode — Systemic Empirical Atomic Mode-2e02bc82b46332defa437fb1" sourceFile="seismic/2026/12/02/USGS-EQ-SIG-DAY/20261202T173939.083143Z_1809117964d1e53f.geojson" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/significant_day.geojson" capturedUtc="2026-12-02T17:39:39.083143Z" />
+          </cluster>
+        </seamClusters>
+        <matchBasis>Exact source-file lineage and first-feature coordinates</matchBasis>
+        <independence>Native and official sides use the same captured provider evidence; not independent detections.</independence>
+      </clusteredRecord>
+      <lifecycle>official_only</lifecycle>
+    <displayState>past</displayState></event>
+    
