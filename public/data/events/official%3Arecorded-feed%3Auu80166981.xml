@@ -35,16 +35,27 @@
       <observation utc="2026-12-02T19:15:17.500000Z">
         <magnitude type="ml">1.61</magnitude>
         <depth unit="km">7.68</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/394/payload_text/@decoded/features/66">uu80166981</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/394/payload_text/@decoded/features/217">uu80166981</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/394/payload_text/@decoded/features/66</sourcePath>
-          <sourcePath>/entries/394/payload_json/features/66</sourcePath>
+          <sourcePath>/entries/394/payload_text/@decoded/features/217</sourcePath>
+          <sourcePath>/entries/394/payload_json/features/217</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="uu80166981" snapshotUtc="2026-12-03T03:28:26.077372+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="uu80166981" snapshotUtc="2026-12-03T19:06:27.412713+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="uu80166981" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-03T19:05:34.140661Z" occurredUtc="2026-12-02T19:15:17.500000+00:00">
+            <title>M 1.6 - 58 km SW of Howell, Utah</title>
+            <latitude>41.4413333333333</latitude>
+            <longitude>-112.970666666667</longitude>
+            <depthKm>7.68</depthKm>
+            <magnitude>1.61</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/uu80166981</providerUrl>
+            <sourcePath>/entries/394/payload_text/@decoded/features/217</sourcePath>
+            <sourcePath>/entries/394/payload_json/features/217</sourcePath>
+          </record>
           <record provider="USGS" eventId="uu80166981" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-03T03:27:38.720984Z" occurredUtc="2026-12-02T19:15:17.500000+00:00">
             <title>M 1.6 - 58 km SW of Howell, Utah</title>
             <latitude>41.4413333333333</latitude>
