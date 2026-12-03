@@ -35,16 +35,27 @@
       <observation utc="2026-12-02T07:39:02.590000Z">
         <magnitude type="ml">0.7</magnitude>
         <depth unit="km">7.9968</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/394/payload_text/@decoded/features/106">tx2026xrnmix</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/394/payload_text/@decoded/features/203">tx2026xrnmix</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/394/payload_text/@decoded/features/106</sourcePath>
-          <sourcePath>/entries/394/payload_json/features/106</sourcePath>
+          <sourcePath>/entries/394/payload_text/@decoded/features/203</sourcePath>
+          <sourcePath>/entries/394/payload_json/features/203</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="tx2026xrnmix" snapshotUtc="2026-12-02T17:40:37.356932+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="tx2026xrnmix" snapshotUtc="2026-12-03T03:28:26.077372+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="tx2026xrnmix" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-03T03:27:38.720984Z" occurredUtc="2026-12-02T07:39:02.590000+00:00">
+            <title>M 0.7 - 39 km ESE of Malaga, New Mexico</title>
+            <latitude>32.057</latitude>
+            <longitude>-103.702</longitude>
+            <depthKm>7.9968</depthKm>
+            <magnitude>0.7</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/tx2026xrnmix</providerUrl>
+            <sourcePath>/entries/394/payload_text/@decoded/features/203</sourcePath>
+            <sourcePath>/entries/394/payload_json/features/203</sourcePath>
+          </record>
           <record provider="USGS" eventId="tx2026xrnmix" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-02T17:39:39.082877Z" occurredUtc="2026-12-02T07:39:02.590000+00:00">
             <title>M 0.7 - 39 km ESE of Malaga, New Mexico</title>
             <latitude>32.057</latitude>

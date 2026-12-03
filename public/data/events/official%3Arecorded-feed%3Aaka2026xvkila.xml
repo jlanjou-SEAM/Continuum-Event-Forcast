@@ -35,16 +35,27 @@
       <observation utc="2026-12-02T08:29:48.747000Z">
         <magnitude type="ml">1.3</magnitude>
         <depth unit="km">13.3</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/394/payload_text/@decoded/features/94">aka2026xvkila</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/394/payload_text/@decoded/features/189">aka2026xvkila</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/394/payload_text/@decoded/features/94</sourcePath>
-          <sourcePath>/entries/394/payload_json/features/94</sourcePath>
+          <sourcePath>/entries/394/payload_text/@decoded/features/189</sourcePath>
+          <sourcePath>/entries/394/payload_json/features/189</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026xvkila" snapshotUtc="2026-12-02T17:40:37.356932+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026xvkila" snapshotUtc="2026-12-03T03:28:26.077372+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="aka2026xvkila" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-03T03:27:38.720984Z" occurredUtc="2026-12-02T08:29:48.747000+00:00">
+            <title>M 1.3 - 89 km S of McCarthy, Alaska</title>
+            <latitude>60.627</latitude>
+            <longitude>-142.981</longitude>
+            <depthKm>13.3</depthKm>
+            <magnitude>1.3</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xvkila</providerUrl>
+            <sourcePath>/entries/394/payload_text/@decoded/features/189</sourcePath>
+            <sourcePath>/entries/394/payload_json/features/189</sourcePath>
+          </record>
           <record provider="USGS" eventId="aka2026xvkila" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-02T17:39:39.082877Z" occurredUtc="2026-12-02T08:29:48.747000+00:00">
             <title>M 1.3 - 89 km S of McCarthy, Alaska</title>
             <latitude>60.627</latitude>

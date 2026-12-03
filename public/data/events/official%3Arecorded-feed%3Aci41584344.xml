@@ -35,16 +35,27 @@
       <observation utc="2026-12-02T08:24:13.500000Z">
         <magnitude type="ml">1.82</magnitude>
         <depth unit="km">12.66</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/394/payload_text/@decoded/features/96">ci41584344</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/394/payload_text/@decoded/features/191">ci41584344</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/394/payload_text/@decoded/features/96</sourcePath>
-          <sourcePath>/entries/394/payload_json/features/96</sourcePath>
+          <sourcePath>/entries/394/payload_text/@decoded/features/191</sourcePath>
+          <sourcePath>/entries/394/payload_json/features/191</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41584344" snapshotUtc="2026-12-02T17:40:37.356932+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41584344" snapshotUtc="2026-12-03T03:28:26.077372+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="ci41584344" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-03T03:27:38.720984Z" occurredUtc="2026-12-02T08:24:13.500000+00:00">
+            <title>M 1.8 - 8 km WSW of Manhattan Beach, CA</title>
+            <latitude>33.85267</latitude>
+            <longitude>-118.4885</longitude>
+            <depthKm>12.66</depthKm>
+            <magnitude>1.82</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/ci41584344</providerUrl>
+            <sourcePath>/entries/394/payload_text/@decoded/features/191</sourcePath>
+            <sourcePath>/entries/394/payload_json/features/191</sourcePath>
+          </record>
           <record provider="USGS" eventId="ci41584344" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-02T17:39:39.082877Z" occurredUtc="2026-12-02T08:24:13.500000+00:00">
             <title>M 1.8 - 8 km WSW of Manhattan Beach, CA</title>
             <latitude>33.85267</latitude>

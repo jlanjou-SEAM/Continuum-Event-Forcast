@@ -1,0 +1,92 @@
+<?xml version='1.0' encoding='utf-8'?>
+<event id="official:recorded-feed:ci41584640" regime="seismic" recordKind="historical-observation" idStatus="provider-identity">
+      <phenomenon>Earthquake</phenomenon>
+      <eventStatus>reported-observation</eventStatus>
+      <localization level="observed-point">
+        <expectation centerRole="epicenter">
+          <region status="unresolved" />
+          <latitude unit="degrees" status="unresolved" />
+          <longitude unit="degrees" status="unresolved" />
+          <radius unit="km" status="unresolved" />
+        </expectation>
+        <eventLocation coordinateRole="epicenter">
+          <region status="unresolved" />
+          <country status="unresolved" />
+          <stateOrProvince status="unresolved" />
+          <cityOrLocality>20 km SW of Ocotillo Wells, CA</cityOrLocality>
+          <latitude>33.03117</latitude>
+          <longitude>-116.29317</longitude>
+        </eventLocation>
+      </localization>
+      <progression>
+        <state status="unresolved" />
+        <publicRating status="unresolved" />
+        <coherence scale="0-1" status="unresolved" />
+        <reinforcementAcceleration status="unresolved" />
+        <trendDirection status="unresolved" />
+        <pointOfNoReturn status="unresolved" />
+        <history status="unavailable" />
+      </progression>
+      <track status="unresolved">
+        <direction status="unresolved" />
+        <speed status="unresolved" />
+        <observedUtc status="unresolved" />
+      </track>
+      <observation utc="2026-12-03T03:11:13.440000Z">
+        <magnitude type="ml">1</magnitude>
+        <depth unit="km">7.04</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/394/payload_text/@decoded/features/0">ci41584640</sourceRef>
+        <retainedOccurrenceCount>4</retainedOccurrenceCount>
+        <retainedReferences>
+          <sourcePath>/entries/394/payload_text/@decoded/features/0</sourcePath>
+          <sourcePath>/entries/394/payload_json/features/0</sourcePath>
+          <sourcePath>/entries/395/payload_text/@decoded/features/0</sourcePath>
+          <sourcePath>/entries/395/payload_json/features/0</sourcePath>
+        </retainedReferences>
+      </observation>
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41584640" snapshotUtc="2026-12-03T03:28:26.077372+00:00">
+        <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
+        <officialRecords>
+          <record provider="USGS" eventId="ci41584640" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-03T03:27:38.720984Z" occurredUtc="2026-12-03T03:11:13.440000+00:00">
+            <title>M 1.0 - 20 km SW of Ocotillo Wells, CA</title>
+            <latitude>33.03117</latitude>
+            <longitude>-116.29317</longitude>
+            <depthKm>7.04</depthKm>
+            <magnitude>1</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/ci41584640</providerUrl>
+            <sourcePath>/entries/394/payload_text/@decoded/features/0</sourcePath>
+            <sourcePath>/entries/394/payload_json/features/0</sourcePath>
+          </record>
+          <record provider="USGS" eventId="ci41584640" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_hour.geojson" capturedUtc="2026-12-03T03:27:38.720806Z" occurredUtc="2026-12-03T03:11:13.440000+00:00">
+            <title>M 1.0 - 20 km SW of Ocotillo Wells, CA</title>
+            <latitude>33.03117</latitude>
+            <longitude>-116.29317</longitude>
+            <depthKm>7.04</depthKm>
+            <magnitude>1</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/ci41584640</providerUrl>
+            <sourcePath>/entries/395/payload_text/@decoded/features/0</sourcePath>
+            <sourcePath>/entries/395/payload_json/features/0</sourcePath>
+          </record>
+        </officialRecords>
+        <seamClusters>
+          <cluster id="CLUSTER-000045" snapshotUtc="2026-12-03T03:28:26.077372+00:00" nativeMemberCount="2" linkedMemberCount="2">
+            <state>FOLLOW</state>
+            <coherence>0.7086</coherence>
+            <latitude>33.03117</latitude>
+            <longitude>-116.29317</longitude>
+            <firstCapturedUtc>2026-12-03T03:27:38.720806+00:00</firstCapturedUtc>
+            <lastCapturedUtc>2026-12-03T03:27:38.720984+00:00</lastCapturedUtc>
+            <magnitude status="unresolved" />
+            <depthKm status="unresolved" />
+            <member nativeEventId="SEAM — Systemic Empirical Atomic Mode — Systemic Empirical Atomic Mode-f49c2b75f84e203361ceff68" sourceFile="seismic/2026/12/03/USGS-EQ-ALL-HOUR/20261203T032738.720806Z_3938c872931c487f.geojson" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_hour.geojson" capturedUtc="2026-12-03T03:27:38.720806Z" />
+            <member nativeEventId="SEAM — Systemic Empirical Atomic Mode — Systemic Empirical Atomic Mode-42aa71b002b7c9dc70605c75" sourceFile="seismic/2026/12/03/USGS-EQ-ALL-DAY/20261203T032738.720984Z_44c0947e77efccb3.geojson" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-03T03:27:38.720984Z" />
+          </cluster>
+        </seamClusters>
+        <matchBasis>Exact source-file lineage and first-feature coordinates</matchBasis>
+        <independence>Native and official sides use the same captured provider evidence; not independent detections.</independence>
+      </clusteredRecord>
+      <lifecycle>official_only</lifecycle>
+    <displayState>past</displayState></event>
+    

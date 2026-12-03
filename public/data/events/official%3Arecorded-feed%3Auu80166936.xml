@@ -35,16 +35,27 @@
       <observation utc="2026-12-02T04:52:41.040000Z">
         <magnitude type="ml">2.01</magnitude>
         <depth unit="km">3.78</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/394/payload_text/@decoded/features/136">uu80166936</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/394/payload_text/@decoded/features/235">uu80166936</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/394/payload_text/@decoded/features/136</sourcePath>
-          <sourcePath>/entries/394/payload_json/features/136</sourcePath>
+          <sourcePath>/entries/394/payload_text/@decoded/features/235</sourcePath>
+          <sourcePath>/entries/394/payload_json/features/235</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="uu80166936" snapshotUtc="2026-12-02T17:40:37.356932+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="uu80166936" snapshotUtc="2026-12-03T03:28:26.077372+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="uu80166936" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-03T03:27:38.720984Z" occurredUtc="2026-12-02T04:52:41.040000+00:00">
+            <title>M 2.0 - 14 km NE of Milford, Utah</title>
+            <latitude>38.4923333333333</latitude>
+            <longitude>-112.899833333333</longitude>
+            <depthKm>3.78</depthKm>
+            <magnitude>2.01</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/uu80166936</providerUrl>
+            <sourcePath>/entries/394/payload_text/@decoded/features/235</sourcePath>
+            <sourcePath>/entries/394/payload_json/features/235</sourcePath>
+          </record>
           <record provider="USGS" eventId="uu80166936" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-02T17:39:39.082877Z" occurredUtc="2026-12-02T04:52:41.040000+00:00">
             <title>M 2.0 - 14 km NE of Milford, Utah</title>
             <latitude>38.4923333333333</latitude>

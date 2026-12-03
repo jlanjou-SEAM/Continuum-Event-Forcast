@@ -35,16 +35,27 @@
       <observation utc="2026-12-02T09:07:17.600000Z">
         <magnitude type="ml">3.24</magnitude>
         <depth unit="km">-2.29</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/394/payload_text/@decoded/features/88">uu80166951</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/394/payload_text/@decoded/features/183">uu80166951</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/394/payload_text/@decoded/features/88</sourcePath>
-          <sourcePath>/entries/394/payload_json/features/88</sourcePath>
+          <sourcePath>/entries/394/payload_text/@decoded/features/183</sourcePath>
+          <sourcePath>/entries/394/payload_json/features/183</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="uu80166951" snapshotUtc="2026-12-02T17:40:37.356932+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="uu80166951" snapshotUtc="2026-12-03T03:28:26.077372+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="uu80166951" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-03T03:27:38.720984Z" occurredUtc="2026-12-02T09:07:17.600000+00:00">
+            <title>M 3.2 - 3 km NW of Little America, Wyoming</title>
+            <latitude>41.5675</latitude>
+            <longitude>-109.885166666667</longitude>
+            <depthKm>-2.29</depthKm>
+            <magnitude>3.24</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/uu80166951</providerUrl>
+            <sourcePath>/entries/394/payload_text/@decoded/features/183</sourcePath>
+            <sourcePath>/entries/394/payload_json/features/183</sourcePath>
+          </record>
           <record provider="USGS" eventId="uu80166951" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-02T17:39:39.082877Z" occurredUtc="2026-12-02T09:07:17.600000+00:00">
             <title>M 3.2 - 3 km NW of Little America, Wyoming</title>
             <latitude>41.5675</latitude>

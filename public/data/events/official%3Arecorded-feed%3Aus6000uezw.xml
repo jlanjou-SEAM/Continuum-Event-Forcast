@@ -35,16 +35,27 @@
       <observation utc="2026-12-02T06:02:43.034000Z">
         <magnitude type="mww">5.3</magnitude>
         <depth unit="km">243.217</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/394/payload_text/@decoded/features/126">us6000uezw</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/394/payload_text/@decoded/features/224">us6000uezw</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/394/payload_text/@decoded/features/126</sourcePath>
-          <sourcePath>/entries/394/payload_json/features/126</sourcePath>
+          <sourcePath>/entries/394/payload_text/@decoded/features/224</sourcePath>
+          <sourcePath>/entries/394/payload_json/features/224</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us6000uezw" snapshotUtc="2026-12-02T17:40:37.356932+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us6000uezw" snapshotUtc="2026-12-03T03:28:26.077372+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="us6000uezw" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-03T03:27:38.720984Z" occurredUtc="2026-12-02T06:02:43.034000+00:00">
+            <title>M 5.3 - 71 km N of Isangel, Vanuatu</title>
+            <latitude>-18.8952</latitude>
+            <longitude>169.3106</longitude>
+            <depthKm>243.217</depthKm>
+            <magnitude>5.3</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/us6000uezw</providerUrl>
+            <sourcePath>/entries/394/payload_text/@decoded/features/224</sourcePath>
+            <sourcePath>/entries/394/payload_json/features/224</sourcePath>
+          </record>
           <record provider="USGS" eventId="us6000uezw" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-02T17:39:39.082877Z" occurredUtc="2026-12-02T06:02:43.034000+00:00">
             <title>M 5.3 - 71 km N of Isangel, Vanuatu</title>
             <latitude>-18.8952</latitude>

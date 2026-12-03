@@ -35,16 +35,27 @@
       <observation utc="2026-12-02T09:48:28.510000Z">
         <magnitude type="ml">1.9</magnitude>
         <depth unit="km">0.3</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/394/payload_text/@decoded/features/78">aka2026xvmyqo</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/394/payload_text/@decoded/features/173">aka2026xvmyqo</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/394/payload_text/@decoded/features/78</sourcePath>
-          <sourcePath>/entries/394/payload_json/features/78</sourcePath>
+          <sourcePath>/entries/394/payload_text/@decoded/features/173</sourcePath>
+          <sourcePath>/entries/394/payload_json/features/173</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026xvmyqo" snapshotUtc="2026-12-02T17:40:37.356932+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026xvmyqo" snapshotUtc="2026-12-03T03:28:26.077372+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="aka2026xvmyqo" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-03T03:27:38.720984Z" occurredUtc="2026-12-02T09:48:28.510000+00:00">
+            <title>M 1.9 - 20 km SSE of Kokhanok, Alaska</title>
+            <latitude>59.283</latitude>
+            <longitude>-154.576</longitude>
+            <depthKm>0.3</depthKm>
+            <magnitude>1.9</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xvmyqo</providerUrl>
+            <sourcePath>/entries/394/payload_text/@decoded/features/173</sourcePath>
+            <sourcePath>/entries/394/payload_json/features/173</sourcePath>
+          </record>
           <record provider="USGS" eventId="aka2026xvmyqo" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-02T17:39:39.082877Z" occurredUtc="2026-12-02T09:48:28.510000+00:00">
             <title>M 1.9 - 20 km SSE of Kokhanok, Alaska</title>
             <latitude>59.283</latitude>

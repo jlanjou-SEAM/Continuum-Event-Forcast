@@ -35,16 +35,27 @@
       <observation utc="2026-12-02T10:19:17.628000Z">
         <magnitude type="ml">1</magnitude>
         <depth unit="km">9.7412</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/394/payload_text/@decoded/features/70">tx2026xrsumw</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/394/payload_text/@decoded/features/165">tx2026xrsumw</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/394/payload_text/@decoded/features/70</sourcePath>
-          <sourcePath>/entries/394/payload_json/features/70</sourcePath>
+          <sourcePath>/entries/394/payload_text/@decoded/features/165</sourcePath>
+          <sourcePath>/entries/394/payload_json/features/165</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="tx2026xrsumw" snapshotUtc="2026-12-02T17:40:37.356932+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="tx2026xrsumw" snapshotUtc="2026-12-03T03:28:26.077372+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="tx2026xrsumw" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-03T03:27:38.720984Z" occurredUtc="2026-12-02T10:19:17.628000+00:00">
+            <title>M 1.0 - 10 km S of Midland, Texas</title>
+            <latitude>31.905</latitude>
+            <longitude>-102.074</longitude>
+            <depthKm>9.7412</depthKm>
+            <magnitude>1</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/tx2026xrsumw</providerUrl>
+            <sourcePath>/entries/394/payload_text/@decoded/features/165</sourcePath>
+            <sourcePath>/entries/394/payload_json/features/165</sourcePath>
+          </record>
           <record provider="USGS" eventId="tx2026xrsumw" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-02T17:39:39.082877Z" occurredUtc="2026-12-02T10:19:17.628000+00:00">
             <title>M 1.0 - 10 km S of Midland, Texas</title>
             <latitude>31.905</latitude>

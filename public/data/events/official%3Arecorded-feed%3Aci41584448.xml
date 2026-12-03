@@ -14,8 +14,8 @@
           <country status="unresolved" />
           <stateOrProvince status="unresolved" />
           <cityOrLocality>17 km ENE of Fort Irwin, CA</cityOrLocality>
-          <latitude>35.33217</latitude>
-          <longitude>-116.51267</longitude>
+          <latitude>35.33033</latitude>
+          <longitude>-116.52</longitude>
         </eventLocation>
       </localization>
       <progression>
@@ -32,21 +32,30 @@
         <speed status="unresolved" />
         <observedUtc status="unresolved" />
       </track>
-      <observation utc="2026-12-02T17:28:15.080000Z">
+      <observation utc="2026-12-02T17:28:15.140000Z">
         <magnitude type="ml">2.23</magnitude>
-        <depth unit="km">-0.51</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/394/payload_text/@decoded/features/0">ci41584448</sourceRef>
-        <retainedOccurrenceCount>4</retainedOccurrenceCount>
+        <depth unit="km">-0.21</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/394/payload_text/@decoded/features/84">ci41584448</sourceRef>
+        <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/394/payload_text/@decoded/features/0</sourcePath>
-          <sourcePath>/entries/394/payload_json/features/0</sourcePath>
-          <sourcePath>/entries/395/payload_text/@decoded/features/0</sourcePath>
-          <sourcePath>/entries/395/payload_json/features/0</sourcePath>
+          <sourcePath>/entries/394/payload_text/@decoded/features/84</sourcePath>
+          <sourcePath>/entries/394/payload_json/features/84</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41584448" snapshotUtc="2026-12-02T17:40:37.356932+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41584448" snapshotUtc="2026-12-03T03:28:26.077372+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="ci41584448" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-03T03:27:38.720984Z" occurredUtc="2026-12-02T17:28:15.140000+00:00">
+            <title>M 2.2 - 17 km ENE of Fort Irwin, CA</title>
+            <latitude>35.33033</latitude>
+            <longitude>-116.52</longitude>
+            <depthKm>-0.21</depthKm>
+            <magnitude>2.23</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/ci41584448</providerUrl>
+            <sourcePath>/entries/394/payload_text/@decoded/features/84</sourcePath>
+            <sourcePath>/entries/394/payload_json/features/84</sourcePath>
+          </record>
           <record provider="USGS" eventId="ci41584448" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-02T17:39:39.082877Z" occurredUtc="2026-12-02T17:28:15.080000+00:00">
             <title>M 2.2 - 17 km ENE of Fort Irwin, CA</title>
             <latitude>35.33217</latitude>
@@ -84,7 +93,7 @@
             <member nativeEventId="SEAM — Systemic Empirical Atomic Mode — Systemic Empirical Atomic Mode-da16fe359381aa25f39444e1" sourceFile="seismic/2026/12/02/USGS-EQ-ALL-DAY/20261202T173939.082877Z_31e509b5157b7458.geojson" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-02T17:39:39.082877Z" />
           </cluster>
         </seamClusters>
-        <matchBasis>Exact source-file lineage and first-feature coordinates</matchBasis>
+        <matchBasis>No resolved native identity match in this capture</matchBasis>
         <independence>Native and official sides use the same captured provider evidence; not independent detections.</independence>
       </clusteredRecord>
       <lifecycle>official_only</lifecycle>
