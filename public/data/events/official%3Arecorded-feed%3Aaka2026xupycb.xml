@@ -1,0 +1,101 @@
+<?xml version='1.0' encoding='utf-8'?>
+<event id="official:recorded-feed:aka2026xupycb" regime="seismic" recordKind="historical-observation" idStatus="provider-identity">
+      <phenomenon>Earthquake</phenomenon>
+      <eventStatus>reported-observation</eventStatus>
+      <localization level="observed-point">
+        <expectation centerRole="epicenter">
+          <region status="unresolved" />
+          <latitude unit="degrees" status="unresolved" />
+          <longitude unit="degrees" status="unresolved" />
+          <radius unit="km" status="unresolved" />
+        </expectation>
+        <eventLocation coordinateRole="epicenter">
+          <region status="unresolved" />
+          <country status="unresolved" />
+          <stateOrProvince status="unresolved" />
+          <cityOrLocality>78 km NNW of Karluk, Alaska</cityOrLocality>
+          <latitude>58.24</latitude>
+          <longitude>-154.873</longitude>
+        </eventLocation>
+      </localization>
+      <progression>
+        <state status="unresolved" />
+        <publicRating status="unresolved" />
+        <coherence scale="0-1" status="unresolved" />
+        <reinforcementAcceleration status="unresolved" />
+        <trendDirection status="unresolved" />
+        <pointOfNoReturn status="unresolved" />
+        <history status="unavailable" />
+      </progression>
+      <track status="unresolved">
+        <direction status="unresolved" />
+        <speed status="unresolved" />
+        <observedUtc status="unresolved" />
+      </track>
+      <observation utc="2026-12-01T22:18:20.471000Z">
+        <magnitude type="ml">1.1</magnitude>
+        <depth unit="km">5</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/394/payload_text/@decoded/features/225">aka2026xupycb</sourceRef>
+        <retainedOccurrenceCount>2</retainedOccurrenceCount>
+        <retainedReferences>
+          <sourcePath>/entries/394/payload_text/@decoded/features/225</sourcePath>
+          <sourcePath>/entries/394/payload_json/features/225</sourcePath>
+        </retainedReferences>
+      </observation>
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026xupycb" snapshotUtc="2026-12-02T17:40:37.356932+00:00">
+        <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
+        <officialRecords>
+          <record provider="USGS" eventId="aka2026xupycb" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-02T17:39:39.082877Z" occurredUtc="2026-12-01T22:18:20.471000+00:00">
+            <title>M 1.1 - 78 km NNW of Karluk, Alaska</title>
+            <latitude>58.24</latitude>
+            <longitude>-154.873</longitude>
+            <depthKm>5</depthKm>
+            <magnitude>1.1</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xupycb</providerUrl>
+            <sourcePath>/entries/394/payload_text/@decoded/features/225</sourcePath>
+            <sourcePath>/entries/394/payload_json/features/225</sourcePath>
+          </record>
+          <record provider="USGS" eventId="aka2026xupycb" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-01T22:23:25.316321Z" occurredUtc="2026-12-01T22:18:20.471000+00:00">
+            <title>M 1.1 - 78 km NNW of Karluk, Alaska</title>
+            <latitude>58.24</latitude>
+            <longitude>-154.873</longitude>
+            <depthKm>5</depthKm>
+            <magnitude>1.1</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xupycb</providerUrl>
+            <sourcePath>/entries/393/payload_text/@decoded/features/0</sourcePath>
+            <sourcePath>/entries/393/payload_json/features/0</sourcePath>
+          </record>
+          <record provider="USGS" eventId="aka2026xupycb" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_hour.geojson" capturedUtc="2026-12-01T22:23:25.316093Z" occurredUtc="2026-12-01T22:18:20.471000+00:00">
+            <title>M 1.1 - 78 km NNW of Karluk, Alaska</title>
+            <latitude>58.24</latitude>
+            <longitude>-154.873</longitude>
+            <depthKm>5</depthKm>
+            <magnitude>1.1</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xupycb</providerUrl>
+            <sourcePath>/entries/394/payload_text/@decoded/features/0</sourcePath>
+            <sourcePath>/entries/394/payload_json/features/0</sourcePath>
+          </record>
+        </officialRecords>
+        <seamClusters>
+          <cluster id="CLUSTER-000047" snapshotUtc="2026-12-01T22:24:30.805951+00:00" nativeMemberCount="2" linkedMemberCount="2">
+            <state>FOLLOW</state>
+            <coherence>0.7086</coherence>
+            <latitude>58.24</latitude>
+            <longitude>-154.873</longitude>
+            <firstCapturedUtc>2026-12-01T22:23:25.316093+00:00</firstCapturedUtc>
+            <lastCapturedUtc>2026-12-01T22:23:25.316321+00:00</lastCapturedUtc>
+            <magnitude status="unresolved" />
+            <depthKm status="unresolved" />
+            <member nativeEventId="SEAM — Systemic Empirical Atomic Mode — Systemic Empirical Atomic Mode-5598a4f6f334ddc06524b355" sourceFile="seismic/2026/12/01/USGS-EQ-ALL-HOUR/20261201T222325.316093Z_e93b78299d234aad.geojson" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_hour.geojson" capturedUtc="2026-12-01T22:23:25.316093Z" />
+            <member nativeEventId="SEAM — Systemic Empirical Atomic Mode — Systemic Empirical Atomic Mode-037567ba3f43d1db21392a27" sourceFile="seismic/2026/12/01/USGS-EQ-ALL-DAY/20261201T222325.316321Z_533419e55fa607d0.geojson" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-01T22:23:25.316321Z" />
+          </cluster>
+        </seamClusters>
+        <matchBasis>No resolved native identity match in this capture</matchBasis>
+        <independence>Native and official sides use the same captured provider evidence; not independent detections.</independence>
+      </clusteredRecord>
+      <lifecycle>official_only</lifecycle>
+    <displayState>past</displayState></event>
+    

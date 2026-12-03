@@ -35,16 +35,27 @@
       <observation utc="2026-11-30T05:30:58.278000Z">
         <magnitude type="ml">3.7</magnitude>
         <depth unit="km">18.9</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/393/payload_text/@decoded/features/211">aka2026xrmifr</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/394/payload_text/@decoded/features/286">aka2026xrmifr</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/393/payload_text/@decoded/features/211</sourcePath>
-          <sourcePath>/entries/393/payload_json/features/211</sourcePath>
+          <sourcePath>/entries/394/payload_text/@decoded/features/286</sourcePath>
+          <sourcePath>/entries/394/payload_json/features/286</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026xrmifr" snapshotUtc="2026-11-30T22:39:09.321893+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026xrmifr" snapshotUtc="2026-12-01T04:00:47.874651+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="aka2026xrmifr" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-01T03:59:41.783746Z" occurredUtc="2026-11-30T05:30:58.278000+00:00">
+            <title>M 3.7 - 285 km ESE of Attu Station, Alaska</title>
+            <latitude>51.99</latitude>
+            <longitude>177.141</longitude>
+            <depthKm>18.9</depthKm>
+            <magnitude>3.7</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xrmifr</providerUrl>
+            <sourcePath>/entries/394/payload_text/@decoded/features/286</sourcePath>
+            <sourcePath>/entries/394/payload_json/features/286</sourcePath>
+          </record>
           <record provider="USGS" eventId="aka2026xrmifr" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-11-30T22:38:14.967554Z" occurredUtc="2026-11-30T05:30:58.278000+00:00">
             <title>M 3.7 - 285 km ESE of Attu Station, Alaska</title>
             <latitude>51.99</latitude>

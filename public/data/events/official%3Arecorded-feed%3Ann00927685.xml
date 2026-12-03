@@ -1,0 +1,77 @@
+<?xml version='1.0' encoding='utf-8'?>
+<event id="official:recorded-feed:nn00927685" regime="seismic" recordKind="historical-observation" idStatus="provider-identity">
+      <phenomenon>Earthquake</phenomenon>
+      <eventStatus>reported-observation</eventStatus>
+      <localization level="observed-point">
+        <expectation centerRole="epicenter">
+          <region status="unresolved" />
+          <latitude unit="degrees" status="unresolved" />
+          <longitude unit="degrees" status="unresolved" />
+          <radius unit="km" status="unresolved" />
+        </expectation>
+        <eventLocation coordinateRole="epicenter">
+          <region status="unresolved" />
+          <country status="unresolved" />
+          <stateOrProvince status="unresolved" />
+          <cityOrLocality>16 km NW of Bridgeport, California</cityOrLocality>
+          <latitude>38.3464</latitude>
+          <longitude>-119.3861</longitude>
+        </eventLocation>
+      </localization>
+      <progression>
+        <state status="unresolved" />
+        <publicRating status="unresolved" />
+        <coherence scale="0-1" status="unresolved" />
+        <reinforcementAcceleration status="unresolved" />
+        <trendDirection status="unresolved" />
+        <pointOfNoReturn status="unresolved" />
+        <history status="unavailable" />
+      </progression>
+      <track status="unresolved">
+        <direction status="unresolved" />
+        <speed status="unresolved" />
+        <observedUtc status="unresolved" />
+      </track>
+      <observation utc="2026-12-01T01:09:10.365000Z">
+        <magnitude type="ml">1.56</magnitude>
+        <depth unit="km">6.2173</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/393/payload_text/@decoded/features/223">nn00927685</sourceRef>
+        <retainedOccurrenceCount>2</retainedOccurrenceCount>
+        <retainedReferences>
+          <sourcePath>/entries/393/payload_text/@decoded/features/223</sourcePath>
+          <sourcePath>/entries/393/payload_json/features/223</sourcePath>
+        </retainedReferences>
+      </observation>
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="nn00927685" snapshotUtc="2026-12-01T22:24:30.805951+00:00">
+        <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
+        <officialRecords>
+          <record provider="USGS" eventId="nn00927685" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-01T22:23:25.316321Z" occurredUtc="2026-12-01T01:09:10.365000+00:00">
+            <title>M 1.6 - 16 km NW of Bridgeport, California</title>
+            <latitude>38.3464</latitude>
+            <longitude>-119.3861</longitude>
+            <depthKm>6.2173</depthKm>
+            <magnitude>1.56</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/nn00927685</providerUrl>
+            <sourcePath>/entries/393/payload_text/@decoded/features/223</sourcePath>
+            <sourcePath>/entries/393/payload_json/features/223</sourcePath>
+          </record>
+          <record provider="USGS" eventId="nn00927685" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-01T03:59:41.783746Z" occurredUtc="2026-12-01T01:09:10.365000+00:00">
+            <title>M 1.6 - 16 km NW of Bridgeport, California</title>
+            <latitude>38.3464</latitude>
+            <longitude>-119.3861</longitude>
+            <depthKm>6.2173</depthKm>
+            <magnitude>1.56</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/nn00927685</providerUrl>
+            <sourcePath>/entries/394/payload_text/@decoded/features/28</sourcePath>
+            <sourcePath>/entries/394/payload_json/features/28</sourcePath>
+          </record>
+        </officialRecords>
+        <seamClusters />
+        <matchBasis>No resolved native identity match in this capture</matchBasis>
+        <independence>Native and official sides use the same captured provider evidence; not independent detections.</independence>
+      </clusteredRecord>
+      <lifecycle>official_only</lifecycle>
+    <displayState>past</displayState></event>
+    

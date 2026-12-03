@@ -1,0 +1,92 @@
+<?xml version='1.0' encoding='utf-8'?>
+<event id="official:recorded-feed:ci41584448" regime="seismic" recordKind="historical-observation" idStatus="provider-identity">
+      <phenomenon>Earthquake</phenomenon>
+      <eventStatus>reported-observation</eventStatus>
+      <localization level="observed-point">
+        <expectation centerRole="epicenter">
+          <region status="unresolved" />
+          <latitude unit="degrees" status="unresolved" />
+          <longitude unit="degrees" status="unresolved" />
+          <radius unit="km" status="unresolved" />
+        </expectation>
+        <eventLocation coordinateRole="epicenter">
+          <region status="unresolved" />
+          <country status="unresolved" />
+          <stateOrProvince status="unresolved" />
+          <cityOrLocality>17 km ENE of Fort Irwin, CA</cityOrLocality>
+          <latitude>35.33217</latitude>
+          <longitude>-116.51267</longitude>
+        </eventLocation>
+      </localization>
+      <progression>
+        <state status="unresolved" />
+        <publicRating status="unresolved" />
+        <coherence scale="0-1" status="unresolved" />
+        <reinforcementAcceleration status="unresolved" />
+        <trendDirection status="unresolved" />
+        <pointOfNoReturn status="unresolved" />
+        <history status="unavailable" />
+      </progression>
+      <track status="unresolved">
+        <direction status="unresolved" />
+        <speed status="unresolved" />
+        <observedUtc status="unresolved" />
+      </track>
+      <observation utc="2026-12-02T17:28:15.080000Z">
+        <magnitude type="ml">2.23</magnitude>
+        <depth unit="km">-0.51</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/394/payload_text/@decoded/features/0">ci41584448</sourceRef>
+        <retainedOccurrenceCount>4</retainedOccurrenceCount>
+        <retainedReferences>
+          <sourcePath>/entries/394/payload_text/@decoded/features/0</sourcePath>
+          <sourcePath>/entries/394/payload_json/features/0</sourcePath>
+          <sourcePath>/entries/395/payload_text/@decoded/features/0</sourcePath>
+          <sourcePath>/entries/395/payload_json/features/0</sourcePath>
+        </retainedReferences>
+      </observation>
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41584448" snapshotUtc="2026-12-02T17:40:37.356932+00:00">
+        <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
+        <officialRecords>
+          <record provider="USGS" eventId="ci41584448" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-02T17:39:39.082877Z" occurredUtc="2026-12-02T17:28:15.080000+00:00">
+            <title>M 2.2 - 17 km ENE of Fort Irwin, CA</title>
+            <latitude>35.33217</latitude>
+            <longitude>-116.51267</longitude>
+            <depthKm>-0.51</depthKm>
+            <magnitude>2.23</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/ci41584448</providerUrl>
+            <sourcePath>/entries/394/payload_text/@decoded/features/0</sourcePath>
+            <sourcePath>/entries/394/payload_json/features/0</sourcePath>
+          </record>
+          <record provider="USGS" eventId="ci41584448" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_hour.geojson" capturedUtc="2026-12-02T17:39:39.082147Z" occurredUtc="2026-12-02T17:28:15.080000+00:00">
+            <title>M 2.2 - 17 km ENE of Fort Irwin, CA</title>
+            <latitude>35.33217</latitude>
+            <longitude>-116.51267</longitude>
+            <depthKm>-0.51</depthKm>
+            <magnitude>2.23</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/ci41584448</providerUrl>
+            <sourcePath>/entries/395/payload_text/@decoded/features/0</sourcePath>
+            <sourcePath>/entries/395/payload_json/features/0</sourcePath>
+          </record>
+        </officialRecords>
+        <seamClusters>
+          <cluster id="CLUSTER-000048" snapshotUtc="2026-12-02T17:40:37.356932+00:00" nativeMemberCount="2" linkedMemberCount="2">
+            <state>FOLLOW</state>
+            <coherence>0.7086</coherence>
+            <latitude>35.33217</latitude>
+            <longitude>-116.51267</longitude>
+            <firstCapturedUtc>2026-12-02T17:39:39.082147+00:00</firstCapturedUtc>
+            <lastCapturedUtc>2026-12-02T17:39:39.082877+00:00</lastCapturedUtc>
+            <magnitude status="unresolved" />
+            <depthKm status="unresolved" />
+            <member nativeEventId="SEAM — Systemic Empirical Atomic Mode — Systemic Empirical Atomic Mode-48b0e855185aacdf7adb12a5" sourceFile="seismic/2026/12/02/USGS-EQ-ALL-HOUR/20261202T173939.082147Z_7198b2c36306a73c.geojson" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_hour.geojson" capturedUtc="2026-12-02T17:39:39.082147Z" />
+            <member nativeEventId="SEAM — Systemic Empirical Atomic Mode — Systemic Empirical Atomic Mode-da16fe359381aa25f39444e1" sourceFile="seismic/2026/12/02/USGS-EQ-ALL-DAY/20261202T173939.082877Z_31e509b5157b7458.geojson" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-02T17:39:39.082877Z" />
+          </cluster>
+        </seamClusters>
+        <matchBasis>Exact source-file lineage and first-feature coordinates</matchBasis>
+        <independence>Native and official sides use the same captured provider evidence; not independent detections.</independence>
+      </clusteredRecord>
+      <lifecycle>official_only</lifecycle>
+    <displayState>past</displayState></event>
+    

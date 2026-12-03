@@ -35,18 +35,27 @@
       <observation utc="2026-11-30T22:17:17.090000Z">
         <magnitude type="ml">0.4</magnitude>
         <depth unit="km">10.48</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/393/payload_text/@decoded/features/0">ci41583744</sourceRef>
-        <retainedOccurrenceCount>4</retainedOccurrenceCount>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/394/payload_text/@decoded/features/49">ci41583744</sourceRef>
+        <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/393/payload_text/@decoded/features/0</sourcePath>
-          <sourcePath>/entries/393/payload_json/features/0</sourcePath>
-          <sourcePath>/entries/394/payload_text/@decoded/features/0</sourcePath>
-          <sourcePath>/entries/394/payload_json/features/0</sourcePath>
+          <sourcePath>/entries/394/payload_text/@decoded/features/49</sourcePath>
+          <sourcePath>/entries/394/payload_json/features/49</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41583744" snapshotUtc="2026-11-30T22:39:09.321893+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41583744" snapshotUtc="2026-12-01T04:00:47.874651+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="ci41583744" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-01T03:59:41.783746Z" occurredUtc="2026-11-30T22:17:17.090000+00:00">
+            <title>M 0.4 - 6 km N of Lake Henshaw, CA</title>
+            <latitude>33.297</latitude>
+            <longitude>-116.77083</longitude>
+            <depthKm>10.48</depthKm>
+            <magnitude>0.4</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/ci41583744</providerUrl>
+            <sourcePath>/entries/394/payload_text/@decoded/features/49</sourcePath>
+            <sourcePath>/entries/394/payload_json/features/49</sourcePath>
+          </record>
           <record provider="USGS" eventId="ci41583744" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-11-30T22:38:14.967554Z" occurredUtc="2026-11-30T22:17:17.090000+00:00">
             <title>M 0.4 - 6 km N of Lake Henshaw, CA</title>
             <latitude>33.297</latitude>
@@ -84,7 +93,7 @@
             <member nativeEventId="SEAM — Systemic Empirical Atomic Mode — Systemic Empirical Atomic Mode-128e6fd656fedc1ad8dc57f5" sourceFile="seismic/2026/11/30/USGS-EQ-ALL-DAY/20261130T223814.967554Z_ec74f8990eb52801.geojson" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-11-30T22:38:14.967554Z" />
           </cluster>
         </seamClusters>
-        <matchBasis>Exact source-file lineage and first-feature coordinates</matchBasis>
+        <matchBasis>No resolved native identity match in this capture</matchBasis>
         <independence>Native and official sides use the same captured provider evidence; not independent detections.</independence>
       </clusteredRecord>
       <lifecycle>official_only</lifecycle>

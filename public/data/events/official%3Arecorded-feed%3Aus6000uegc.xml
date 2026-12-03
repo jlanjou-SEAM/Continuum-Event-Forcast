@@ -35,16 +35,27 @@
       <observation utc="2026-11-30T07:12:25.239000Z">
         <magnitude type="mb">5.2</magnitude>
         <depth unit="km">93.38</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/393/payload_text/@decoded/features/176">us6000uegc</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/394/payload_text/@decoded/features/251">us6000uegc</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/393/payload_text/@decoded/features/176</sourcePath>
-          <sourcePath>/entries/393/payload_json/features/176</sourcePath>
+          <sourcePath>/entries/394/payload_text/@decoded/features/251</sourcePath>
+          <sourcePath>/entries/394/payload_json/features/251</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us6000uegc" snapshotUtc="2026-11-30T22:39:09.321893+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us6000uegc" snapshotUtc="2026-12-01T04:00:47.874651+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="us6000uegc" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-01T03:59:41.783746Z" occurredUtc="2026-11-30T07:12:25.239000+00:00">
+            <title>M 5.2 - Kermadec Islands region</title>
+            <latitude>-28.1181</latitude>
+            <longitude>-178.1296</longitude>
+            <depthKm>93.38</depthKm>
+            <magnitude>5.2</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/us6000uegc</providerUrl>
+            <sourcePath>/entries/394/payload_text/@decoded/features/251</sourcePath>
+            <sourcePath>/entries/394/payload_json/features/251</sourcePath>
+          </record>
           <record provider="USGS" eventId="us6000uegc" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-11-30T22:38:14.967554Z" occurredUtc="2026-11-30T07:12:25.239000+00:00">
             <title>M 5.2 - Kermadec Islands region</title>
             <latitude>-28.1181</latitude>
