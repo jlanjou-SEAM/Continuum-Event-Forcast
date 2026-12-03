@@ -341,7 +341,7 @@
             <div id="feedStatus" role="status" style="padding:14px;margin-bottom:14px;background:#fff4d6;color:#302200;border-radius:8px;">Checking source freshness…</div>
             <h2 style="font-size:20px;margin-bottom:12px;">Current / active events</h2>
             <div id="activeEvents" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin-bottom:20px;"></div>
-            <h2 style="font-size:20px;margin-bottom:12px;">Upcoming forecasts</h2>
+            <h2 style="font-size:20px;margin-bottom:12px;">Possible events / upcoming forecasts</h2>
             <div id="eventsContainer"></div>
             <div id="reviewEvents" style="margin-top:16px;"></div>
           </section>
@@ -1079,6 +1079,7 @@
         function compareEventPriority(a, b) {
             const x = eventPriority(a), y = eventPriority(b);
             return Number(y.locked) - Number(x.locked) || y.severity - x.severity ||
+                (a.getAttribute('recordKind')==='seam-candidate' && b.getAttribute('recordKind')==='seam-candidate' ? Number(eventValue(b,'progression > coherence'))-Number(eventValue(a,'progression > coherence')) : 0) ||
                 (x.eta ?? Infinity) - (y.eta ?? Infinity) ||
                 a.getAttribute('id').localeCompare(b.getAttribute('id'));
         }
@@ -1097,7 +1098,7 @@
             };
             const observed = event.getAttribute('recordKind') === 'historical-observation';
             const lifecycle = eventValue(event, 'lifecycle');
-            const labels = {forecast_pending:'FORECAST PENDING', forecast_confirmed:'FORECAST CONFIRMED · ACTUAL', official_only:'OFFICIAL-ONLY · ACTUAL'};
+            const labels = {seam_candidate:'SEAM · POSSIBLE EVENT', forecast_pending:'FORECAST PENDING', forecast_confirmed:'FORECAST CONFIRMED · ACTUAL', official_only:'OFFICIAL-ONLY · ACTUAL'};
             line(card, labels[lifecycle] || 'UNRESOLVED CANDIDATE', 'font-weight:bold;color:#174ea6;margin-bottom:6px;');
             const header = document.createElement('div');
             header.style.cssText='display:flex;justify-content:space-between;gap:12px;font-weight:bold;';
@@ -1116,7 +1117,16 @@
             const forecast=document.createElement('div'), official=document.createElement('div');
             line(forecast,lifecycle === 'official_only' ? 'SEAM FORECAST' : 'EXPECTED ACTIVITY','font-weight:bold;');
             line(forecast,lifecycle === 'official_only' ? 'No linked prior forecast' : priority.eta === null ? 'ETA unresolved' : new Date(priority.eta).toLocaleString(undefined,{timeZoneName:'short'}),'font-weight:bold;');
-            line(forecast,'Trend: '+eventValue(event,'progression > trendDirection'));
+            const trend=eventValue(event,'progression > trendDirection');
+            const trendLabels={strengthening:'↑ Strengthening',steady:'→ Steady',weakening:'↓ Weakening','insufficient-history':'Trend awaiting a second matched sample'};
+            line(forecast,trendLabels[trend] || 'Trend: '+trend,'font-size:18px;font-weight:bold;');
+            if(trend==='weakening')line(forecast,'Dissolving','font-weight:bold;color:#92400e;');
+            if(event.querySelector('tracking')){
+                line(forecast,eventValue(event,'tracking > sampleCount')+' retained samples · native coherence trend');
+                const last=eventValue(event,'tracking > lastSeenUtc');
+                line(forecast,'Last matched: '+new Date(last).toLocaleString(undefined,{timeZoneName:'short'}));
+                if(event.querySelector('tracking > missingSinceUtc'))line(forecast,'Not matched in latest capture; previous evidence retained.','color:#92400e;');
+            }
             line(official,observed || lifecycle === 'forecast_confirmed' ? 'ACTUAL ACTIVITY' : 'EVENT STATUS','font-weight:bold;');
             const actualTime = eventValue(event, 'actualActivityUtc');
             const stamp=actualTime !== 'Unresolved' ? actualTime : event.querySelector('observation')?.getAttribute('utc');
@@ -1243,9 +1253,9 @@
                 const response=await fetch('./public/data/events_index.json?t='+Date.now(),{cache:'no-store'});
                 if(!response.ok)throw new Error('Event index HTTP '+response.status);
                 const index=await response.json();
-                if(index.schema!=='SEAM_EVENT_INDEX_V1'||!Array.isArray(index.events)||index.events.some(r=>!['active','upcoming'].includes(r.state)))throw new Error('Invalid current-event index');
+                if(index.schema!=='SEAM_EVENT_INDEX_V1'||!Array.isArray(index.events)||index.events.some(r=>!['active','upcoming','tracking'].includes(r.state)))throw new Error('Invalid current-event index');
                 const age=Date.now()-Date.parse(index.capture_utc);
-                status.textContent=`${index.counts.active} active · ${index.counts.upcoming} upcoming · ${index.counts.past} past. `+
+                status.textContent=`${index.counts.active} active · ${index.counts.tracking||0} tracked candidates · ${index.counts.upcoming} upcoming · ${index.counts.past} past. `+
                     (Number.isFinite(age)&&age>=-300000&&age<30*60000?'Current capture: ':'Capture update delayed: ')+(index.capture_utc||'unknown');
                 if(index.generated_utc===displayedIndexVersion){await loadOfficialPane();return;}
                 loading.style.display='block';
@@ -1254,9 +1264,9 @@
                 currentIndex=index;historyPage=0;
                 for(const state of ['active','upcoming']){
                     const panel=state==='active'?active:upcoming;
-                    const selected=records.filter(r=>r.row.state===state && r.row.origin==='seam').sort((a,b)=>compareEventPriority(a.event,b.event));
+                    const selected=records.filter(r=>(r.row.state===state || state==='upcoming' && r.row.state==='tracking') && r.row.origin==='seam').sort((a,b)=>compareEventPriority(a.event,b.event));
                     panel.append(...selected.map(r=>createNativeListCard(r.event)));
-                    if(!selected.length)panel.textContent=state==='active'?'SEAM current-event resolution is incomplete; no resolved active events were published.':'SEAM forecast resolution is incomplete; no resolved forecasts were published. This does not mean no events are occurring.';
+                    if(!selected.length)panel.textContent=state==='active'?'No SEAM events currently marked as occurring.':'No candidates currently meet the tracking threshold.';
                 }
                 document.getElementById('officialCurrentEvents').replaceChildren(...records.filter(r=>r.row.origin==='official').map(r=>createNativeListCard(r.event)));
                 document.getElementById('pastEventsTitle').textContent=`History (${index.counts.past})`;
