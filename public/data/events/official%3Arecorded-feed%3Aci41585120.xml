@@ -14,8 +14,8 @@
           <country status="unresolved" />
           <stateOrProvince status="unresolved" />
           <cityOrLocality>12 km SSE of Anza, CA</cityOrLocality>
-          <latitude>33.449</latitude>
-          <longitude>-116.64167</longitude>
+          <latitude>33.44983</latitude>
+          <longitude>-116.6425</longitude>
         </eventLocation>
       </localization>
       <progression>
@@ -32,19 +32,30 @@
         <speed status="unresolved" />
         <observedUtc status="unresolved" />
       </track>
-      <observation utc="2026-12-04T00:33:12.850000Z">
+      <observation utc="2026-12-04T00:33:12.880000Z">
         <magnitude type="ml">0.52</magnitude>
-        <depth unit="km">7.73</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/393/payload_text/@decoded/features/84">ci41585120</sourceRef>
+        <depth unit="km">7.38</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/392/payload_text/@decoded/features/193">ci41585120</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/393/payload_text/@decoded/features/84</sourcePath>
-          <sourcePath>/entries/393/payload_json/features/84</sourcePath>
+          <sourcePath>/entries/392/payload_text/@decoded/features/193</sourcePath>
+          <sourcePath>/entries/392/payload_json/features/193</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41585120" snapshotUtc="2026-12-04T09:56:22.893120+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41585120" snapshotUtc="2026-12-04T18:37:55.092685+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="ci41585120" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-04T18:36:43.438576Z" occurredUtc="2026-12-04T00:33:12.880000+00:00">
+            <title>M 0.5 - 12 km SSE of Anza, CA</title>
+            <latitude>33.44983</latitude>
+            <longitude>-116.6425</longitude>
+            <depthKm>7.38</depthKm>
+            <magnitude>0.52</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/ci41585120</providerUrl>
+            <sourcePath>/entries/392/payload_text/@decoded/features/193</sourcePath>
+            <sourcePath>/entries/392/payload_json/features/193</sourcePath>
+          </record>
           <record provider="USGS" eventId="ci41585120" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-04T09:55:27.589141Z" occurredUtc="2026-12-04T00:33:12.850000+00:00">
             <title>M 0.5 - 12 km SSE of Anza, CA</title>
             <latitude>33.449</latitude>

@@ -14,8 +14,8 @@
           <country status="unresolved" />
           <stateOrProvince status="unresolved" />
           <cityOrLocality>26 km NW of Ocotillo, CA</cityOrLocality>
-          <latitude>32.87833</latitude>
-          <longitude>-116.21467</longitude>
+          <latitude>32.88083</latitude>
+          <longitude>-116.21283</longitude>
         </eventLocation>
       </localization>
       <progression>
@@ -32,19 +32,30 @@
         <speed status="unresolved" />
         <observedUtc status="unresolved" />
       </track>
-      <observation utc="2026-12-03T23:00:03.570000Z">
+      <observation utc="2026-12-03T23:00:03.540000Z">
         <magnitude type="ml">0.99</magnitude>
-        <depth unit="km">12.2</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/393/payload_text/@decoded/features/98">ci41585080</sourceRef>
+        <depth unit="km">12.25</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/392/payload_text/@decoded/features/220">ci41585080</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/393/payload_text/@decoded/features/98</sourcePath>
-          <sourcePath>/entries/393/payload_json/features/98</sourcePath>
+          <sourcePath>/entries/392/payload_text/@decoded/features/220</sourcePath>
+          <sourcePath>/entries/392/payload_json/features/220</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41585080" snapshotUtc="2026-12-04T09:56:22.893120+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41585080" snapshotUtc="2026-12-04T18:37:55.092685+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="ci41585080" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-04T18:36:43.438576Z" occurredUtc="2026-12-03T23:00:03.540000+00:00">
+            <title>M 1.0 - 26 km NW of Ocotillo, CA</title>
+            <latitude>32.88083</latitude>
+            <longitude>-116.21283</longitude>
+            <depthKm>12.25</depthKm>
+            <magnitude>0.99</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/ci41585080</providerUrl>
+            <sourcePath>/entries/392/payload_text/@decoded/features/220</sourcePath>
+            <sourcePath>/entries/392/payload_json/features/220</sourcePath>
+          </record>
           <record provider="USGS" eventId="ci41585080" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-04T09:55:27.589141Z" occurredUtc="2026-12-03T23:00:03.570000+00:00">
             <title>M 1.0 - 26 km NW of Ocotillo, CA</title>
             <latitude>32.87833</latitude>

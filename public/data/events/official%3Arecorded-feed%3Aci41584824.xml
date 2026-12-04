@@ -35,18 +35,40 @@
       <observation utc="2026-12-03T20:05:50.510000Z">
         <magnitude type="mw">4.01</magnitude>
         <depth unit="km">12.7</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/393/payload_text/@decoded/features/150">ci41584824</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/392/payload_text/@decoded/features/282">ci41584824</sourceRef>
         <retainedOccurrenceCount>4</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/393/payload_text/@decoded/features/150</sourcePath>
-          <sourcePath>/entries/393/payload_json/features/150</sourcePath>
-          <sourcePath>/entries/395/payload_text/@decoded/features/0</sourcePath>
-          <sourcePath>/entries/395/payload_json/features/0</sourcePath>
+          <sourcePath>/entries/392/payload_text/@decoded/features/282</sourcePath>
+          <sourcePath>/entries/392/payload_json/features/282</sourcePath>
+          <sourcePath>/entries/394/payload_text/@decoded/features/0</sourcePath>
+          <sourcePath>/entries/394/payload_json/features/0</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41584824" snapshotUtc="2026-12-04T09:56:22.893120+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41584824" snapshotUtc="2026-12-04T18:37:55.092685+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="ci41584824" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-04T18:36:43.438576Z" occurredUtc="2026-12-03T20:05:50.510000+00:00">
+            <title>M 4.0 - 7 km WSW of Manhattan Beach, CA</title>
+            <latitude>33.84967</latitude>
+            <longitude>-118.47667</longitude>
+            <depthKm>12.7</depthKm>
+            <magnitude>4.01</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/ci41584824</providerUrl>
+            <sourcePath>/entries/392/payload_text/@decoded/features/282</sourcePath>
+            <sourcePath>/entries/392/payload_json/features/282</sourcePath>
+          </record>
+          <record provider="USGS" eventId="ci41584824" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/significant_day.geojson" capturedUtc="2026-12-04T18:36:43.438747Z" occurredUtc="2026-12-03T20:05:50.510000+00:00">
+            <title>M 4.0 - 7 km WSW of Manhattan Beach, CA</title>
+            <latitude>33.84967</latitude>
+            <longitude>-118.47667</longitude>
+            <depthKm>12.7</depthKm>
+            <magnitude>4.01</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/ci41584824</providerUrl>
+            <sourcePath>/entries/394/payload_text/@decoded/features/0</sourcePath>
+            <sourcePath>/entries/394/payload_json/features/0</sourcePath>
+          </record>
           <record provider="USGS" eventId="ci41584824" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-04T09:55:27.589141Z" occurredUtc="2026-12-03T20:05:50.510000+00:00">
             <title>M 4.0 - 7 km WSW of Manhattan Beach, CA</title>
             <latitude>33.84967</latitude>
@@ -71,6 +93,17 @@
           </record>
         </officialRecords>
         <seamClusters>
+          <cluster id="CLUSTER-000048" snapshotUtc="2026-12-04T18:37:55.092685+00:00" nativeMemberCount="1" linkedMemberCount="1">
+            <state>FOLLOW</state>
+            <coherence>0.6981</coherence>
+            <latitude>33.84967</latitude>
+            <longitude>-118.47667</longitude>
+            <firstCapturedUtc>2026-12-04T18:36:43.438747+00:00</firstCapturedUtc>
+            <lastCapturedUtc>2026-12-04T18:36:43.438747+00:00</lastCapturedUtc>
+            <magnitude status="unresolved" />
+            <depthKm status="unresolved" />
+            <member nativeEventId="SEAM — Systemic Empirical Atomic Mode — Systemic Empirical Atomic Mode-68cd8a5b30957179103e191d" sourceFile="seismic/2026/12/04/USGS-EQ-SIG-DAY/20261204T183643.438747Z_db8f0587f9cd40f4.geojson" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/significant_day.geojson" capturedUtc="2026-12-04T18:36:43.438747Z" />
+          </cluster>
           <cluster id="CLUSTER-000050" snapshotUtc="2026-12-04T09:56:22.893120+00:00" nativeMemberCount="1" linkedMemberCount="1">
             <state>FOLLOW</state>
             <coherence>0.6981</coherence>

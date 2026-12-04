@@ -1,0 +1,79 @@
+<?xml version='1.0' encoding='utf-8'?>
+<event id="official:recorded-feed:us6000ufpv" regime="seismic" recordKind="historical-observation" idStatus="provider-identity">
+      <phenomenon>Earthquake</phenomenon>
+      <eventStatus>reported-observation</eventStatus>
+      <localization level="observed-point">
+        <expectation centerRole="epicenter">
+          <region status="unresolved" />
+          <latitude unit="degrees" status="unresolved" />
+          <longitude unit="degrees" status="unresolved" />
+          <radius unit="km" status="unresolved" />
+        </expectation>
+        <eventLocation coordinateRole="epicenter">
+          <region status="unresolved" />
+          <country status="unresolved" />
+          <stateOrProvince status="unresolved" />
+          <cityOrLocality>132 km SE of Kuril’sk, Russia</cityOrLocality>
+          <latitude>44.5017</latitude>
+          <longitude>149.2076</longitude>
+        </eventLocation>
+      </localization>
+      <progression>
+        <state status="unresolved" />
+        <publicRating status="unresolved" />
+        <coherence scale="0-1" status="unresolved" />
+        <reinforcementAcceleration status="unresolved" />
+        <trendDirection status="unresolved" />
+        <pointOfNoReturn status="unresolved" />
+        <history status="unavailable" />
+      </progression>
+      <track status="unresolved">
+        <direction status="unresolved" />
+        <speed status="unresolved" />
+        <observedUtc status="unresolved" />
+      </track>
+      <observation utc="2026-12-04T18:07:30.305000Z">
+        <magnitude type="mb">4.4</magnitude>
+        <depth unit="km">35</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/392/payload_text/@decoded/features/3">us6000ufpv</sourceRef>
+        <retainedOccurrenceCount>4</retainedOccurrenceCount>
+        <retainedReferences>
+          <sourcePath>/entries/392/payload_text/@decoded/features/3</sourcePath>
+          <sourcePath>/entries/392/payload_json/features/3</sourcePath>
+          <sourcePath>/entries/393/payload_text/@decoded/features/3</sourcePath>
+          <sourcePath>/entries/393/payload_json/features/3</sourcePath>
+        </retainedReferences>
+      </observation>
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us6000ufpv" snapshotUtc="2026-12-04T18:37:55.092685+00:00">
+        <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
+        <officialRecords>
+          <record provider="USGS" eventId="us6000ufpv" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-04T18:36:43.438576Z" occurredUtc="2026-12-04T18:07:30.305000+00:00">
+            <title>M 4.4 - 132 km SE of Kuril’sk, Russia</title>
+            <latitude>44.5017</latitude>
+            <longitude>149.2076</longitude>
+            <depthKm>35</depthKm>
+            <magnitude>4.4</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufpv</providerUrl>
+            <sourcePath>/entries/392/payload_text/@decoded/features/3</sourcePath>
+            <sourcePath>/entries/392/payload_json/features/3</sourcePath>
+          </record>
+          <record provider="USGS" eventId="us6000ufpv" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_hour.geojson" capturedUtc="2026-12-04T18:36:43.438390Z" occurredUtc="2026-12-04T18:07:30.305000+00:00">
+            <title>M 4.4 - 132 km SE of Kuril’sk, Russia</title>
+            <latitude>44.5017</latitude>
+            <longitude>149.2076</longitude>
+            <depthKm>35</depthKm>
+            <magnitude>4.4</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufpv</providerUrl>
+            <sourcePath>/entries/393/payload_text/@decoded/features/3</sourcePath>
+            <sourcePath>/entries/393/payload_json/features/3</sourcePath>
+          </record>
+        </officialRecords>
+        <seamClusters />
+        <matchBasis>No resolved native identity match in this capture</matchBasis>
+        <independence>Native and official sides use the same captured provider evidence; not independent detections.</independence>
+      </clusteredRecord>
+      <lifecycle>official_only</lifecycle>
+    <displayState>past</displayState></event>
+    

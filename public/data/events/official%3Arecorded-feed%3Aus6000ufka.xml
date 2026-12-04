@@ -35,16 +35,27 @@
       <observation utc="2026-12-04T06:34:55.847000Z">
         <magnitude type="mb">4.4</magnitude>
         <depth unit="km">209.674</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/393/payload_text/@decoded/features/29">us6000ufka</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/392/payload_text/@decoded/features/104">us6000ufka</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/393/payload_text/@decoded/features/29</sourcePath>
-          <sourcePath>/entries/393/payload_json/features/29</sourcePath>
+          <sourcePath>/entries/392/payload_text/@decoded/features/104</sourcePath>
+          <sourcePath>/entries/392/payload_json/features/104</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us6000ufka" snapshotUtc="2026-12-04T09:56:22.893120+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us6000ufka" snapshotUtc="2026-12-04T18:37:55.092685+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="us6000ufka" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-04T18:36:43.438576Z" occurredUtc="2026-12-04T06:34:55.847000+00:00">
+            <title>M 4.4 - 7 km ESE of Mazo Cruz, Peru</title>
+            <latitude>-16.7595</latitude>
+            <longitude>-69.6496</longitude>
+            <depthKm>209.674</depthKm>
+            <magnitude>4.4</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufka</providerUrl>
+            <sourcePath>/entries/392/payload_text/@decoded/features/104</sourcePath>
+            <sourcePath>/entries/392/payload_json/features/104</sourcePath>
+          </record>
           <record provider="USGS" eventId="us6000ufka" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-04T09:55:27.589141Z" occurredUtc="2026-12-04T06:34:55.847000+00:00">
             <title>M 4.4 - 7 km ESE of Mazo Cruz, Peru</title>
             <latitude>-16.7595</latitude>

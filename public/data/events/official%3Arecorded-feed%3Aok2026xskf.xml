@@ -13,9 +13,9 @@
           <region status="unresolved" />
           <country status="unresolved" />
           <stateOrProvince status="unresolved" />
-          <cityOrLocality>6 km NW of Dibble, Oklahoma</cityOrLocality>
-          <latitude>35.0730896</latitude>
-          <longitude>-97.686409</longitude>
+          <cityOrLocality>7 km WNW of Dibble, Oklahoma</cityOrLocality>
+          <latitude>35.071</latitude>
+          <longitude>-97.69866667</longitude>
         </eventLocation>
       </localization>
       <progression>
@@ -32,19 +32,30 @@
         <speed status="unresolved" />
         <observedUtc status="unresolved" />
       </track>
-      <observation utc="2026-12-04T08:55:20.800000Z">
-        <magnitude type="ml">2.01</magnitude>
-        <depth unit="km">3.258457899</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/393/payload_text/@decoded/features/10">ok2026xskf</sourceRef>
+      <observation utc="2026-12-04T08:55:20.589000Z">
+        <magnitude type="ml">1.35</magnitude>
+        <depth unit="km">7.85</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/392/payload_text/@decoded/features/81">ok2026xskf</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/393/payload_text/@decoded/features/10</sourcePath>
-          <sourcePath>/entries/393/payload_json/features/10</sourcePath>
+          <sourcePath>/entries/392/payload_text/@decoded/features/81</sourcePath>
+          <sourcePath>/entries/392/payload_json/features/81</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ok2026xskf" snapshotUtc="2026-12-04T09:56:22.893120+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ok2026xskf" snapshotUtc="2026-12-04T18:37:55.092685+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="ok2026xskf" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-04T18:36:43.438576Z" occurredUtc="2026-12-04T08:55:20.589000+00:00">
+            <title>M 1.4 - 7 km WNW of Dibble, Oklahoma</title>
+            <latitude>35.071</latitude>
+            <longitude>-97.69866667</longitude>
+            <depthKm>7.85</depthKm>
+            <magnitude>1.35</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/ok2026xskf</providerUrl>
+            <sourcePath>/entries/392/payload_text/@decoded/features/81</sourcePath>
+            <sourcePath>/entries/392/payload_json/features/81</sourcePath>
+          </record>
           <record provider="USGS" eventId="ok2026xskf" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-04T09:55:27.589141Z" occurredUtc="2026-12-04T08:55:20.800000+00:00">
             <title>M 2.0 - 6 km NW of Dibble, Oklahoma</title>
             <latitude>35.0730896</latitude>
