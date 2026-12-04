@@ -1,0 +1,66 @@
+<?xml version='1.0' encoding='utf-8'?>
+<event id="official:recorded-feed:aka2026xxnqaz" regime="seismic" recordKind="historical-observation" idStatus="provider-identity">
+      <phenomenon>Earthquake</phenomenon>
+      <eventStatus>reported-observation</eventStatus>
+      <localization level="observed-point">
+        <expectation centerRole="epicenter">
+          <region status="unresolved" />
+          <latitude unit="degrees" status="unresolved" />
+          <longitude unit="degrees" status="unresolved" />
+          <radius unit="km" status="unresolved" />
+        </expectation>
+        <eventLocation coordinateRole="epicenter">
+          <region status="unresolved" />
+          <country status="unresolved" />
+          <stateOrProvince status="unresolved" />
+          <cityOrLocality>294 km ESE of Attu Station, Alaska</cityOrLocality>
+          <latitude>52.103</latitude>
+          <longitude>177.349</longitude>
+        </eventLocation>
+      </localization>
+      <progression>
+        <state status="unresolved" />
+        <publicRating status="unresolved" />
+        <coherence scale="0-1" status="unresolved" />
+        <reinforcementAcceleration status="unresolved" />
+        <trendDirection status="unresolved" />
+        <pointOfNoReturn status="unresolved" />
+        <history status="unavailable" />
+      </progression>
+      <track status="unresolved">
+        <direction status="unresolved" />
+        <speed status="unresolved" />
+        <observedUtc status="unresolved" />
+      </track>
+      <observation utc="2026-12-03T12:07:50.772000Z">
+        <magnitude type="ml">3.1</magnitude>
+        <depth unit="km">19.5</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/393/payload_text/@decoded/features/260">aka2026xxnqaz</sourceRef>
+        <retainedOccurrenceCount>2</retainedOccurrenceCount>
+        <retainedReferences>
+          <sourcePath>/entries/393/payload_text/@decoded/features/260</sourcePath>
+          <sourcePath>/entries/393/payload_json/features/260</sourcePath>
+        </retainedReferences>
+      </observation>
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026xxnqaz" snapshotUtc="2026-12-04T09:56:22.893120+00:00">
+        <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
+        <officialRecords>
+          <record provider="USGS" eventId="aka2026xxnqaz" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-04T09:55:27.589141Z" occurredUtc="2026-12-03T12:07:50.772000+00:00">
+            <title>M 3.1 - 294 km ESE of Attu Station, Alaska</title>
+            <latitude>52.103</latitude>
+            <longitude>177.349</longitude>
+            <depthKm>19.5</depthKm>
+            <magnitude>3.1</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xxnqaz</providerUrl>
+            <sourcePath>/entries/393/payload_text/@decoded/features/260</sourcePath>
+            <sourcePath>/entries/393/payload_json/features/260</sourcePath>
+          </record>
+        </officialRecords>
+        <seamClusters />
+        <matchBasis>No resolved native identity match in this capture</matchBasis>
+        <independence>Native and official sides use the same captured provider evidence; not independent detections.</independence>
+      </clusteredRecord>
+      <lifecycle>official_only</lifecycle>
+    <displayState>past</displayState></event>
+    

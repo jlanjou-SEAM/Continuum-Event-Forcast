@@ -35,16 +35,27 @@
       <observation utc="2026-12-03T12:58:03.350000Z">
         <magnitude type="ml">1</magnitude>
         <depth unit="km">3.75</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/394/payload_text/@decoded/features/53">ci41584728</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/393/payload_text/@decoded/features/244">ci41584728</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/394/payload_text/@decoded/features/53</sourcePath>
-          <sourcePath>/entries/394/payload_json/features/53</sourcePath>
+          <sourcePath>/entries/393/payload_text/@decoded/features/244</sourcePath>
+          <sourcePath>/entries/393/payload_json/features/244</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41584728" snapshotUtc="2026-12-03T19:06:27.412713+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41584728" snapshotUtc="2026-12-04T09:56:22.893120+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="ci41584728" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-04T09:55:27.589141Z" occurredUtc="2026-12-03T12:58:03.350000+00:00">
+            <title>M 1.0 - 27 km NNE of Trona, CA</title>
+            <latitude>35.99367</latitude>
+            <longitude>-117.29167</longitude>
+            <depthKm>3.75</depthKm>
+            <magnitude>1</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/ci41584728</providerUrl>
+            <sourcePath>/entries/393/payload_text/@decoded/features/244</sourcePath>
+            <sourcePath>/entries/393/payload_json/features/244</sourcePath>
+          </record>
           <record provider="USGS" eventId="ci41584728" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-03T19:05:34.140661Z" occurredUtc="2026-12-03T12:58:03.350000+00:00">
             <title>M 1.0 - 27 km NNE of Trona, CA</title>
             <latitude>35.99367</latitude>

@@ -14,8 +14,8 @@
           <country status="unresolved" />
           <stateOrProvince status="unresolved" />
           <cityOrLocality>7 km WSW of Hermosa Beach, CA</cityOrLocality>
-          <latitude>33.8455</latitude>
-          <longitude>-118.4745</longitude>
+          <latitude>33.84583</latitude>
+          <longitude>-118.4775</longitude>
         </eventLocation>
       </localization>
       <progression>
@@ -32,19 +32,30 @@
         <speed status="unresolved" />
         <observedUtc status="unresolved" />
       </track>
-      <observation utc="2026-12-03T12:34:31.620000Z">
-        <magnitude type="ml">1.84</magnitude>
-        <depth unit="km">13.4</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/394/payload_text/@decoded/features/60">ci41584720</sourceRef>
+      <observation utc="2026-12-03T12:34:31.630000Z">
+        <magnitude type="ml">1.94</magnitude>
+        <depth unit="km">13.81</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/393/payload_text/@decoded/features/255">ci41584720</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/394/payload_text/@decoded/features/60</sourcePath>
-          <sourcePath>/entries/394/payload_json/features/60</sourcePath>
+          <sourcePath>/entries/393/payload_text/@decoded/features/255</sourcePath>
+          <sourcePath>/entries/393/payload_json/features/255</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41584720" snapshotUtc="2026-12-03T19:06:27.412713+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41584720" snapshotUtc="2026-12-04T09:56:22.893120+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="ci41584720" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-04T09:55:27.589141Z" occurredUtc="2026-12-03T12:34:31.630000+00:00">
+            <title>M 1.9 - 7 km WSW of Hermosa Beach, CA</title>
+            <latitude>33.84583</latitude>
+            <longitude>-118.4775</longitude>
+            <depthKm>13.81</depthKm>
+            <magnitude>1.94</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/ci41584720</providerUrl>
+            <sourcePath>/entries/393/payload_text/@decoded/features/255</sourcePath>
+            <sourcePath>/entries/393/payload_json/features/255</sourcePath>
+          </record>
           <record provider="USGS" eventId="ci41584720" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-03T19:05:34.140661Z" occurredUtc="2026-12-03T12:34:31.620000+00:00">
             <title>M 1.8 - 7 km WSW of Hermosa Beach, CA</title>
             <latitude>33.8455</latitude>

@@ -14,8 +14,8 @@
           <country status="unresolved" />
           <stateOrProvince status="unresolved" />
           <cityOrLocality>50 km WSW of Denali Park, Alaska</cityOrLocality>
-          <latitude>63.619</latitude>
-          <longitude>-149.899</longitude>
+          <latitude>63.622</latitude>
+          <longitude>-149.895</longitude>
         </eventLocation>
       </localization>
       <progression>
@@ -32,19 +32,30 @@
         <speed status="unresolved" />
         <observedUtc status="unresolved" />
       </track>
-      <observation utc="2026-12-03T11:41:01.538000Z">
-        <magnitude type="ml">2.2</magnitude>
-        <depth unit="km">126.3</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/394/payload_text/@decoded/features/66">aka2026xxmsuj</sourceRef>
+      <observation utc="2026-12-03T11:41:01.478000Z">
+        <magnitude type="ml">2.1</magnitude>
+        <depth unit="km">126.5</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/393/payload_text/@decoded/features/265">aka2026xxmsuj</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/394/payload_text/@decoded/features/66</sourcePath>
-          <sourcePath>/entries/394/payload_json/features/66</sourcePath>
+          <sourcePath>/entries/393/payload_text/@decoded/features/265</sourcePath>
+          <sourcePath>/entries/393/payload_json/features/265</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026xxmsuj" snapshotUtc="2026-12-03T19:06:27.412713+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026xxmsuj" snapshotUtc="2026-12-04T09:56:22.893120+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="aka2026xxmsuj" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-04T09:55:27.589141Z" occurredUtc="2026-12-03T11:41:01.478000+00:00">
+            <title>M 2.1 - 50 km WSW of Denali Park, Alaska</title>
+            <latitude>63.622</latitude>
+            <longitude>-149.895</longitude>
+            <depthKm>126.5</depthKm>
+            <magnitude>2.1</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xxmsuj</providerUrl>
+            <sourcePath>/entries/393/payload_text/@decoded/features/265</sourcePath>
+            <sourcePath>/entries/393/payload_json/features/265</sourcePath>
+          </record>
           <record provider="USGS" eventId="aka2026xxmsuj" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-03T19:05:34.140661Z" occurredUtc="2026-12-03T11:41:01.538000+00:00">
             <title>M 2.2 - 50 km WSW of Denali Park, Alaska</title>
             <latitude>63.619</latitude>

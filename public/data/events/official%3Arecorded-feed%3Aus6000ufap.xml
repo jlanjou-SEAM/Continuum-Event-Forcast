@@ -35,16 +35,27 @@
       <observation utc="2026-12-03T12:01:41.826000Z">
         <magnitude type="mww">5.4</magnitude>
         <depth unit="km">10</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/394/payload_text/@decoded/features/64">us6000ufap</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/393/payload_text/@decoded/features/262">us6000ufap</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/394/payload_text/@decoded/features/64</sourcePath>
-          <sourcePath>/entries/394/payload_json/features/64</sourcePath>
+          <sourcePath>/entries/393/payload_text/@decoded/features/262</sourcePath>
+          <sourcePath>/entries/393/payload_json/features/262</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us6000ufap" snapshotUtc="2026-12-03T19:06:27.412713+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us6000ufap" snapshotUtc="2026-12-04T09:56:22.893120+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="us6000ufap" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-04T09:55:27.589141Z" occurredUtc="2026-12-03T12:01:41.826000+00:00">
+            <title>M 5.4 - 21 km ESE of Tosya, Turkey</title>
+            <latitude>40.9149</latitude>
+            <longitude>34.2592</longitude>
+            <depthKm>10</depthKm>
+            <magnitude>5.4</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufap</providerUrl>
+            <sourcePath>/entries/393/payload_text/@decoded/features/262</sourcePath>
+            <sourcePath>/entries/393/payload_json/features/262</sourcePath>
+          </record>
           <record provider="USGS" eventId="us6000ufap" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-03T19:05:34.140661Z" occurredUtc="2026-12-03T12:01:41.826000+00:00">
             <title>M 5.4 - 21 km ESE of Tosya, Turkey</title>
             <latitude>40.9149</latitude>

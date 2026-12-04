@@ -14,8 +14,8 @@
           <country status="unresolved" />
           <stateOrProvince status="unresolved" />
           <cityOrLocality>88 km SE of King Salmon, Alaska</cityOrLocality>
-          <latitude>58.204</latitude>
-          <longitude>-155.463</longitude>
+          <latitude>58.202</latitude>
+          <longitude>-155.464</longitude>
         </eventLocation>
       </localization>
       <progression>
@@ -32,19 +32,30 @@
         <speed status="unresolved" />
         <observedUtc status="unresolved" />
       </track>
-      <observation utc="2026-12-03T17:07:49.264000Z">
-        <magnitude type="ml">0.9</magnitude>
-        <depth unit="km">5</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/394/payload_text/@decoded/features/13">aka2026xxxqdk</sourceRef>
+      <observation utc="2026-12-03T17:07:48.481000Z">
+        <magnitude type="ml">1</magnitude>
+        <depth unit="km">10</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/393/payload_text/@decoded/features/193">aka2026xxxqdk</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/394/payload_text/@decoded/features/13</sourcePath>
-          <sourcePath>/entries/394/payload_json/features/13</sourcePath>
+          <sourcePath>/entries/393/payload_text/@decoded/features/193</sourcePath>
+          <sourcePath>/entries/393/payload_json/features/193</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026xxxqdk" snapshotUtc="2026-12-03T19:06:27.412713+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026xxxqdk" snapshotUtc="2026-12-04T09:56:22.893120+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="aka2026xxxqdk" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-04T09:55:27.589141Z" occurredUtc="2026-12-03T17:07:48.481000+00:00">
+            <title>M 1.0 - 88 km SE of King Salmon, Alaska</title>
+            <latitude>58.202</latitude>
+            <longitude>-155.464</longitude>
+            <depthKm>10</depthKm>
+            <magnitude>1</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xxxqdk</providerUrl>
+            <sourcePath>/entries/393/payload_text/@decoded/features/193</sourcePath>
+            <sourcePath>/entries/393/payload_json/features/193</sourcePath>
+          </record>
           <record provider="USGS" eventId="aka2026xxxqdk" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-03T19:05:34.140661Z" occurredUtc="2026-12-03T17:07:49.264000+00:00">
             <title>M 0.9 - 88 km SE of King Salmon, Alaska</title>
             <latitude>58.204</latitude>

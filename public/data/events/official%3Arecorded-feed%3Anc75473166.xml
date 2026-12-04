@@ -35,16 +35,27 @@
       <observation utc="2026-12-03T15:22:19.830000Z">
         <magnitude type="ml">3.47</magnitude>
         <depth unit="km">10.75</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/394/payload_text/@decoded/features/32">nc75473166</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/393/payload_text/@decoded/features/217">nc75473166</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/394/payload_text/@decoded/features/32</sourcePath>
-          <sourcePath>/entries/394/payload_json/features/32</sourcePath>
+          <sourcePath>/entries/393/payload_text/@decoded/features/217</sourcePath>
+          <sourcePath>/entries/393/payload_json/features/217</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="nc75473166" snapshotUtc="2026-12-03T19:06:27.412713+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="nc75473166" snapshotUtc="2026-12-04T09:56:22.893120+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="nc75473166" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-04T09:55:27.589141Z" occurredUtc="2026-12-03T15:22:19.830000+00:00">
+            <title>M 3.5 - 47 km W of Petrolia, CA</title>
+            <latitude>40.3288345336914</latitude>
+            <longitude>-124.841331481934</longitude>
+            <depthKm>10.75</depthKm>
+            <magnitude>3.47</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/nc75473166</providerUrl>
+            <sourcePath>/entries/393/payload_text/@decoded/features/217</sourcePath>
+            <sourcePath>/entries/393/payload_json/features/217</sourcePath>
+          </record>
           <record provider="USGS" eventId="nc75473166" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-03T19:05:34.140661Z" occurredUtc="2026-12-03T15:22:19.830000+00:00">
             <title>M 3.5 - 47 km W of Petrolia, CA</title>
             <latitude>40.3288345336914</latitude>

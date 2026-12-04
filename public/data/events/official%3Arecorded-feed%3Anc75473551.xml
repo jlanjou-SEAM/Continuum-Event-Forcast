@@ -1,0 +1,79 @@
+<?xml version='1.0' encoding='utf-8'?>
+<event id="official:recorded-feed:nc75473551" regime="seismic" recordKind="historical-observation" idStatus="provider-identity">
+      <phenomenon>Earthquake</phenomenon>
+      <eventStatus>reported-observation</eventStatus>
+      <localization level="observed-point">
+        <expectation centerRole="epicenter">
+          <region status="unresolved" />
+          <latitude unit="degrees" status="unresolved" />
+          <longitude unit="degrees" status="unresolved" />
+          <radius unit="km" status="unresolved" />
+        </expectation>
+        <eventLocation coordinateRole="epicenter">
+          <region status="unresolved" />
+          <country status="unresolved" />
+          <stateOrProvince status="unresolved" />
+          <cityOrLocality>11 km NW of Parkfield, CA</cityOrLocality>
+          <latitude>35.9621658325195</latitude>
+          <longitude>-120.52783203125</longitude>
+        </eventLocation>
+      </localization>
+      <progression>
+        <state status="unresolved" />
+        <publicRating status="unresolved" />
+        <coherence scale="0-1" status="unresolved" />
+        <reinforcementAcceleration status="unresolved" />
+        <trendDirection status="unresolved" />
+        <pointOfNoReturn status="unresolved" />
+        <history status="unavailable" />
+      </progression>
+      <track status="unresolved">
+        <direction status="unresolved" />
+        <speed status="unresolved" />
+        <observedUtc status="unresolved" />
+      </track>
+      <observation utc="2026-12-04T09:47:21.510000Z">
+        <magnitude type="md">0.59</magnitude>
+        <depth unit="km">10.2299995422363</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/393/payload_text/@decoded/features/1">nc75473551</sourceRef>
+        <retainedOccurrenceCount>4</retainedOccurrenceCount>
+        <retainedReferences>
+          <sourcePath>/entries/393/payload_text/@decoded/features/1</sourcePath>
+          <sourcePath>/entries/393/payload_json/features/1</sourcePath>
+          <sourcePath>/entries/394/payload_text/@decoded/features/1</sourcePath>
+          <sourcePath>/entries/394/payload_json/features/1</sourcePath>
+        </retainedReferences>
+      </observation>
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="nc75473551" snapshotUtc="2026-12-04T09:56:22.893120+00:00">
+        <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
+        <officialRecords>
+          <record provider="USGS" eventId="nc75473551" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-04T09:55:27.589141Z" occurredUtc="2026-12-04T09:47:21.510000+00:00">
+            <title>M 0.6 - 11 km NW of Parkfield, CA</title>
+            <latitude>35.9621658325195</latitude>
+            <longitude>-120.52783203125</longitude>
+            <depthKm>10.2299995422363</depthKm>
+            <magnitude>0.59</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/nc75473551</providerUrl>
+            <sourcePath>/entries/393/payload_text/@decoded/features/1</sourcePath>
+            <sourcePath>/entries/393/payload_json/features/1</sourcePath>
+          </record>
+          <record provider="USGS" eventId="nc75473551" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_hour.geojson" capturedUtc="2026-12-04T09:55:27.588975Z" occurredUtc="2026-12-04T09:47:21.510000+00:00">
+            <title>M 0.6 - 11 km NW of Parkfield, CA</title>
+            <latitude>35.9621658325195</latitude>
+            <longitude>-120.52783203125</longitude>
+            <depthKm>10.2299995422363</depthKm>
+            <magnitude>0.59</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/nc75473551</providerUrl>
+            <sourcePath>/entries/394/payload_text/@decoded/features/1</sourcePath>
+            <sourcePath>/entries/394/payload_json/features/1</sourcePath>
+          </record>
+        </officialRecords>
+        <seamClusters />
+        <matchBasis>No resolved native identity match in this capture</matchBasis>
+        <independence>Native and official sides use the same captured provider evidence; not independent detections.</independence>
+      </clusteredRecord>
+      <lifecycle>official_only</lifecycle>
+    <displayState>past</displayState></event>
+    

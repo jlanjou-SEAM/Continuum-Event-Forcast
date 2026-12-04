@@ -1,0 +1,79 @@
+<?xml version='1.0' encoding='utf-8'?>
+<event id="official:recorded-feed:nn00927823" regime="seismic" recordKind="historical-observation" idStatus="provider-identity">
+      <phenomenon>Earthquake</phenomenon>
+      <eventStatus>reported-observation</eventStatus>
+      <localization level="observed-point">
+        <expectation centerRole="epicenter">
+          <region status="unresolved" />
+          <latitude unit="degrees" status="unresolved" />
+          <longitude unit="degrees" status="unresolved" />
+          <radius unit="km" status="unresolved" />
+        </expectation>
+        <eventLocation coordinateRole="epicenter">
+          <region status="unresolved" />
+          <country status="unresolved" />
+          <stateOrProvince status="unresolved" />
+          <cityOrLocality>21 km SSW of Silver Peak, Nevada</cityOrLocality>
+          <latitude>37.5654</latitude>
+          <longitude>-117.706</longitude>
+        </eventLocation>
+      </localization>
+      <progression>
+        <state status="unresolved" />
+        <publicRating status="unresolved" />
+        <coherence scale="0-1" status="unresolved" />
+        <reinforcementAcceleration status="unresolved" />
+        <trendDirection status="unresolved" />
+        <pointOfNoReturn status="unresolved" />
+        <history status="unavailable" />
+      </progression>
+      <track status="unresolved">
+        <direction status="unresolved" />
+        <speed status="unresolved" />
+        <observedUtc status="unresolved" />
+      </track>
+      <observation utc="2026-12-04T09:08:15.526000Z">
+        <magnitude type="ml">2.21</magnitude>
+        <depth unit="km">4.2294</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/393/payload_text/@decoded/features/8">nn00927823</sourceRef>
+        <retainedOccurrenceCount>4</retainedOccurrenceCount>
+        <retainedReferences>
+          <sourcePath>/entries/393/payload_text/@decoded/features/8</sourcePath>
+          <sourcePath>/entries/393/payload_json/features/8</sourcePath>
+          <sourcePath>/entries/394/payload_text/@decoded/features/8</sourcePath>
+          <sourcePath>/entries/394/payload_json/features/8</sourcePath>
+        </retainedReferences>
+      </observation>
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="nn00927823" snapshotUtc="2026-12-04T09:56:22.893120+00:00">
+        <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
+        <officialRecords>
+          <record provider="USGS" eventId="nn00927823" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-04T09:55:27.589141Z" occurredUtc="2026-12-04T09:08:15.526000+00:00">
+            <title>M 2.2 - 21 km SSW of Silver Peak, Nevada</title>
+            <latitude>37.5654</latitude>
+            <longitude>-117.706</longitude>
+            <depthKm>4.2294</depthKm>
+            <magnitude>2.21</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/nn00927823</providerUrl>
+            <sourcePath>/entries/393/payload_text/@decoded/features/8</sourcePath>
+            <sourcePath>/entries/393/payload_json/features/8</sourcePath>
+          </record>
+          <record provider="USGS" eventId="nn00927823" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_hour.geojson" capturedUtc="2026-12-04T09:55:27.588975Z" occurredUtc="2026-12-04T09:08:15.526000+00:00">
+            <title>M 2.2 - 21 km SSW of Silver Peak, Nevada</title>
+            <latitude>37.5654</latitude>
+            <longitude>-117.706</longitude>
+            <depthKm>4.2294</depthKm>
+            <magnitude>2.21</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/nn00927823</providerUrl>
+            <sourcePath>/entries/394/payload_text/@decoded/features/8</sourcePath>
+            <sourcePath>/entries/394/payload_json/features/8</sourcePath>
+          </record>
+        </officialRecords>
+        <seamClusters />
+        <matchBasis>No resolved native identity match in this capture</matchBasis>
+        <independence>Native and official sides use the same captured provider evidence; not independent detections.</independence>
+      </clusteredRecord>
+      <lifecycle>official_only</lifecycle>
+    <displayState>past</displayState></event>
+    

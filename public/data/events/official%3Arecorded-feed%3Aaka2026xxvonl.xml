@@ -13,9 +13,9 @@
           <region status="unresolved" />
           <country status="unresolved" />
           <stateOrProvince status="unresolved" />
-          <cityOrLocality>54 km NW of Eureka Roadhouse, Alaska</cityOrLocality>
-          <latitude>62.295</latitude>
-          <longitude>-147.876</longitude>
+          <cityOrLocality>54 km NNW of Glacier View, Alaska</cityOrLocality>
+          <latitude>62.28</latitude>
+          <longitude>-147.917</longitude>
         </eventLocation>
       </localization>
       <progression>
@@ -32,19 +32,30 @@
         <speed status="unresolved" />
         <observedUtc status="unresolved" />
       </track>
-      <observation utc="2026-12-03T16:06:01.287000Z">
-        <magnitude type="ml">2.1</magnitude>
-        <depth unit="km">0.4</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/394/payload_text/@decoded/features/21">aka2026xxvonl</sourceRef>
+      <observation utc="2026-12-03T16:06:01.251000Z">
+        <magnitude type="ml">2.3</magnitude>
+        <depth unit="km">1.3</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/393/payload_text/@decoded/features/204">aka2026xxvonl</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/394/payload_text/@decoded/features/21</sourcePath>
-          <sourcePath>/entries/394/payload_json/features/21</sourcePath>
+          <sourcePath>/entries/393/payload_text/@decoded/features/204</sourcePath>
+          <sourcePath>/entries/393/payload_json/features/204</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026xxvonl" snapshotUtc="2026-12-03T19:06:27.412713+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026xxvonl" snapshotUtc="2026-12-04T09:56:22.893120+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="aka2026xxvonl" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-04T09:55:27.589141Z" occurredUtc="2026-12-03T16:06:01.251000+00:00">
+            <title>M 2.3 - 54 km NNW of Glacier View, Alaska</title>
+            <latitude>62.28</latitude>
+            <longitude>-147.917</longitude>
+            <depthKm>1.3</depthKm>
+            <magnitude>2.3</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xxvonl</providerUrl>
+            <sourcePath>/entries/393/payload_text/@decoded/features/204</sourcePath>
+            <sourcePath>/entries/393/payload_json/features/204</sourcePath>
+          </record>
           <record provider="USGS" eventId="aka2026xxvonl" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-03T19:05:34.140661Z" occurredUtc="2026-12-03T16:06:01.287000+00:00">
             <title>M 2.1 - 54 km NW of Eureka Roadhouse, Alaska</title>
             <latitude>62.295</latitude>
