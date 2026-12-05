@@ -1,0 +1,79 @@
+<?xml version='1.0' encoding='utf-8'?>
+<event id="official:recorded-feed:ci41585880" regime="seismic" recordKind="historical-observation" idStatus="provider-identity">
+      <phenomenon>Earthquake</phenomenon>
+      <eventStatus>reported-observation</eventStatus>
+      <localization level="observed-point">
+        <expectation centerRole="epicenter">
+          <region status="unresolved" />
+          <latitude unit="degrees" status="unresolved" />
+          <longitude unit="degrees" status="unresolved" />
+          <radius unit="km" status="unresolved" />
+        </expectation>
+        <eventLocation coordinateRole="epicenter">
+          <region status="unresolved" />
+          <country status="unresolved" />
+          <stateOrProvince status="unresolved" />
+          <cityOrLocality>3 km WNW of Muscoy, CA</cityOrLocality>
+          <latitude>34.16533</latitude>
+          <longitude>-117.37083</longitude>
+        </eventLocation>
+      </localization>
+      <progression>
+        <state status="unresolved" />
+        <publicRating status="unresolved" />
+        <coherence scale="0-1" status="unresolved" />
+        <reinforcementAcceleration status="unresolved" />
+        <trendDirection status="unresolved" />
+        <pointOfNoReturn status="unresolved" />
+        <history status="unavailable" />
+      </progression>
+      <track status="unresolved">
+        <direction status="unresolved" />
+        <speed status="unresolved" />
+        <observedUtc status="unresolved" />
+      </track>
+      <observation utc="2026-12-05T17:12:33.490000Z">
+        <magnitude type="ml">1.36</magnitude>
+        <depth unit="km">12.8</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/392/payload_text/@decoded/features/8">ci41585880</sourceRef>
+        <retainedOccurrenceCount>4</retainedOccurrenceCount>
+        <retainedReferences>
+          <sourcePath>/entries/392/payload_text/@decoded/features/8</sourcePath>
+          <sourcePath>/entries/392/payload_json/features/8</sourcePath>
+          <sourcePath>/entries/393/payload_text/@decoded/features/8</sourcePath>
+          <sourcePath>/entries/393/payload_json/features/8</sourcePath>
+        </retainedReferences>
+      </observation>
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41585880" snapshotUtc="2026-12-05T18:06:44.458778+00:00">
+        <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
+        <officialRecords>
+          <record provider="USGS" eventId="ci41585880" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-05T18:05:54.131297Z" occurredUtc="2026-12-05T17:12:33.490000+00:00">
+            <title>M 1.4 - 3 km WNW of Muscoy, CA</title>
+            <latitude>34.16533</latitude>
+            <longitude>-117.37083</longitude>
+            <depthKm>12.8</depthKm>
+            <magnitude>1.36</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/ci41585880</providerUrl>
+            <sourcePath>/entries/392/payload_text/@decoded/features/8</sourcePath>
+            <sourcePath>/entries/392/payload_json/features/8</sourcePath>
+          </record>
+          <record provider="USGS" eventId="ci41585880" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_hour.geojson" capturedUtc="2026-12-05T18:05:54.131045Z" occurredUtc="2026-12-05T17:12:33.490000+00:00">
+            <title>M 1.4 - 3 km WNW of Muscoy, CA</title>
+            <latitude>34.16533</latitude>
+            <longitude>-117.37083</longitude>
+            <depthKm>12.8</depthKm>
+            <magnitude>1.36</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/ci41585880</providerUrl>
+            <sourcePath>/entries/393/payload_text/@decoded/features/8</sourcePath>
+            <sourcePath>/entries/393/payload_json/features/8</sourcePath>
+          </record>
+        </officialRecords>
+        <seamClusters />
+        <matchBasis>No resolved native identity match in this capture</matchBasis>
+        <independence>Native and official sides use the same captured provider evidence; not independent detections.</independence>
+      </clusteredRecord>
+      <lifecycle>official_only</lifecycle>
+    <displayState>past</displayState></event>
+    

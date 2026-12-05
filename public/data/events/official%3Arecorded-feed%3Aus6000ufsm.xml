@@ -35,18 +35,40 @@
       <observation utc="2026-12-04T22:15:57.515000Z">
         <magnitude type="mww">6.4</magnitude>
         <depth unit="km">571</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/392/payload_text/@decoded/features/111">us6000ufsm</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/392/payload_text/@decoded/features/218">us6000ufsm</sourceRef>
         <retainedOccurrenceCount>4</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/392/payload_text/@decoded/features/111</sourcePath>
-          <sourcePath>/entries/392/payload_json/features/111</sourcePath>
+          <sourcePath>/entries/392/payload_text/@decoded/features/218</sourcePath>
+          <sourcePath>/entries/392/payload_json/features/218</sourcePath>
           <sourcePath>/entries/394/payload_text/@decoded/features/0</sourcePath>
           <sourcePath>/entries/394/payload_json/features/0</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us6000ufsm" snapshotUtc="2026-12-05T09:16:50.727420+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us6000ufsm" snapshotUtc="2026-12-05T18:06:44.458778+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="us6000ufsm" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-05T18:05:54.131297Z" occurredUtc="2026-12-04T22:15:57.515000+00:00">
+            <title>M 6.4 - Fiji region</title>
+            <latitude>-21.8333</latitude>
+            <longitude>-179.6413</longitude>
+            <depthKm>571</depthKm>
+            <magnitude>6.4</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufsm</providerUrl>
+            <sourcePath>/entries/392/payload_text/@decoded/features/218</sourcePath>
+            <sourcePath>/entries/392/payload_json/features/218</sourcePath>
+          </record>
+          <record provider="USGS" eventId="us6000ufsm" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/significant_day.geojson" capturedUtc="2026-12-05T18:05:54.131531Z" occurredUtc="2026-12-04T22:15:57.515000+00:00">
+            <title>M 6.4 - Fiji region</title>
+            <latitude>-21.8333</latitude>
+            <longitude>-179.6413</longitude>
+            <depthKm>571</depthKm>
+            <magnitude>6.4</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufsm</providerUrl>
+            <sourcePath>/entries/394/payload_text/@decoded/features/0</sourcePath>
+            <sourcePath>/entries/394/payload_json/features/0</sourcePath>
+          </record>
           <record provider="USGS" eventId="us6000ufsm" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-05T09:16:11.493048Z" occurredUtc="2026-12-04T22:15:57.515000+00:00">
             <title>M 6.4 - Fiji region</title>
             <latitude>-21.8333</latitude>
@@ -93,6 +115,17 @@
           </record>
         </officialRecords>
         <seamClusters>
+          <cluster id="CLUSTER-000047" snapshotUtc="2026-12-05T18:06:44.458778+00:00" nativeMemberCount="1" linkedMemberCount="1">
+            <state>FOLLOW</state>
+            <coherence>0.6981</coherence>
+            <latitude>-21.8333</latitude>
+            <longitude>-179.6413</longitude>
+            <firstCapturedUtc>2026-12-05T18:05:54.131531+00:00</firstCapturedUtc>
+            <lastCapturedUtc>2026-12-05T18:05:54.131531+00:00</lastCapturedUtc>
+            <magnitude status="unresolved" />
+            <depthKm status="unresolved" />
+            <member nativeEventId="SEAM — Systemic Empirical Atomic Mode — Systemic Empirical Atomic Mode-ff16125c154c555e1d342619" sourceFile="seismic/2026/12/05/USGS-EQ-SIG-DAY/20261205T180554.131531Z_72f938515dfa9966.geojson" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/significant_day.geojson" capturedUtc="2026-12-05T18:05:54.131531Z" />
+          </cluster>
           <cluster id="CLUSTER-000048" snapshotUtc="2026-12-05T09:16:50.727420+00:00" nativeMemberCount="1" linkedMemberCount="1">
             <state>FOLLOW</state>
             <coherence>0.6981</coherence>

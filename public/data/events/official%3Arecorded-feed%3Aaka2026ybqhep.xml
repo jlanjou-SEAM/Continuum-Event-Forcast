@@ -1,0 +1,79 @@
+<?xml version='1.0' encoding='utf-8'?>
+<event id="official:recorded-feed:aka2026ybqhep" regime="seismic" recordKind="historical-observation" idStatus="provider-identity">
+      <phenomenon>Earthquake</phenomenon>
+      <eventStatus>reported-observation</eventStatus>
+      <localization level="observed-point">
+        <expectation centerRole="epicenter">
+          <region status="unresolved" />
+          <latitude unit="degrees" status="unresolved" />
+          <longitude unit="degrees" status="unresolved" />
+          <radius unit="km" status="unresolved" />
+        </expectation>
+        <eventLocation coordinateRole="epicenter">
+          <region status="unresolved" />
+          <country status="unresolved" />
+          <stateOrProvince status="unresolved" />
+          <cityOrLocality>97 km ESE of King Salmon, Alaska</cityOrLocality>
+          <latitude>58.379</latitude>
+          <longitude>-155.103</longitude>
+        </eventLocation>
+      </localization>
+      <progression>
+        <state status="unresolved" />
+        <publicRating status="unresolved" />
+        <coherence scale="0-1" status="unresolved" />
+        <reinforcementAcceleration status="unresolved" />
+        <trendDirection status="unresolved" />
+        <pointOfNoReturn status="unresolved" />
+        <history status="unavailable" />
+      </progression>
+      <track status="unresolved">
+        <direction status="unresolved" />
+        <speed status="unresolved" />
+        <observedUtc status="unresolved" />
+      </track>
+      <observation utc="2026-12-05T17:26:10.817000Z">
+        <magnitude type="ml">0.7</magnitude>
+        <depth unit="km">30.8</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/392/payload_text/@decoded/features/5">aka2026ybqhep</sourceRef>
+        <retainedOccurrenceCount>4</retainedOccurrenceCount>
+        <retainedReferences>
+          <sourcePath>/entries/392/payload_text/@decoded/features/5</sourcePath>
+          <sourcePath>/entries/392/payload_json/features/5</sourcePath>
+          <sourcePath>/entries/393/payload_text/@decoded/features/5</sourcePath>
+          <sourcePath>/entries/393/payload_json/features/5</sourcePath>
+        </retainedReferences>
+      </observation>
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026ybqhep" snapshotUtc="2026-12-05T18:06:44.458778+00:00">
+        <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
+        <officialRecords>
+          <record provider="USGS" eventId="aka2026ybqhep" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-05T18:05:54.131297Z" occurredUtc="2026-12-05T17:26:10.817000+00:00">
+            <title>M 0.7 - 97 km ESE of King Salmon, Alaska</title>
+            <latitude>58.379</latitude>
+            <longitude>-155.103</longitude>
+            <depthKm>30.8</depthKm>
+            <magnitude>0.7</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ybqhep</providerUrl>
+            <sourcePath>/entries/392/payload_text/@decoded/features/5</sourcePath>
+            <sourcePath>/entries/392/payload_json/features/5</sourcePath>
+          </record>
+          <record provider="USGS" eventId="aka2026ybqhep" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_hour.geojson" capturedUtc="2026-12-05T18:05:54.131045Z" occurredUtc="2026-12-05T17:26:10.817000+00:00">
+            <title>M 0.7 - 97 km ESE of King Salmon, Alaska</title>
+            <latitude>58.379</latitude>
+            <longitude>-155.103</longitude>
+            <depthKm>30.8</depthKm>
+            <magnitude>0.7</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ybqhep</providerUrl>
+            <sourcePath>/entries/393/payload_text/@decoded/features/5</sourcePath>
+            <sourcePath>/entries/393/payload_json/features/5</sourcePath>
+          </record>
+        </officialRecords>
+        <seamClusters />
+        <matchBasis>No resolved native identity match in this capture</matchBasis>
+        <independence>Native and official sides use the same captured provider evidence; not independent detections.</independence>
+      </clusteredRecord>
+      <lifecycle>official_only</lifecycle>
+    <displayState>past</displayState></event>
+    

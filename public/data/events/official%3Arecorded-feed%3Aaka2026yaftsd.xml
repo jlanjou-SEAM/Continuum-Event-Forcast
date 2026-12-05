@@ -35,16 +35,27 @@
       <observation utc="2026-12-04T23:10:55.914000Z">
         <magnitude type="ml">3.2</magnitude>
         <depth unit="km">5</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/392/payload_text/@decoded/features/103">aka2026yaftsd</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/392/payload_text/@decoded/features/210">aka2026yaftsd</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/392/payload_text/@decoded/features/103</sourcePath>
-          <sourcePath>/entries/392/payload_json/features/103</sourcePath>
+          <sourcePath>/entries/392/payload_text/@decoded/features/210</sourcePath>
+          <sourcePath>/entries/392/payload_json/features/210</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026yaftsd" snapshotUtc="2026-12-05T09:16:50.727420+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026yaftsd" snapshotUtc="2026-12-05T18:06:44.458778+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="aka2026yaftsd" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-05T18:05:54.131297Z" occurredUtc="2026-12-04T23:10:55.914000+00:00">
+            <title>M 3.2 - 40 km SSW of Covenant Life, Alaska</title>
+            <latitude>59.085</latitude>
+            <longitude>-136.299</longitude>
+            <depthKm>5</depthKm>
+            <magnitude>3.2</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yaftsd</providerUrl>
+            <sourcePath>/entries/392/payload_text/@decoded/features/210</sourcePath>
+            <sourcePath>/entries/392/payload_json/features/210</sourcePath>
+          </record>
           <record provider="USGS" eventId="aka2026yaftsd" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-05T09:16:11.493048Z" occurredUtc="2026-12-04T23:10:55.914000+00:00">
             <title>M 3.2 - 40 km SSW of Covenant Life, Alaska</title>
             <latitude>59.085</latitude>

@@ -35,16 +35,27 @@
       <observation utc="2026-12-05T01:03:49.920000Z">
         <magnitude type="ml">1.58</magnitude>
         <depth unit="km">24.38</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/392/payload_text/@decoded/features/79">ci41585568</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/392/payload_text/@decoded/features/186">ci41585568</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/392/payload_text/@decoded/features/79</sourcePath>
-          <sourcePath>/entries/392/payload_json/features/79</sourcePath>
+          <sourcePath>/entries/392/payload_text/@decoded/features/186</sourcePath>
+          <sourcePath>/entries/392/payload_json/features/186</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41585568" snapshotUtc="2026-12-05T09:16:50.727420+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41585568" snapshotUtc="2026-12-05T18:06:44.458778+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="ci41585568" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-05T18:05:54.131297Z" occurredUtc="2026-12-05T01:03:49.920000+00:00">
+            <title>M 1.6 - 3 km SSW of Palomar Observatory, CA</title>
+            <latitude>33.33567</latitude>
+            <longitude>-116.87967</longitude>
+            <depthKm>24.38</depthKm>
+            <magnitude>1.58</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/ci41585568</providerUrl>
+            <sourcePath>/entries/392/payload_text/@decoded/features/186</sourcePath>
+            <sourcePath>/entries/392/payload_json/features/186</sourcePath>
+          </record>
           <record provider="USGS" eventId="ci41585568" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-05T09:16:11.493048Z" occurredUtc="2026-12-05T01:03:49.920000+00:00">
             <title>M 1.6 - 3 km SSW of Palomar Observatory, CA</title>
             <latitude>33.33567</latitude>

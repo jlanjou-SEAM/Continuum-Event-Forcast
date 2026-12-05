@@ -35,16 +35,27 @@
       <observation utc="2026-12-04T19:07:37.660000Z">
         <magnitude type="md">2.15</magnitude>
         <depth unit="km">8.3100004196167</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/392/payload_text/@decoded/features/143">nc75473681</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/392/payload_text/@decoded/features/250">nc75473681</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/392/payload_text/@decoded/features/143</sourcePath>
-          <sourcePath>/entries/392/payload_json/features/143</sourcePath>
+          <sourcePath>/entries/392/payload_text/@decoded/features/250</sourcePath>
+          <sourcePath>/entries/392/payload_json/features/250</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="nc75473681" snapshotUtc="2026-12-05T09:16:50.727420+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="nc75473681" snapshotUtc="2026-12-05T18:06:44.458778+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="nc75473681" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-05T18:05:54.131297Z" occurredUtc="2026-12-04T19:07:37.660000+00:00">
+            <title>M 2.2 - 3 km ESE of Belden, CA</title>
+            <latitude>39.9968338012695</latitude>
+            <longitude>-121.225166320801</longitude>
+            <depthKm>8.3100004196167</depthKm>
+            <magnitude>2.15</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/nc75473681</providerUrl>
+            <sourcePath>/entries/392/payload_text/@decoded/features/250</sourcePath>
+            <sourcePath>/entries/392/payload_json/features/250</sourcePath>
+          </record>
           <record provider="USGS" eventId="nc75473681" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-05T09:16:11.493048Z" occurredUtc="2026-12-04T19:07:37.660000+00:00">
             <title>M 2.2 - 3 km ESE of Belden, CA</title>
             <latitude>39.9968338012695</latitude>
