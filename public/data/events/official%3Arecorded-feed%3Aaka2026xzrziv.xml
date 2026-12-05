@@ -35,16 +35,27 @@
       <observation utc="2026-12-04T16:17:57.096000Z">
         <magnitude type="ml">2.1</magnitude>
         <depth unit="km">28.1</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/392/payload_text/@decoded/features/20">aka2026xzrziv</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/391/payload_text/@decoded/features/106">aka2026xzrziv</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/392/payload_text/@decoded/features/20</sourcePath>
-          <sourcePath>/entries/392/payload_json/features/20</sourcePath>
+          <sourcePath>/entries/391/payload_text/@decoded/features/106</sourcePath>
+          <sourcePath>/entries/391/payload_json/features/106</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026xzrziv" snapshotUtc="2026-12-04T18:37:55.092685+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026xzrziv" snapshotUtc="2026-12-05T01:21:43.184950+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="aka2026xzrziv" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-05T01:20:45.414321Z" occurredUtc="2026-12-04T16:17:57.096000+00:00">
+            <title>M 2.1 - 41 km W of Port Lions, Alaska</title>
+            <latitude>57.897</latitude>
+            <longitude>-153.585</longitude>
+            <depthKm>28.1</depthKm>
+            <magnitude>2.1</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xzrziv</providerUrl>
+            <sourcePath>/entries/391/payload_text/@decoded/features/106</sourcePath>
+            <sourcePath>/entries/391/payload_json/features/106</sourcePath>
+          </record>
           <record provider="USGS" eventId="aka2026xzrziv" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-04T18:36:43.438576Z" occurredUtc="2026-12-04T16:17:57.096000+00:00">
             <title>M 2.1 - 41 km W of Port Lions, Alaska</title>
             <latitude>57.897</latitude>

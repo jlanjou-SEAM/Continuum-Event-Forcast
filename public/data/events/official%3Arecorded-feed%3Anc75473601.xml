@@ -35,16 +35,27 @@
       <observation utc="2026-12-04T13:30:18.150000Z">
         <magnitude type="md">1.82</magnitude>
         <depth unit="km">4.61999988555908</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/392/payload_text/@decoded/features/41">nc75473601</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/391/payload_text/@decoded/features/133">nc75473601</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/392/payload_text/@decoded/features/41</sourcePath>
-          <sourcePath>/entries/392/payload_json/features/41</sourcePath>
+          <sourcePath>/entries/391/payload_text/@decoded/features/133</sourcePath>
+          <sourcePath>/entries/391/payload_json/features/133</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="nc75473601" snapshotUtc="2026-12-04T18:37:55.092685+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="nc75473601" snapshotUtc="2026-12-05T01:21:43.184950+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="nc75473601" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-05T01:20:45.414321Z" occurredUtc="2026-12-04T13:30:18.150000+00:00">
+            <title>M 1.8 - 7 km ESE of Cloverdale, CA</title>
+            <latitude>38.7796669006348</latitude>
+            <longitude>-122.93733215332</longitude>
+            <depthKm>4.61999988555908</depthKm>
+            <magnitude>1.82</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/nc75473601</providerUrl>
+            <sourcePath>/entries/391/payload_text/@decoded/features/133</sourcePath>
+            <sourcePath>/entries/391/payload_json/features/133</sourcePath>
+          </record>
           <record provider="USGS" eventId="nc75473601" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-04T18:36:43.438576Z" occurredUtc="2026-12-04T13:30:18.150000+00:00">
             <title>M 1.8 - 7 km ESE of Cloverdale, CA</title>
             <latitude>38.7796669006348</latitude>

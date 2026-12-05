@@ -35,16 +35,27 @@
       <observation utc="2026-12-04T15:27:09.353000Z">
         <magnitude type="ml">1.4</magnitude>
         <depth unit="km">5.2002</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/392/payload_text/@decoded/features/28">tx2026xvuloc</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/391/payload_text/@decoded/features/115">tx2026xvuloc</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/392/payload_text/@decoded/features/28</sourcePath>
-          <sourcePath>/entries/392/payload_json/features/28</sourcePath>
+          <sourcePath>/entries/391/payload_text/@decoded/features/115</sourcePath>
+          <sourcePath>/entries/391/payload_json/features/115</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="tx2026xvuloc" snapshotUtc="2026-12-04T18:37:55.092685+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="tx2026xvuloc" snapshotUtc="2026-12-05T01:21:43.184950+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="tx2026xvuloc" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-05T01:20:45.414321Z" occurredUtc="2026-12-04T15:27:09.353000+00:00">
+            <title>M 1.4 - 18 km NW of Westbrook, Texas</title>
+            <latitude>32.473</latitude>
+            <longitude>-101.15</longitude>
+            <depthKm>5.2002</depthKm>
+            <magnitude>1.4</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/tx2026xvuloc</providerUrl>
+            <sourcePath>/entries/391/payload_text/@decoded/features/115</sourcePath>
+            <sourcePath>/entries/391/payload_json/features/115</sourcePath>
+          </record>
           <record provider="USGS" eventId="tx2026xvuloc" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-04T18:36:43.438576Z" occurredUtc="2026-12-04T15:27:09.353000+00:00">
             <title>M 1.4 - 18 km NW of Westbrook, Texas</title>
             <latitude>32.473</latitude>

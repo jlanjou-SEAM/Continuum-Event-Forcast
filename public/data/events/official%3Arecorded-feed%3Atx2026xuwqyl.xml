@@ -35,16 +35,27 @@
       <observation utc="2026-12-04T03:29:32.433000Z">
         <magnitude type="ml">1.6</magnitude>
         <depth unit="km">6.7407</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/392/payload_text/@decoded/features/150">tx2026xuwqyl</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/391/payload_text/@decoded/features/292">tx2026xuwqyl</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/392/payload_text/@decoded/features/150</sourcePath>
-          <sourcePath>/entries/392/payload_json/features/150</sourcePath>
+          <sourcePath>/entries/391/payload_text/@decoded/features/292</sourcePath>
+          <sourcePath>/entries/391/payload_json/features/292</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="tx2026xuwqyl" snapshotUtc="2026-12-04T18:37:55.092685+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="tx2026xuwqyl" snapshotUtc="2026-12-05T01:21:43.184950+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="tx2026xuwqyl" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-05T01:20:45.414321Z" occurredUtc="2026-12-04T03:29:32.433000+00:00">
+            <title>M 1.6 - 23 km SW of Jal, New Mexico</title>
+            <latitude>31.953</latitude>
+            <longitude>-103.36</longitude>
+            <depthKm>6.7407</depthKm>
+            <magnitude>1.6</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/tx2026xuwqyl</providerUrl>
+            <sourcePath>/entries/391/payload_text/@decoded/features/292</sourcePath>
+            <sourcePath>/entries/391/payload_json/features/292</sourcePath>
+          </record>
           <record provider="USGS" eventId="tx2026xuwqyl" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-04T18:36:43.438576Z" occurredUtc="2026-12-04T03:29:32.433000+00:00">
             <title>M 1.6 - 23 km SW of Jal, New Mexico</title>
             <latitude>31.953</latitude>

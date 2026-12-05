@@ -13,9 +13,9 @@
           <region status="unresolved" />
           <country status="unresolved" />
           <stateOrProvince status="unresolved" />
-          <cityOrLocality>8 km N of Akhiok, Alaska</cityOrLocality>
-          <latitude>57.025</latitude>
-          <longitude>-154.186</longitude>
+          <cityOrLocality>8 km NNW of Akhiok, Alaska</cityOrLocality>
+          <latitude>57.017</latitude>
+          <longitude>-154.226</longitude>
         </eventLocation>
       </localization>
       <progression>
@@ -32,19 +32,30 @@
         <speed status="unresolved" />
         <observedUtc status="unresolved" />
       </track>
-      <observation utc="2026-12-04T03:16:56.077000Z">
+      <observation utc="2026-12-04T03:16:56.072000Z">
         <magnitude type="ml">2.6</magnitude>
-        <depth unit="km">5</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/392/payload_text/@decoded/features/152">aka2026xyryhb</sourceRef>
+        <depth unit="km">1</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/391/payload_text/@decoded/features/295">aka2026xyryhb</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/392/payload_text/@decoded/features/152</sourcePath>
-          <sourcePath>/entries/392/payload_json/features/152</sourcePath>
+          <sourcePath>/entries/391/payload_text/@decoded/features/295</sourcePath>
+          <sourcePath>/entries/391/payload_json/features/295</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026xyryhb" snapshotUtc="2026-12-04T18:37:55.092685+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026xyryhb" snapshotUtc="2026-12-05T01:21:43.184950+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="aka2026xyryhb" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-05T01:20:45.414321Z" occurredUtc="2026-12-04T03:16:56.072000+00:00">
+            <title>M 2.6 - 8 km NNW of Akhiok, Alaska</title>
+            <latitude>57.017</latitude>
+            <longitude>-154.226</longitude>
+            <depthKm>1</depthKm>
+            <magnitude>2.6</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xyryhb</providerUrl>
+            <sourcePath>/entries/391/payload_text/@decoded/features/295</sourcePath>
+            <sourcePath>/entries/391/payload_json/features/295</sourcePath>
+          </record>
           <record provider="USGS" eventId="aka2026xyryhb" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-04T18:36:43.438576Z" occurredUtc="2026-12-04T03:16:56.077000+00:00">
             <title>M 2.6 - 8 km N of Akhiok, Alaska</title>
             <latitude>57.025</latitude>

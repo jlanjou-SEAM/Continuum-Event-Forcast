@@ -35,16 +35,27 @@
       <observation utc="2026-12-04T13:04:12.217000Z">
         <magnitude type="ml">1.6</magnitude>
         <depth unit="km">9.2786</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/392/payload_text/@decoded/features/46">tx2026xvpsie</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/391/payload_text/@decoded/features/140">tx2026xvpsie</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/392/payload_text/@decoded/features/46</sourcePath>
-          <sourcePath>/entries/392/payload_json/features/46</sourcePath>
+          <sourcePath>/entries/391/payload_text/@decoded/features/140</sourcePath>
+          <sourcePath>/entries/391/payload_json/features/140</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="tx2026xvpsie" snapshotUtc="2026-12-04T18:37:55.092685+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="tx2026xvpsie" snapshotUtc="2026-12-05T01:21:43.184950+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="tx2026xvpsie" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-05T01:20:45.414321Z" occurredUtc="2026-12-04T13:04:12.217000+00:00">
+            <title>M 1.6 - 35 km NW of Toyah, Texas</title>
+            <latitude>31.564</latitude>
+            <longitude>-104.022</longitude>
+            <depthKm>9.2786</depthKm>
+            <magnitude>1.6</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/tx2026xvpsie</providerUrl>
+            <sourcePath>/entries/391/payload_text/@decoded/features/140</sourcePath>
+            <sourcePath>/entries/391/payload_json/features/140</sourcePath>
+          </record>
           <record provider="USGS" eventId="tx2026xvpsie" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-04T18:36:43.438576Z" occurredUtc="2026-12-04T13:04:12.217000+00:00">
             <title>M 1.6 - 35 km NW of Toyah, Texas</title>
             <latitude>31.564</latitude>

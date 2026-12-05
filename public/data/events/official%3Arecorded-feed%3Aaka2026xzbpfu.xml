@@ -14,8 +14,8 @@
           <country status="unresolved" />
           <stateOrProvince status="unresolved" />
           <cityOrLocality>80 km S of Port Graham, Alaska</cityOrLocality>
-          <latitude>58.631</latitude>
-          <longitude>-151.942</longitude>
+          <latitude>58.63</latitude>
+          <longitude>-151.931</longitude>
         </eventLocation>
       </localization>
       <progression>
@@ -32,19 +32,30 @@
         <speed status="unresolved" />
         <observedUtc status="unresolved" />
       </track>
-      <observation utc="2026-12-04T08:06:23.201000Z">
-        <magnitude type="ml">2.4</magnitude>
-        <depth unit="km">35.8</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/392/payload_text/@decoded/features/92">aka2026xzbpfu</sourceRef>
+      <observation utc="2026-12-04T08:06:23.127000Z">
+        <magnitude type="ml">2.5</magnitude>
+        <depth unit="km">35.9</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/391/payload_text/@decoded/features/208">aka2026xzbpfu</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/392/payload_text/@decoded/features/92</sourcePath>
-          <sourcePath>/entries/392/payload_json/features/92</sourcePath>
+          <sourcePath>/entries/391/payload_text/@decoded/features/208</sourcePath>
+          <sourcePath>/entries/391/payload_json/features/208</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026xzbpfu" snapshotUtc="2026-12-04T18:37:55.092685+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026xzbpfu" snapshotUtc="2026-12-05T01:21:43.184950+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="aka2026xzbpfu" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-05T01:20:45.414321Z" occurredUtc="2026-12-04T08:06:23.127000+00:00">
+            <title>M 2.5 - 80 km S of Port Graham, Alaska</title>
+            <latitude>58.63</latitude>
+            <longitude>-151.931</longitude>
+            <depthKm>35.9</depthKm>
+            <magnitude>2.5</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xzbpfu</providerUrl>
+            <sourcePath>/entries/391/payload_text/@decoded/features/208</sourcePath>
+            <sourcePath>/entries/391/payload_json/features/208</sourcePath>
+          </record>
           <record provider="USGS" eventId="aka2026xzbpfu" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-04T18:36:43.438576Z" occurredUtc="2026-12-04T08:06:23.201000+00:00">
             <title>M 2.4 - 80 km S of Port Graham, Alaska</title>
             <latitude>58.631</latitude>

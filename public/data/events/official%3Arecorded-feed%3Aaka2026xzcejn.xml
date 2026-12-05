@@ -13,9 +13,9 @@
           <region status="unresolved" />
           <country status="unresolved" />
           <stateOrProvince status="unresolved" />
-          <cityOrLocality>125 km SSE of Old Harbor, Alaska</cityOrLocality>
-          <latitude>56.251</latitude>
-          <longitude>-152.209</longitude>
+          <cityOrLocality>122 km SSE of Old Harbor, Alaska</cityOrLocality>
+          <latitude>56.26</latitude>
+          <longitude>-152.259</longitude>
         </eventLocation>
       </localization>
       <progression>
@@ -32,19 +32,30 @@
         <speed status="unresolved" />
         <observedUtc status="unresolved" />
       </track>
-      <observation utc="2026-12-04T08:23:35.654000Z">
-        <magnitude type="ml">2.9</magnitude>
-        <depth unit="km">36.9</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/392/payload_text/@decoded/features/88">aka2026xzcejn</sourceRef>
+      <observation utc="2026-12-04T08:23:32.935000Z">
+        <magnitude type="ml">3.1</magnitude>
+        <depth unit="km">6.7</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/391/payload_text/@decoded/features/203">aka2026xzcejn</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/392/payload_text/@decoded/features/88</sourcePath>
-          <sourcePath>/entries/392/payload_json/features/88</sourcePath>
+          <sourcePath>/entries/391/payload_text/@decoded/features/203</sourcePath>
+          <sourcePath>/entries/391/payload_json/features/203</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026xzcejn" snapshotUtc="2026-12-04T18:37:55.092685+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026xzcejn" snapshotUtc="2026-12-05T01:21:43.184950+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="aka2026xzcejn" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-05T01:20:45.414321Z" occurredUtc="2026-12-04T08:23:32.935000+00:00">
+            <title>M 3.1 - 122 km SSE of Old Harbor, Alaska</title>
+            <latitude>56.26</latitude>
+            <longitude>-152.259</longitude>
+            <depthKm>6.7</depthKm>
+            <magnitude>3.1</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xzcejn</providerUrl>
+            <sourcePath>/entries/391/payload_text/@decoded/features/203</sourcePath>
+            <sourcePath>/entries/391/payload_json/features/203</sourcePath>
+          </record>
           <record provider="USGS" eventId="aka2026xzcejn" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-04T18:36:43.438576Z" occurredUtc="2026-12-04T08:23:35.654000+00:00">
             <title>M 2.9 - 125 km SSE of Old Harbor, Alaska</title>
             <latitude>56.251</latitude>

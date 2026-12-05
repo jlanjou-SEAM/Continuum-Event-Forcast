@@ -1,0 +1,79 @@
+<?xml version='1.0' encoding='utf-8'?>
+<event id="official:recorded-feed:ok2026xtot" regime="seismic" recordKind="historical-observation" idStatus="provider-identity">
+      <phenomenon>Earthquake</phenomenon>
+      <eventStatus>reported-observation</eventStatus>
+      <localization level="observed-point">
+        <expectation centerRole="epicenter">
+          <region status="unresolved" />
+          <latitude unit="degrees" status="unresolved" />
+          <longitude unit="degrees" status="unresolved" />
+          <radius unit="km" status="unresolved" />
+        </expectation>
+        <eventLocation coordinateRole="epicenter">
+          <region status="unresolved" />
+          <country status="unresolved" />
+          <stateOrProvince status="unresolved" />
+          <cityOrLocality>5 km ENE of Calumet, Oklahoma</cityOrLocality>
+          <latitude>35.61856461</latitude>
+          <longitude>-98.05609131</longitude>
+        </eventLocation>
+      </localization>
+      <progression>
+        <state status="unresolved" />
+        <publicRating status="unresolved" />
+        <coherence scale="0-1" status="unresolved" />
+        <reinforcementAcceleration status="unresolved" />
+        <trendDirection status="unresolved" />
+        <pointOfNoReturn status="unresolved" />
+        <history status="unavailable" />
+      </progression>
+      <track status="unresolved">
+        <direction status="unresolved" />
+        <speed status="unresolved" />
+        <observedUtc status="unresolved" />
+      </track>
+      <observation utc="2026-12-05T00:21:58.695000Z">
+        <magnitude type="ml">1.8</magnitude>
+        <depth unit="km">3.41536212</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/391/payload_text/@decoded/features/13">ok2026xtot</sourceRef>
+        <retainedOccurrenceCount>4</retainedOccurrenceCount>
+        <retainedReferences>
+          <sourcePath>/entries/391/payload_text/@decoded/features/13</sourcePath>
+          <sourcePath>/entries/391/payload_json/features/13</sourcePath>
+          <sourcePath>/entries/392/payload_text/@decoded/features/13</sourcePath>
+          <sourcePath>/entries/392/payload_json/features/13</sourcePath>
+        </retainedReferences>
+      </observation>
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ok2026xtot" snapshotUtc="2026-12-05T01:21:43.184950+00:00">
+        <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
+        <officialRecords>
+          <record provider="USGS" eventId="ok2026xtot" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-05T01:20:45.414321Z" occurredUtc="2026-12-05T00:21:58.695000+00:00">
+            <title>M 1.8 - 5 km ENE of Calumet, Oklahoma</title>
+            <latitude>35.61856461</latitude>
+            <longitude>-98.05609131</longitude>
+            <depthKm>3.41536212</depthKm>
+            <magnitude>1.8</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/ok2026xtot</providerUrl>
+            <sourcePath>/entries/391/payload_text/@decoded/features/13</sourcePath>
+            <sourcePath>/entries/391/payload_json/features/13</sourcePath>
+          </record>
+          <record provider="USGS" eventId="ok2026xtot" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_hour.geojson" capturedUtc="2026-12-05T01:20:45.414063Z" occurredUtc="2026-12-05T00:21:58.695000+00:00">
+            <title>M 1.8 - 5 km ENE of Calumet, Oklahoma</title>
+            <latitude>35.61856461</latitude>
+            <longitude>-98.05609131</longitude>
+            <depthKm>3.41536212</depthKm>
+            <magnitude>1.8</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/ok2026xtot</providerUrl>
+            <sourcePath>/entries/392/payload_text/@decoded/features/13</sourcePath>
+            <sourcePath>/entries/392/payload_json/features/13</sourcePath>
+          </record>
+        </officialRecords>
+        <seamClusters />
+        <matchBasis>No resolved native identity match in this capture</matchBasis>
+        <independence>Native and official sides use the same captured provider evidence; not independent detections.</independence>
+      </clusteredRecord>
+      <lifecycle>official_only</lifecycle>
+    <displayState>past</displayState></event>
+    

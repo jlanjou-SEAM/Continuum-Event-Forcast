@@ -13,9 +13,9 @@
           <region status="unresolved" />
           <country status="unresolved" />
           <stateOrProvince status="unresolved" />
-          <cityOrLocality>15 km SW of Olancha, CA</cityOrLocality>
-          <latitude>36.17867</latitude>
-          <longitude>-118.10567</longitude>
+          <cityOrLocality>14 km SW of Olancha, CA</cityOrLocality>
+          <latitude>36.17983</latitude>
+          <longitude>-118.10583</longitude>
         </eventLocation>
       </localization>
       <progression>
@@ -32,21 +32,30 @@
         <speed status="unresolved" />
         <observedUtc status="unresolved" />
       </track>
-      <observation utc="2026-12-04T18:17:16.440000Z">
-        <magnitude type="ml">1.61</magnitude>
-        <depth unit="km">6.32</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/392/payload_text/@decoded/features/0">ci41585400</sourceRef>
-        <retainedOccurrenceCount>4</retainedOccurrenceCount>
+      <observation utc="2026-12-04T18:17:16.410000Z">
+        <magnitude type="ml">1.67</magnitude>
+        <depth unit="km">6.88</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/391/payload_text/@decoded/features/77">ci41585400</sourceRef>
+        <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/392/payload_text/@decoded/features/0</sourcePath>
-          <sourcePath>/entries/392/payload_json/features/0</sourcePath>
-          <sourcePath>/entries/393/payload_text/@decoded/features/0</sourcePath>
-          <sourcePath>/entries/393/payload_json/features/0</sourcePath>
+          <sourcePath>/entries/391/payload_text/@decoded/features/77</sourcePath>
+          <sourcePath>/entries/391/payload_json/features/77</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41585400" snapshotUtc="2026-12-04T18:37:55.092685+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41585400" snapshotUtc="2026-12-05T01:21:43.184950+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="ci41585400" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-05T01:20:45.414321Z" occurredUtc="2026-12-04T18:17:16.410000+00:00">
+            <title>M 1.7 - 14 km SW of Olancha, CA</title>
+            <latitude>36.17983</latitude>
+            <longitude>-118.10583</longitude>
+            <depthKm>6.88</depthKm>
+            <magnitude>1.67</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/ci41585400</providerUrl>
+            <sourcePath>/entries/391/payload_text/@decoded/features/77</sourcePath>
+            <sourcePath>/entries/391/payload_json/features/77</sourcePath>
+          </record>
           <record provider="USGS" eventId="ci41585400" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-04T18:36:43.438576Z" occurredUtc="2026-12-04T18:17:16.440000+00:00">
             <title>M 1.6 - 15 km SW of Olancha, CA</title>
             <latitude>36.17867</latitude>
@@ -84,7 +93,7 @@
             <member nativeEventId="SEAM — Systemic Empirical Atomic Mode — Systemic Empirical Atomic Mode-10179ad8f20349fa83aee685" sourceFile="seismic/2026/12/04/USGS-EQ-ALL-DAY/20261204T183643.438576Z_1f733b3d03225edc.geojson" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-04T18:36:43.438576Z" />
           </cluster>
         </seamClusters>
-        <matchBasis>Exact source-file lineage and first-feature coordinates</matchBasis>
+        <matchBasis>No resolved native identity match in this capture</matchBasis>
         <independence>Native and official sides use the same captured provider evidence; not independent detections.</independence>
       </clusteredRecord>
       <lifecycle>official_only</lifecycle>

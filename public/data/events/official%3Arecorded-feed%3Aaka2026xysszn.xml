@@ -13,9 +13,9 @@
           <region status="unresolved" />
           <country status="unresolved" />
           <stateOrProvince status="unresolved" />
-          <cityOrLocality>14 km SE of Tyonek, Alaska</cityOrLocality>
-          <latitude>60.975</latitude>
-          <longitude>-150.957</longitude>
+          <cityOrLocality>14 km WNW of Point Possession, Alaska</cityOrLocality>
+          <latitude>60.966</latitude>
+          <longitude>-150.945</longitude>
         </eventLocation>
       </localization>
       <progression>
@@ -32,19 +32,30 @@
         <speed status="unresolved" />
         <observedUtc status="unresolved" />
       </track>
-      <observation utc="2026-12-04T03:40:57.768000Z">
-        <magnitude type="ml">1.9</magnitude>
-        <depth unit="km">61.6</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/392/payload_text/@decoded/features/146">aka2026xysszn</sourceRef>
+      <observation utc="2026-12-04T03:40:57.840000Z">
+        <magnitude type="ml">2</magnitude>
+        <depth unit="km">58.7</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/391/payload_text/@decoded/features/284">aka2026xysszn</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/392/payload_text/@decoded/features/146</sourcePath>
-          <sourcePath>/entries/392/payload_json/features/146</sourcePath>
+          <sourcePath>/entries/391/payload_text/@decoded/features/284</sourcePath>
+          <sourcePath>/entries/391/payload_json/features/284</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026xysszn" snapshotUtc="2026-12-04T18:37:55.092685+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026xysszn" snapshotUtc="2026-12-05T01:21:43.184950+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="aka2026xysszn" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-05T01:20:45.414321Z" occurredUtc="2026-12-04T03:40:57.840000+00:00">
+            <title>M 2.0 - 14 km WNW of Point Possession, Alaska</title>
+            <latitude>60.966</latitude>
+            <longitude>-150.945</longitude>
+            <depthKm>58.7</depthKm>
+            <magnitude>2</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xysszn</providerUrl>
+            <sourcePath>/entries/391/payload_text/@decoded/features/284</sourcePath>
+            <sourcePath>/entries/391/payload_json/features/284</sourcePath>
+          </record>
           <record provider="USGS" eventId="aka2026xysszn" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-04T18:36:43.438576Z" occurredUtc="2026-12-04T03:40:57.768000+00:00">
             <title>M 1.9 - 14 km SE of Tyonek, Alaska</title>
             <latitude>60.975</latitude>

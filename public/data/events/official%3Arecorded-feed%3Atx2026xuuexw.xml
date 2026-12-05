@@ -35,16 +35,27 @@
       <observation utc="2026-12-04T02:15:00.337000Z">
         <magnitude type="ml">1.4</magnitude>
         <depth unit="km">8.8936</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/392/payload_text/@decoded/features/161">tx2026xuuexw</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/391/payload_text/@decoded/features/306">tx2026xuuexw</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/392/payload_text/@decoded/features/161</sourcePath>
-          <sourcePath>/entries/392/payload_json/features/161</sourcePath>
+          <sourcePath>/entries/391/payload_text/@decoded/features/306</sourcePath>
+          <sourcePath>/entries/391/payload_json/features/306</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="tx2026xuuexw" snapshotUtc="2026-12-04T18:37:55.092685+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="tx2026xuuexw" snapshotUtc="2026-12-05T01:21:43.184950+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="tx2026xuuexw" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-05T01:20:45.414321Z" occurredUtc="2026-12-04T02:15:00.337000+00:00">
+            <title>M 1.4 - 17 km ENE of Tilden, Texas</title>
+            <latitude>28.536</latitude>
+            <longitude>-98.39</longitude>
+            <depthKm>8.8936</depthKm>
+            <magnitude>1.4</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/tx2026xuuexw</providerUrl>
+            <sourcePath>/entries/391/payload_text/@decoded/features/306</sourcePath>
+            <sourcePath>/entries/391/payload_json/features/306</sourcePath>
+          </record>
           <record provider="USGS" eventId="tx2026xuuexw" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-04T18:36:43.438576Z" occurredUtc="2026-12-04T02:15:00.337000+00:00">
             <title>M 1.4 - 17 km ENE of Tilden, Texas</title>
             <latitude>28.536</latitude>
