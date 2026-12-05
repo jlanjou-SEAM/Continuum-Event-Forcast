@@ -1,0 +1,92 @@
+<?xml version='1.0' encoding='utf-8'?>
+<event id="official:recorded-feed:hv75080517" regime="seismic" recordKind="historical-observation" idStatus="provider-identity">
+      <phenomenon>Earthquake</phenomenon>
+      <eventStatus>reported-observation</eventStatus>
+      <localization level="observed-point">
+        <expectation centerRole="epicenter">
+          <region status="unresolved" />
+          <latitude unit="degrees" status="unresolved" />
+          <longitude unit="degrees" status="unresolved" />
+          <radius unit="km" status="unresolved" />
+        </expectation>
+        <eventLocation coordinateRole="epicenter">
+          <region status="unresolved" />
+          <country status="unresolved" />
+          <stateOrProvince status="unresolved" />
+          <cityOrLocality>3 km SSW of Pāhala, Hawaii</cityOrLocality>
+          <latitude>19.1711673736572</latitude>
+          <longitude>-155.494003295898</longitude>
+        </eventLocation>
+      </localization>
+      <progression>
+        <state status="unresolved" />
+        <publicRating status="unresolved" />
+        <coherence scale="0-1" status="unresolved" />
+        <reinforcementAcceleration status="unresolved" />
+        <trendDirection status="unresolved" />
+        <pointOfNoReturn status="unresolved" />
+        <history status="unavailable" />
+      </progression>
+      <track status="unresolved">
+        <direction status="unresolved" />
+        <speed status="unresolved" />
+        <observedUtc status="unresolved" />
+      </track>
+      <observation utc="2026-12-05T08:47:36.750000Z">
+        <magnitude type="ml">2.19</magnitude>
+        <depth unit="km">29.2900009155273</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/392/payload_text/@decoded/features/0">hv75080517</sourceRef>
+        <retainedOccurrenceCount>4</retainedOccurrenceCount>
+        <retainedReferences>
+          <sourcePath>/entries/392/payload_text/@decoded/features/0</sourcePath>
+          <sourcePath>/entries/392/payload_json/features/0</sourcePath>
+          <sourcePath>/entries/393/payload_text/@decoded/features/0</sourcePath>
+          <sourcePath>/entries/393/payload_json/features/0</sourcePath>
+        </retainedReferences>
+      </observation>
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="hv75080517" snapshotUtc="2026-12-05T09:16:50.727420+00:00">
+        <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
+        <officialRecords>
+          <record provider="USGS" eventId="hv75080517" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-05T09:16:11.493048Z" occurredUtc="2026-12-05T08:47:36.750000+00:00">
+            <title>M 2.2 - 3 km SSW of Pāhala, Hawaii</title>
+            <latitude>19.1711673736572</latitude>
+            <longitude>-155.494003295898</longitude>
+            <depthKm>29.2900009155273</depthKm>
+            <magnitude>2.19</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/hv75080517</providerUrl>
+            <sourcePath>/entries/392/payload_text/@decoded/features/0</sourcePath>
+            <sourcePath>/entries/392/payload_json/features/0</sourcePath>
+          </record>
+          <record provider="USGS" eventId="hv75080517" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_hour.geojson" capturedUtc="2026-12-05T09:16:11.492790Z" occurredUtc="2026-12-05T08:47:36.750000+00:00">
+            <title>M 2.2 - 3 km SSW of Pāhala, Hawaii</title>
+            <latitude>19.1711673736572</latitude>
+            <longitude>-155.494003295898</longitude>
+            <depthKm>29.2900009155273</depthKm>
+            <magnitude>2.19</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/hv75080517</providerUrl>
+            <sourcePath>/entries/393/payload_text/@decoded/features/0</sourcePath>
+            <sourcePath>/entries/393/payload_json/features/0</sourcePath>
+          </record>
+        </officialRecords>
+        <seamClusters>
+          <cluster id="CLUSTER-000047" snapshotUtc="2026-12-05T09:16:50.727420+00:00" nativeMemberCount="2" linkedMemberCount="2">
+            <state>FOLLOW</state>
+            <coherence>0.7086</coherence>
+            <latitude>19.171167</latitude>
+            <longitude>-155.494003</longitude>
+            <firstCapturedUtc>2026-12-05T09:16:11.492790+00:00</firstCapturedUtc>
+            <lastCapturedUtc>2026-12-05T09:16:11.493048+00:00</lastCapturedUtc>
+            <magnitude status="unresolved" />
+            <depthKm status="unresolved" />
+            <member nativeEventId="SEAM — Systemic Empirical Atomic Mode — Systemic Empirical Atomic Mode-96daddd594c87a5d0a558f1f" sourceFile="seismic/2026/12/05/USGS-EQ-ALL-HOUR/20261205T091611.492790Z_9eddecbdccdb8386.geojson" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_hour.geojson" capturedUtc="2026-12-05T09:16:11.492790Z" />
+            <member nativeEventId="SEAM — Systemic Empirical Atomic Mode — Systemic Empirical Atomic Mode-a0d6c6cc99a8054dac57fc3f" sourceFile="seismic/2026/12/05/USGS-EQ-ALL-DAY/20261205T091611.493048Z_af263b242f9abe93.geojson" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-05T09:16:11.493048Z" />
+          </cluster>
+        </seamClusters>
+        <matchBasis>Exact source-file lineage and first-feature coordinates</matchBasis>
+        <independence>Native and official sides use the same captured provider evidence; not independent detections.</independence>
+      </clusteredRecord>
+      <lifecycle>official_only</lifecycle>
+    <displayState>past</displayState></event>
+    

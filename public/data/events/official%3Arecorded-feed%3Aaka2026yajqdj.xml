@@ -35,18 +35,27 @@
       <observation utc="2026-12-05T01:08:47.420000Z">
         <magnitude type="ml">2.9</magnitude>
         <depth unit="km">59.1</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/391/payload_text/@decoded/features/0">aka2026yajqdj</sourceRef>
-        <retainedOccurrenceCount>4</retainedOccurrenceCount>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/392/payload_text/@decoded/features/76">aka2026yajqdj</sourceRef>
+        <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/391/payload_text/@decoded/features/0</sourcePath>
-          <sourcePath>/entries/391/payload_json/features/0</sourcePath>
-          <sourcePath>/entries/392/payload_text/@decoded/features/0</sourcePath>
-          <sourcePath>/entries/392/payload_json/features/0</sourcePath>
+          <sourcePath>/entries/392/payload_text/@decoded/features/76</sourcePath>
+          <sourcePath>/entries/392/payload_json/features/76</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026yajqdj" snapshotUtc="2026-12-05T01:21:43.184950+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026yajqdj" snapshotUtc="2026-12-05T09:16:50.727420+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="aka2026yajqdj" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-05T09:16:11.493048Z" occurredUtc="2026-12-05T01:08:47.420000+00:00">
+            <title>M 2.9 - 16 km SW of Susitna, Alaska</title>
+            <latitude>61.433</latitude>
+            <longitude>-150.712</longitude>
+            <depthKm>59.1</depthKm>
+            <magnitude>2.9</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yajqdj</providerUrl>
+            <sourcePath>/entries/392/payload_text/@decoded/features/76</sourcePath>
+            <sourcePath>/entries/392/payload_json/features/76</sourcePath>
+          </record>
           <record provider="USGS" eventId="aka2026yajqdj" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-05T01:20:45.414321Z" occurredUtc="2026-12-05T01:08:47.420000+00:00">
             <title>M 2.9 - 16 km SW of Susitna, Alaska</title>
             <latitude>61.433</latitude>
@@ -84,7 +93,7 @@
             <member nativeEventId="SEAM — Systemic Empirical Atomic Mode — Systemic Empirical Atomic Mode-ce2c929f3a042c4b30d42ba7" sourceFile="seismic/2026/12/05/USGS-EQ-ALL-DAY/20261205T012045.414321Z_f1dbc0cc0d388112.geojson" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-05T01:20:45.414321Z" />
           </cluster>
         </seamClusters>
-        <matchBasis>Exact source-file lineage and first-feature coordinates</matchBasis>
+        <matchBasis>No resolved native identity match in this capture</matchBasis>
         <independence>Native and official sides use the same captured provider evidence; not independent detections.</independence>
       </clusteredRecord>
       <lifecycle>official_only</lifecycle>

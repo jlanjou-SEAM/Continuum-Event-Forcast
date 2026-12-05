@@ -14,8 +14,8 @@
           <country status="unresolved" />
           <stateOrProvince status="unresolved" />
           <cityOrLocality>17 km SE of Silver Springs, Nevada</cityOrLocality>
-          <latitude>39.3115</latitude>
-          <longitude>-119.0689</longitude>
+          <latitude>39.297</latitude>
+          <longitude>-119.0824</longitude>
         </eventLocation>
       </localization>
       <progression>
@@ -32,21 +32,30 @@
         <speed status="unresolved" />
         <observedUtc status="unresolved" />
       </track>
-      <observation utc="2026-12-05T00:30:30.574000Z">
-        <magnitude type="ml">2.03</magnitude>
-        <depth unit="km">10.464</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/391/payload_text/@decoded/features/9">nn00927848</sourceRef>
-        <retainedOccurrenceCount>4</retainedOccurrenceCount>
+      <observation utc="2026-12-05T00:30:31.280000Z">
+        <magnitude type="ml">2.23</magnitude>
+        <depth unit="km">7.0559</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/392/payload_text/@decoded/features/85">nn00927848</sourceRef>
+        <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/391/payload_text/@decoded/features/9</sourcePath>
-          <sourcePath>/entries/391/payload_json/features/9</sourcePath>
-          <sourcePath>/entries/392/payload_text/@decoded/features/9</sourcePath>
-          <sourcePath>/entries/392/payload_json/features/9</sourcePath>
+          <sourcePath>/entries/392/payload_text/@decoded/features/85</sourcePath>
+          <sourcePath>/entries/392/payload_json/features/85</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="nn00927848" snapshotUtc="2026-12-05T01:21:43.184950+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="nn00927848" snapshotUtc="2026-12-05T09:16:50.727420+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="nn00927848" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-05T09:16:11.493048Z" occurredUtc="2026-12-05T00:30:31.280000+00:00">
+            <title>M 2.2 - 17 km SE of Silver Springs, Nevada</title>
+            <latitude>39.297</latitude>
+            <longitude>-119.0824</longitude>
+            <depthKm>7.0559</depthKm>
+            <magnitude>2.23</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/nn00927848</providerUrl>
+            <sourcePath>/entries/392/payload_text/@decoded/features/85</sourcePath>
+            <sourcePath>/entries/392/payload_json/features/85</sourcePath>
+          </record>
           <record provider="USGS" eventId="nn00927848" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-05T01:20:45.414321Z" occurredUtc="2026-12-05T00:30:30.574000+00:00">
             <title>M 2.0 - 17 km SE of Silver Springs, Nevada</title>
             <latitude>39.3115</latitude>

@@ -1,0 +1,79 @@
+<?xml version='1.0' encoding='utf-8'?>
+<event id="official:recorded-feed:aka2026yaykvu" regime="seismic" recordKind="historical-observation" idStatus="provider-identity">
+      <phenomenon>Earthquake</phenomenon>
+      <eventStatus>reported-observation</eventStatus>
+      <localization level="observed-point">
+        <expectation centerRole="epicenter">
+          <region status="unresolved" />
+          <latitude unit="degrees" status="unresolved" />
+          <longitude unit="degrees" status="unresolved" />
+          <radius unit="km" status="unresolved" />
+        </expectation>
+        <eventLocation coordinateRole="epicenter">
+          <region status="unresolved" />
+          <country status="unresolved" />
+          <stateOrProvince status="unresolved" />
+          <cityOrLocality>70 km WSW of Karluk, Alaska</cityOrLocality>
+          <latitude>57.45</latitude>
+          <longitude>-155.602</longitude>
+        </eventLocation>
+      </localization>
+      <progression>
+        <state status="unresolved" />
+        <publicRating status="unresolved" />
+        <coherence scale="0-1" status="unresolved" />
+        <reinforcementAcceleration status="unresolved" />
+        <trendDirection status="unresolved" />
+        <pointOfNoReturn status="unresolved" />
+        <history status="unavailable" />
+      </progression>
+      <track status="unresolved">
+        <direction status="unresolved" />
+        <speed status="unresolved" />
+        <observedUtc status="unresolved" />
+      </track>
+      <observation utc="2026-12-05T08:30:38.026000Z">
+        <magnitude type="ml">1.6</magnitude>
+        <depth unit="km">15.4</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/392/payload_text/@decoded/features/4">aka2026yaykvu</sourceRef>
+        <retainedOccurrenceCount>4</retainedOccurrenceCount>
+        <retainedReferences>
+          <sourcePath>/entries/392/payload_text/@decoded/features/4</sourcePath>
+          <sourcePath>/entries/392/payload_json/features/4</sourcePath>
+          <sourcePath>/entries/393/payload_text/@decoded/features/4</sourcePath>
+          <sourcePath>/entries/393/payload_json/features/4</sourcePath>
+        </retainedReferences>
+      </observation>
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026yaykvu" snapshotUtc="2026-12-05T09:16:50.727420+00:00">
+        <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
+        <officialRecords>
+          <record provider="USGS" eventId="aka2026yaykvu" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-05T09:16:11.493048Z" occurredUtc="2026-12-05T08:30:38.026000+00:00">
+            <title>M 1.6 - 70 km WSW of Karluk, Alaska</title>
+            <latitude>57.45</latitude>
+            <longitude>-155.602</longitude>
+            <depthKm>15.4</depthKm>
+            <magnitude>1.6</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yaykvu</providerUrl>
+            <sourcePath>/entries/392/payload_text/@decoded/features/4</sourcePath>
+            <sourcePath>/entries/392/payload_json/features/4</sourcePath>
+          </record>
+          <record provider="USGS" eventId="aka2026yaykvu" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_hour.geojson" capturedUtc="2026-12-05T09:16:11.492790Z" occurredUtc="2026-12-05T08:30:38.026000+00:00">
+            <title>M 1.6 - 70 km WSW of Karluk, Alaska</title>
+            <latitude>57.45</latitude>
+            <longitude>-155.602</longitude>
+            <depthKm>15.4</depthKm>
+            <magnitude>1.6</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yaykvu</providerUrl>
+            <sourcePath>/entries/393/payload_text/@decoded/features/4</sourcePath>
+            <sourcePath>/entries/393/payload_json/features/4</sourcePath>
+          </record>
+        </officialRecords>
+        <seamClusters />
+        <matchBasis>No resolved native identity match in this capture</matchBasis>
+        <independence>Native and official sides use the same captured provider evidence; not independent detections.</independence>
+      </clusteredRecord>
+      <lifecycle>official_only</lifecycle>
+    <displayState>past</displayState></event>
+    

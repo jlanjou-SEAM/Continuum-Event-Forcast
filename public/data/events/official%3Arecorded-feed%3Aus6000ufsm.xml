@@ -14,8 +14,8 @@
           <country status="unresolved" />
           <stateOrProvince status="unresolved" />
           <cityOrLocality>Fiji region</cityOrLocality>
-          <latitude>-21.9251</latitude>
-          <longitude>-179.5892</longitude>
+          <latitude>-21.8333</latitude>
+          <longitude>-179.6413</longitude>
         </eventLocation>
       </localization>
       <progression>
@@ -32,21 +32,43 @@
         <speed status="unresolved" />
         <observedUtc status="unresolved" />
       </track>
-      <observation utc="2026-12-04T22:15:57.478000Z">
+      <observation utc="2026-12-04T22:15:57.515000Z">
         <magnitude type="mww">6.4</magnitude>
-        <depth unit="km">575.302</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/391/payload_text/@decoded/features/35">us6000ufsm</sourceRef>
+        <depth unit="km">571</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/392/payload_text/@decoded/features/111">us6000ufsm</sourceRef>
         <retainedOccurrenceCount>4</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/391/payload_text/@decoded/features/35</sourcePath>
-          <sourcePath>/entries/391/payload_json/features/35</sourcePath>
-          <sourcePath>/entries/393/payload_text/@decoded/features/0</sourcePath>
-          <sourcePath>/entries/393/payload_json/features/0</sourcePath>
+          <sourcePath>/entries/392/payload_text/@decoded/features/111</sourcePath>
+          <sourcePath>/entries/392/payload_json/features/111</sourcePath>
+          <sourcePath>/entries/394/payload_text/@decoded/features/0</sourcePath>
+          <sourcePath>/entries/394/payload_json/features/0</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us6000ufsm" snapshotUtc="2026-12-05T01:21:43.184950+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us6000ufsm" snapshotUtc="2026-12-05T09:16:50.727420+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="us6000ufsm" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-05T09:16:11.493048Z" occurredUtc="2026-12-04T22:15:57.515000+00:00">
+            <title>M 6.4 - Fiji region</title>
+            <latitude>-21.8333</latitude>
+            <longitude>-179.6413</longitude>
+            <depthKm>571</depthKm>
+            <magnitude>6.4</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufsm</providerUrl>
+            <sourcePath>/entries/392/payload_text/@decoded/features/111</sourcePath>
+            <sourcePath>/entries/392/payload_json/features/111</sourcePath>
+          </record>
+          <record provider="USGS" eventId="us6000ufsm" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/significant_day.geojson" capturedUtc="2026-12-05T09:16:11.493256Z" occurredUtc="2026-12-04T22:15:57.515000+00:00">
+            <title>M 6.4 - Fiji region</title>
+            <latitude>-21.8333</latitude>
+            <longitude>-179.6413</longitude>
+            <depthKm>571</depthKm>
+            <magnitude>6.4</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufsm</providerUrl>
+            <sourcePath>/entries/394/payload_text/@decoded/features/0</sourcePath>
+            <sourcePath>/entries/394/payload_json/features/0</sourcePath>
+          </record>
           <record provider="USGS" eventId="us6000ufsm" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-05T01:20:45.414321Z" occurredUtc="2026-12-04T22:15:57.478000+00:00">
             <title>M 6.4 - Fiji region</title>
             <latitude>-21.9251</latitude>
@@ -71,6 +93,17 @@
           </record>
         </officialRecords>
         <seamClusters>
+          <cluster id="CLUSTER-000048" snapshotUtc="2026-12-05T09:16:50.727420+00:00" nativeMemberCount="1" linkedMemberCount="1">
+            <state>FOLLOW</state>
+            <coherence>0.6981</coherence>
+            <latitude>-21.8333</latitude>
+            <longitude>-179.6413</longitude>
+            <firstCapturedUtc>2026-12-05T09:16:11.493256+00:00</firstCapturedUtc>
+            <lastCapturedUtc>2026-12-05T09:16:11.493256+00:00</lastCapturedUtc>
+            <magnitude status="unresolved" />
+            <depthKm status="unresolved" />
+            <member nativeEventId="SEAM — Systemic Empirical Atomic Mode — Systemic Empirical Atomic Mode-939f7226c51ddd89e9517742" sourceFile="seismic/2026/12/05/USGS-EQ-SIG-DAY/20261205T091611.493256Z_c06f4de19d89c4b1.geojson" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/significant_day.geojson" capturedUtc="2026-12-05T09:16:11.493256Z" />
+          </cluster>
           <cluster id="CLUSTER-000049" snapshotUtc="2026-12-05T01:21:43.184950+00:00" nativeMemberCount="1" linkedMemberCount="1">
             <state>FOLLOW</state>
             <coherence>0.6981</coherence>
