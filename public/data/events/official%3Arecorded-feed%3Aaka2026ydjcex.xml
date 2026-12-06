@@ -35,18 +35,27 @@
       <observation utc="2026-12-06T15:49:49.174000Z">
         <magnitude type="ml">1.9</magnitude>
         <depth unit="km">21.5</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/393/payload_text/@decoded/features/0">aka2026ydjcex</sourceRef>
-        <retainedOccurrenceCount>4</retainedOccurrenceCount>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/392/payload_text/@decoded/features/54">aka2026ydjcex</sourceRef>
+        <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/393/payload_text/@decoded/features/0</sourcePath>
-          <sourcePath>/entries/393/payload_json/features/0</sourcePath>
-          <sourcePath>/entries/394/payload_text/@decoded/features/0</sourcePath>
-          <sourcePath>/entries/394/payload_json/features/0</sourcePath>
+          <sourcePath>/entries/392/payload_text/@decoded/features/54</sourcePath>
+          <sourcePath>/entries/392/payload_json/features/54</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026ydjcex" snapshotUtc="2026-12-06T15:58:25.270448+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026ydjcex" snapshotUtc="2026-12-06T22:38:54.500381+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="aka2026ydjcex" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-06T22:37:51.181687Z" occurredUtc="2026-12-06T15:49:49.174000+00:00">
+            <title>M 1.9 - 44 km SSW of Glacier View, Alaska</title>
+            <latitude>61.417</latitude>
+            <longitude>-147.857</longitude>
+            <depthKm>21.5</depthKm>
+            <magnitude>1.9</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ydjcex</providerUrl>
+            <sourcePath>/entries/392/payload_text/@decoded/features/54</sourcePath>
+            <sourcePath>/entries/392/payload_json/features/54</sourcePath>
+          </record>
           <record provider="USGS" eventId="aka2026ydjcex" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-06T15:57:25.049082Z" occurredUtc="2026-12-06T15:49:49.174000+00:00">
             <title>M 1.9 - 44 km SSW of Glacier View, Alaska</title>
             <latitude>61.417</latitude>
@@ -84,7 +93,7 @@
             <member nativeEventId="SEAM — Systemic Empirical Atomic Mode — Systemic Empirical Atomic Mode-d3f2707b112d2cc811944025" sourceFile="seismic/2026/12/06/USGS-EQ-ALL-DAY/20261206T155725.049082Z_fc464bb73945934c.geojson" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-06T15:57:25.049082Z" />
           </cluster>
         </seamClusters>
-        <matchBasis>Exact source-file lineage and first-feature coordinates</matchBasis>
+        <matchBasis>No resolved native identity match in this capture</matchBasis>
         <independence>Native and official sides use the same captured provider evidence; not independent detections.</independence>
       </clusteredRecord>
       <lifecycle>official_only</lifecycle>

@@ -14,8 +14,8 @@
           <country status="unresolved" />
           <stateOrProvince status="unresolved" />
           <cityOrLocality>20 km N of Searles Valley, CA</cityOrLocality>
-          <latitude>35.95017</latitude>
-          <longitude>-117.39117</longitude>
+          <latitude>35.94633</latitude>
+          <longitude>-117.39317</longitude>
         </eventLocation>
       </localization>
       <progression>
@@ -32,19 +32,30 @@
         <speed status="unresolved" />
         <observedUtc status="unresolved" />
       </track>
-      <observation utc="2026-12-06T10:01:15.150000Z">
+      <observation utc="2026-12-06T10:01:15.140000Z">
         <magnitude type="ml">0.75</magnitude>
-        <depth unit="km">2.07</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/393/payload_text/@decoded/features/50">ci41586280</sourceRef>
+        <depth unit="km">1.75</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/392/payload_text/@decoded/features/102">ci41586280</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/393/payload_text/@decoded/features/50</sourcePath>
-          <sourcePath>/entries/393/payload_json/features/50</sourcePath>
+          <sourcePath>/entries/392/payload_text/@decoded/features/102</sourcePath>
+          <sourcePath>/entries/392/payload_json/features/102</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41586280" snapshotUtc="2026-12-06T15:58:25.270448+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41586280" snapshotUtc="2026-12-06T22:38:54.500381+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="ci41586280" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-06T22:37:51.181687Z" occurredUtc="2026-12-06T10:01:15.140000+00:00">
+            <title>M 0.8 - 20 km N of Searles Valley, CA</title>
+            <latitude>35.94633</latitude>
+            <longitude>-117.39317</longitude>
+            <depthKm>1.75</depthKm>
+            <magnitude>0.75</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/ci41586280</providerUrl>
+            <sourcePath>/entries/392/payload_text/@decoded/features/102</sourcePath>
+            <sourcePath>/entries/392/payload_json/features/102</sourcePath>
+          </record>
           <record provider="USGS" eventId="ci41586280" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-06T15:57:25.049082Z" occurredUtc="2026-12-06T10:01:15.150000+00:00">
             <title>M 0.8 - 20 km N of Searles Valley, CA</title>
             <latitude>35.95017</latitude>

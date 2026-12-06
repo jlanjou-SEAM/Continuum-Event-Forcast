@@ -35,16 +35,27 @@
       <observation utc="2026-12-06T05:09:12.213000Z">
         <magnitude type="ml">2.5</magnitude>
         <depth unit="km">127.3</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/393/payload_text/@decoded/features/101">aka2026ycnstm</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/392/payload_text/@decoded/features/155">aka2026ycnstm</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/393/payload_text/@decoded/features/101</sourcePath>
-          <sourcePath>/entries/393/payload_json/features/101</sourcePath>
+          <sourcePath>/entries/392/payload_text/@decoded/features/155</sourcePath>
+          <sourcePath>/entries/392/payload_json/features/155</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026ycnstm" snapshotUtc="2026-12-06T15:58:25.270448+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026ycnstm" snapshotUtc="2026-12-06T22:38:54.500381+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="aka2026ycnstm" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-06T22:37:51.181687Z" occurredUtc="2026-12-06T05:09:12.213000+00:00">
+            <title>M 2.5 - 51 km E of Ugashik, Alaska</title>
+            <latitude>57.543</latitude>
+            <longitude>-156.542</longitude>
+            <depthKm>127.3</depthKm>
+            <magnitude>2.5</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ycnstm</providerUrl>
+            <sourcePath>/entries/392/payload_text/@decoded/features/155</sourcePath>
+            <sourcePath>/entries/392/payload_json/features/155</sourcePath>
+          </record>
           <record provider="USGS" eventId="aka2026ycnstm" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-06T15:57:25.049082Z" occurredUtc="2026-12-06T05:09:12.213000+00:00">
             <title>M 2.5 - 51 km E of Ugashik, Alaska</title>
             <latitude>57.543</latitude>

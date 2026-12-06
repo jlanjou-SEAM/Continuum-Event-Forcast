@@ -35,16 +35,27 @@
       <observation utc="2026-12-06T10:00:06.288000Z">
         <magnitude type="mb">4.8</magnitude>
         <depth unit="km">587.511</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/393/payload_text/@decoded/features/51">us6000ug3a</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/392/payload_text/@decoded/features/103">us6000ug3a</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/393/payload_text/@decoded/features/51</sourcePath>
-          <sourcePath>/entries/393/payload_json/features/51</sourcePath>
+          <sourcePath>/entries/392/payload_text/@decoded/features/103</sourcePath>
+          <sourcePath>/entries/392/payload_json/features/103</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us6000ug3a" snapshotUtc="2026-12-06T15:58:25.270448+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us6000ug3a" snapshotUtc="2026-12-06T22:38:54.500381+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="us6000ug3a" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-06T22:37:51.181687Z" occurredUtc="2026-12-06T10:00:06.288000+00:00">
+            <title>M 4.8 - Fiji region</title>
+            <latitude>-21.7993</latitude>
+            <longitude>-179.8082</longitude>
+            <depthKm>587.511</depthKm>
+            <magnitude>4.8</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug3a</providerUrl>
+            <sourcePath>/entries/392/payload_text/@decoded/features/103</sourcePath>
+            <sourcePath>/entries/392/payload_json/features/103</sourcePath>
+          </record>
           <record provider="USGS" eventId="us6000ug3a" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-06T15:57:25.049082Z" occurredUtc="2026-12-06T10:00:06.288000+00:00">
             <title>M 4.8 - Fiji region</title>
             <latitude>-21.7993</latitude>

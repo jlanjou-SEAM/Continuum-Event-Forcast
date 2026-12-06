@@ -15,7 +15,7 @@
           <stateOrProvince status="unresolved" />
           <cityOrLocality>10 km SE of Winchester, CA</cityOrLocality>
           <latitude>33.63883</latitude>
-          <longitude>-117.01417</longitude>
+          <longitude>-117.01467</longitude>
         </eventLocation>
       </localization>
       <progression>
@@ -32,19 +32,30 @@
         <speed status="unresolved" />
         <observedUtc status="unresolved" />
       </track>
-      <observation utc="2026-12-05T22:53:48.670000Z">
+      <observation utc="2026-12-05T22:53:48.660000Z">
         <magnitude type="ml">1.13</magnitude>
-        <depth unit="km">13</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/393/payload_text/@decoded/features/170">ci41586048</sourceRef>
+        <depth unit="km">12.94</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/392/payload_text/@decoded/features/225">ci41586048</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/393/payload_text/@decoded/features/170</sourcePath>
-          <sourcePath>/entries/393/payload_json/features/170</sourcePath>
+          <sourcePath>/entries/392/payload_text/@decoded/features/225</sourcePath>
+          <sourcePath>/entries/392/payload_json/features/225</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41586048" snapshotUtc="2026-12-06T15:58:25.270448+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41586048" snapshotUtc="2026-12-06T22:38:54.500381+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="ci41586048" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-06T22:37:51.181687Z" occurredUtc="2026-12-05T22:53:48.660000+00:00">
+            <title>M 1.1 - 10 km SE of Winchester, CA</title>
+            <latitude>33.63883</latitude>
+            <longitude>-117.01467</longitude>
+            <depthKm>12.94</depthKm>
+            <magnitude>1.13</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/ci41586048</providerUrl>
+            <sourcePath>/entries/392/payload_text/@decoded/features/225</sourcePath>
+            <sourcePath>/entries/392/payload_json/features/225</sourcePath>
+          </record>
           <record provider="USGS" eventId="ci41586048" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-06T15:57:25.049082Z" occurredUtc="2026-12-05T22:53:48.670000+00:00">
             <title>M 1.1 - 10 km SE of Winchester, CA</title>
             <latitude>33.63883</latitude>
