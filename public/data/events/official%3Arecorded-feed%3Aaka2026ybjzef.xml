@@ -35,16 +35,27 @@
       <observation utc="2026-12-05T14:17:00.246000Z">
         <magnitude type="ml">1.6</magnitude>
         <depth unit="km">74.7</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/393/payload_text/@decoded/features/89">aka2026ybjzef</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/393/payload_text/@decoded/features/172">aka2026ybjzef</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/393/payload_text/@decoded/features/89</sourcePath>
-          <sourcePath>/entries/393/payload_json/features/89</sourcePath>
+          <sourcePath>/entries/393/payload_text/@decoded/features/172</sourcePath>
+          <sourcePath>/entries/393/payload_json/features/172</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026ybjzef" snapshotUtc="2026-12-06T00:00:12.428172+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026ybjzef" snapshotUtc="2026-12-06T06:35:31.671932+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="aka2026ybjzef" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-06T06:34:35.855997Z" occurredUtc="2026-12-05T14:17:00.246000+00:00">
+            <title>M 1.6 - 14 km SE of Skwentna, Alaska</title>
+            <latitude>61.907</latitude>
+            <longitude>-151.18</longitude>
+            <depthKm>74.7</depthKm>
+            <magnitude>1.6</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ybjzef</providerUrl>
+            <sourcePath>/entries/393/payload_text/@decoded/features/172</sourcePath>
+            <sourcePath>/entries/393/payload_json/features/172</sourcePath>
+          </record>
           <record provider="USGS" eventId="aka2026ybjzef" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-05T23:59:28.988397Z" occurredUtc="2026-12-05T14:17:00.246000+00:00">
             <title>M 1.6 - 14 km SE of Skwentna, Alaska</title>
             <latitude>61.907</latitude>

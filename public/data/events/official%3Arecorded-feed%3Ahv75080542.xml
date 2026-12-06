@@ -35,16 +35,27 @@
       <observation utc="2026-12-05T11:39:35.900000Z">
         <magnitude type="md">1.95</magnitude>
         <depth unit="km">9.97999954223633</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/393/payload_text/@decoded/features/120">hv75080542</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/393/payload_text/@decoded/features/203">hv75080542</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/393/payload_text/@decoded/features/120</sourcePath>
-          <sourcePath>/entries/393/payload_json/features/120</sourcePath>
+          <sourcePath>/entries/393/payload_text/@decoded/features/203</sourcePath>
+          <sourcePath>/entries/393/payload_json/features/203</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="hv75080542" snapshotUtc="2026-12-06T00:00:12.428172+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="hv75080542" snapshotUtc="2026-12-06T06:35:31.671932+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="hv75080542" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-06T06:34:35.855997Z" occurredUtc="2026-12-05T11:39:35.900000+00:00">
+            <title>M 2.0 - 19 km SSE of Honaunau-Napoopoo, Hawaii</title>
+            <latitude>19.2866668701172</latitude>
+            <longitude>-155.817337036133</longitude>
+            <depthKm>9.97999954223633</depthKm>
+            <magnitude>1.95</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/hv75080542</providerUrl>
+            <sourcePath>/entries/393/payload_text/@decoded/features/203</sourcePath>
+            <sourcePath>/entries/393/payload_json/features/203</sourcePath>
+          </record>
           <record provider="USGS" eventId="hv75080542" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-05T23:59:28.988397Z" occurredUtc="2026-12-05T11:39:35.900000+00:00">
             <title>M 2.0 - 19 km SSE of Honaunau-Napoopoo, Hawaii</title>
             <latitude>19.2866668701172</latitude>

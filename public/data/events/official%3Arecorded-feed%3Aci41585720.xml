@@ -35,16 +35,27 @@
       <observation utc="2026-12-05T11:26:02.460000Z">
         <magnitude type="ml">0.94</magnitude>
         <depth unit="km">17.36</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/393/payload_text/@decoded/features/121">ci41585720</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/393/payload_text/@decoded/features/204">ci41585720</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/393/payload_text/@decoded/features/121</sourcePath>
-          <sourcePath>/entries/393/payload_json/features/121</sourcePath>
+          <sourcePath>/entries/393/payload_text/@decoded/features/204</sourcePath>
+          <sourcePath>/entries/393/payload_json/features/204</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41585720" snapshotUtc="2026-12-06T00:00:12.428172+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41585720" snapshotUtc="2026-12-06T06:35:31.671932+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="ci41585720" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-06T06:34:35.855997Z" occurredUtc="2026-12-05T11:26:02.460000+00:00">
+            <title>M 0.9 - 2 km N of Glen Avon, CA</title>
+            <latitude>34.03367</latitude>
+            <longitude>-117.48767</longitude>
+            <depthKm>17.36</depthKm>
+            <magnitude>0.94</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/ci41585720</providerUrl>
+            <sourcePath>/entries/393/payload_text/@decoded/features/204</sourcePath>
+            <sourcePath>/entries/393/payload_json/features/204</sourcePath>
+          </record>
           <record provider="USGS" eventId="ci41585720" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-05T23:59:28.988397Z" occurredUtc="2026-12-05T11:26:02.460000+00:00">
             <title>M 0.9 - 2 km N of Glen Avon, CA</title>
             <latitude>34.03367</latitude>

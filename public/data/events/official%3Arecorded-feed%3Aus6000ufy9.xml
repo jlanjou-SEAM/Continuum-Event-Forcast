@@ -35,16 +35,27 @@
       <observation utc="2026-12-05T13:56:46.230000Z">
         <magnitude type="ml">3</magnitude>
         <depth unit="km">64.021</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/393/payload_text/@decoded/features/91">us6000ufy9</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/393/payload_text/@decoded/features/174">us6000ufy9</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/393/payload_text/@decoded/features/91</sourcePath>
-          <sourcePath>/entries/393/payload_json/features/91</sourcePath>
+          <sourcePath>/entries/393/payload_text/@decoded/features/174</sourcePath>
+          <sourcePath>/entries/393/payload_json/features/174</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us6000ufy9" snapshotUtc="2026-12-06T00:00:12.428172+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us6000ufy9" snapshotUtc="2026-12-06T06:35:31.671932+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="us6000ufy9" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-06T06:34:35.855997Z" occurredUtc="2026-12-05T13:56:46.230000+00:00">
+            <title>M 3.0 - 272 km WSW of Adak, Alaska</title>
+            <latitude>51.4487</latitude>
+            <longitude>179.4851</longitude>
+            <depthKm>64.021</depthKm>
+            <magnitude>3</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufy9</providerUrl>
+            <sourcePath>/entries/393/payload_text/@decoded/features/174</sourcePath>
+            <sourcePath>/entries/393/payload_json/features/174</sourcePath>
+          </record>
           <record provider="USGS" eventId="us6000ufy9" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-05T23:59:28.988397Z" occurredUtc="2026-12-05T13:56:46.230000+00:00">
             <title>M 3.0 - 272 km WSW of Adak, Alaska</title>
             <latitude>51.4487</latitude>

@@ -35,16 +35,27 @@
       <observation utc="2026-12-05T06:40:50.880000Z">
         <magnitude type="ml">2.3</magnitude>
         <depth unit="km">44.5</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/393/payload_text/@decoded/features/172">aka2026yautqx</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/393/payload_text/@decoded/features/255">aka2026yautqx</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/393/payload_text/@decoded/features/172</sourcePath>
-          <sourcePath>/entries/393/payload_json/features/172</sourcePath>
+          <sourcePath>/entries/393/payload_text/@decoded/features/255</sourcePath>
+          <sourcePath>/entries/393/payload_json/features/255</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026yautqx" snapshotUtc="2026-12-06T00:00:12.428172+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026yautqx" snapshotUtc="2026-12-06T06:35:31.671932+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="aka2026yautqx" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-06T06:34:35.855997Z" occurredUtc="2026-12-05T06:40:50.880000+00:00">
+            <title>M 2.3 - 58 km SE of Halibut Cove, Alaska</title>
+            <latitude>59.173</latitude>
+            <longitude>-150.612</longitude>
+            <depthKm>44.5</depthKm>
+            <magnitude>2.3</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yautqx</providerUrl>
+            <sourcePath>/entries/393/payload_text/@decoded/features/255</sourcePath>
+            <sourcePath>/entries/393/payload_json/features/255</sourcePath>
+          </record>
           <record provider="USGS" eventId="aka2026yautqx" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-05T23:59:28.988397Z" occurredUtc="2026-12-05T06:40:50.880000+00:00">
             <title>M 2.3 - 58 km SE of Halibut Cove, Alaska</title>
             <latitude>59.173</latitude>
