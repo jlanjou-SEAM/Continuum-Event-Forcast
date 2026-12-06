@@ -35,16 +35,27 @@
       <observation utc="2026-12-05T21:24:57.836000Z">
         <magnitude type="mb">4.2</magnitude>
         <depth unit="km">130.245</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/393/payload_text/@decoded/features/98">us6000ufzs</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/393/payload_text/@decoded/features/182">us6000ufzs</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/393/payload_text/@decoded/features/98</sourcePath>
-          <sourcePath>/entries/393/payload_json/features/98</sourcePath>
+          <sourcePath>/entries/393/payload_text/@decoded/features/182</sourcePath>
+          <sourcePath>/entries/393/payload_json/features/182</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us6000ufzs" snapshotUtc="2026-12-06T06:35:31.671932+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us6000ufzs" snapshotUtc="2026-12-06T15:58:25.270448+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="us6000ufzs" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-06T15:57:25.049082Z" occurredUtc="2026-12-05T21:24:57.836000+00:00">
+            <title>M 4.2 - 52 km NNE of Calama, Chile</title>
+            <latitude>-22.0107</latitude>
+            <longitude>-68.7375</longitude>
+            <depthKm>130.245</depthKm>
+            <magnitude>4.2</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufzs</providerUrl>
+            <sourcePath>/entries/393/payload_text/@decoded/features/182</sourcePath>
+            <sourcePath>/entries/393/payload_json/features/182</sourcePath>
+          </record>
           <record provider="USGS" eventId="us6000ufzs" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-06T06:34:35.855997Z" occurredUtc="2026-12-05T21:24:57.836000+00:00">
             <title>M 4.2 - 52 km NNE of Calama, Chile</title>
             <latitude>-22.0107</latitude>

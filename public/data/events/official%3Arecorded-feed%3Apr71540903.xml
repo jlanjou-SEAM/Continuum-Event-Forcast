@@ -35,16 +35,27 @@
       <observation utc="2026-12-06T02:49:16.300000Z">
         <magnitude type="md">1.97</magnitude>
         <depth unit="km">28.17</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/393/payload_text/@decoded/features/42">pr71540903</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/393/payload_text/@decoded/features/126">pr71540903</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/393/payload_text/@decoded/features/42</sourcePath>
-          <sourcePath>/entries/393/payload_json/features/42</sourcePath>
+          <sourcePath>/entries/393/payload_text/@decoded/features/126</sourcePath>
+          <sourcePath>/entries/393/payload_json/features/126</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="pr71540903" snapshotUtc="2026-12-06T06:35:31.671932+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="pr71540903" snapshotUtc="2026-12-06T15:58:25.270448+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="pr71540903" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-06T15:57:25.049082Z" occurredUtc="2026-12-06T02:49:16.300000+00:00">
+            <title>M 2.0 - 22 km S of La Parguera, Puerto Rico</title>
+            <latitude>17.77</latitude>
+            <longitude>-67.0375</longitude>
+            <depthKm>28.17</depthKm>
+            <magnitude>1.97</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/pr71540903</providerUrl>
+            <sourcePath>/entries/393/payload_text/@decoded/features/126</sourcePath>
+            <sourcePath>/entries/393/payload_json/features/126</sourcePath>
+          </record>
           <record provider="USGS" eventId="pr71540903" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-06T06:34:35.855997Z" occurredUtc="2026-12-06T02:49:16.300000+00:00">
             <title>M 2.0 - 22 km S of La Parguera, Puerto Rico</title>
             <latitude>17.77</latitude>

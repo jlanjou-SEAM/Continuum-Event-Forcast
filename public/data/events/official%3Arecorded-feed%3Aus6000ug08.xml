@@ -35,16 +35,27 @@
       <observation utc="2026-12-05T22:23:46.613000Z">
         <magnitude type="mb">4.5</magnitude>
         <depth unit="km">123.138</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/393/payload_text/@decoded/features/91">us6000ug08</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/393/payload_text/@decoded/features/175">us6000ug08</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/393/payload_text/@decoded/features/91</sourcePath>
-          <sourcePath>/entries/393/payload_json/features/91</sourcePath>
+          <sourcePath>/entries/393/payload_text/@decoded/features/175</sourcePath>
+          <sourcePath>/entries/393/payload_json/features/175</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us6000ug08" snapshotUtc="2026-12-06T06:35:31.671932+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us6000ug08" snapshotUtc="2026-12-06T15:58:25.270448+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="us6000ug08" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-06T15:57:25.049082Z" occurredUtc="2026-12-05T22:23:46.613000+00:00">
+            <title>M 4.5 - 92 km SW of Modisi, Indonesia</title>
+            <latitude>-0.0184</latitude>
+            <longitude>123.7545</longitude>
+            <depthKm>123.138</depthKm>
+            <magnitude>4.5</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug08</providerUrl>
+            <sourcePath>/entries/393/payload_text/@decoded/features/175</sourcePath>
+            <sourcePath>/entries/393/payload_json/features/175</sourcePath>
+          </record>
           <record provider="USGS" eventId="us6000ug08" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-06T06:34:35.855997Z" occurredUtc="2026-12-05T22:23:46.613000+00:00">
             <title>M 4.5 - 92 km SW of Modisi, Indonesia</title>
             <latitude>-0.0184</latitude>

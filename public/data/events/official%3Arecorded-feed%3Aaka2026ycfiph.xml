@@ -35,16 +35,27 @@
       <observation utc="2026-12-06T00:57:34.701000Z">
         <magnitude type="ml">1.9</magnitude>
         <depth unit="km">19.5</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/393/payload_text/@decoded/features/66">aka2026ycfiph</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/393/payload_text/@decoded/features/150">aka2026ycfiph</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/393/payload_text/@decoded/features/66</sourcePath>
-          <sourcePath>/entries/393/payload_json/features/66</sourcePath>
+          <sourcePath>/entries/393/payload_text/@decoded/features/150</sourcePath>
+          <sourcePath>/entries/393/payload_json/features/150</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026ycfiph" snapshotUtc="2026-12-06T06:35:31.671932+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026ycfiph" snapshotUtc="2026-12-06T15:58:25.270448+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="aka2026ycfiph" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-06T15:57:25.049082Z" occurredUtc="2026-12-06T00:57:34.701000+00:00">
+            <title>M 1.9 - 79 km SSE of Pope-Vannoy Landing, Alaska</title>
+            <latitude>58.957</latitude>
+            <longitude>-153.748</longitude>
+            <depthKm>19.5</depthKm>
+            <magnitude>1.9</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ycfiph</providerUrl>
+            <sourcePath>/entries/393/payload_text/@decoded/features/150</sourcePath>
+            <sourcePath>/entries/393/payload_json/features/150</sourcePath>
+          </record>
           <record provider="USGS" eventId="aka2026ycfiph" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-06T06:34:35.855997Z" occurredUtc="2026-12-06T00:57:34.701000+00:00">
             <title>M 1.9 - 79 km SSE of Pope-Vannoy Landing, Alaska</title>
             <latitude>58.957</latitude>

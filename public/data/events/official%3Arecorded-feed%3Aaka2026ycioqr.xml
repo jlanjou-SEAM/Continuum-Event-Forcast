@@ -35,16 +35,27 @@
       <observation utc="2026-12-06T02:34:32.153000Z">
         <magnitude type="ml">1.6</magnitude>
         <depth unit="km">50.9</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/393/payload_text/@decoded/features/46">aka2026ycioqr</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/393/payload_text/@decoded/features/130">aka2026ycioqr</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/393/payload_text/@decoded/features/46</sourcePath>
-          <sourcePath>/entries/393/payload_json/features/46</sourcePath>
+          <sourcePath>/entries/393/payload_text/@decoded/features/130</sourcePath>
+          <sourcePath>/entries/393/payload_json/features/130</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026ycioqr" snapshotUtc="2026-12-06T06:35:31.671932+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026ycioqr" snapshotUtc="2026-12-06T15:58:25.270448+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="aka2026ycioqr" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-06T15:57:25.049082Z" occurredUtc="2026-12-06T02:34:32.153000+00:00">
+            <title>M 1.6 - 99 km W of Tyonek, Alaska</title>
+            <latitude>61.19</latitude>
+            <longitude>-152.967</longitude>
+            <depthKm>50.9</depthKm>
+            <magnitude>1.6</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ycioqr</providerUrl>
+            <sourcePath>/entries/393/payload_text/@decoded/features/130</sourcePath>
+            <sourcePath>/entries/393/payload_json/features/130</sourcePath>
+          </record>
           <record provider="USGS" eventId="aka2026ycioqr" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-06T06:34:35.855997Z" occurredUtc="2026-12-06T02:34:32.153000+00:00">
             <title>M 1.6 - 99 km W of Tyonek, Alaska</title>
             <latitude>61.19</latitude>

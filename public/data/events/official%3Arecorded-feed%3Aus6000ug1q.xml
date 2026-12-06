@@ -35,18 +35,27 @@
       <observation utc="2026-12-06T06:03:19.431000Z">
         <magnitude type="mww">5.6</magnitude>
         <depth unit="km">588.668</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/393/payload_text/@decoded/features/5">us6000ug1q</sourceRef>
-        <retainedOccurrenceCount>4</retainedOccurrenceCount>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/393/payload_text/@decoded/features/89">us6000ug1q</sourceRef>
+        <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/393/payload_text/@decoded/features/5</sourcePath>
-          <sourcePath>/entries/393/payload_json/features/5</sourcePath>
-          <sourcePath>/entries/394/payload_text/@decoded/features/5</sourcePath>
-          <sourcePath>/entries/394/payload_json/features/5</sourcePath>
+          <sourcePath>/entries/393/payload_text/@decoded/features/89</sourcePath>
+          <sourcePath>/entries/393/payload_json/features/89</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us6000ug1q" snapshotUtc="2026-12-06T06:35:31.671932+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us6000ug1q" snapshotUtc="2026-12-06T15:58:25.270448+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="us6000ug1q" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-06T15:57:25.049082Z" occurredUtc="2026-12-06T06:03:19.431000+00:00">
+            <title>M 5.6 - 108 km NNE of Bangkalan, Indonesia</title>
+            <latitude>-6.1264</latitude>
+            <longitude>113.084</longitude>
+            <depthKm>588.668</depthKm>
+            <magnitude>5.6</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug1q</providerUrl>
+            <sourcePath>/entries/393/payload_text/@decoded/features/89</sourcePath>
+            <sourcePath>/entries/393/payload_json/features/89</sourcePath>
+          </record>
           <record provider="USGS" eventId="us6000ug1q" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-06T06:34:35.855997Z" occurredUtc="2026-12-06T06:03:19.431000+00:00">
             <title>M 5.6 - 108 km NNE of Bangkalan, Indonesia</title>
             <latitude>-6.1264</latitude>
@@ -76,4 +85,4 @@
       </clusteredRecord>
       <lifecycle>official_only</lifecycle>
     <displayState>past</displayState></event>
-  
+    

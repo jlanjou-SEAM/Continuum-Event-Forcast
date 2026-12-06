@@ -1,0 +1,79 @@
+<?xml version='1.0' encoding='utf-8'?>
+<event id="official:recorded-feed:hv75081342" regime="seismic" recordKind="historical-observation" idStatus="provider-identity">
+      <phenomenon>Earthquake</phenomenon>
+      <eventStatus>reported-observation</eventStatus>
+      <localization level="observed-point">
+        <expectation centerRole="epicenter">
+          <region status="unresolved" />
+          <latitude unit="degrees" status="unresolved" />
+          <longitude unit="degrees" status="unresolved" />
+          <radius unit="km" status="unresolved" />
+        </expectation>
+        <eventLocation coordinateRole="epicenter">
+          <region status="unresolved" />
+          <country status="unresolved" />
+          <stateOrProvince status="unresolved" />
+          <cityOrLocality>8 km E of Pāhala, Hawaii</cityOrLocality>
+          <latitude>19.1896667480469</latitude>
+          <longitude>-155.397171020508</longitude>
+        </eventLocation>
+      </localization>
+      <progression>
+        <state status="unresolved" />
+        <publicRating status="unresolved" />
+        <coherence scale="0-1" status="unresolved" />
+        <reinforcementAcceleration status="unresolved" />
+        <trendDirection status="unresolved" />
+        <pointOfNoReturn status="unresolved" />
+        <history status="unavailable" />
+      </progression>
+      <track status="unresolved">
+        <direction status="unresolved" />
+        <speed status="unresolved" />
+        <observedUtc status="unresolved" />
+      </track>
+      <observation utc="2026-12-06T15:30:00.150000Z">
+        <magnitude type="md">1.7</magnitude>
+        <depth unit="km">36.0800018310547</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/393/payload_text/@decoded/features/6">hv75081342</sourceRef>
+        <retainedOccurrenceCount>4</retainedOccurrenceCount>
+        <retainedReferences>
+          <sourcePath>/entries/393/payload_text/@decoded/features/6</sourcePath>
+          <sourcePath>/entries/393/payload_json/features/6</sourcePath>
+          <sourcePath>/entries/394/payload_text/@decoded/features/6</sourcePath>
+          <sourcePath>/entries/394/payload_json/features/6</sourcePath>
+        </retainedReferences>
+      </observation>
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="hv75081342" snapshotUtc="2026-12-06T15:58:25.270448+00:00">
+        <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
+        <officialRecords>
+          <record provider="USGS" eventId="hv75081342" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-06T15:57:25.049082Z" occurredUtc="2026-12-06T15:30:00.150000+00:00">
+            <title>M 1.7 - 8 km E of Pāhala, Hawaii</title>
+            <latitude>19.1896667480469</latitude>
+            <longitude>-155.397171020508</longitude>
+            <depthKm>36.0800018310547</depthKm>
+            <magnitude>1.7</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/hv75081342</providerUrl>
+            <sourcePath>/entries/393/payload_text/@decoded/features/6</sourcePath>
+            <sourcePath>/entries/393/payload_json/features/6</sourcePath>
+          </record>
+          <record provider="USGS" eventId="hv75081342" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_hour.geojson" capturedUtc="2026-12-06T15:57:25.048934Z" occurredUtc="2026-12-06T15:30:00.150000+00:00">
+            <title>M 1.7 - 8 km E of Pāhala, Hawaii</title>
+            <latitude>19.1896667480469</latitude>
+            <longitude>-155.397171020508</longitude>
+            <depthKm>36.0800018310547</depthKm>
+            <magnitude>1.7</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/hv75081342</providerUrl>
+            <sourcePath>/entries/394/payload_text/@decoded/features/6</sourcePath>
+            <sourcePath>/entries/394/payload_json/features/6</sourcePath>
+          </record>
+        </officialRecords>
+        <seamClusters />
+        <matchBasis>No resolved native identity match in this capture</matchBasis>
+        <independence>Native and official sides use the same captured provider evidence; not independent detections.</independence>
+      </clusteredRecord>
+      <lifecycle>official_only</lifecycle>
+    <displayState>past</displayState></event>
+    

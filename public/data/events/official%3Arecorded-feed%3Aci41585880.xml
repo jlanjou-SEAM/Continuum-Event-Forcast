@@ -35,16 +35,27 @@
       <observation utc="2026-12-05T17:12:33.490000Z">
         <magnitude type="ml">1.36</magnitude>
         <depth unit="km">12.8</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/393/payload_text/@decoded/features/134">ci41585880</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/393/payload_text/@decoded/features/218">ci41585880</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/393/payload_text/@decoded/features/134</sourcePath>
-          <sourcePath>/entries/393/payload_json/features/134</sourcePath>
+          <sourcePath>/entries/393/payload_text/@decoded/features/218</sourcePath>
+          <sourcePath>/entries/393/payload_json/features/218</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41585880" snapshotUtc="2026-12-06T06:35:31.671932+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41585880" snapshotUtc="2026-12-06T15:58:25.270448+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="ci41585880" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-06T15:57:25.049082Z" occurredUtc="2026-12-05T17:12:33.490000+00:00">
+            <title>M 1.4 - 3 km WNW of Muscoy, CA</title>
+            <latitude>34.16533</latitude>
+            <longitude>-117.37083</longitude>
+            <depthKm>12.8</depthKm>
+            <magnitude>1.36</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/ci41585880</providerUrl>
+            <sourcePath>/entries/393/payload_text/@decoded/features/218</sourcePath>
+            <sourcePath>/entries/393/payload_json/features/218</sourcePath>
+          </record>
           <record provider="USGS" eventId="ci41585880" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-06T06:34:35.855997Z" occurredUtc="2026-12-05T17:12:33.490000+00:00">
             <title>M 1.4 - 3 km WNW of Muscoy, CA</title>
             <latitude>34.16533</latitude>
