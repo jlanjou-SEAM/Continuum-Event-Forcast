@@ -35,18 +35,27 @@
       <observation utc="2026-12-05T17:58:51.745000Z">
         <magnitude type="ml">1.5</magnitude>
         <depth unit="km">18.5</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/392/payload_text/@decoded/features/0">aka2026ybrjnc</sourceRef>
-        <retainedOccurrenceCount>4</retainedOccurrenceCount>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/393/payload_text/@decoded/features/43">aka2026ybrjnc</sourceRef>
+        <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/392/payload_text/@decoded/features/0</sourcePath>
-          <sourcePath>/entries/392/payload_json/features/0</sourcePath>
-          <sourcePath>/entries/393/payload_text/@decoded/features/0</sourcePath>
-          <sourcePath>/entries/393/payload_json/features/0</sourcePath>
+          <sourcePath>/entries/393/payload_text/@decoded/features/43</sourcePath>
+          <sourcePath>/entries/393/payload_json/features/43</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026ybrjnc" snapshotUtc="2026-12-05T18:06:44.458778+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026ybrjnc" snapshotUtc="2026-12-06T00:00:12.428172+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="aka2026ybrjnc" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-05T23:59:28.988397Z" occurredUtc="2026-12-05T17:58:51.745000+00:00">
+            <title>M 1.5 - 68 km W of Karluk, Alaska</title>
+            <latitude>57.569</latitude>
+            <longitude>-155.608</longitude>
+            <depthKm>18.5</depthKm>
+            <magnitude>1.5</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ybrjnc</providerUrl>
+            <sourcePath>/entries/393/payload_text/@decoded/features/43</sourcePath>
+            <sourcePath>/entries/393/payload_json/features/43</sourcePath>
+          </record>
           <record provider="USGS" eventId="aka2026ybrjnc" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-05T18:05:54.131297Z" occurredUtc="2026-12-05T17:58:51.745000+00:00">
             <title>M 1.5 - 68 km W of Karluk, Alaska</title>
             <latitude>57.569</latitude>
@@ -84,7 +93,7 @@
             <member nativeEventId="SEAM — Systemic Empirical Atomic Mode — Systemic Empirical Atomic Mode-183b7a4b12930111f2bda5b5" sourceFile="seismic/2026/12/05/USGS-EQ-ALL-DAY/20261205T180554.131297Z_1007a984dcaf4865.geojson" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-05T18:05:54.131297Z" />
           </cluster>
         </seamClusters>
-        <matchBasis>Exact source-file lineage and first-feature coordinates</matchBasis>
+        <matchBasis>No resolved native identity match in this capture</matchBasis>
         <independence>Native and official sides use the same captured provider evidence; not independent detections.</independence>
       </clusteredRecord>
       <lifecycle>official_only</lifecycle>

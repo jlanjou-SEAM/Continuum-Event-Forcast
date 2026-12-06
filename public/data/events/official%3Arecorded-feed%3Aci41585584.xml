@@ -14,8 +14,8 @@
           <country status="unresolved" />
           <stateOrProvince status="unresolved" />
           <cityOrLocality>6 km N of Lake Henshaw, CA</cityOrLocality>
-          <latitude>33.29917</latitude>
-          <longitude>-116.77117</longitude>
+          <latitude>33.29867</latitude>
+          <longitude>-116.77033</longitude>
         </eventLocation>
       </localization>
       <progression>
@@ -32,19 +32,30 @@
         <speed status="unresolved" />
         <observedUtc status="unresolved" />
       </track>
-      <observation utc="2026-12-05T02:15:21.030000Z">
+      <observation utc="2026-12-05T02:15:20.980000Z">
         <magnitude type="ml">1.05</magnitude>
-        <depth unit="km">9.67</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/392/payload_text/@decoded/features/174">ci41585584</sourceRef>
+        <depth unit="km">10.66</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/393/payload_text/@decoded/features/217">ci41585584</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/392/payload_text/@decoded/features/174</sourcePath>
-          <sourcePath>/entries/392/payload_json/features/174</sourcePath>
+          <sourcePath>/entries/393/payload_text/@decoded/features/217</sourcePath>
+          <sourcePath>/entries/393/payload_json/features/217</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41585584" snapshotUtc="2026-12-05T18:06:44.458778+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41585584" snapshotUtc="2026-12-06T00:00:12.428172+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="ci41585584" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-05T23:59:28.988397Z" occurredUtc="2026-12-05T02:15:20.980000+00:00">
+            <title>M 1.1 - 6 km N of Lake Henshaw, CA</title>
+            <latitude>33.29867</latitude>
+            <longitude>-116.77033</longitude>
+            <depthKm>10.66</depthKm>
+            <magnitude>1.05</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/ci41585584</providerUrl>
+            <sourcePath>/entries/393/payload_text/@decoded/features/217</sourcePath>
+            <sourcePath>/entries/393/payload_json/features/217</sourcePath>
+          </record>
           <record provider="USGS" eventId="ci41585584" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-05T18:05:54.131297Z" occurredUtc="2026-12-05T02:15:21.030000+00:00">
             <title>M 1.1 - 6 km N of Lake Henshaw, CA</title>
             <latitude>33.29917</latitude>

@@ -23,10 +23,11 @@
         <publicRating>NORMAL</publicRating>
         <coherence scale="0-1">0.4782</coherence>
         <reinforcementAcceleration>1.0</reinforcementAcceleration>
-        <trendDirection>insufficient-history</trendDirection>
+        <trendDirection>steady</trendDirection>
         <pointOfNoReturn status="unresolved" />
-        <history status="accumulating" samples="1">
+        <history status="accumulating" samples="2">
           <sample capturedUtc="2026-12-01T04:00:47.874651+00:00" coherence="0.4782" state="MONITOR" clusterId="CLUSTER-000092" />
+          <sample capturedUtc="2026-12-06T00:00:12.428172+00:00" coherence="0.4782" state="MONITOR" clusterId="CLUSTER-000099" />
         </history>
       </progression>
       <track status="unresolved">
@@ -34,14 +35,14 @@
         <speed status="unresolved" />
         <observedUtc status="unresolved" />
       </track>
-      <clusterRef>CLUSTER-000092</clusterRef>
+      <clusterRef>CLUSTER-000099</clusterRef>
       <tracking threshold="0.5" status="below-threshold">
         <firstSeenUtc>2026-12-01T04:00:47.874651+00:00</firstSeenUtc>
-        <lastSeenUtc>2026-12-01T04:00:47.874651+00:00</lastSeenUtc>
-        <sampleCount>1</sampleCount>
+        <lastSeenUtc>2026-12-06T00:00:12.428172+00:00</lastSeenUtc>
+        <sampleCount>2</sampleCount>
         <memberCount>7</memberCount>
         <identityBasis>Native regime, reference region and source lineage; provisional candidate continuity</identityBasis>
-        <missingSinceUtc>2026-12-01T22:24:30.805951+00:00</missingSinceUtc>
+        <scoreChange>0.0</scoreChange>
         <etaStatus>No event-time estimate supplied by native output</etaStatus>
       </tracking>
       <lifecycle>seam_candidate</lifecycle>
