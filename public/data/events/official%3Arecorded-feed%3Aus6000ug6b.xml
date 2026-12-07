@@ -1,0 +1,66 @@
+<?xml version='1.0' encoding='utf-8'?>
+<event id="official:recorded-feed:us6000ug6b" regime="seismic" recordKind="historical-observation" idStatus="provider-identity">
+      <phenomenon>Earthquake</phenomenon>
+      <eventStatus>reported-observation</eventStatus>
+      <localization level="observed-point">
+        <expectation centerRole="epicenter">
+          <region status="unresolved" />
+          <latitude unit="degrees" status="unresolved" />
+          <longitude unit="degrees" status="unresolved" />
+          <radius unit="km" status="unresolved" />
+        </expectation>
+        <eventLocation coordinateRole="epicenter">
+          <region status="unresolved" />
+          <country status="unresolved" />
+          <stateOrProvince status="unresolved" />
+          <cityOrLocality>120 km NNE of Cabodiongan, Philippines</cityOrLocality>
+          <latitude>13.6002</latitude>
+          <longitude>125.613</longitude>
+        </eventLocation>
+      </localization>
+      <progression>
+        <state status="unresolved" />
+        <publicRating status="unresolved" />
+        <coherence scale="0-1" status="unresolved" />
+        <reinforcementAcceleration status="unresolved" />
+        <trendDirection status="unresolved" />
+        <pointOfNoReturn status="unresolved" />
+        <history status="unavailable" />
+      </progression>
+      <track status="unresolved">
+        <direction status="unresolved" />
+        <speed status="unresolved" />
+        <observedUtc status="unresolved" />
+      </track>
+      <observation utc="2026-12-06T22:22:30.645000Z">
+        <magnitude type="mb">4.6</magnitude>
+        <depth unit="km">10</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/392/payload_text/@decoded/features/50">us6000ug6b</sourceRef>
+        <retainedOccurrenceCount>2</retainedOccurrenceCount>
+        <retainedReferences>
+          <sourcePath>/entries/392/payload_text/@decoded/features/50</sourcePath>
+          <sourcePath>/entries/392/payload_json/features/50</sourcePath>
+        </retainedReferences>
+      </observation>
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us6000ug6b" snapshotUtc="2026-12-07T03:48:53.034747+00:00">
+        <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
+        <officialRecords>
+          <record provider="USGS" eventId="us6000ug6b" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-07T03:47:49.806436Z" occurredUtc="2026-12-06T22:22:30.645000+00:00">
+            <title>M 4.6 - 120 km NNE of Cabodiongan, Philippines</title>
+            <latitude>13.6002</latitude>
+            <longitude>125.613</longitude>
+            <depthKm>10</depthKm>
+            <magnitude>4.6</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug6b</providerUrl>
+            <sourcePath>/entries/392/payload_text/@decoded/features/50</sourcePath>
+            <sourcePath>/entries/392/payload_json/features/50</sourcePath>
+          </record>
+        </officialRecords>
+        <seamClusters />
+        <matchBasis>No resolved native identity match in this capture</matchBasis>
+        <independence>Native and official sides use the same captured provider evidence; not independent detections.</independence>
+      </clusteredRecord>
+      <lifecycle>official_only</lifecycle>
+    <displayState>past</displayState></event>
+    

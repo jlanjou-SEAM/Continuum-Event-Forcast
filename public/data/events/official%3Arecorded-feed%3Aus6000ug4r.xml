@@ -13,9 +13,9 @@
           <region status="unresolved" />
           <country status="unresolved" />
           <stateOrProvince status="unresolved" />
-          <cityOrLocality>71 km NW of Baa, Indonesia</cityOrLocality>
-          <latitude>-10.248</latitude>
-          <longitude>122.6067</longitude>
+          <cityOrLocality>57 km NW of Baa, Indonesia</cityOrLocality>
+          <latitude>-10.3308</latitude>
+          <longitude>122.7149</longitude>
         </eventLocation>
       </localization>
       <progression>
@@ -32,19 +32,30 @@
         <speed status="unresolved" />
         <observedUtc status="unresolved" />
       </track>
-      <observation utc="2026-12-06T17:33:52.141000Z">
-        <magnitude type="mb">5.3</magnitude>
-        <depth unit="km">10</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/392/payload_text/@decoded/features/38">us6000ug4r</sourceRef>
+      <observation utc="2026-12-06T17:33:57.347000Z">
+        <magnitude type="mb">5.2</magnitude>
+        <depth unit="km">55.58</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/392/payload_text/@decoded/features/87">us6000ug4r</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/392/payload_text/@decoded/features/38</sourcePath>
-          <sourcePath>/entries/392/payload_json/features/38</sourcePath>
+          <sourcePath>/entries/392/payload_text/@decoded/features/87</sourcePath>
+          <sourcePath>/entries/392/payload_json/features/87</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us6000ug4r" snapshotUtc="2026-12-06T22:38:54.500381+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us6000ug4r" snapshotUtc="2026-12-07T03:48:53.034747+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="us6000ug4r" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-07T03:47:49.806436Z" occurredUtc="2026-12-06T17:33:57.347000+00:00">
+            <title>M 5.2 - 57 km NW of Baa, Indonesia</title>
+            <latitude>-10.3308</latitude>
+            <longitude>122.7149</longitude>
+            <depthKm>55.58</depthKm>
+            <magnitude>5.2</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug4r</providerUrl>
+            <sourcePath>/entries/392/payload_text/@decoded/features/87</sourcePath>
+            <sourcePath>/entries/392/payload_json/features/87</sourcePath>
+          </record>
           <record provider="USGS" eventId="us6000ug4r" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-06T22:37:51.181687Z" occurredUtc="2026-12-06T17:33:52.141000+00:00">
             <title>M 5.3 - 71 km NW of Baa, Indonesia</title>
             <latitude>-10.248</latitude>

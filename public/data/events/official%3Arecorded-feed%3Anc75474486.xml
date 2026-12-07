@@ -35,16 +35,27 @@
       <observation utc="2026-12-06T15:49:05.280000Z">
         <magnitude type="md">1.27</magnitude>
         <depth unit="km">5.40000009536743</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/392/payload_text/@decoded/features/55">nc75474486</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/392/payload_text/@decoded/features/104">nc75474486</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/392/payload_text/@decoded/features/55</sourcePath>
-          <sourcePath>/entries/392/payload_json/features/55</sourcePath>
+          <sourcePath>/entries/392/payload_text/@decoded/features/104</sourcePath>
+          <sourcePath>/entries/392/payload_json/features/104</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="nc75474486" snapshotUtc="2026-12-06T22:38:54.500381+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="nc75474486" snapshotUtc="2026-12-07T03:48:53.034747+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="nc75474486" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-07T03:47:49.806436Z" occurredUtc="2026-12-06T15:49:05.280000+00:00">
+            <title>M 1.3 - 5 km WNW of Cholame, CA</title>
+            <latitude>35.7481651306152</latitude>
+            <longitude>-120.347999572754</longitude>
+            <depthKm>5.40000009536743</depthKm>
+            <magnitude>1.27</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/nc75474486</providerUrl>
+            <sourcePath>/entries/392/payload_text/@decoded/features/104</sourcePath>
+            <sourcePath>/entries/392/payload_json/features/104</sourcePath>
+          </record>
           <record provider="USGS" eventId="nc75474486" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-06T22:37:51.181687Z" occurredUtc="2026-12-06T15:49:05.280000+00:00">
             <title>M 1.3 - 5 km WNW of Cholame, CA</title>
             <latitude>35.7481651306152</latitude>

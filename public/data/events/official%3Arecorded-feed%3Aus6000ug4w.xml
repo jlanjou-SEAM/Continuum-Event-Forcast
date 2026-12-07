@@ -35,16 +35,27 @@
       <observation utc="2026-12-06T18:31:24.661000Z">
         <magnitude type="mb">5</magnitude>
         <depth unit="km">10</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/392/payload_text/@decoded/features/32">us6000ug4w</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/392/payload_text/@decoded/features/81">us6000ug4w</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/392/payload_text/@decoded/features/32</sourcePath>
-          <sourcePath>/entries/392/payload_json/features/32</sourcePath>
+          <sourcePath>/entries/392/payload_text/@decoded/features/81</sourcePath>
+          <sourcePath>/entries/392/payload_json/features/81</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us6000ug4w" snapshotUtc="2026-12-06T22:38:54.500381+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us6000ug4w" snapshotUtc="2026-12-07T03:48:53.034747+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="us6000ug4w" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-07T03:47:49.806436Z" occurredUtc="2026-12-06T18:31:24.661000+00:00">
+            <title>M 5.0 - west of the Galapagos Islands</title>
+            <latitude>2.1259</latitude>
+            <longitude>-99.14</longitude>
+            <depthKm>10</depthKm>
+            <magnitude>5</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug4w</providerUrl>
+            <sourcePath>/entries/392/payload_text/@decoded/features/81</sourcePath>
+            <sourcePath>/entries/392/payload_json/features/81</sourcePath>
+          </record>
           <record provider="USGS" eventId="us6000ug4w" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-06T22:37:51.181687Z" occurredUtc="2026-12-06T18:31:24.661000+00:00">
             <title>M 5.0 - west of the Galapagos Islands</title>
             <latitude>2.1259</latitude>

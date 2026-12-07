@@ -35,16 +35,27 @@
       <observation utc="2026-12-06T20:49:40.313000Z">
         <magnitude type="ml">1.9</magnitude>
         <depth unit="km">33</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/392/payload_text/@decoded/features/10">aka2026ydtcer</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/392/payload_text/@decoded/features/59">aka2026ydtcer</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/392/payload_text/@decoded/features/10</sourcePath>
-          <sourcePath>/entries/392/payload_json/features/10</sourcePath>
+          <sourcePath>/entries/392/payload_text/@decoded/features/59</sourcePath>
+          <sourcePath>/entries/392/payload_json/features/59</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026ydtcer" snapshotUtc="2026-12-06T22:38:54.500381+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026ydtcer" snapshotUtc="2026-12-07T03:48:53.034747+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="aka2026ydtcer" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-07T03:47:49.806436Z" occurredUtc="2026-12-06T20:49:40.313000+00:00">
+            <title>M 1.9 - 3 km W of Houston, Alaska</title>
+            <latitude>61.633</latitude>
+            <longitude>-149.892</longitude>
+            <depthKm>33</depthKm>
+            <magnitude>1.9</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ydtcer</providerUrl>
+            <sourcePath>/entries/392/payload_text/@decoded/features/59</sourcePath>
+            <sourcePath>/entries/392/payload_json/features/59</sourcePath>
+          </record>
           <record provider="USGS" eventId="aka2026ydtcer" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-06T22:37:51.181687Z" occurredUtc="2026-12-06T20:49:40.313000+00:00">
             <title>M 1.9 - 3 km W of Houston, Alaska</title>
             <latitude>61.633</latitude>

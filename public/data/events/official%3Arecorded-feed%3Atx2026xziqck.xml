@@ -35,16 +35,27 @@
       <observation utc="2026-12-06T13:49:25.227000Z">
         <magnitude type="ml">2.7</magnitude>
         <depth unit="km">7.9071</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/392/payload_text/@decoded/features/75">tx2026xziqck</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/392/payload_text/@decoded/features/124">tx2026xziqck</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/392/payload_text/@decoded/features/75</sourcePath>
-          <sourcePath>/entries/392/payload_json/features/75</sourcePath>
+          <sourcePath>/entries/392/payload_text/@decoded/features/124</sourcePath>
+          <sourcePath>/entries/392/payload_json/features/124</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="tx2026xziqck" snapshotUtc="2026-12-06T22:38:54.500381+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="tx2026xziqck" snapshotUtc="2026-12-07T03:48:53.034747+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="tx2026xziqck" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-07T03:47:49.806436Z" occurredUtc="2026-12-06T13:49:25.227000+00:00">
+            <title>M 2.7 - 37 km W of Mentone, Texas</title>
+            <latitude>31.714</latitude>
+            <longitude>-103.994</longitude>
+            <depthKm>7.9071</depthKm>
+            <magnitude>2.7</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/tx2026xziqck</providerUrl>
+            <sourcePath>/entries/392/payload_text/@decoded/features/124</sourcePath>
+            <sourcePath>/entries/392/payload_json/features/124</sourcePath>
+          </record>
           <record provider="USGS" eventId="tx2026xziqck" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-06T22:37:51.181687Z" occurredUtc="2026-12-06T13:49:25.227000+00:00">
             <title>M 2.7 - 37 km W of Mentone, Texas</title>
             <latitude>31.714</latitude>
