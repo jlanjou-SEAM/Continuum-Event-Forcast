@@ -1,0 +1,66 @@
+<?xml version='1.0' encoding='utf-8'?>
+<event id="official:recorded-feed:hv75081602" regime="seismic" recordKind="historical-observation" idStatus="provider-identity">
+      <phenomenon>Earthquake</phenomenon>
+      <eventStatus>reported-observation</eventStatus>
+      <localization level="observed-point">
+        <expectation centerRole="epicenter">
+          <region status="unresolved" />
+          <latitude unit="degrees" status="unresolved" />
+          <longitude unit="degrees" status="unresolved" />
+          <radius unit="km" status="unresolved" />
+        </expectation>
+        <eventLocation coordinateRole="epicenter">
+          <region status="unresolved" />
+          <country status="unresolved" />
+          <stateOrProvince status="unresolved" />
+          <cityOrLocality>5 km W of Kailua-Kona, Hawaii</cityOrLocality>
+          <latitude>19.6364994049072</latitude>
+          <longitude>-156.054992675781</longitude>
+        </eventLocation>
+      </localization>
+      <progression>
+        <state status="unresolved" />
+        <publicRating status="unresolved" />
+        <coherence scale="0-1" status="unresolved" />
+        <reinforcementAcceleration status="unresolved" />
+        <trendDirection status="unresolved" />
+        <pointOfNoReturn status="unresolved" />
+        <history status="unavailable" />
+      </progression>
+      <track status="unresolved">
+        <direction status="unresolved" />
+        <speed status="unresolved" />
+        <observedUtc status="unresolved" />
+      </track>
+      <observation utc="2026-12-07T03:52:56.220000Z">
+        <magnitude type="md">1.74</magnitude>
+        <depth unit="km">10.5600004196167</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/393/payload_text/@decoded/features/88">hv75081602</sourceRef>
+        <retainedOccurrenceCount>2</retainedOccurrenceCount>
+        <retainedReferences>
+          <sourcePath>/entries/393/payload_text/@decoded/features/88</sourcePath>
+          <sourcePath>/entries/393/payload_json/features/88</sourcePath>
+        </retainedReferences>
+      </observation>
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="hv75081602" snapshotUtc="2026-12-07T14:19:00.483769+00:00">
+        <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
+        <officialRecords>
+          <record provider="USGS" eventId="hv75081602" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-07T14:18:05.320659Z" occurredUtc="2026-12-07T03:52:56.220000+00:00">
+            <title>M 1.7 - 5 km W of Kailua-Kona, Hawaii</title>
+            <latitude>19.6364994049072</latitude>
+            <longitude>-156.054992675781</longitude>
+            <depthKm>10.5600004196167</depthKm>
+            <magnitude>1.74</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/hv75081602</providerUrl>
+            <sourcePath>/entries/393/payload_text/@decoded/features/88</sourcePath>
+            <sourcePath>/entries/393/payload_json/features/88</sourcePath>
+          </record>
+        </officialRecords>
+        <seamClusters />
+        <matchBasis>No resolved native identity match in this capture</matchBasis>
+        <independence>Native and official sides use the same captured provider evidence; not independent detections.</independence>
+      </clusteredRecord>
+      <lifecycle>official_only</lifecycle>
+    <displayState>past</displayState></event>
+    

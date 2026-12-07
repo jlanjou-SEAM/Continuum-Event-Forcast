@@ -35,18 +35,27 @@
       <observation utc="2026-12-07T03:11:35.252000Z">
         <magnitude type="ml">1.5</magnitude>
         <depth unit="km">5</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/392/payload_text/@decoded/features/5">aka2026yefvix</sourceRef>
-        <retainedOccurrenceCount>4</retainedOccurrenceCount>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/393/payload_text/@decoded/features/95">aka2026yefvix</sourceRef>
+        <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/392/payload_text/@decoded/features/5</sourcePath>
-          <sourcePath>/entries/392/payload_json/features/5</sourcePath>
-          <sourcePath>/entries/393/payload_text/@decoded/features/5</sourcePath>
-          <sourcePath>/entries/393/payload_json/features/5</sourcePath>
+          <sourcePath>/entries/393/payload_text/@decoded/features/95</sourcePath>
+          <sourcePath>/entries/393/payload_json/features/95</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026yefvix" snapshotUtc="2026-12-07T03:48:53.034747+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026yefvix" snapshotUtc="2026-12-07T14:19:00.483769+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="aka2026yefvix" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-07T14:18:05.320659Z" occurredUtc="2026-12-07T03:11:35.252000+00:00">
+            <title>M 1.5 - 63 km E of Port Alsworth, Alaska</title>
+            <latitude>60.245</latitude>
+            <longitude>-153.173</longitude>
+            <depthKm>5</depthKm>
+            <magnitude>1.5</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yefvix</providerUrl>
+            <sourcePath>/entries/393/payload_text/@decoded/features/95</sourcePath>
+            <sourcePath>/entries/393/payload_json/features/95</sourcePath>
+          </record>
           <record provider="USGS" eventId="aka2026yefvix" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-07T03:47:49.806436Z" occurredUtc="2026-12-07T03:11:35.252000+00:00">
             <title>M 1.5 - 63 km E of Port Alsworth, Alaska</title>
             <latitude>60.245</latitude>

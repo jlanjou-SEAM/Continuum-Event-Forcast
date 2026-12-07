@@ -1,0 +1,79 @@
+<?xml version='1.0' encoding='utf-8'?>
+<event id="official:recorded-feed:aka2026yfahpb" regime="seismic" recordKind="historical-observation" idStatus="provider-identity">
+      <phenomenon>Earthquake</phenomenon>
+      <eventStatus>reported-observation</eventStatus>
+      <localization level="observed-point">
+        <expectation centerRole="epicenter">
+          <region status="unresolved" />
+          <latitude unit="degrees" status="unresolved" />
+          <longitude unit="degrees" status="unresolved" />
+          <radius unit="km" status="unresolved" />
+        </expectation>
+        <eventLocation coordinateRole="epicenter">
+          <region status="unresolved" />
+          <country status="unresolved" />
+          <stateOrProvince status="unresolved" />
+          <cityOrLocality>13 km NNW of Chickaloon, Alaska</cityOrLocality>
+          <latitude>61.916</latitude>
+          <longitude>-148.524</longitude>
+        </eventLocation>
+      </localization>
+      <progression>
+        <state status="unresolved" />
+        <publicRating status="unresolved" />
+        <coherence scale="0-1" status="unresolved" />
+        <reinforcementAcceleration status="unresolved" />
+        <trendDirection status="unresolved" />
+        <pointOfNoReturn status="unresolved" />
+        <history status="unavailable" />
+      </progression>
+      <track status="unresolved">
+        <direction status="unresolved" />
+        <speed status="unresolved" />
+        <observedUtc status="unresolved" />
+      </track>
+      <observation utc="2026-12-07T13:25:25.700000Z">
+        <magnitude type="ml">1</magnitude>
+        <depth unit="km">24.3</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/393/payload_text/@decoded/features/3">aka2026yfahpb</sourceRef>
+        <retainedOccurrenceCount>4</retainedOccurrenceCount>
+        <retainedReferences>
+          <sourcePath>/entries/393/payload_text/@decoded/features/3</sourcePath>
+          <sourcePath>/entries/393/payload_json/features/3</sourcePath>
+          <sourcePath>/entries/394/payload_text/@decoded/features/3</sourcePath>
+          <sourcePath>/entries/394/payload_json/features/3</sourcePath>
+        </retainedReferences>
+      </observation>
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026yfahpb" snapshotUtc="2026-12-07T14:19:00.483769+00:00">
+        <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
+        <officialRecords>
+          <record provider="USGS" eventId="aka2026yfahpb" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-07T14:18:05.320659Z" occurredUtc="2026-12-07T13:25:25.700000+00:00">
+            <title>M 1.0 - 13 km NNW of Chickaloon, Alaska</title>
+            <latitude>61.916</latitude>
+            <longitude>-148.524</longitude>
+            <depthKm>24.3</depthKm>
+            <magnitude>1</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yfahpb</providerUrl>
+            <sourcePath>/entries/393/payload_text/@decoded/features/3</sourcePath>
+            <sourcePath>/entries/393/payload_json/features/3</sourcePath>
+          </record>
+          <record provider="USGS" eventId="aka2026yfahpb" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_hour.geojson" capturedUtc="2026-12-07T14:18:05.320551Z" occurredUtc="2026-12-07T13:25:25.700000+00:00">
+            <title>M 1.0 - 13 km NNW of Chickaloon, Alaska</title>
+            <latitude>61.916</latitude>
+            <longitude>-148.524</longitude>
+            <depthKm>24.3</depthKm>
+            <magnitude>1</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yfahpb</providerUrl>
+            <sourcePath>/entries/394/payload_text/@decoded/features/3</sourcePath>
+            <sourcePath>/entries/394/payload_json/features/3</sourcePath>
+          </record>
+        </officialRecords>
+        <seamClusters />
+        <matchBasis>No resolved native identity match in this capture</matchBasis>
+        <independence>Native and official sides use the same captured provider evidence; not independent detections.</independence>
+      </clusteredRecord>
+      <lifecycle>official_only</lifecycle>
+    <displayState>past</displayState></event>
+    

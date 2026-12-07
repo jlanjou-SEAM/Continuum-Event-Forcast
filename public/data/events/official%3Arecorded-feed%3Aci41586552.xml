@@ -14,8 +14,8 @@
           <country status="unresolved" />
           <stateOrProvince status="unresolved" />
           <cityOrLocality>11 km ENE of Ridgecrest, CA</cityOrLocality>
-          <latitude>35.67017</latitude>
-          <longitude>-117.56883</longitude>
+          <latitude>35.66833</latitude>
+          <longitude>-117.56533</longitude>
         </eventLocation>
       </localization>
       <progression>
@@ -32,19 +32,30 @@
         <speed status="unresolved" />
         <observedUtc status="unresolved" />
       </track>
-      <observation utc="2026-12-07T00:01:30Z">
+      <observation utc="2026-12-07T00:01:29.920000Z">
         <magnitude type="ml">0.77</magnitude>
-        <depth unit="km">4.95</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/392/payload_text/@decoded/features/34">ci41586552</sourceRef>
+        <depth unit="km">8.85</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/393/payload_text/@decoded/features/126">ci41586552</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/392/payload_text/@decoded/features/34</sourcePath>
-          <sourcePath>/entries/392/payload_json/features/34</sourcePath>
+          <sourcePath>/entries/393/payload_text/@decoded/features/126</sourcePath>
+          <sourcePath>/entries/393/payload_json/features/126</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41586552" snapshotUtc="2026-12-07T03:48:53.034747+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41586552" snapshotUtc="2026-12-07T14:19:00.483769+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="ci41586552" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-07T14:18:05.320659Z" occurredUtc="2026-12-07T00:01:29.920000+00:00">
+            <title>M 0.8 - 11 km ENE of Ridgecrest, CA</title>
+            <latitude>35.66833</latitude>
+            <longitude>-117.56533</longitude>
+            <depthKm>8.85</depthKm>
+            <magnitude>0.77</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/ci41586552</providerUrl>
+            <sourcePath>/entries/393/payload_text/@decoded/features/126</sourcePath>
+            <sourcePath>/entries/393/payload_json/features/126</sourcePath>
+          </record>
           <record provider="USGS" eventId="ci41586552" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-07T03:47:49.806436Z" occurredUtc="2026-12-07T00:01:30+00:00">
             <title>M 0.8 - 11 km ENE of Ridgecrest, CA</title>
             <latitude>35.67017</latitude>

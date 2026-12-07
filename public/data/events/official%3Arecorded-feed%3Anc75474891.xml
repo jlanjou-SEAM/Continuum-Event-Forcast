@@ -1,0 +1,79 @@
+<?xml version='1.0' encoding='utf-8'?>
+<event id="official:recorded-feed:nc75474891" regime="seismic" recordKind="historical-observation" idStatus="provider-identity">
+      <phenomenon>Earthquake</phenomenon>
+      <eventStatus>reported-observation</eventStatus>
+      <localization level="observed-point">
+        <expectation centerRole="epicenter">
+          <region status="unresolved" />
+          <latitude unit="degrees" status="unresolved" />
+          <longitude unit="degrees" status="unresolved" />
+          <radius unit="km" status="unresolved" />
+        </expectation>
+        <eventLocation coordinateRole="epicenter">
+          <region status="unresolved" />
+          <country status="unresolved" />
+          <stateOrProvince status="unresolved" />
+          <cityOrLocality>3 km E of Hayward, CA</cityOrLocality>
+          <latitude>37.6398315429688</latitude>
+          <longitude>-122.04467010498</longitude>
+        </eventLocation>
+      </localization>
+      <progression>
+        <state status="unresolved" />
+        <publicRating status="unresolved" />
+        <coherence scale="0-1" status="unresolved" />
+        <reinforcementAcceleration status="unresolved" />
+        <trendDirection status="unresolved" />
+        <pointOfNoReturn status="unresolved" />
+        <history status="unavailable" />
+      </progression>
+      <track status="unresolved">
+        <direction status="unresolved" />
+        <speed status="unresolved" />
+        <observedUtc status="unresolved" />
+      </track>
+      <observation utc="2026-12-07T13:36:10.400000Z">
+        <magnitude type="md">1.84</magnitude>
+        <depth unit="km">4.5</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/393/payload_text/@decoded/features/1">nc75474891</sourceRef>
+        <retainedOccurrenceCount>4</retainedOccurrenceCount>
+        <retainedReferences>
+          <sourcePath>/entries/393/payload_text/@decoded/features/1</sourcePath>
+          <sourcePath>/entries/393/payload_json/features/1</sourcePath>
+          <sourcePath>/entries/394/payload_text/@decoded/features/1</sourcePath>
+          <sourcePath>/entries/394/payload_json/features/1</sourcePath>
+        </retainedReferences>
+      </observation>
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="nc75474891" snapshotUtc="2026-12-07T14:19:00.483769+00:00">
+        <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
+        <officialRecords>
+          <record provider="USGS" eventId="nc75474891" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-07T14:18:05.320659Z" occurredUtc="2026-12-07T13:36:10.400000+00:00">
+            <title>M 1.8 - 3 km E of Hayward, CA</title>
+            <latitude>37.6398315429688</latitude>
+            <longitude>-122.04467010498</longitude>
+            <depthKm>4.5</depthKm>
+            <magnitude>1.84</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/nc75474891</providerUrl>
+            <sourcePath>/entries/393/payload_text/@decoded/features/1</sourcePath>
+            <sourcePath>/entries/393/payload_json/features/1</sourcePath>
+          </record>
+          <record provider="USGS" eventId="nc75474891" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_hour.geojson" capturedUtc="2026-12-07T14:18:05.320551Z" occurredUtc="2026-12-07T13:36:10.400000+00:00">
+            <title>M 1.8 - 3 km E of Hayward, CA</title>
+            <latitude>37.6398315429688</latitude>
+            <longitude>-122.04467010498</longitude>
+            <depthKm>4.5</depthKm>
+            <magnitude>1.84</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/nc75474891</providerUrl>
+            <sourcePath>/entries/394/payload_text/@decoded/features/1</sourcePath>
+            <sourcePath>/entries/394/payload_json/features/1</sourcePath>
+          </record>
+        </officialRecords>
+        <seamClusters />
+        <matchBasis>No resolved native identity match in this capture</matchBasis>
+        <independence>Native and official sides use the same captured provider evidence; not independent detections.</independence>
+      </clusteredRecord>
+      <lifecycle>official_only</lifecycle>
+    <displayState>past</displayState></event>
+    
