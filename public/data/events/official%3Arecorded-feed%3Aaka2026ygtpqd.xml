@@ -1,0 +1,66 @@
+<?xml version='1.0' encoding='utf-8'?>
+<event id="official:recorded-feed:aka2026ygtpqd" regime="seismic" recordKind="historical-observation" idStatus="provider-identity">
+      <phenomenon>Earthquake</phenomenon>
+      <eventStatus>reported-observation</eventStatus>
+      <localization level="observed-point">
+        <expectation centerRole="epicenter">
+          <region status="unresolved" />
+          <latitude unit="degrees" status="unresolved" />
+          <longitude unit="degrees" status="unresolved" />
+          <radius unit="km" status="unresolved" />
+        </expectation>
+        <eventLocation coordinateRole="epicenter">
+          <region status="unresolved" />
+          <country status="unresolved" />
+          <stateOrProvince status="unresolved" />
+          <cityOrLocality>21 km SW of Minto, Alaska</cityOrLocality>
+          <latitude>65.04</latitude>
+          <longitude>-149.737</longitude>
+        </eventLocation>
+      </localization>
+      <progression>
+        <state status="unresolved" />
+        <publicRating status="unresolved" />
+        <coherence scale="0-1" status="unresolved" />
+        <reinforcementAcceleration status="unresolved" />
+        <trendDirection status="unresolved" />
+        <pointOfNoReturn status="unresolved" />
+        <history status="unavailable" />
+      </progression>
+      <track status="unresolved">
+        <direction status="unresolved" />
+        <speed status="unresolved" />
+        <observedUtc status="unresolved" />
+      </track>
+      <observation utc="2026-12-08T12:04:11.392000Z">
+        <magnitude type="ml">1.5</magnitude>
+        <depth unit="km">13.4</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/391/payload_text/@decoded/features/20">aka2026ygtpqd</sourceRef>
+        <retainedOccurrenceCount>2</retainedOccurrenceCount>
+        <retainedReferences>
+          <sourcePath>/entries/391/payload_text/@decoded/features/20</sourcePath>
+          <sourcePath>/entries/391/payload_json/features/20</sourcePath>
+        </retainedReferences>
+      </observation>
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026ygtpqd" snapshotUtc="2026-12-08T14:55:30.085930+00:00">
+        <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
+        <officialRecords>
+          <record provider="USGS" eventId="aka2026ygtpqd" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-08T14:54:34.656795Z" occurredUtc="2026-12-08T12:04:11.392000+00:00">
+            <title>M 1.5 - 21 km SW of Minto, Alaska</title>
+            <latitude>65.04</latitude>
+            <longitude>-149.737</longitude>
+            <depthKm>13.4</depthKm>
+            <magnitude>1.5</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ygtpqd</providerUrl>
+            <sourcePath>/entries/391/payload_text/@decoded/features/20</sourcePath>
+            <sourcePath>/entries/391/payload_json/features/20</sourcePath>
+          </record>
+        </officialRecords>
+        <seamClusters />
+        <matchBasis>No resolved native identity match in this capture</matchBasis>
+        <independence>Native and official sides use the same captured provider evidence; not independent detections.</independence>
+      </clusteredRecord>
+      <lifecycle>official_only</lifecycle>
+    <displayState>past</displayState></event>
+    

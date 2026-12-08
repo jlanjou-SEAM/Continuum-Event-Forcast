@@ -35,16 +35,27 @@
       <observation utc="2026-12-07T18:21:25.139000Z">
         <magnitude type="ml">2.1</magnitude>
         <depth unit="km">5</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/391/payload_text/@decoded/features/80">aka2026yfkefm</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/391/payload_text/@decoded/features/191">aka2026yfkefm</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/391/payload_text/@decoded/features/80</sourcePath>
-          <sourcePath>/entries/391/payload_json/features/80</sourcePath>
+          <sourcePath>/entries/391/payload_text/@decoded/features/191</sourcePath>
+          <sourcePath>/entries/391/payload_json/features/191</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026yfkefm" snapshotUtc="2026-12-08T03:40:36.788037+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026yfkefm" snapshotUtc="2026-12-08T14:55:30.085930+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="aka2026yfkefm" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-08T14:54:34.656795Z" occurredUtc="2026-12-07T18:21:25.139000+00:00">
+            <title>M 2.1 - 43 km SSE of Denali National Park, Alaska</title>
+            <latitude>63.182</latitude>
+            <longitude>-151.401</longitude>
+            <depthKm>5</depthKm>
+            <magnitude>2.1</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yfkefm</providerUrl>
+            <sourcePath>/entries/391/payload_text/@decoded/features/191</sourcePath>
+            <sourcePath>/entries/391/payload_json/features/191</sourcePath>
+          </record>
           <record provider="USGS" eventId="aka2026yfkefm" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-08T03:39:40.246376Z" occurredUtc="2026-12-07T18:21:25.139000+00:00">
             <title>M 2.1 - 43 km SSE of Denali National Park, Alaska</title>
             <latitude>63.182</latitude>

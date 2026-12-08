@@ -35,16 +35,27 @@
       <observation utc="2026-12-07T21:15:13.600000Z">
         <magnitude type="md">1.69</magnitude>
         <depth unit="km">9.8100004196167</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/391/payload_text/@decoded/features/42">nc75475096</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/391/payload_text/@decoded/features/153">nc75475096</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/391/payload_text/@decoded/features/42</sourcePath>
-          <sourcePath>/entries/391/payload_json/features/42</sourcePath>
+          <sourcePath>/entries/391/payload_text/@decoded/features/153</sourcePath>
+          <sourcePath>/entries/391/payload_json/features/153</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="nc75475096" snapshotUtc="2026-12-08T03:40:36.788037+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="nc75475096" snapshotUtc="2026-12-08T14:55:30.085930+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="nc75475096" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-08T14:54:34.656795Z" occurredUtc="2026-12-07T21:15:13.600000+00:00">
+            <title>M 1.7 - 8 km N of Lake Pillsbury, CA</title>
+            <latitude>39.4798316955566</latitude>
+            <longitude>-122.95532989502</longitude>
+            <depthKm>9.8100004196167</depthKm>
+            <magnitude>1.69</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/nc75475096</providerUrl>
+            <sourcePath>/entries/391/payload_text/@decoded/features/153</sourcePath>
+            <sourcePath>/entries/391/payload_json/features/153</sourcePath>
+          </record>
           <record provider="USGS" eventId="nc75475096" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-08T03:39:40.246376Z" occurredUtc="2026-12-07T21:15:13.600000+00:00">
             <title>M 1.7 - 8 km N of Lake Pillsbury, CA</title>
             <latitude>39.4798316955566</latitude>

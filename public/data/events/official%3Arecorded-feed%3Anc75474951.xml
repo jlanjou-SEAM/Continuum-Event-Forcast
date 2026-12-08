@@ -35,16 +35,27 @@
       <observation utc="2026-12-07T16:01:31.180000Z">
         <magnitude type="md">1.87</magnitude>
         <depth unit="km">8.28999996185303</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/391/payload_text/@decoded/features/100">nc75474951</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/391/payload_text/@decoded/features/211">nc75474951</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/391/payload_text/@decoded/features/100</sourcePath>
-          <sourcePath>/entries/391/payload_json/features/100</sourcePath>
+          <sourcePath>/entries/391/payload_text/@decoded/features/211</sourcePath>
+          <sourcePath>/entries/391/payload_json/features/211</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="nc75474951" snapshotUtc="2026-12-08T03:40:36.788037+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="nc75474951" snapshotUtc="2026-12-08T14:55:30.085930+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="nc75474951" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-08T14:54:34.656795Z" occurredUtc="2026-12-07T16:01:31.180000+00:00">
+            <title>M 1.9 - 5 km SE of Bishop, CA</title>
+            <latitude>37.3395004272461</latitude>
+            <longitude>-118.34733581543</longitude>
+            <depthKm>8.28999996185303</depthKm>
+            <magnitude>1.87</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/nc75474951</providerUrl>
+            <sourcePath>/entries/391/payload_text/@decoded/features/211</sourcePath>
+            <sourcePath>/entries/391/payload_json/features/211</sourcePath>
+          </record>
           <record provider="USGS" eventId="nc75474951" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-08T03:39:40.246376Z" occurredUtc="2026-12-07T16:01:31.180000+00:00">
             <title>M 1.9 - 5 km SE of Bishop, CA</title>
             <latitude>37.3395004272461</latitude>

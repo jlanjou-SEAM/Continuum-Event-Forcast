@@ -35,18 +35,27 @@
       <observation utc="2026-12-08T02:49:12.082000Z">
         <magnitude type="ml">2.2</magnitude>
         <depth unit="km">81.2</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/391/payload_text/@decoded/features/3">aka2026ygbcmv</sourceRef>
-        <retainedOccurrenceCount>4</retainedOccurrenceCount>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/391/payload_text/@decoded/features/113">aka2026ygbcmv</sourceRef>
+        <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/391/payload_text/@decoded/features/3</sourcePath>
-          <sourcePath>/entries/391/payload_json/features/3</sourcePath>
-          <sourcePath>/entries/392/payload_text/@decoded/features/3</sourcePath>
-          <sourcePath>/entries/392/payload_json/features/3</sourcePath>
+          <sourcePath>/entries/391/payload_text/@decoded/features/113</sourcePath>
+          <sourcePath>/entries/391/payload_json/features/113</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026ygbcmv" snapshotUtc="2026-12-08T03:40:36.788037+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026ygbcmv" snapshotUtc="2026-12-08T14:55:30.085930+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="aka2026ygbcmv" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-08T14:54:34.656795Z" occurredUtc="2026-12-08T02:49:12.082000+00:00">
+            <title>M 2.2 - 27 km SW of Petersville, Alaska</title>
+            <latitude>62.297</latitude>
+            <longitude>-151.069</longitude>
+            <depthKm>81.2</depthKm>
+            <magnitude>2.2</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ygbcmv</providerUrl>
+            <sourcePath>/entries/391/payload_text/@decoded/features/113</sourcePath>
+            <sourcePath>/entries/391/payload_json/features/113</sourcePath>
+          </record>
           <record provider="USGS" eventId="aka2026ygbcmv" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-08T03:39:40.246376Z" occurredUtc="2026-12-08T02:49:12.082000+00:00">
             <title>M 2.2 - 27 km SW of Petersville, Alaska</title>
             <latitude>62.297</latitude>

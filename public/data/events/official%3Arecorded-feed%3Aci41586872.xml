@@ -35,16 +35,27 @@
       <observation utc="2026-12-07T19:36:47.470000Z">
         <magnitude type="ml">2.97</magnitude>
         <depth unit="km">8.4</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/391/payload_text/@decoded/features/62">ci41586872</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/391/payload_text/@decoded/features/173">ci41586872</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/391/payload_text/@decoded/features/62</sourcePath>
-          <sourcePath>/entries/391/payload_json/features/62</sourcePath>
+          <sourcePath>/entries/391/payload_text/@decoded/features/173</sourcePath>
+          <sourcePath>/entries/391/payload_json/features/173</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41586872" snapshotUtc="2026-12-08T03:40:36.788037+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41586872" snapshotUtc="2026-12-08T14:55:30.085930+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="ci41586872" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-08T14:54:34.656795Z" occurredUtc="2026-12-07T19:36:47.470000+00:00">
+            <title>M 3.0 - 11 km SSW of Lucerne Valley, CA</title>
+            <latitude>34.356</latitude>
+            <longitude>-117.01733</longitude>
+            <depthKm>8.4</depthKm>
+            <magnitude>2.97</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/ci41586872</providerUrl>
+            <sourcePath>/entries/391/payload_text/@decoded/features/173</sourcePath>
+            <sourcePath>/entries/391/payload_json/features/173</sourcePath>
+          </record>
           <record provider="USGS" eventId="ci41586872" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-08T03:39:40.246376Z" occurredUtc="2026-12-07T19:36:47.470000+00:00">
             <title>M 3.0 - 11 km SSW of Lucerne Valley, CA</title>
             <latitude>34.356</latitude>

@@ -35,16 +35,27 @@
       <observation utc="2026-12-07T15:40:00.085000Z">
         <magnitude type="ml">2.5</magnitude>
         <depth unit="km">10</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/391/payload_text/@decoded/features/106">us6000ugpw</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/391/payload_text/@decoded/features/217">us6000ugpw</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/391/payload_text/@decoded/features/106</sourcePath>
-          <sourcePath>/entries/391/payload_json/features/106</sourcePath>
+          <sourcePath>/entries/391/payload_text/@decoded/features/217</sourcePath>
+          <sourcePath>/entries/391/payload_json/features/217</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us6000ugpw" snapshotUtc="2026-12-08T03:40:36.788037+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us6000ugpw" snapshotUtc="2026-12-08T14:55:30.085930+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="us6000ugpw" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-08T14:54:34.656795Z" occurredUtc="2026-12-07T15:40:00.085000+00:00">
+            <title>M 2.5 - 11 km SW of Grace, Idaho</title>
+            <latitude>42.513</latitude>
+            <longitude>-111.8381</longitude>
+            <depthKm>10</depthKm>
+            <magnitude>2.5</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugpw</providerUrl>
+            <sourcePath>/entries/391/payload_text/@decoded/features/217</sourcePath>
+            <sourcePath>/entries/391/payload_json/features/217</sourcePath>
+          </record>
           <record provider="USGS" eventId="us6000ugpw" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-08T03:39:40.246376Z" occurredUtc="2026-12-07T15:40:00.085000+00:00">
             <title>M 2.5 - 11 km SW of Grace, Idaho</title>
             <latitude>42.513</latitude>
