@@ -13,9 +13,9 @@
           <region status="unresolved" />
           <country status="unresolved" />
           <stateOrProvince status="unresolved" />
-          <cityOrLocality>95 km SE of Kingston, Nevada</cityOrLocality>
-          <latitude>38.5772</latitude>
-          <longitude>-116.329</longitude>
+          <cityOrLocality>76 km ENE of Tonopah, Nevada</cityOrLocality>
+          <latitude>38.4473</latitude>
+          <longitude>-116.5</longitude>
         </eventLocation>
       </localization>
       <progression>
@@ -32,19 +32,30 @@
         <speed status="unresolved" />
         <observedUtc status="unresolved" />
       </track>
-      <observation utc="2026-12-07T06:55:03.684000Z">
-        <magnitude type="ml">1.92</magnitude>
-        <depth unit="km">0.2648</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/393/payload_text/@decoded/features/53">nn00927900</sourceRef>
+      <observation utc="2026-12-07T06:55:06.100000Z">
+        <magnitude type="ml">1.54</magnitude>
+        <depth unit="km">8.6787</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/391/payload_text/@decoded/features/196">nn00927900</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/393/payload_text/@decoded/features/53</sourcePath>
-          <sourcePath>/entries/393/payload_json/features/53</sourcePath>
+          <sourcePath>/entries/391/payload_text/@decoded/features/196</sourcePath>
+          <sourcePath>/entries/391/payload_json/features/196</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="nn00927900" snapshotUtc="2026-12-07T14:19:00.483769+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="nn00927900" snapshotUtc="2026-12-08T03:40:36.788037+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="nn00927900" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-08T03:39:40.246376Z" occurredUtc="2026-12-07T06:55:06.100000+00:00">
+            <title>M 1.5 - 76 km ENE of Tonopah, Nevada</title>
+            <latitude>38.4473</latitude>
+            <longitude>-116.5</longitude>
+            <depthKm>8.6787</depthKm>
+            <magnitude>1.54</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/nn00927900</providerUrl>
+            <sourcePath>/entries/391/payload_text/@decoded/features/196</sourcePath>
+            <sourcePath>/entries/391/payload_json/features/196</sourcePath>
+          </record>
           <record provider="USGS" eventId="nn00927900" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-07T14:18:05.320659Z" occurredUtc="2026-12-07T06:55:03.684000+00:00">
             <title>M 1.9 - 95 km SE of Kingston, Nevada</title>
             <latitude>38.5772</latitude>

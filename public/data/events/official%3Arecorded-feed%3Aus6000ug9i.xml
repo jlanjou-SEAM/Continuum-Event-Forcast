@@ -35,16 +35,27 @@
       <observation utc="2026-12-07T12:22:31.600000Z">
         <magnitude type="mb">4.6</magnitude>
         <depth unit="km">146.96</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/393/payload_text/@decoded/features/7">us6000ug9i</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/391/payload_text/@decoded/features/141">us6000ug9i</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/393/payload_text/@decoded/features/7</sourcePath>
-          <sourcePath>/entries/393/payload_json/features/7</sourcePath>
+          <sourcePath>/entries/391/payload_text/@decoded/features/141</sourcePath>
+          <sourcePath>/entries/391/payload_json/features/141</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us6000ug9i" snapshotUtc="2026-12-07T14:19:00.483769+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us6000ug9i" snapshotUtc="2026-12-08T03:40:36.788037+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="us6000ug9i" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-08T03:39:40.246376Z" occurredUtc="2026-12-07T12:22:31.600000+00:00">
+            <title>M 4.6 - 2 km ESE of Tarragona, Philippines</title>
+            <latitude>7.0431</latitude>
+            <longitude>126.4695</longitude>
+            <depthKm>146.96</depthKm>
+            <magnitude>4.6</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug9i</providerUrl>
+            <sourcePath>/entries/391/payload_text/@decoded/features/141</sourcePath>
+            <sourcePath>/entries/391/payload_json/features/141</sourcePath>
+          </record>
           <record provider="USGS" eventId="us6000ug9i" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-07T14:18:05.320659Z" occurredUtc="2026-12-07T12:22:31.600000+00:00">
             <title>M 4.6 - 2 km ESE of Tarragona, Philippines</title>
             <latitude>7.0431</latitude>

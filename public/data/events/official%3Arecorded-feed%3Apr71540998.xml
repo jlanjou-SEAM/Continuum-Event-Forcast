@@ -13,9 +13,9 @@
           <region status="unresolved" />
           <country status="unresolved" />
           <stateOrProvince status="unresolved" />
-          <cityOrLocality>11 km W of Mayagüez, Puerto Rico</cityOrLocality>
-          <latitude>18.2008333333333</latitude>
-          <longitude>-67.2491666666667</longitude>
+          <cityOrLocality>12 km SW of La Playa, Puerto Rico</cityOrLocality>
+          <latitude>18.2</latitude>
+          <longitude>-67.2613333333333</longitude>
         </eventLocation>
       </localization>
       <progression>
@@ -32,19 +32,30 @@
         <speed status="unresolved" />
         <observedUtc status="unresolved" />
       </track>
-      <observation utc="2026-12-07T05:26:33.850000Z">
-        <magnitude type="md">2.97</magnitude>
-        <depth unit="km">27.76</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/393/payload_text/@decoded/features/72">pr71540998</sourceRef>
+      <observation utc="2026-12-07T05:26:33.880000Z">
+        <magnitude type="md">3.32</magnitude>
+        <depth unit="km">26.82</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/391/payload_text/@decoded/features/216">pr71540998</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/393/payload_text/@decoded/features/72</sourcePath>
-          <sourcePath>/entries/393/payload_json/features/72</sourcePath>
+          <sourcePath>/entries/391/payload_text/@decoded/features/216</sourcePath>
+          <sourcePath>/entries/391/payload_json/features/216</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="pr71540998" snapshotUtc="2026-12-07T14:19:00.483769+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="pr71540998" snapshotUtc="2026-12-08T03:40:36.788037+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="pr71540998" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-08T03:39:40.246376Z" occurredUtc="2026-12-07T05:26:33.880000+00:00">
+            <title>M 3.3 - 12 km SW of La Playa, Puerto Rico</title>
+            <latitude>18.2</latitude>
+            <longitude>-67.2613333333333</longitude>
+            <depthKm>26.82</depthKm>
+            <magnitude>3.32</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/pr71540998</providerUrl>
+            <sourcePath>/entries/391/payload_text/@decoded/features/216</sourcePath>
+            <sourcePath>/entries/391/payload_json/features/216</sourcePath>
+          </record>
           <record provider="USGS" eventId="pr71540998" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-07T14:18:05.320659Z" occurredUtc="2026-12-07T05:26:33.850000+00:00">
             <title>M 3.0 - 11 km W of Mayagüez, Puerto Rico</title>
             <latitude>18.2008333333333</latitude>
