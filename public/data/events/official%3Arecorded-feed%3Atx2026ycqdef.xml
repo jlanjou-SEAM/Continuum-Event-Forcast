@@ -1,0 +1,66 @@
+<?xml version='1.0' encoding='utf-8'?>
+<event id="official:recorded-feed:tx2026ycqdef" regime="seismic" recordKind="historical-observation" idStatus="provider-identity">
+      <phenomenon>Earthquake</phenomenon>
+      <eventStatus>reported-observation</eventStatus>
+      <localization level="observed-point">
+        <expectation centerRole="epicenter">
+          <region status="unresolved" />
+          <latitude unit="degrees" status="unresolved" />
+          <longitude unit="degrees" status="unresolved" />
+          <radius unit="km" status="unresolved" />
+        </expectation>
+        <eventLocation coordinateRole="epicenter">
+          <region status="unresolved" />
+          <country status="unresolved" />
+          <stateOrProvince status="unresolved" />
+          <cityOrLocality>21 km SE of Lindsay, Texas</cityOrLocality>
+          <latitude>31.245</latitude>
+          <longitude>-103.361</longitude>
+        </eventLocation>
+      </localization>
+      <progression>
+        <state status="unresolved" />
+        <publicRating status="unresolved" />
+        <coherence scale="0-1" status="unresolved" />
+        <reinforcementAcceleration status="unresolved" />
+        <trendDirection status="unresolved" />
+        <pointOfNoReturn status="unresolved" />
+        <history status="unavailable" />
+      </progression>
+      <track status="unresolved">
+        <direction status="unresolved" />
+        <speed status="unresolved" />
+        <observedUtc status="unresolved" />
+      </track>
+      <observation utc="2026-12-08T08:48:04.234000Z">
+        <magnitude type="ml">1.5</magnitude>
+        <depth unit="km">3.6902</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/390/payload_text/@decoded/features/142">tx2026ycqdef</sourceRef>
+        <retainedOccurrenceCount>2</retainedOccurrenceCount>
+        <retainedReferences>
+          <sourcePath>/entries/390/payload_text/@decoded/features/142</sourcePath>
+          <sourcePath>/entries/390/payload_json/features/142</sourcePath>
+        </retainedReferences>
+      </observation>
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="tx2026ycqdef" snapshotUtc="2026-12-09T01:05:38.974294+00:00">
+        <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
+        <officialRecords>
+          <record provider="USGS" eventId="tx2026ycqdef" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-09T01:04:50.584342Z" occurredUtc="2026-12-08T08:48:04.234000+00:00">
+            <title>M 1.5 - 21 km SE of Lindsay, Texas</title>
+            <latitude>31.245</latitude>
+            <longitude>-103.361</longitude>
+            <depthKm>3.6902</depthKm>
+            <magnitude>1.5</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/tx2026ycqdef</providerUrl>
+            <sourcePath>/entries/390/payload_text/@decoded/features/142</sourcePath>
+            <sourcePath>/entries/390/payload_json/features/142</sourcePath>
+          </record>
+        </officialRecords>
+        <seamClusters />
+        <matchBasis>No resolved native identity match in this capture</matchBasis>
+        <independence>Native and official sides use the same captured provider evidence; not independent detections.</independence>
+      </clusteredRecord>
+      <lifecycle>official_only</lifecycle>
+    <displayState>past</displayState></event>
+    

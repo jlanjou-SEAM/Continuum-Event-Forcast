@@ -13,9 +13,9 @@
           <region status="unresolved" />
           <country status="unresolved" />
           <stateOrProvince status="unresolved" />
-          <cityOrLocality>25 km W of Susitna, Alaska</cityOrLocality>
-          <latitude>61.569</latitude>
-          <longitude>-150.984</longitude>
+          <cityOrLocality>24 km WNW of Susitna, Alaska</cityOrLocality>
+          <latitude>61.589</latitude>
+          <longitude>-150.966</longitude>
         </eventLocation>
       </localization>
       <progression>
@@ -32,19 +32,30 @@
         <speed status="unresolved" />
         <observedUtc status="unresolved" />
       </track>
-      <observation utc="2026-12-08T06:41:59.472000Z">
-        <magnitude type="ml">1.6</magnitude>
-        <depth unit="km">74.2</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/391/payload_text/@decoded/features/79">aka2026ygiwil</sourceRef>
+      <observation utc="2026-12-08T06:41:59.707000Z">
+        <magnitude type="ml">1.9</magnitude>
+        <depth unit="km">72.8</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/390/payload_text/@decoded/features/175">aka2026ygiwil</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/391/payload_text/@decoded/features/79</sourcePath>
-          <sourcePath>/entries/391/payload_json/features/79</sourcePath>
+          <sourcePath>/entries/390/payload_text/@decoded/features/175</sourcePath>
+          <sourcePath>/entries/390/payload_json/features/175</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026ygiwil" snapshotUtc="2026-12-08T14:55:30.085930+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026ygiwil" snapshotUtc="2026-12-09T01:05:38.974294+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="aka2026ygiwil" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-09T01:04:50.584342Z" occurredUtc="2026-12-08T06:41:59.707000+00:00">
+            <title>M 1.9 - 24 km WNW of Susitna, Alaska</title>
+            <latitude>61.589</latitude>
+            <longitude>-150.966</longitude>
+            <depthKm>72.8</depthKm>
+            <magnitude>1.9</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ygiwil</providerUrl>
+            <sourcePath>/entries/390/payload_text/@decoded/features/175</sourcePath>
+            <sourcePath>/entries/390/payload_json/features/175</sourcePath>
+          </record>
           <record provider="USGS" eventId="aka2026ygiwil" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-08T14:54:34.656795Z" occurredUtc="2026-12-08T06:41:59.472000+00:00">
             <title>M 1.6 - 25 km W of Susitna, Alaska</title>
             <latitude>61.569</latitude>

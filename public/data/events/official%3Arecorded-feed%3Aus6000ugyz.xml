@@ -35,16 +35,27 @@
       <observation utc="2026-12-08T12:19:27.961000Z">
         <magnitude type="ml">2.4</magnitude>
         <depth unit="km">5</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/391/payload_text/@decoded/features/18">us6000ugyz</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/390/payload_text/@decoded/features/108">us6000ugyz</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/391/payload_text/@decoded/features/18</sourcePath>
-          <sourcePath>/entries/391/payload_json/features/18</sourcePath>
+          <sourcePath>/entries/390/payload_text/@decoded/features/108</sourcePath>
+          <sourcePath>/entries/390/payload_json/features/108</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us6000ugyz" snapshotUtc="2026-12-08T14:55:30.085930+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us6000ugyz" snapshotUtc="2026-12-09T01:05:38.974294+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="us6000ugyz" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-09T01:04:50.584342Z" occurredUtc="2026-12-08T12:19:27.961000+00:00">
+            <title>M 2.4 - 14 km S of Weston, Colorado</title>
+            <latitude>37.0002</latitude>
+            <longitude>-104.85</longitude>
+            <depthKm>5</depthKm>
+            <magnitude>2.4</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugyz</providerUrl>
+            <sourcePath>/entries/390/payload_text/@decoded/features/108</sourcePath>
+            <sourcePath>/entries/390/payload_json/features/108</sourcePath>
+          </record>
           <record provider="USGS" eventId="us6000ugyz" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-08T14:54:34.656795Z" occurredUtc="2026-12-08T12:19:27.961000+00:00">
             <title>M 2.4 - 14 km S of Weston, Colorado</title>
             <latitude>37.0002</latitude>

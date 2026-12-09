@@ -14,8 +14,8 @@
           <country status="unresolved" />
           <stateOrProvince status="unresolved" />
           <cityOrLocality>28 km SE of Skwentna, Alaska</cityOrLocality>
-          <latitude>61.832</latitude>
-          <longitude>-150.976</longitude>
+          <latitude>61.827</latitude>
+          <longitude>-150.992</longitude>
         </eventLocation>
       </localization>
       <progression>
@@ -32,19 +32,30 @@
         <speed status="unresolved" />
         <observedUtc status="unresolved" />
       </track>
-      <observation utc="2026-12-08T05:42:48.825000Z">
-        <magnitude type="ml">1.7</magnitude>
-        <depth unit="km">68</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/391/payload_text/@decoded/features/90">aka2026yggwxm</sourceRef>
+      <observation utc="2026-12-08T05:42:49.077000Z">
+        <magnitude type="ml">2</magnitude>
+        <depth unit="km">66.6</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/390/payload_text/@decoded/features/187">aka2026yggwxm</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/391/payload_text/@decoded/features/90</sourcePath>
-          <sourcePath>/entries/391/payload_json/features/90</sourcePath>
+          <sourcePath>/entries/390/payload_text/@decoded/features/187</sourcePath>
+          <sourcePath>/entries/390/payload_json/features/187</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026yggwxm" snapshotUtc="2026-12-08T14:55:30.085930+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026yggwxm" snapshotUtc="2026-12-09T01:05:38.974294+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="aka2026yggwxm" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-09T01:04:50.584342Z" occurredUtc="2026-12-08T05:42:49.077000+00:00">
+            <title>M 2.0 - 28 km SE of Skwentna, Alaska</title>
+            <latitude>61.827</latitude>
+            <longitude>-150.992</longitude>
+            <depthKm>66.6</depthKm>
+            <magnitude>2</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yggwxm</providerUrl>
+            <sourcePath>/entries/390/payload_text/@decoded/features/187</sourcePath>
+            <sourcePath>/entries/390/payload_json/features/187</sourcePath>
+          </record>
           <record provider="USGS" eventId="aka2026yggwxm" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-08T14:54:34.656795Z" occurredUtc="2026-12-08T05:42:48.825000+00:00">
             <title>M 1.7 - 28 km SE of Skwentna, Alaska</title>
             <latitude>61.832</latitude>

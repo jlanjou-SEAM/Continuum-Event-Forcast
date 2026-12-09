@@ -14,8 +14,8 @@
           <country status="unresolved" />
           <stateOrProvince status="unresolved" />
           <cityOrLocality>23 km SSE of Mossyrock, Washington</cityOrLocality>
-          <latitude>46.3288345336914</latitude>
-          <longitude>-122.384498596191</longitude>
+          <latitude>46.33</latitude>
+          <longitude>-122.3855</longitude>
         </eventLocation>
       </localization>
       <progression>
@@ -32,19 +32,30 @@
         <speed status="unresolved" />
         <observedUtc status="unresolved" />
       </track>
-      <observation utc="2026-12-08T08:10:11.670000Z">
-        <magnitude type="ml">1.76540184020996</magnitude>
-        <depth unit="km">13.1700000762939</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/391/payload_text/@decoded/features/62">uw714146531</sourceRef>
+      <observation utc="2026-12-08T08:10:11.620000Z">
+        <magnitude type="ml">1.33</magnitude>
+        <depth unit="km">13.17</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/390/payload_text/@decoded/features/153">uw714146531</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/391/payload_text/@decoded/features/62</sourcePath>
-          <sourcePath>/entries/391/payload_json/features/62</sourcePath>
+          <sourcePath>/entries/390/payload_text/@decoded/features/153</sourcePath>
+          <sourcePath>/entries/390/payload_json/features/153</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="uw714146531" snapshotUtc="2026-12-08T14:55:30.085930+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="uw714146531" snapshotUtc="2026-12-09T01:05:38.974294+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="uw714146531" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-09T01:04:50.584342Z" occurredUtc="2026-12-08T08:10:11.620000+00:00">
+            <title>M 1.3 - 23 km SSE of Mossyrock, Washington</title>
+            <latitude>46.33</latitude>
+            <longitude>-122.3855</longitude>
+            <depthKm>13.17</depthKm>
+            <magnitude>1.33</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/uw714146531</providerUrl>
+            <sourcePath>/entries/390/payload_text/@decoded/features/153</sourcePath>
+            <sourcePath>/entries/390/payload_json/features/153</sourcePath>
+          </record>
           <record provider="USGS" eventId="uw714146531" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-08T14:54:34.656795Z" occurredUtc="2026-12-08T08:10:11.670000+00:00">
             <title>M 1.8 - 23 km SSE of Mossyrock, Washington</title>
             <latitude>46.3288345336914</latitude>
@@ -63,4 +74,4 @@
       </clusteredRecord>
       <lifecycle>official_only</lifecycle>
     <displayState>past</displayState></event>
-  
+    

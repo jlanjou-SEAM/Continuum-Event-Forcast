@@ -35,16 +35,27 @@
       <observation utc="2026-12-08T05:55:57.024000Z">
         <magnitude type="mb">4.9</magnitude>
         <depth unit="km">138.304</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/391/payload_text/@decoded/features/88">us6000ugxw</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/390/payload_text/@decoded/features/185">us6000ugxw</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/391/payload_text/@decoded/features/88</sourcePath>
-          <sourcePath>/entries/391/payload_json/features/88</sourcePath>
+          <sourcePath>/entries/390/payload_text/@decoded/features/185</sourcePath>
+          <sourcePath>/entries/390/payload_json/features/185</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us6000ugxw" snapshotUtc="2026-12-08T14:55:30.085930+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us6000ugxw" snapshotUtc="2026-12-09T01:05:38.974294+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="us6000ugxw" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-09T01:04:50.584342Z" occurredUtc="2026-12-08T05:55:57.024000+00:00">
+            <title>M 4.9 - 175 km NE of Lospalos, Timor Leste</title>
+            <latitude>-7.4437</latitude>
+            <longitude>128.1716</longitude>
+            <depthKm>138.304</depthKm>
+            <magnitude>4.9</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugxw</providerUrl>
+            <sourcePath>/entries/390/payload_text/@decoded/features/185</sourcePath>
+            <sourcePath>/entries/390/payload_json/features/185</sourcePath>
+          </record>
           <record provider="USGS" eventId="us6000ugxw" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-08T14:54:34.656795Z" occurredUtc="2026-12-08T05:55:57.024000+00:00">
             <title>M 4.9 - 175 km NE of Lospalos, Timor Leste</title>
             <latitude>-7.4437</latitude>

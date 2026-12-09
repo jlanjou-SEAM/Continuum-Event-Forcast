@@ -35,16 +35,27 @@
       <observation utc="2026-12-08T11:59:43.885000Z">
         <magnitude type="mb">4.5</magnitude>
         <depth unit="km">325.13</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/391/payload_text/@decoded/features/21">us6000ugyx</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/390/payload_text/@decoded/features/111">us6000ugyx</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/391/payload_text/@decoded/features/21</sourcePath>
-          <sourcePath>/entries/391/payload_json/features/21</sourcePath>
+          <sourcePath>/entries/390/payload_text/@decoded/features/111</sourcePath>
+          <sourcePath>/entries/390/payload_json/features/111</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us6000ugyx" snapshotUtc="2026-12-08T14:55:30.085930+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us6000ugyx" snapshotUtc="2026-12-09T01:05:38.974294+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="us6000ugyx" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-09T01:04:50.584342Z" occurredUtc="2026-12-08T11:59:43.885000+00:00">
+            <title>M 4.5 - 11 km SW of Camargo, Bolivia</title>
+            <latitude>-20.7143</latitude>
+            <longitude>-65.2931</longitude>
+            <depthKm>325.13</depthKm>
+            <magnitude>4.5</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugyx</providerUrl>
+            <sourcePath>/entries/390/payload_text/@decoded/features/111</sourcePath>
+            <sourcePath>/entries/390/payload_json/features/111</sourcePath>
+          </record>
           <record provider="USGS" eventId="us6000ugyx" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-08T14:54:34.656795Z" occurredUtc="2026-12-08T11:59:43.885000+00:00">
             <title>M 4.5 - 11 km SW of Camargo, Bolivia</title>
             <latitude>-20.7143</latitude>

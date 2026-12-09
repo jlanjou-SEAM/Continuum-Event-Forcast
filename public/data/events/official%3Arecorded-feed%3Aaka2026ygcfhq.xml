@@ -14,8 +14,8 @@
           <country status="unresolved" />
           <stateOrProvince status="unresolved" />
           <cityOrLocality>36 km W of Nanwalek, Alaska</cityOrLocality>
-          <latitude>59.393</latitude>
-          <longitude>-152.563</longitude>
+          <latitude>59.392</latitude>
+          <longitude>-152.554</longitude>
         </eventLocation>
       </localization>
       <progression>
@@ -32,19 +32,30 @@
         <speed status="unresolved" />
         <observedUtc status="unresolved" />
       </track>
-      <observation utc="2026-12-08T03:22:45.954000Z">
-        <magnitude type="ml">2.2</magnitude>
-        <depth unit="km">73.4</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/391/payload_text/@decoded/features/111">aka2026ygcfhq</sourceRef>
+      <observation utc="2026-12-08T03:22:46.040000Z">
+        <magnitude type="ml">2.3</magnitude>
+        <depth unit="km">72.3</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/390/payload_text/@decoded/features/214">aka2026ygcfhq</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/391/payload_text/@decoded/features/111</sourcePath>
-          <sourcePath>/entries/391/payload_json/features/111</sourcePath>
+          <sourcePath>/entries/390/payload_text/@decoded/features/214</sourcePath>
+          <sourcePath>/entries/390/payload_json/features/214</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026ygcfhq" snapshotUtc="2026-12-08T14:55:30.085930+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026ygcfhq" snapshotUtc="2026-12-09T01:05:38.974294+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="aka2026ygcfhq" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-09T01:04:50.584342Z" occurredUtc="2026-12-08T03:22:46.040000+00:00">
+            <title>M 2.3 - 36 km W of Nanwalek, Alaska</title>
+            <latitude>59.392</latitude>
+            <longitude>-152.554</longitude>
+            <depthKm>72.3</depthKm>
+            <magnitude>2.3</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ygcfhq</providerUrl>
+            <sourcePath>/entries/390/payload_text/@decoded/features/214</sourcePath>
+            <sourcePath>/entries/390/payload_json/features/214</sourcePath>
+          </record>
           <record provider="USGS" eventId="aka2026ygcfhq" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-08T14:54:34.656795Z" occurredUtc="2026-12-08T03:22:45.954000+00:00">
             <title>M 2.2 - 36 km W of Nanwalek, Alaska</title>
             <latitude>59.393</latitude>

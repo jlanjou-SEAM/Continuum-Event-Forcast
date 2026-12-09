@@ -13,9 +13,9 @@
           <region status="unresolved" />
           <country status="unresolved" />
           <stateOrProvince status="unresolved" />
-          <cityOrLocality>91 km NNW of Aleneva, Alaska</cityOrLocality>
-          <latitude>58.776</latitude>
-          <longitude>-153.675</longitude>
+          <cityOrLocality>90 km NNW of Aleneva, Alaska</cityOrLocality>
+          <latitude>58.769</latitude>
+          <longitude>-153.672</longitude>
         </eventLocation>
       </localization>
       <progression>
@@ -32,19 +32,30 @@
         <speed status="unresolved" />
         <observedUtc status="unresolved" />
       </track>
-      <observation utc="2026-12-08T08:06:13.350000Z">
-        <magnitude type="ml">2</magnitude>
-        <depth unit="km">0.7</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/391/payload_text/@decoded/features/64">aka2026yglrgi</sourceRef>
+      <observation utc="2026-12-08T08:06:13.383000Z">
+        <magnitude type="ml">2.1</magnitude>
+        <depth unit="km">1</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/390/payload_text/@decoded/features/155">aka2026yglrgi</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/391/payload_text/@decoded/features/64</sourcePath>
-          <sourcePath>/entries/391/payload_json/features/64</sourcePath>
+          <sourcePath>/entries/390/payload_text/@decoded/features/155</sourcePath>
+          <sourcePath>/entries/390/payload_json/features/155</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026yglrgi" snapshotUtc="2026-12-08T14:55:30.085930+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026yglrgi" snapshotUtc="2026-12-09T01:05:38.974294+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="aka2026yglrgi" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-09T01:04:50.584342Z" occurredUtc="2026-12-08T08:06:13.383000+00:00">
+            <title>M 2.1 - 90 km NNW of Aleneva, Alaska</title>
+            <latitude>58.769</latitude>
+            <longitude>-153.672</longitude>
+            <depthKm>1</depthKm>
+            <magnitude>2.1</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yglrgi</providerUrl>
+            <sourcePath>/entries/390/payload_text/@decoded/features/155</sourcePath>
+            <sourcePath>/entries/390/payload_json/features/155</sourcePath>
+          </record>
           <record provider="USGS" eventId="aka2026yglrgi" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-08T14:54:34.656795Z" occurredUtc="2026-12-08T08:06:13.350000+00:00">
             <title>M 2.0 - 91 km NNW of Aleneva, Alaska</title>
             <latitude>58.776</latitude>

@@ -13,9 +13,9 @@
           <region status="unresolved" />
           <country status="unresolved" />
           <stateOrProvince status="unresolved" />
-          <cityOrLocality>57 km WSW of Karluk, Alaska</cityOrLocality>
-          <latitude>57.464</latitude>
-          <longitude>-155.393</longitude>
+          <cityOrLocality>56 km WSW of Karluk, Alaska</cityOrLocality>
+          <latitude>57.466</latitude>
+          <longitude>-155.385</longitude>
         </eventLocation>
       </localization>
       <progression>
@@ -32,19 +32,30 @@
         <speed status="unresolved" />
         <observedUtc status="unresolved" />
       </track>
-      <observation utc="2026-12-08T05:41:36.241000Z">
+      <observation utc="2026-12-08T05:41:36.315000Z">
         <magnitude type="ml">1.7</magnitude>
-        <depth unit="km">83.7</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/391/payload_text/@decoded/features/91">aka2026yggvzp</sourceRef>
+        <depth unit="km">83</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/390/payload_text/@decoded/features/188">aka2026yggvzp</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/391/payload_text/@decoded/features/91</sourcePath>
-          <sourcePath>/entries/391/payload_json/features/91</sourcePath>
+          <sourcePath>/entries/390/payload_text/@decoded/features/188</sourcePath>
+          <sourcePath>/entries/390/payload_json/features/188</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026yggvzp" snapshotUtc="2026-12-08T14:55:30.085930+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026yggvzp" snapshotUtc="2026-12-09T01:05:38.974294+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="aka2026yggvzp" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-09T01:04:50.584342Z" occurredUtc="2026-12-08T05:41:36.315000+00:00">
+            <title>M 1.7 - 56 km WSW of Karluk, Alaska</title>
+            <latitude>57.466</latitude>
+            <longitude>-155.385</longitude>
+            <depthKm>83</depthKm>
+            <magnitude>1.7</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yggvzp</providerUrl>
+            <sourcePath>/entries/390/payload_text/@decoded/features/188</sourcePath>
+            <sourcePath>/entries/390/payload_json/features/188</sourcePath>
+          </record>
           <record provider="USGS" eventId="aka2026yggvzp" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-08T14:54:34.656795Z" occurredUtc="2026-12-08T05:41:36.241000+00:00">
             <title>M 1.7 - 57 km WSW of Karluk, Alaska</title>
             <latitude>57.464</latitude>

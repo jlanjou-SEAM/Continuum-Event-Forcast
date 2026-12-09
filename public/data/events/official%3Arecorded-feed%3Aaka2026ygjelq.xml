@@ -13,9 +13,9 @@
           <region status="unresolved" />
           <country status="unresolved" />
           <stateOrProvince status="unresolved" />
-          <cityOrLocality>65 km W of Tyonek, Alaska</cityOrLocality>
-          <latitude>61.024</latitude>
-          <longitude>-152.339</longitude>
+          <cityOrLocality>64 km W of Tyonek, Alaska</cityOrLocality>
+          <latitude>61.025</latitude>
+          <longitude>-152.331</longitude>
         </eventLocation>
       </localization>
       <progression>
@@ -32,19 +32,30 @@
         <speed status="unresolved" />
         <observedUtc status="unresolved" />
       </track>
-      <observation utc="2026-12-08T06:51:26.071000Z">
-        <magnitude type="ml">1.2</magnitude>
-        <depth unit="km">16.8</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/391/payload_text/@decoded/features/76">aka2026ygjelq</sourceRef>
+      <observation utc="2026-12-08T06:51:25.946000Z">
+        <magnitude type="ml">1.4</magnitude>
+        <depth unit="km">17</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/390/payload_text/@decoded/features/172">aka2026ygjelq</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/391/payload_text/@decoded/features/76</sourcePath>
-          <sourcePath>/entries/391/payload_json/features/76</sourcePath>
+          <sourcePath>/entries/390/payload_text/@decoded/features/172</sourcePath>
+          <sourcePath>/entries/390/payload_json/features/172</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026ygjelq" snapshotUtc="2026-12-08T14:55:30.085930+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026ygjelq" snapshotUtc="2026-12-09T01:05:38.974294+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="aka2026ygjelq" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-09T01:04:50.584342Z" occurredUtc="2026-12-08T06:51:25.946000+00:00">
+            <title>M 1.4 - 64 km W of Tyonek, Alaska</title>
+            <latitude>61.025</latitude>
+            <longitude>-152.331</longitude>
+            <depthKm>17</depthKm>
+            <magnitude>1.4</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ygjelq</providerUrl>
+            <sourcePath>/entries/390/payload_text/@decoded/features/172</sourcePath>
+            <sourcePath>/entries/390/payload_json/features/172</sourcePath>
+          </record>
           <record provider="USGS" eventId="aka2026ygjelq" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-08T14:54:34.656795Z" occurredUtc="2026-12-08T06:51:26.071000+00:00">
             <title>M 1.2 - 65 km W of Tyonek, Alaska</title>
             <latitude>61.024</latitude>

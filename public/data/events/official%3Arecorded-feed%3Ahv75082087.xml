@@ -14,8 +14,8 @@
           <country status="unresolved" />
           <stateOrProvince status="unresolved" />
           <cityOrLocality>12 km S of Volcano, Hawaii</cityOrLocality>
-          <latitude>19.3299999237061</latitude>
-          <longitude>-155.220504760742</longitude>
+          <latitude>19.3266666666667</latitude>
+          <longitude>-155.2235</longitude>
         </eventLocation>
       </localization>
       <progression>
@@ -32,19 +32,30 @@
         <speed status="unresolved" />
         <observedUtc status="unresolved" />
       </track>
-      <observation utc="2026-12-08T06:40:12.190000Z">
-        <magnitude type="ml">2.05</magnitude>
-        <depth unit="km">4.17000007629395</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/391/payload_text/@decoded/features/80">hv75082087</sourceRef>
+      <observation utc="2026-12-08T06:40:12.120000Z">
+        <magnitude type="ml">1.98</magnitude>
+        <depth unit="km">6.15</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/390/payload_text/@decoded/features/176">hv75082087</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/391/payload_text/@decoded/features/80</sourcePath>
-          <sourcePath>/entries/391/payload_json/features/80</sourcePath>
+          <sourcePath>/entries/390/payload_text/@decoded/features/176</sourcePath>
+          <sourcePath>/entries/390/payload_json/features/176</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="hv75082087" snapshotUtc="2026-12-08T14:55:30.085930+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="hv75082087" snapshotUtc="2026-12-09T01:05:38.974294+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="hv75082087" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-09T01:04:50.584342Z" occurredUtc="2026-12-08T06:40:12.120000+00:00">
+            <title>M 2.0 - 12 km S of Volcano, Hawaii</title>
+            <latitude>19.3266666666667</latitude>
+            <longitude>-155.2235</longitude>
+            <depthKm>6.15</depthKm>
+            <magnitude>1.98</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/hv75082087</providerUrl>
+            <sourcePath>/entries/390/payload_text/@decoded/features/176</sourcePath>
+            <sourcePath>/entries/390/payload_json/features/176</sourcePath>
+          </record>
           <record provider="USGS" eventId="hv75082087" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-08T14:54:34.656795Z" occurredUtc="2026-12-08T06:40:12.190000+00:00">
             <title>M 2.1 - 12 km S of Volcano, Hawaii</title>
             <latitude>19.3299999237061</latitude>
