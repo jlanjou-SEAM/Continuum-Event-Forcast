@@ -35,16 +35,27 @@
       <observation utc="2026-12-08T22:33:41.390000Z">
         <magnitude type="md">0.81</magnitude>
         <depth unit="km">9.42</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/390/payload_text/@decoded/features/23">uu80167336</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/390/payload_text/@decoded/features/139">uu80167336</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/390/payload_text/@decoded/features/23</sourcePath>
-          <sourcePath>/entries/390/payload_json/features/23</sourcePath>
+          <sourcePath>/entries/390/payload_text/@decoded/features/139</sourcePath>
+          <sourcePath>/entries/390/payload_json/features/139</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="uu80167336" snapshotUtc="2026-12-09T01:05:38.974294+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="uu80167336" snapshotUtc="2026-12-09T12:41:05.318043+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="uu80167336" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-09T12:40:03.997872Z" occurredUtc="2026-12-08T22:33:41.390000+00:00">
+            <title>M 0.8 - 53 km NNE of Kelly, Wyoming</title>
+            <latitude>44.0901666666667</latitude>
+            <longitude>-110.474833333333</longitude>
+            <depthKm>9.42</depthKm>
+            <magnitude>0.81</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/uu80167336</providerUrl>
+            <sourcePath>/entries/390/payload_text/@decoded/features/139</sourcePath>
+            <sourcePath>/entries/390/payload_json/features/139</sourcePath>
+          </record>
           <record provider="USGS" eventId="uu80167336" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-09T01:04:50.584342Z" occurredUtc="2026-12-08T22:33:41.390000+00:00">
             <title>M 0.8 - 53 km NNE of Kelly, Wyoming</title>
             <latitude>44.0901666666667</latitude>

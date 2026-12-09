@@ -13,9 +13,9 @@
           <region status="unresolved" />
           <country status="unresolved" />
           <stateOrProvince status="unresolved" />
-          <cityOrLocality>55 km SE of Ugashik, Alaska</cityOrLocality>
-          <latitude>57.104</latitude>
-          <longitude>-156.884</longitude>
+          <cityOrLocality>56 km SE of Ugashik, Alaska</cityOrLocality>
+          <latitude>57.097</latitude>
+          <longitude>-156.87</longitude>
         </eventLocation>
       </localization>
       <progression>
@@ -32,19 +32,30 @@
         <speed status="unresolved" />
         <observedUtc status="unresolved" />
       </track>
-      <observation utc="2026-12-08T15:41:05.908000Z">
-        <magnitude type="ml">1.8</magnitude>
-        <depth unit="km">5</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/390/payload_text/@decoded/features/79">aka2026yhavui</sourceRef>
+      <observation utc="2026-12-08T15:41:05.665000Z">
+        <magnitude type="ml">2.1</magnitude>
+        <depth unit="km">1.1</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/390/payload_text/@decoded/features/199">aka2026yhavui</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/390/payload_text/@decoded/features/79</sourcePath>
-          <sourcePath>/entries/390/payload_json/features/79</sourcePath>
+          <sourcePath>/entries/390/payload_text/@decoded/features/199</sourcePath>
+          <sourcePath>/entries/390/payload_json/features/199</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026yhavui" snapshotUtc="2026-12-09T01:05:38.974294+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026yhavui" snapshotUtc="2026-12-09T12:41:05.318043+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="aka2026yhavui" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-09T12:40:03.997872Z" occurredUtc="2026-12-08T15:41:05.665000+00:00">
+            <title>M 2.1 - 56 km SE of Ugashik, Alaska</title>
+            <latitude>57.097</latitude>
+            <longitude>-156.87</longitude>
+            <depthKm>1.1</depthKm>
+            <magnitude>2.1</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yhavui</providerUrl>
+            <sourcePath>/entries/390/payload_text/@decoded/features/199</sourcePath>
+            <sourcePath>/entries/390/payload_json/features/199</sourcePath>
+          </record>
           <record provider="USGS" eventId="aka2026yhavui" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-09T01:04:50.584342Z" occurredUtc="2026-12-08T15:41:05.908000+00:00">
             <title>M 1.8 - 55 km SE of Ugashik, Alaska</title>
             <latitude>57.104</latitude>

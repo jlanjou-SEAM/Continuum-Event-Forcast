@@ -35,16 +35,27 @@
       <observation utc="2026-12-08T18:14:31.940000Z">
         <magnitude type="ml">1.44</magnitude>
         <depth unit="km">1.22</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/390/payload_text/@decoded/features/60">ci41587256</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/390/payload_text/@decoded/features/176">ci41587256</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/390/payload_text/@decoded/features/60</sourcePath>
-          <sourcePath>/entries/390/payload_json/features/60</sourcePath>
+          <sourcePath>/entries/390/payload_text/@decoded/features/176</sourcePath>
+          <sourcePath>/entries/390/payload_json/features/176</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41587256" snapshotUtc="2026-12-09T01:05:38.974294+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41587256" snapshotUtc="2026-12-09T12:41:05.318043+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="ci41587256" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-09T12:40:03.997872Z" occurredUtc="2026-12-08T18:14:31.940000+00:00">
+            <title>M 1.4 - 21 km NNE of Carpinteria, CA</title>
+            <latitude>34.5725</latitude>
+            <longitude>-119.4395</longitude>
+            <depthKm>1.22</depthKm>
+            <magnitude>1.44</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/ci41587256</providerUrl>
+            <sourcePath>/entries/390/payload_text/@decoded/features/176</sourcePath>
+            <sourcePath>/entries/390/payload_json/features/176</sourcePath>
+          </record>
           <record provider="USGS" eventId="ci41587256" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-09T01:04:50.584342Z" occurredUtc="2026-12-08T18:14:31.940000+00:00">
             <title>M 1.4 - 21 km NNE of Carpinteria, CA</title>
             <latitude>34.5725</latitude>

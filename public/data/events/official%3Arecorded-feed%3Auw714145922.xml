@@ -35,16 +35,27 @@
       <observation utc="2026-12-08T20:53:36.170000Z">
         <magnitude type="ml">0.68</magnitude>
         <depth unit="km">6.23</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/390/payload_text/@decoded/features/34">uw714145922</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/390/payload_text/@decoded/features/150">uw714145922</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/390/payload_text/@decoded/features/34</sourcePath>
-          <sourcePath>/entries/390/payload_json/features/34</sourcePath>
+          <sourcePath>/entries/390/payload_text/@decoded/features/150</sourcePath>
+          <sourcePath>/entries/390/payload_json/features/150</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="uw714145922" snapshotUtc="2026-12-09T01:05:38.974294+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="uw714145922" snapshotUtc="2026-12-09T12:41:05.318043+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="uw714145922" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-09T12:40:03.997872Z" occurredUtc="2026-12-08T20:53:36.170000+00:00">
+            <title>M 0.7 - 21 km S of Mossyrock, Washington</title>
+            <latitude>46.3385</latitude>
+            <longitude>-122.4485</longitude>
+            <depthKm>6.23</depthKm>
+            <magnitude>0.68</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/uw714145922</providerUrl>
+            <sourcePath>/entries/390/payload_text/@decoded/features/150</sourcePath>
+            <sourcePath>/entries/390/payload_json/features/150</sourcePath>
+          </record>
           <record provider="USGS" eventId="uw714145922" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-09T01:04:50.584342Z" occurredUtc="2026-12-08T20:53:36.170000+00:00">
             <title>M 0.7 - 21 km S of Mossyrock, Washington</title>
             <latitude>46.3385</latitude>

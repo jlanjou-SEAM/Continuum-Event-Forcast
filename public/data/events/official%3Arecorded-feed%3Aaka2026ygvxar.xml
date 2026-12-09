@@ -13,9 +13,9 @@
           <region status="unresolved" />
           <country status="unresolved" />
           <stateOrProvince status="unresolved" />
-          <cityOrLocality>43 km ENE of Pedro Bay, Alaska</cityOrLocality>
-          <latitude>59.892</latitude>
-          <longitude>-153.361</longitude>
+          <cityOrLocality>44 km ENE of Pedro Bay, Alaska</cityOrLocality>
+          <latitude>59.915</latitude>
+          <longitude>-153.35</longitude>
         </eventLocation>
       </localization>
       <progression>
@@ -32,19 +32,30 @@
         <speed status="unresolved" />
         <observedUtc status="unresolved" />
       </track>
-      <observation utc="2026-12-08T13:12:34.560000Z">
-        <magnitude type="ml">1.8</magnitude>
-        <depth unit="km">131.5</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/390/payload_text/@decoded/features/102">aka2026ygvxar</sourceRef>
+      <observation utc="2026-12-08T13:12:34.817000Z">
+        <magnitude type="ml">2.2</magnitude>
+        <depth unit="km">127.9</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/390/payload_text/@decoded/features/231">aka2026ygvxar</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/390/payload_text/@decoded/features/102</sourcePath>
-          <sourcePath>/entries/390/payload_json/features/102</sourcePath>
+          <sourcePath>/entries/390/payload_text/@decoded/features/231</sourcePath>
+          <sourcePath>/entries/390/payload_json/features/231</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026ygvxar" snapshotUtc="2026-12-09T01:05:38.974294+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026ygvxar" snapshotUtc="2026-12-09T12:41:05.318043+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="aka2026ygvxar" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-09T12:40:03.997872Z" occurredUtc="2026-12-08T13:12:34.817000+00:00">
+            <title>M 2.2 - 44 km ENE of Pedro Bay, Alaska</title>
+            <latitude>59.915</latitude>
+            <longitude>-153.35</longitude>
+            <depthKm>127.9</depthKm>
+            <magnitude>2.2</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ygvxar</providerUrl>
+            <sourcePath>/entries/390/payload_text/@decoded/features/231</sourcePath>
+            <sourcePath>/entries/390/payload_json/features/231</sourcePath>
+          </record>
           <record provider="USGS" eventId="aka2026ygvxar" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-09T01:04:50.584342Z" occurredUtc="2026-12-08T13:12:34.560000+00:00">
             <title>M 1.8 - 43 km ENE of Pedro Bay, Alaska</title>
             <latitude>59.892</latitude>

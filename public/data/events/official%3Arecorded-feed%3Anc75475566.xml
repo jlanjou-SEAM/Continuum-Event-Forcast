@@ -35,18 +35,27 @@
       <observation utc="2026-12-09T00:42:24.990000Z">
         <magnitude type="md">0.75</magnitude>
         <depth unit="km">2.77999997138977</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/390/payload_text/@decoded/features/3">nc75475566</sourceRef>
-        <retainedOccurrenceCount>4</retainedOccurrenceCount>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/390/payload_text/@decoded/features/117">nc75475566</sourceRef>
+        <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/390/payload_text/@decoded/features/3</sourcePath>
-          <sourcePath>/entries/390/payload_json/features/3</sourcePath>
-          <sourcePath>/entries/391/payload_text/@decoded/features/3</sourcePath>
-          <sourcePath>/entries/391/payload_json/features/3</sourcePath>
+          <sourcePath>/entries/390/payload_text/@decoded/features/117</sourcePath>
+          <sourcePath>/entries/390/payload_json/features/117</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="nc75475566" snapshotUtc="2026-12-09T01:05:38.974294+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="nc75475566" snapshotUtc="2026-12-09T12:41:05.318043+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="nc75475566" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-09T12:40:03.997872Z" occurredUtc="2026-12-09T00:42:24.990000+00:00">
+            <title>M 0.8 - 2 km WNW of The Geysers, CA</title>
+            <latitude>38.7843322753906</latitude>
+            <longitude>-122.773330688477</longitude>
+            <depthKm>2.77999997138977</depthKm>
+            <magnitude>0.75</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/nc75475566</providerUrl>
+            <sourcePath>/entries/390/payload_text/@decoded/features/117</sourcePath>
+            <sourcePath>/entries/390/payload_json/features/117</sourcePath>
+          </record>
           <record provider="USGS" eventId="nc75475566" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-09T01:04:50.584342Z" occurredUtc="2026-12-09T00:42:24.990000+00:00">
             <title>M 0.8 - 2 km WNW of The Geysers, CA</title>
             <latitude>38.7843322753906</latitude>

@@ -35,16 +35,27 @@
       <observation utc="2026-12-08T20:10:09.559000Z">
         <magnitude type="mb">4.6</magnitude>
         <depth unit="km">159.498</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/390/payload_text/@decoded/features/40">us6000uh1e</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/390/payload_text/@decoded/features/156">us6000uh1e</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/390/payload_text/@decoded/features/40</sourcePath>
-          <sourcePath>/entries/390/payload_json/features/40</sourcePath>
+          <sourcePath>/entries/390/payload_text/@decoded/features/156</sourcePath>
+          <sourcePath>/entries/390/payload_json/features/156</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us6000uh1e" snapshotUtc="2026-12-09T01:05:38.974294+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us6000uh1e" snapshotUtc="2026-12-09T12:41:05.318043+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="us6000uh1e" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-09T12:40:03.997872Z" occurredUtc="2026-12-08T20:10:09.559000+00:00">
+            <title>M 4.6 - 82 km SE of Gorontalo, Indonesia</title>
+            <latitude>0.0628</latitude>
+            <longitude>123.6372</longitude>
+            <depthKm>159.498</depthKm>
+            <magnitude>4.6</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh1e</providerUrl>
+            <sourcePath>/entries/390/payload_text/@decoded/features/156</sourcePath>
+            <sourcePath>/entries/390/payload_json/features/156</sourcePath>
+          </record>
           <record provider="USGS" eventId="us6000uh1e" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-09T01:04:50.584342Z" occurredUtc="2026-12-08T20:10:09.559000+00:00">
             <title>M 4.6 - 82 km SE of Gorontalo, Indonesia</title>
             <latitude>0.0628</latitude>
