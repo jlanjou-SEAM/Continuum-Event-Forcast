@@ -13,9 +13,9 @@
           <region status="unresolved" />
           <country status="unresolved" />
           <stateOrProvince status="unresolved" />
-          <cityOrLocality>15 km ESE of Chenega, Alaska</cityOrLocality>
-          <latitude>60.004</latitude>
-          <longitude>-147.769</longitude>
+          <cityOrLocality>16 km ESE of Chenega, Alaska</cityOrLocality>
+          <latitude>59.993</latitude>
+          <longitude>-147.756</longitude>
         </eventLocation>
       </localization>
       <progression>
@@ -32,21 +32,30 @@
         <speed status="unresolved" />
         <observedUtc status="unresolved" />
       </track>
-      <observation utc="2026-12-09T12:00:40.138000Z">
-        <magnitude type="ml">1.8</magnitude>
-        <depth unit="km">28.9</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/390/payload_text/@decoded/features/6">aka2026yipnfu</sourceRef>
-        <retainedOccurrenceCount>4</retainedOccurrenceCount>
+      <observation utc="2026-12-09T12:00:39.890000Z">
+        <magnitude type="ml">1.9</magnitude>
+        <depth unit="km">28.6</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/390/payload_text/@decoded/features/140">aka2026yipnfu</sourceRef>
+        <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/390/payload_text/@decoded/features/6</sourcePath>
-          <sourcePath>/entries/390/payload_json/features/6</sourcePath>
-          <sourcePath>/entries/391/payload_text/@decoded/features/6</sourcePath>
-          <sourcePath>/entries/391/payload_json/features/6</sourcePath>
+          <sourcePath>/entries/390/payload_text/@decoded/features/140</sourcePath>
+          <sourcePath>/entries/390/payload_json/features/140</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026yipnfu" snapshotUtc="2026-12-09T12:41:05.318043+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026yipnfu" snapshotUtc="2026-12-10T03:39:51.282052+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="aka2026yipnfu" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-10T03:38:55.568431Z" occurredUtc="2026-12-09T12:00:39.890000+00:00">
+            <title>M 1.9 - 16 km ESE of Chenega, Alaska</title>
+            <latitude>59.993</latitude>
+            <longitude>-147.756</longitude>
+            <depthKm>28.6</depthKm>
+            <magnitude>1.9</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yipnfu</providerUrl>
+            <sourcePath>/entries/390/payload_text/@decoded/features/140</sourcePath>
+            <sourcePath>/entries/390/payload_json/features/140</sourcePath>
+          </record>
           <record provider="USGS" eventId="aka2026yipnfu" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-09T12:40:03.997872Z" occurredUtc="2026-12-09T12:00:40.138000+00:00">
             <title>M 1.8 - 15 km ESE of Chenega, Alaska</title>
             <latitude>60.004</latitude>

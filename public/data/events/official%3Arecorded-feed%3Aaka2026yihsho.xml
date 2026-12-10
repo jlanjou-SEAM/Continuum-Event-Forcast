@@ -14,8 +14,8 @@
           <country status="unresolved" />
           <stateOrProvince status="unresolved" />
           <cityOrLocality>66 km N of Chickaloon, Alaska</cityOrLocality>
-          <latitude>62.389</latitude>
-          <longitude>-148.279</longitude>
+          <latitude>62.385</latitude>
+          <longitude>-148.283</longitude>
         </eventLocation>
       </localization>
       <progression>
@@ -32,19 +32,30 @@
         <speed status="unresolved" />
         <observedUtc status="unresolved" />
       </track>
-      <observation utc="2026-12-09T08:07:40.601000Z">
-        <magnitude type="ml">2.3</magnitude>
-        <depth unit="km">25.3</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/390/payload_text/@decoded/features/38">aka2026yihsho</sourceRef>
+      <observation utc="2026-12-09T08:07:40.903000Z">
+        <magnitude type="ml">2.4</magnitude>
+        <depth unit="km">28.4</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/390/payload_text/@decoded/features/178">aka2026yihsho</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/390/payload_text/@decoded/features/38</sourcePath>
-          <sourcePath>/entries/390/payload_json/features/38</sourcePath>
+          <sourcePath>/entries/390/payload_text/@decoded/features/178</sourcePath>
+          <sourcePath>/entries/390/payload_json/features/178</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026yihsho" snapshotUtc="2026-12-09T12:41:05.318043+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026yihsho" snapshotUtc="2026-12-10T03:39:51.282052+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="aka2026yihsho" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-10T03:38:55.568431Z" occurredUtc="2026-12-09T08:07:40.903000+00:00">
+            <title>M 2.4 - 66 km N of Chickaloon, Alaska</title>
+            <latitude>62.385</latitude>
+            <longitude>-148.283</longitude>
+            <depthKm>28.4</depthKm>
+            <magnitude>2.4</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yihsho</providerUrl>
+            <sourcePath>/entries/390/payload_text/@decoded/features/178</sourcePath>
+            <sourcePath>/entries/390/payload_json/features/178</sourcePath>
+          </record>
           <record provider="USGS" eventId="aka2026yihsho" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-09T12:40:03.997872Z" occurredUtc="2026-12-09T08:07:40.601000+00:00">
             <title>M 2.3 - 66 km N of Chickaloon, Alaska</title>
             <latitude>62.389</latitude>

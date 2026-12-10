@@ -14,8 +14,8 @@
           <country status="unresolved" />
           <stateOrProvince status="unresolved" />
           <cityOrLocality>24 km WSW of Point MacKenzie, Alaska</cityOrLocality>
-          <latitude>61.278</latitude>
-          <longitude>-150.401</longitude>
+          <latitude>61.275</latitude>
+          <longitude>-150.398</longitude>
         </eventLocation>
       </localization>
       <progression>
@@ -32,19 +32,30 @@
         <speed status="unresolved" />
         <observedUtc status="unresolved" />
       </track>
-      <observation utc="2026-12-09T11:36:55.978000Z">
-        <magnitude type="ml">1.7</magnitude>
-        <depth unit="km">51.6</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/390/payload_text/@decoded/features/10">aka2026yiosqw</sourceRef>
+      <observation utc="2026-12-09T11:36:55.979000Z">
+        <magnitude type="ml">1.8</magnitude>
+        <depth unit="km">51.2</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/390/payload_text/@decoded/features/144">aka2026yiosqw</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/390/payload_text/@decoded/features/10</sourcePath>
-          <sourcePath>/entries/390/payload_json/features/10</sourcePath>
+          <sourcePath>/entries/390/payload_text/@decoded/features/144</sourcePath>
+          <sourcePath>/entries/390/payload_json/features/144</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026yiosqw" snapshotUtc="2026-12-09T12:41:05.318043+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026yiosqw" snapshotUtc="2026-12-10T03:39:51.282052+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="aka2026yiosqw" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-10T03:38:55.568431Z" occurredUtc="2026-12-09T11:36:55.979000+00:00">
+            <title>M 1.8 - 24 km WSW of Point MacKenzie, Alaska</title>
+            <latitude>61.275</latitude>
+            <longitude>-150.398</longitude>
+            <depthKm>51.2</depthKm>
+            <magnitude>1.8</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yiosqw</providerUrl>
+            <sourcePath>/entries/390/payload_text/@decoded/features/144</sourcePath>
+            <sourcePath>/entries/390/payload_json/features/144</sourcePath>
+          </record>
           <record provider="USGS" eventId="aka2026yiosqw" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-09T12:40:03.997872Z" occurredUtc="2026-12-09T11:36:55.978000+00:00">
             <title>M 1.7 - 24 km WSW of Point MacKenzie, Alaska</title>
             <latitude>61.278</latitude>

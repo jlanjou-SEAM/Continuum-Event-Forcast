@@ -13,9 +13,9 @@
           <region status="unresolved" />
           <country status="unresolved" />
           <stateOrProvince status="unresolved" />
-          <cityOrLocality>17 km WNW of Four Mile Road, Alaska</cityOrLocality>
-          <latitude>64.658</latitude>
-          <longitude>-149.473</longitude>
+          <cityOrLocality>22 km WNW of Four Mile Road, Alaska</cityOrLocality>
+          <latitude>64.695</latitude>
+          <longitude>-149.543</longitude>
         </eventLocation>
       </localization>
       <progression>
@@ -32,21 +32,30 @@
         <speed status="unresolved" />
         <observedUtc status="unresolved" />
       </track>
-      <observation utc="2026-12-09T11:51:21.748000Z">
+      <observation utc="2026-12-09T11:51:21.501000Z">
         <magnitude type="ml">3.4</magnitude>
-        <depth unit="km">13.4</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/390/payload_text/@decoded/features/7">aka2026yipfed</sourceRef>
-        <retainedOccurrenceCount>4</retainedOccurrenceCount>
+        <depth unit="km">0</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/390/payload_text/@decoded/features/141">aka2026yipfed</sourceRef>
+        <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/390/payload_text/@decoded/features/7</sourcePath>
-          <sourcePath>/entries/390/payload_json/features/7</sourcePath>
-          <sourcePath>/entries/391/payload_text/@decoded/features/7</sourcePath>
-          <sourcePath>/entries/391/payload_json/features/7</sourcePath>
+          <sourcePath>/entries/390/payload_text/@decoded/features/141</sourcePath>
+          <sourcePath>/entries/390/payload_json/features/141</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026yipfed" snapshotUtc="2026-12-09T12:41:05.318043+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026yipfed" snapshotUtc="2026-12-10T03:39:51.282052+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="aka2026yipfed" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-10T03:38:55.568431Z" occurredUtc="2026-12-09T11:51:21.501000+00:00">
+            <title>M 3.4 - 22 km WNW of Four Mile Road, Alaska</title>
+            <latitude>64.695</latitude>
+            <longitude>-149.543</longitude>
+            <depthKm>0</depthKm>
+            <magnitude>3.4</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yipfed</providerUrl>
+            <sourcePath>/entries/390/payload_text/@decoded/features/141</sourcePath>
+            <sourcePath>/entries/390/payload_json/features/141</sourcePath>
+          </record>
           <record provider="USGS" eventId="aka2026yipfed" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-09T12:40:03.997872Z" occurredUtc="2026-12-09T11:51:21.748000+00:00">
             <title>M 3.4 - 17 km WNW of Four Mile Road, Alaska</title>
             <latitude>64.658</latitude>

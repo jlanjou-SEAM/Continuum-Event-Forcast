@@ -35,18 +35,27 @@
       <observation utc="2026-12-09T12:12:43.850000Z">
         <magnitude type="md">1.52</magnitude>
         <depth unit="km">3.42000007629395</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/390/payload_text/@decoded/features/4">nc75475861</sourceRef>
-        <retainedOccurrenceCount>4</retainedOccurrenceCount>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/390/payload_text/@decoded/features/137">nc75475861</sourceRef>
+        <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/390/payload_text/@decoded/features/4</sourcePath>
-          <sourcePath>/entries/390/payload_json/features/4</sourcePath>
-          <sourcePath>/entries/391/payload_text/@decoded/features/4</sourcePath>
-          <sourcePath>/entries/391/payload_json/features/4</sourcePath>
+          <sourcePath>/entries/390/payload_text/@decoded/features/137</sourcePath>
+          <sourcePath>/entries/390/payload_json/features/137</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="nc75475861" snapshotUtc="2026-12-09T12:41:05.318043+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="nc75475861" snapshotUtc="2026-12-10T03:39:51.282052+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="nc75475861" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-10T03:38:55.568431Z" occurredUtc="2026-12-09T12:12:43.850000+00:00">
+            <title>M 1.5 - 4 km E of Alamo, CA</title>
+            <latitude>37.8553352355957</latitude>
+            <longitude>-121.992500305176</longitude>
+            <depthKm>3.42000007629395</depthKm>
+            <magnitude>1.52</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/nc75475861</providerUrl>
+            <sourcePath>/entries/390/payload_text/@decoded/features/137</sourcePath>
+            <sourcePath>/entries/390/payload_json/features/137</sourcePath>
+          </record>
           <record provider="USGS" eventId="nc75475861" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-09T12:40:03.997872Z" occurredUtc="2026-12-09T12:12:43.850000+00:00">
             <title>M 1.5 - 4 km E of Alamo, CA</title>
             <latitude>37.8553352355957</latitude>

@@ -35,18 +35,27 @@
       <observation utc="2026-12-09T11:41:24.950000Z">
         <magnitude type="md">2.54</magnitude>
         <depth unit="km">10.73</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/390/payload_text/@decoded/features/9">pr71541193</sourceRef>
-        <retainedOccurrenceCount>4</retainedOccurrenceCount>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/390/payload_text/@decoded/features/143">pr71541193</sourceRef>
+        <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/390/payload_text/@decoded/features/9</sourcePath>
-          <sourcePath>/entries/390/payload_json/features/9</sourcePath>
-          <sourcePath>/entries/391/payload_text/@decoded/features/9</sourcePath>
-          <sourcePath>/entries/391/payload_json/features/9</sourcePath>
+          <sourcePath>/entries/390/payload_text/@decoded/features/143</sourcePath>
+          <sourcePath>/entries/390/payload_json/features/143</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="pr71541193" snapshotUtc="2026-12-09T12:41:05.318043+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="pr71541193" snapshotUtc="2026-12-10T03:39:51.282052+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="pr71541193" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-10T03:38:55.568431Z" occurredUtc="2026-12-09T11:41:24.950000+00:00">
+            <title>M 2.5 - 9 km S of Santa Isabel, Puerto Rico</title>
+            <latitude>17.8775</latitude>
+            <longitude>-66.41</longitude>
+            <depthKm>10.73</depthKm>
+            <magnitude>2.54</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/pr71541193</providerUrl>
+            <sourcePath>/entries/390/payload_text/@decoded/features/143</sourcePath>
+            <sourcePath>/entries/390/payload_json/features/143</sourcePath>
+          </record>
           <record provider="USGS" eventId="pr71541193" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-09T12:40:03.997872Z" occurredUtc="2026-12-09T11:41:24.950000+00:00">
             <title>M 2.5 - 9 km S of Santa Isabel, Puerto Rico</title>
             <latitude>17.8775</latitude>

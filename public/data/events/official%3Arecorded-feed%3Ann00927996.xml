@@ -13,9 +13,9 @@
           <region status="unresolved" />
           <country status="unresolved" />
           <stateOrProvince status="unresolved" />
-          <cityOrLocality>79 km NE of Tonopah, Nevada</cityOrLocality>
-          <latitude>38.483</latitude>
-          <longitude>-116.4909</longitude>
+          <cityOrLocality>74 km ENE of Tonopah, Nevada</cityOrLocality>
+          <latitude>38.4327</latitude>
+          <longitude>-116.5192</longitude>
         </eventLocation>
       </localization>
       <progression>
@@ -32,19 +32,30 @@
         <speed status="unresolved" />
         <observedUtc status="unresolved" />
       </track>
-      <observation utc="2026-12-09T09:01:53.707000Z">
-        <magnitude type="ml">2.06</magnitude>
-        <depth unit="km">3.3587</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/390/payload_text/@decoded/features/33">nn00927996</sourceRef>
+      <observation utc="2026-12-09T09:01:54.108000Z">
+        <magnitude type="ml">1.68</magnitude>
+        <depth unit="km">5.4704</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/390/payload_text/@decoded/features/172">nn00927996</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/390/payload_text/@decoded/features/33</sourcePath>
-          <sourcePath>/entries/390/payload_json/features/33</sourcePath>
+          <sourcePath>/entries/390/payload_text/@decoded/features/172</sourcePath>
+          <sourcePath>/entries/390/payload_json/features/172</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="nn00927996" snapshotUtc="2026-12-09T12:41:05.318043+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="nn00927996" snapshotUtc="2026-12-10T03:39:51.282052+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="nn00927996" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-10T03:38:55.568431Z" occurredUtc="2026-12-09T09:01:54.108000+00:00">
+            <title>M 1.7 - 74 km ENE of Tonopah, Nevada</title>
+            <latitude>38.4327</latitude>
+            <longitude>-116.5192</longitude>
+            <depthKm>5.4704</depthKm>
+            <magnitude>1.68</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/nn00927996</providerUrl>
+            <sourcePath>/entries/390/payload_text/@decoded/features/172</sourcePath>
+            <sourcePath>/entries/390/payload_json/features/172</sourcePath>
+          </record>
           <record provider="USGS" eventId="nn00927996" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-09T12:40:03.997872Z" occurredUtc="2026-12-09T09:01:53.707000+00:00">
             <title>M 2.1 - 79 km NE of Tonopah, Nevada</title>
             <latitude>38.483</latitude>
