@@ -35,18 +35,27 @@
       <observation utc="2026-12-10T02:59:43.650000Z">
         <magnitude type="ml">1.74</magnitude>
         <depth unit="km">6.28</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/390/payload_text/@decoded/features/7">ci41588008</sourceRef>
-        <retainedOccurrenceCount>4</retainedOccurrenceCount>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/389/payload_text/@decoded/features/159">ci41588008</sourceRef>
+        <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/390/payload_text/@decoded/features/7</sourcePath>
-          <sourcePath>/entries/390/payload_json/features/7</sourcePath>
-          <sourcePath>/entries/391/payload_text/@decoded/features/7</sourcePath>
-          <sourcePath>/entries/391/payload_json/features/7</sourcePath>
+          <sourcePath>/entries/389/payload_text/@decoded/features/159</sourcePath>
+          <sourcePath>/entries/389/payload_json/features/159</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41588008" snapshotUtc="2026-12-10T03:39:51.282052+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41588008" snapshotUtc="2026-12-10T18:57:36.287612+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="ci41588008" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-10T18:56:30.774479Z" occurredUtc="2026-12-10T02:59:43.650000+00:00">
+            <title>M 1.7 - 22 km SSW of Little Lake, CA</title>
+            <latitude>35.76367</latitude>
+            <longitude>-118.0285</longitude>
+            <depthKm>6.28</depthKm>
+            <magnitude>1.74</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/ci41588008</providerUrl>
+            <sourcePath>/entries/389/payload_text/@decoded/features/159</sourcePath>
+            <sourcePath>/entries/389/payload_json/features/159</sourcePath>
+          </record>
           <record provider="USGS" eventId="ci41588008" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-10T03:38:55.568431Z" occurredUtc="2026-12-10T02:59:43.650000+00:00">
             <title>M 1.7 - 22 km SSW of Little Lake, CA</title>
             <latitude>35.76367</latitude>

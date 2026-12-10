@@ -1,0 +1,92 @@
+<?xml version='1.0' encoding='utf-8'?>
+<event id="official:recorded-feed:aka2026ykzepl" regime="seismic" recordKind="historical-observation" idStatus="provider-identity">
+      <phenomenon>Earthquake</phenomenon>
+      <eventStatus>reported-observation</eventStatus>
+      <localization level="observed-point">
+        <expectation centerRole="epicenter">
+          <region status="unresolved" />
+          <latitude unit="degrees" status="unresolved" />
+          <longitude unit="degrees" status="unresolved" />
+          <radius unit="km" status="unresolved" />
+        </expectation>
+        <eventLocation coordinateRole="epicenter">
+          <region status="unresolved" />
+          <country status="unresolved" />
+          <stateOrProvince status="unresolved" />
+          <cityOrLocality>78 km S of McCarthy, Alaska</cityOrLocality>
+          <latitude>60.732</latitude>
+          <longitude>-142.747</longitude>
+        </eventLocation>
+      </localization>
+      <progression>
+        <state status="unresolved" />
+        <publicRating status="unresolved" />
+        <coherence scale="0-1" status="unresolved" />
+        <reinforcementAcceleration status="unresolved" />
+        <trendDirection status="unresolved" />
+        <pointOfNoReturn status="unresolved" />
+        <history status="unavailable" />
+      </progression>
+      <track status="unresolved">
+        <direction status="unresolved" />
+        <speed status="unresolved" />
+        <observedUtc status="unresolved" />
+      </track>
+      <observation utc="2026-12-10T18:49:53.542000Z">
+        <magnitude type="ml">0.6</magnitude>
+        <depth unit="km">5</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/389/payload_text/@decoded/features/0">aka2026ykzepl</sourceRef>
+        <retainedOccurrenceCount>4</retainedOccurrenceCount>
+        <retainedReferences>
+          <sourcePath>/entries/389/payload_text/@decoded/features/0</sourcePath>
+          <sourcePath>/entries/389/payload_json/features/0</sourcePath>
+          <sourcePath>/entries/390/payload_text/@decoded/features/0</sourcePath>
+          <sourcePath>/entries/390/payload_json/features/0</sourcePath>
+        </retainedReferences>
+      </observation>
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026ykzepl" snapshotUtc="2026-12-10T18:57:36.287612+00:00">
+        <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
+        <officialRecords>
+          <record provider="USGS" eventId="aka2026ykzepl" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-10T18:56:30.774479Z" occurredUtc="2026-12-10T18:49:53.542000+00:00">
+            <title>M 0.6 - 78 km S of McCarthy, Alaska</title>
+            <latitude>60.732</latitude>
+            <longitude>-142.747</longitude>
+            <depthKm>5</depthKm>
+            <magnitude>0.6</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ykzepl</providerUrl>
+            <sourcePath>/entries/389/payload_text/@decoded/features/0</sourcePath>
+            <sourcePath>/entries/389/payload_json/features/0</sourcePath>
+          </record>
+          <record provider="USGS" eventId="aka2026ykzepl" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_hour.geojson" capturedUtc="2026-12-10T18:56:30.774075Z" occurredUtc="2026-12-10T18:49:53.542000+00:00">
+            <title>M 0.6 - 78 km S of McCarthy, Alaska</title>
+            <latitude>60.732</latitude>
+            <longitude>-142.747</longitude>
+            <depthKm>5</depthKm>
+            <magnitude>0.6</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ykzepl</providerUrl>
+            <sourcePath>/entries/390/payload_text/@decoded/features/0</sourcePath>
+            <sourcePath>/entries/390/payload_json/features/0</sourcePath>
+          </record>
+        </officialRecords>
+        <seamClusters>
+          <cluster id="CLUSTER-000049" snapshotUtc="2026-12-10T18:57:36.287612+00:00" nativeMemberCount="2" linkedMemberCount="2">
+            <state>FOLLOW</state>
+            <coherence>0.7086</coherence>
+            <latitude>60.732</latitude>
+            <longitude>-142.747</longitude>
+            <firstCapturedUtc>2026-12-10T18:56:30.774075+00:00</firstCapturedUtc>
+            <lastCapturedUtc>2026-12-10T18:56:30.774479+00:00</lastCapturedUtc>
+            <magnitude status="unresolved" />
+            <depthKm status="unresolved" />
+            <member nativeEventId="SEAM — Systemic Empirical Atomic Mode — Systemic Empirical Atomic Mode-8ecbefe674516ccd1fb98429" sourceFile="seismic/2026/12/10/USGS-EQ-ALL-HOUR/20261210T185630.774075Z_7f8390cc17c22ca9.geojson" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_hour.geojson" capturedUtc="2026-12-10T18:56:30.774075Z" />
+            <member nativeEventId="SEAM — Systemic Empirical Atomic Mode — Systemic Empirical Atomic Mode-d52b9bb8b16d059ea7e099a5" sourceFile="seismic/2026/12/10/USGS-EQ-ALL-DAY/20261210T185630.774479Z_adedc10c09999dd6.geojson" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-10T18:56:30.774479Z" />
+          </cluster>
+        </seamClusters>
+        <matchBasis>Exact source-file lineage and first-feature coordinates</matchBasis>
+        <independence>Native and official sides use the same captured provider evidence; not independent detections.</independence>
+      </clusteredRecord>
+      <lifecycle>official_only</lifecycle>
+    <displayState>past</displayState></event>
+    

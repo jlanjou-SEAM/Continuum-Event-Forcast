@@ -35,18 +35,27 @@
       <observation utc="2026-12-10T03:13:25.990000Z">
         <magnitude type="ml">2.06</magnitude>
         <depth unit="km">2.15</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/390/payload_text/@decoded/features/3">ci41588032</sourceRef>
-        <retainedOccurrenceCount>4</retainedOccurrenceCount>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/389/payload_text/@decoded/features/155">ci41588032</sourceRef>
+        <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/390/payload_text/@decoded/features/3</sourcePath>
-          <sourcePath>/entries/390/payload_json/features/3</sourcePath>
-          <sourcePath>/entries/391/payload_text/@decoded/features/3</sourcePath>
-          <sourcePath>/entries/391/payload_json/features/3</sourcePath>
+          <sourcePath>/entries/389/payload_text/@decoded/features/155</sourcePath>
+          <sourcePath>/entries/389/payload_json/features/155</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41588032" snapshotUtc="2026-12-10T03:39:51.282052+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41588032" snapshotUtc="2026-12-10T18:57:36.287612+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="ci41588032" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-10T18:56:30.774479Z" occurredUtc="2026-12-10T03:13:25.990000+00:00">
+            <title>M 2.1 - 26 km WNW of Ludlow, CA</title>
+            <latitude>34.84567</latitude>
+            <longitude>-116.39733</longitude>
+            <depthKm>2.15</depthKm>
+            <magnitude>2.06</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/ci41588032</providerUrl>
+            <sourcePath>/entries/389/payload_text/@decoded/features/155</sourcePath>
+            <sourcePath>/entries/389/payload_json/features/155</sourcePath>
+          </record>
           <record provider="USGS" eventId="ci41588032" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-10T03:38:55.568431Z" occurredUtc="2026-12-10T03:13:25.990000+00:00">
             <title>M 2.1 - 26 km WNW of Ludlow, CA</title>
             <latitude>34.84567</latitude>
