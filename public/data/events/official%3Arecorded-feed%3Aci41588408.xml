@@ -13,9 +13,9 @@
           <region status="unresolved" />
           <country status="unresolved" />
           <stateOrProvince status="unresolved" />
-          <cityOrLocality>8 km WSW of Manhattan Beach, CA</cityOrLocality>
-          <latitude>33.862</latitude>
-          <longitude>-118.498</longitude>
+          <cityOrLocality>9 km WSW of Manhattan Beach, CA</cityOrLocality>
+          <latitude>33.8585</latitude>
+          <longitude>-118.49817</longitude>
         </eventLocation>
       </localization>
       <progression>
@@ -32,21 +32,30 @@
         <speed status="unresolved" />
         <observedUtc status="unresolved" />
       </track>
-      <observation utc="2026-12-10T18:15:27.410000Z">
-        <magnitude type="ml">2</magnitude>
-        <depth unit="km">10.67</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/389/payload_text/@decoded/features/8">ci41588408</sourceRef>
-        <retainedOccurrenceCount>4</retainedOccurrenceCount>
+      <observation utc="2026-12-10T18:15:27.280000Z">
+        <magnitude type="ml">1.92</magnitude>
+        <depth unit="km">10.8</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/390/payload_text/@decoded/features/164">ci41588408</sourceRef>
+        <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/389/payload_text/@decoded/features/8</sourcePath>
-          <sourcePath>/entries/389/payload_json/features/8</sourcePath>
-          <sourcePath>/entries/390/payload_text/@decoded/features/8</sourcePath>
-          <sourcePath>/entries/390/payload_json/features/8</sourcePath>
+          <sourcePath>/entries/390/payload_text/@decoded/features/164</sourcePath>
+          <sourcePath>/entries/390/payload_json/features/164</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41588408" snapshotUtc="2026-12-10T18:57:36.287612+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41588408" snapshotUtc="2026-12-11T09:34:55.993449+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="ci41588408" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-11T09:34:12.898304Z" occurredUtc="2026-12-10T18:15:27.280000+00:00">
+            <title>M 1.9 - 9 km WSW of Manhattan Beach, CA</title>
+            <latitude>33.8585</latitude>
+            <longitude>-118.49817</longitude>
+            <depthKm>10.8</depthKm>
+            <magnitude>1.92</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/ci41588408</providerUrl>
+            <sourcePath>/entries/390/payload_text/@decoded/features/164</sourcePath>
+            <sourcePath>/entries/390/payload_json/features/164</sourcePath>
+          </record>
           <record provider="USGS" eventId="ci41588408" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-10T18:56:30.774479Z" occurredUtc="2026-12-10T18:15:27.410000+00:00">
             <title>M 2.0 - 8 km WSW of Manhattan Beach, CA</title>
             <latitude>33.862</latitude>

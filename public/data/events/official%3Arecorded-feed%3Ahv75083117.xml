@@ -14,8 +14,8 @@
           <country status="unresolved" />
           <stateOrProvince status="unresolved" />
           <cityOrLocality>15 km S of Volcano, Hawaii</cityOrLocality>
-          <latitude>19.30299949646</latitude>
-          <longitude>-155.212661743164</longitude>
+          <latitude>19.3006666666667</latitude>
+          <longitude>-155.213333333333</longitude>
         </eventLocation>
       </localization>
       <progression>
@@ -32,21 +32,30 @@
         <speed status="unresolved" />
         <observedUtc status="unresolved" />
       </track>
-      <observation utc="2026-12-10T18:10:37.200000Z">
-        <magnitude type="ml">2.27</magnitude>
-        <depth unit="km">0.310000002384186</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/389/payload_text/@decoded/features/9">hv75083117</sourceRef>
-        <retainedOccurrenceCount>4</retainedOccurrenceCount>
+      <observation utc="2026-12-10T18:10:37.120000Z">
+        <magnitude type="ml">1.9</magnitude>
+        <depth unit="km">0.08</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/390/payload_text/@decoded/features/165">hv75083117</sourceRef>
+        <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/389/payload_text/@decoded/features/9</sourcePath>
-          <sourcePath>/entries/389/payload_json/features/9</sourcePath>
-          <sourcePath>/entries/390/payload_text/@decoded/features/9</sourcePath>
-          <sourcePath>/entries/390/payload_json/features/9</sourcePath>
+          <sourcePath>/entries/390/payload_text/@decoded/features/165</sourcePath>
+          <sourcePath>/entries/390/payload_json/features/165</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="hv75083117" snapshotUtc="2026-12-10T18:57:36.287612+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="hv75083117" snapshotUtc="2026-12-11T09:34:55.993449+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="hv75083117" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-11T09:34:12.898304Z" occurredUtc="2026-12-10T18:10:37.120000+00:00">
+            <title>M 1.9 - 15 km S of Volcano, Hawaii</title>
+            <latitude>19.3006666666667</latitude>
+            <longitude>-155.213333333333</longitude>
+            <depthKm>0.08</depthKm>
+            <magnitude>1.9</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/hv75083117</providerUrl>
+            <sourcePath>/entries/390/payload_text/@decoded/features/165</sourcePath>
+            <sourcePath>/entries/390/payload_json/features/165</sourcePath>
+          </record>
           <record provider="USGS" eventId="hv75083117" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-10T18:56:30.774479Z" occurredUtc="2026-12-10T18:10:37.200000+00:00">
             <title>M 2.3 - 15 km S of Volcano, Hawaii</title>
             <latitude>19.30299949646</latitude>

@@ -35,18 +35,27 @@
       <observation utc="2026-12-10T18:46:47.400000Z">
         <magnitude type="ml">0.87</magnitude>
         <depth unit="km">4.86</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/389/payload_text/@decoded/features/2">ci41588416</sourceRef>
-        <retainedOccurrenceCount>4</retainedOccurrenceCount>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/390/payload_text/@decoded/features/157">ci41588416</sourceRef>
+        <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/389/payload_text/@decoded/features/2</sourcePath>
-          <sourcePath>/entries/389/payload_json/features/2</sourcePath>
-          <sourcePath>/entries/390/payload_text/@decoded/features/2</sourcePath>
-          <sourcePath>/entries/390/payload_json/features/2</sourcePath>
+          <sourcePath>/entries/390/payload_text/@decoded/features/157</sourcePath>
+          <sourcePath>/entries/390/payload_json/features/157</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41588416" snapshotUtc="2026-12-10T18:57:36.287612+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41588416" snapshotUtc="2026-12-11T09:34:55.993449+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="ci41588416" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-11T09:34:12.898304Z" occurredUtc="2026-12-10T18:46:47.400000+00:00">
+            <title>M 0.9 - 12 km ENE of Ridgecrest, CA</title>
+            <latitude>35.675</latitude>
+            <longitude>-117.5645</longitude>
+            <depthKm>4.86</depthKm>
+            <magnitude>0.87</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/ci41588416</providerUrl>
+            <sourcePath>/entries/390/payload_text/@decoded/features/157</sourcePath>
+            <sourcePath>/entries/390/payload_json/features/157</sourcePath>
+          </record>
           <record provider="USGS" eventId="ci41588416" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-10T18:56:30.774479Z" occurredUtc="2026-12-10T18:46:47.400000+00:00">
             <title>M 0.9 - 12 km ENE of Ridgecrest, CA</title>
             <latitude>35.675</latitude>

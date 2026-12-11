@@ -35,16 +35,27 @@
       <observation utc="2026-12-10T13:16:31.602000Z">
         <magnitude type="mb">4.9</magnitude>
         <depth unit="km">10</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/389/payload_text/@decoded/features/46">us6000uhgr</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/390/payload_text/@decoded/features/205">us6000uhgr</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/389/payload_text/@decoded/features/46</sourcePath>
-          <sourcePath>/entries/389/payload_json/features/46</sourcePath>
+          <sourcePath>/entries/390/payload_text/@decoded/features/205</sourcePath>
+          <sourcePath>/entries/390/payload_json/features/205</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us6000uhgr" snapshotUtc="2026-12-10T18:57:36.287612+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us6000uhgr" snapshotUtc="2026-12-11T09:34:55.993449+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="us6000uhgr" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-11T09:34:12.898304Z" occurredUtc="2026-12-10T13:16:31.602000+00:00">
+            <title>M 4.9 - 110 km E of Gualaquiza, Ecuador</title>
+            <latitude>-3.3682</latitude>
+            <longitude>-77.5909</longitude>
+            <depthKm>10</depthKm>
+            <magnitude>4.9</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhgr</providerUrl>
+            <sourcePath>/entries/390/payload_text/@decoded/features/205</sourcePath>
+            <sourcePath>/entries/390/payload_json/features/205</sourcePath>
+          </record>
           <record provider="USGS" eventId="us6000uhgr" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-10T18:56:30.774479Z" occurredUtc="2026-12-10T13:16:31.602000+00:00">
             <title>M 4.9 - 110 km E of Gualaquiza, Ecuador</title>
             <latitude>-3.3682</latitude>
