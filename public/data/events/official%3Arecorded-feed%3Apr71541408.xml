@@ -35,16 +35,27 @@
       <observation utc="2026-12-11T23:18:26.510000Z">
         <magnitude type="md">2.26</magnitude>
         <depth unit="km">16.06</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/389/payload_text/@decoded/features/32">pr71541408</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/389/payload_text/@decoded/features/142">pr71541408</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/389/payload_text/@decoded/features/32</sourcePath>
-          <sourcePath>/entries/389/payload_json/features/32</sourcePath>
+          <sourcePath>/entries/389/payload_text/@decoded/features/142</sourcePath>
+          <sourcePath>/entries/389/payload_json/features/142</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="pr71541408" snapshotUtc="2026-12-12T02:49:42.058957+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="pr71541408" snapshotUtc="2026-12-12T17:27:33.120544+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="pr71541408" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-12T17:26:45.694353Z" occurredUtc="2026-12-11T23:18:26.510000+00:00">
+            <title>M 2.3 - 5 km SSW of Guánica, Puerto Rico</title>
+            <latitude>17.9268333333333</latitude>
+            <longitude>-66.9358333333333</longitude>
+            <depthKm>16.06</depthKm>
+            <magnitude>2.26</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/pr71541408</providerUrl>
+            <sourcePath>/entries/389/payload_text/@decoded/features/142</sourcePath>
+            <sourcePath>/entries/389/payload_json/features/142</sourcePath>
+          </record>
           <record provider="USGS" eventId="pr71541408" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-12T02:48:47.084956Z" occurredUtc="2026-12-11T23:18:26.510000+00:00">
             <title>M 2.3 - 5 km SSW of Guánica, Puerto Rico</title>
             <latitude>17.9268333333333</latitude>

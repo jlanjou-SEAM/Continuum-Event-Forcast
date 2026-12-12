@@ -1,0 +1,92 @@
+<?xml version='1.0' encoding='utf-8'?>
+<event id="official:recorded-feed:aka2026yonyeh" regime="seismic" recordKind="historical-observation" idStatus="provider-identity">
+      <phenomenon>Earthquake</phenomenon>
+      <eventStatus>reported-observation</eventStatus>
+      <localization level="observed-point">
+        <expectation centerRole="epicenter">
+          <region status="unresolved" />
+          <latitude unit="degrees" status="unresolved" />
+          <longitude unit="degrees" status="unresolved" />
+          <radius unit="km" status="unresolved" />
+        </expectation>
+        <eventLocation coordinateRole="epicenter">
+          <region status="unresolved" />
+          <country status="unresolved" />
+          <stateOrProvince status="unresolved" />
+          <cityOrLocality>52 km ESE of Pedro Bay, Alaska</cityOrLocality>
+          <latitude>59.667</latitude>
+          <longitude>-153.199</longitude>
+        </eventLocation>
+      </localization>
+      <progression>
+        <state status="unresolved" />
+        <publicRating status="unresolved" />
+        <coherence scale="0-1" status="unresolved" />
+        <reinforcementAcceleration status="unresolved" />
+        <trendDirection status="unresolved" />
+        <pointOfNoReturn status="unresolved" />
+        <history status="unavailable" />
+      </progression>
+      <track status="unresolved">
+        <direction status="unresolved" />
+        <speed status="unresolved" />
+        <observedUtc status="unresolved" />
+      </track>
+      <observation utc="2026-12-12T17:11:08.224000Z">
+        <magnitude type="ml">2.5</magnitude>
+        <depth unit="km">125.3</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/389/payload_text/@decoded/features/0">aka2026yonyeh</sourceRef>
+        <retainedOccurrenceCount>4</retainedOccurrenceCount>
+        <retainedReferences>
+          <sourcePath>/entries/389/payload_text/@decoded/features/0</sourcePath>
+          <sourcePath>/entries/389/payload_json/features/0</sourcePath>
+          <sourcePath>/entries/390/payload_text/@decoded/features/0</sourcePath>
+          <sourcePath>/entries/390/payload_json/features/0</sourcePath>
+        </retainedReferences>
+      </observation>
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026yonyeh" snapshotUtc="2026-12-12T17:27:33.120544+00:00">
+        <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
+        <officialRecords>
+          <record provider="USGS" eventId="aka2026yonyeh" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-12T17:26:45.694353Z" occurredUtc="2026-12-12T17:11:08.224000+00:00">
+            <title>M 2.5 - 52 km ESE of Pedro Bay, Alaska</title>
+            <latitude>59.667</latitude>
+            <longitude>-153.199</longitude>
+            <depthKm>125.3</depthKm>
+            <magnitude>2.5</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yonyeh</providerUrl>
+            <sourcePath>/entries/389/payload_text/@decoded/features/0</sourcePath>
+            <sourcePath>/entries/389/payload_json/features/0</sourcePath>
+          </record>
+          <record provider="USGS" eventId="aka2026yonyeh" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_hour.geojson" capturedUtc="2026-12-12T17:26:45.694152Z" occurredUtc="2026-12-12T17:11:08.224000+00:00">
+            <title>M 2.5 - 52 km ESE of Pedro Bay, Alaska</title>
+            <latitude>59.667</latitude>
+            <longitude>-153.199</longitude>
+            <depthKm>125.3</depthKm>
+            <magnitude>2.5</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yonyeh</providerUrl>
+            <sourcePath>/entries/390/payload_text/@decoded/features/0</sourcePath>
+            <sourcePath>/entries/390/payload_json/features/0</sourcePath>
+          </record>
+        </officialRecords>
+        <seamClusters>
+          <cluster id="CLUSTER-000049" snapshotUtc="2026-12-12T17:27:33.120544+00:00" nativeMemberCount="2" linkedMemberCount="2">
+            <state>FOLLOW</state>
+            <coherence>0.7086</coherence>
+            <latitude>59.667</latitude>
+            <longitude>-153.199</longitude>
+            <firstCapturedUtc>2026-12-12T17:26:45.694152+00:00</firstCapturedUtc>
+            <lastCapturedUtc>2026-12-12T17:26:45.694353+00:00</lastCapturedUtc>
+            <magnitude status="unresolved" />
+            <depthKm status="unresolved" />
+            <member nativeEventId="SEAM — Systemic Empirical Atomic Mode — Systemic Empirical Atomic Mode-79cdc24240daf6ec49760831" sourceFile="seismic/2026/12/12/USGS-EQ-ALL-HOUR/20261212T172645.694152Z_873072ce810ed6f4.geojson" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_hour.geojson" capturedUtc="2026-12-12T17:26:45.694152Z" />
+            <member nativeEventId="SEAM — Systemic Empirical Atomic Mode — Systemic Empirical Atomic Mode-4156eface6caf1a8dff5fbb0" sourceFile="seismic/2026/12/12/USGS-EQ-ALL-DAY/20261212T172645.694353Z_b3827f1dff1212b5.geojson" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-12T17:26:45.694353Z" />
+          </cluster>
+        </seamClusters>
+        <matchBasis>Exact source-file lineage and first-feature coordinates</matchBasis>
+        <independence>Native and official sides use the same captured provider evidence; not independent detections.</independence>
+      </clusteredRecord>
+      <lifecycle>official_only</lifecycle>
+    <displayState>past</displayState></event>
+    

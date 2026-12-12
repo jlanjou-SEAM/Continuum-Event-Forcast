@@ -35,16 +35,27 @@
       <observation utc="2026-12-11T23:12:56.180000Z">
         <magnitude type="ml">2.16</magnitude>
         <depth unit="km">30.48</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/389/payload_text/@decoded/features/35">uw714148272</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/389/payload_text/@decoded/features/145">uw714148272</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/389/payload_text/@decoded/features/35</sourcePath>
-          <sourcePath>/entries/389/payload_json/features/35</sourcePath>
+          <sourcePath>/entries/389/payload_text/@decoded/features/145</sourcePath>
+          <sourcePath>/entries/389/payload_json/features/145</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="uw714148272" snapshotUtc="2026-12-12T02:49:42.058957+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="uw714148272" snapshotUtc="2026-12-12T17:27:33.120544+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="uw714148272" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-12T17:26:45.694353Z" occurredUtc="2026-12-11T23:12:56.180000+00:00">
+            <title>M 2.2 - 5 km ENE of Camano, Washington</title>
+            <latitude>48.189</latitude>
+            <longitude>-122.454333333333</longitude>
+            <depthKm>30.48</depthKm>
+            <magnitude>2.16</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/uw714148272</providerUrl>
+            <sourcePath>/entries/389/payload_text/@decoded/features/145</sourcePath>
+            <sourcePath>/entries/389/payload_json/features/145</sourcePath>
+          </record>
           <record provider="USGS" eventId="uw714148272" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-12T02:48:47.084956Z" occurredUtc="2026-12-11T23:12:56.180000+00:00">
             <title>M 2.2 - 5 km ENE of Camano, Washington</title>
             <latitude>48.189</latitude>
@@ -63,4 +74,4 @@
       </clusteredRecord>
       <lifecycle>official_only</lifecycle>
     <displayState>past</displayState></event>
-  
+    

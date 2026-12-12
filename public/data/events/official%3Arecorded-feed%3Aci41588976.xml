@@ -35,16 +35,27 @@
       <observation utc="2026-12-11T20:55:38.550000Z">
         <magnitude type="ml">0.4</magnitude>
         <depth unit="km">12.04</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/389/payload_text/@decoded/features/59">ci41588976</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/389/payload_text/@decoded/features/174">ci41588976</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/389/payload_text/@decoded/features/59</sourcePath>
-          <sourcePath>/entries/389/payload_json/features/59</sourcePath>
+          <sourcePath>/entries/389/payload_text/@decoded/features/174</sourcePath>
+          <sourcePath>/entries/389/payload_json/features/174</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41588976" snapshotUtc="2026-12-12T02:49:42.058957+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41588976" snapshotUtc="2026-12-12T17:27:33.120544+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="ci41588976" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-12T17:26:45.694353Z" occurredUtc="2026-12-11T20:55:38.550000+00:00">
+            <title>M 0.4 - 5 km SSW of Warner Springs, CA</title>
+            <latitude>33.2405</latitude>
+            <longitude>-116.64967</longitude>
+            <depthKm>12.04</depthKm>
+            <magnitude>0.4</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/ci41588976</providerUrl>
+            <sourcePath>/entries/389/payload_text/@decoded/features/174</sourcePath>
+            <sourcePath>/entries/389/payload_json/features/174</sourcePath>
+          </record>
           <record provider="USGS" eventId="ci41588976" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-12T02:48:47.084956Z" occurredUtc="2026-12-11T20:55:38.550000+00:00">
             <title>M 0.4 - 5 km SSW of Warner Springs, CA</title>
             <latitude>33.2405</latitude>

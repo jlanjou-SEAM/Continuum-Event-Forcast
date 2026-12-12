@@ -35,18 +35,27 @@
       <observation utc="2026-12-12T02:07:39.610000Z">
         <magnitude type="md">3.38</magnitude>
         <depth unit="km">124.94</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/389/payload_text/@decoded/features/3">pr71541418</sourceRef>
-        <retainedOccurrenceCount>4</retainedOccurrenceCount>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/389/payload_text/@decoded/features/112">pr71541418</sourceRef>
+        <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/389/payload_text/@decoded/features/3</sourcePath>
-          <sourcePath>/entries/389/payload_json/features/3</sourcePath>
-          <sourcePath>/entries/390/payload_text/@decoded/features/3</sourcePath>
-          <sourcePath>/entries/390/payload_json/features/3</sourcePath>
+          <sourcePath>/entries/389/payload_text/@decoded/features/112</sourcePath>
+          <sourcePath>/entries/389/payload_json/features/112</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="pr71541418" snapshotUtc="2026-12-12T02:49:42.058957+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="pr71541418" snapshotUtc="2026-12-12T17:27:33.120544+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="pr71541418" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-12T17:26:45.694353Z" occurredUtc="2026-12-12T02:07:39.610000+00:00">
+            <title>M 3.4 - 39 km ESE of Boca de Yuma, Dominican Republic</title>
+            <latitude>18.207</latitude>
+            <longitude>-68.2836666666667</longitude>
+            <depthKm>124.94</depthKm>
+            <magnitude>3.38</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/pr71541418</providerUrl>
+            <sourcePath>/entries/389/payload_text/@decoded/features/112</sourcePath>
+            <sourcePath>/entries/389/payload_json/features/112</sourcePath>
+          </record>
           <record provider="USGS" eventId="pr71541418" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-12T02:48:47.084956Z" occurredUtc="2026-12-12T02:07:39.610000+00:00">
             <title>M 3.4 - 39 km ESE of Boca de Yuma, Dominican Republic</title>
             <latitude>18.207</latitude>

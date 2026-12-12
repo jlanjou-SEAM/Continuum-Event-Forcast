@@ -14,8 +14,8 @@
           <country status="unresolved" />
           <stateOrProvince status="unresolved" />
           <cityOrLocality>15 km S of Susitna North, Alaska</cityOrLocality>
-          <latitude>62.024</latitude>
-          <longitude>-149.838</longitude>
+          <latitude>62.023</latitude>
+          <longitude>-149.836</longitude>
         </eventLocation>
       </localization>
       <progression>
@@ -32,19 +32,30 @@
         <speed status="unresolved" />
         <observedUtc status="unresolved" />
       </track>
-      <observation utc="2026-12-11T20:09:33.497000Z">
-        <magnitude type="ml">2.9</magnitude>
-        <depth unit="km">48.4</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/389/payload_text/@decoded/features/67">aka2026ymxwgi</sourceRef>
+      <observation utc="2026-12-11T20:09:33.419000Z">
+        <magnitude type="ml">3</magnitude>
+        <depth unit="km">49.8</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/389/payload_text/@decoded/features/182">aka2026ymxwgi</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/389/payload_text/@decoded/features/67</sourcePath>
-          <sourcePath>/entries/389/payload_json/features/67</sourcePath>
+          <sourcePath>/entries/389/payload_text/@decoded/features/182</sourcePath>
+          <sourcePath>/entries/389/payload_json/features/182</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026ymxwgi" snapshotUtc="2026-12-12T02:49:42.058957+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026ymxwgi" snapshotUtc="2026-12-12T17:27:33.120544+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="aka2026ymxwgi" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-12T17:26:45.694353Z" occurredUtc="2026-12-11T20:09:33.419000+00:00">
+            <title>M 3.0 - 15 km S of Susitna North, Alaska</title>
+            <latitude>62.023</latitude>
+            <longitude>-149.836</longitude>
+            <depthKm>49.8</depthKm>
+            <magnitude>3</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ymxwgi</providerUrl>
+            <sourcePath>/entries/389/payload_text/@decoded/features/182</sourcePath>
+            <sourcePath>/entries/389/payload_json/features/182</sourcePath>
+          </record>
           <record provider="USGS" eventId="aka2026ymxwgi" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-12T02:48:47.084956Z" occurredUtc="2026-12-11T20:09:33.497000+00:00">
             <title>M 2.9 - 15 km S of Susitna North, Alaska</title>
             <latitude>62.024</latitude>

@@ -13,9 +13,9 @@
           <region status="unresolved" />
           <country status="unresolved" />
           <stateOrProvince status="unresolved" />
-          <cityOrLocality>4 km W of Minto, Alaska</cityOrLocality>
-          <latitude>65.157</latitude>
-          <longitude>-149.439</longitude>
+          <cityOrLocality>5 km NW of Minto, Alaska</cityOrLocality>
+          <latitude>65.18</latitude>
+          <longitude>-149.431</longitude>
         </eventLocation>
       </localization>
       <progression>
@@ -32,19 +32,30 @@
         <speed status="unresolved" />
         <observedUtc status="unresolved" />
       </track>
-      <observation utc="2026-12-11T20:08:07.711000Z">
+      <observation utc="2026-12-11T20:08:07.449000Z">
         <magnitude type="ml">3.4</magnitude>
-        <depth unit="km">5</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/389/payload_text/@decoded/features/68">aka2026ymxval</sourceRef>
+        <depth unit="km">1.4</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/389/payload_text/@decoded/features/183">aka2026ymxval</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/389/payload_text/@decoded/features/68</sourcePath>
-          <sourcePath>/entries/389/payload_json/features/68</sourcePath>
+          <sourcePath>/entries/389/payload_text/@decoded/features/183</sourcePath>
+          <sourcePath>/entries/389/payload_json/features/183</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026ymxval" snapshotUtc="2026-12-12T02:49:42.058957+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026ymxval" snapshotUtc="2026-12-12T17:27:33.120544+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="aka2026ymxval" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-12T17:26:45.694353Z" occurredUtc="2026-12-11T20:08:07.449000+00:00">
+            <title>M 3.4 - 5 km NW of Minto, Alaska</title>
+            <latitude>65.18</latitude>
+            <longitude>-149.431</longitude>
+            <depthKm>1.4</depthKm>
+            <magnitude>3.4</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ymxval</providerUrl>
+            <sourcePath>/entries/389/payload_text/@decoded/features/183</sourcePath>
+            <sourcePath>/entries/389/payload_json/features/183</sourcePath>
+          </record>
           <record provider="USGS" eventId="aka2026ymxval" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-12T02:48:47.084956Z" occurredUtc="2026-12-11T20:08:07.711000+00:00">
             <title>M 3.4 - 4 km W of Minto, Alaska</title>
             <latitude>65.157</latitude>

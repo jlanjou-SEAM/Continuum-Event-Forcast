@@ -35,16 +35,27 @@
       <observation utc="2026-12-11T19:17:26.909000Z">
         <magnitude type="ml">1.9</magnitude>
         <depth unit="km">5</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/389/payload_text/@decoded/features/76">aka2026ymwdbw</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/389/payload_text/@decoded/features/192">aka2026ymwdbw</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/389/payload_text/@decoded/features/76</sourcePath>
-          <sourcePath>/entries/389/payload_json/features/76</sourcePath>
+          <sourcePath>/entries/389/payload_text/@decoded/features/192</sourcePath>
+          <sourcePath>/entries/389/payload_json/features/192</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026ymwdbw" snapshotUtc="2026-12-12T02:49:42.058957+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026ymwdbw" snapshotUtc="2026-12-12T17:27:33.120544+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="aka2026ymwdbw" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-12T17:26:45.694353Z" occurredUtc="2026-12-11T19:17:26.909000+00:00">
+            <title>M 1.9 - 8 km NNW of Minto, Alaska</title>
+            <latitude>65.226</latitude>
+            <longitude>-149.402</longitude>
+            <depthKm>5</depthKm>
+            <magnitude>1.9</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ymwdbw</providerUrl>
+            <sourcePath>/entries/389/payload_text/@decoded/features/192</sourcePath>
+            <sourcePath>/entries/389/payload_json/features/192</sourcePath>
+          </record>
           <record provider="USGS" eventId="aka2026ymwdbw" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-12T02:48:47.084956Z" occurredUtc="2026-12-11T19:17:26.909000+00:00">
             <title>M 1.9 - 8 km NNW of Minto, Alaska</title>
             <latitude>65.226</latitude>

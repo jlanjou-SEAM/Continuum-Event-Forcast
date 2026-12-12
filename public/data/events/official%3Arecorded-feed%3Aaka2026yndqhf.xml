@@ -35,16 +35,27 @@
       <observation utc="2026-12-11T23:02:34.701000Z">
         <magnitude type="ml">1.8</magnitude>
         <depth unit="km">0.1</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/389/payload_text/@decoded/features/38">aka2026yndqhf</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/389/payload_text/@decoded/features/149">aka2026yndqhf</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/389/payload_text/@decoded/features/38</sourcePath>
-          <sourcePath>/entries/389/payload_json/features/38</sourcePath>
+          <sourcePath>/entries/389/payload_text/@decoded/features/149</sourcePath>
+          <sourcePath>/entries/389/payload_json/features/149</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026yndqhf" snapshotUtc="2026-12-12T02:49:42.058957+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026yndqhf" snapshotUtc="2026-12-12T17:27:33.120544+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="aka2026yndqhf" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-12T17:26:45.694353Z" occurredUtc="2026-12-11T23:02:34.701000+00:00">
+            <title>M 1.8 - 91 km NNW of Yakutat, Alaska</title>
+            <latitude>60.258</latitude>
+            <longitude>-140.562</longitude>
+            <depthKm>0.1</depthKm>
+            <magnitude>1.8</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yndqhf</providerUrl>
+            <sourcePath>/entries/389/payload_text/@decoded/features/149</sourcePath>
+            <sourcePath>/entries/389/payload_json/features/149</sourcePath>
+          </record>
           <record provider="USGS" eventId="aka2026yndqhf" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-12T02:48:47.084956Z" occurredUtc="2026-12-11T23:02:34.701000+00:00">
             <title>M 1.8 - 91 km NNW of Yakutat, Alaska</title>
             <latitude>60.258</latitude>

@@ -35,18 +35,27 @@
       <observation utc="2026-12-12T02:03:17.396000Z">
         <magnitude type="mb">4.3</magnitude>
         <depth unit="km">184.734</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/389/payload_text/@decoded/features/4">us7000u5s4</sourceRef>
-        <retainedOccurrenceCount>4</retainedOccurrenceCount>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/389/payload_text/@decoded/features/113">us7000u5s4</sourceRef>
+        <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/389/payload_text/@decoded/features/4</sourcePath>
-          <sourcePath>/entries/389/payload_json/features/4</sourcePath>
-          <sourcePath>/entries/390/payload_text/@decoded/features/4</sourcePath>
-          <sourcePath>/entries/390/payload_json/features/4</sourcePath>
+          <sourcePath>/entries/389/payload_text/@decoded/features/113</sourcePath>
+          <sourcePath>/entries/389/payload_json/features/113</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us7000u5s4" snapshotUtc="2026-12-12T02:49:42.058957+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us7000u5s4" snapshotUtc="2026-12-12T17:27:33.120544+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="us7000u5s4" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-12T17:26:45.694353Z" occurredUtc="2026-12-12T02:03:17.396000+00:00">
+            <title>M 4.3 - 96 km WSW of San Antonio de los Cobres, Argentina</title>
+            <latitude>-24.477</latitude>
+            <longitude>-67.2237</longitude>
+            <depthKm>184.734</depthKm>
+            <magnitude>4.3</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5s4</providerUrl>
+            <sourcePath>/entries/389/payload_text/@decoded/features/113</sourcePath>
+            <sourcePath>/entries/389/payload_json/features/113</sourcePath>
+          </record>
           <record provider="USGS" eventId="us7000u5s4" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-12T02:48:47.084956Z" occurredUtc="2026-12-12T02:03:17.396000+00:00">
             <title>M 4.3 - 96 km WSW of San Antonio de los Cobres, Argentina</title>
             <latitude>-24.477</latitude>
