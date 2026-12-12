@@ -35,18 +35,40 @@
       <observation utc="2026-12-11T05:00:44.616000Z">
         <magnitude type="ml">5.2</magnitude>
         <depth unit="km">5</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/390/payload_text/@decoded/features/56">aka2026yltogv</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/389/payload_text/@decoded/features/244">aka2026yltogv</sourceRef>
         <retainedOccurrenceCount>4</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/390/payload_text/@decoded/features/56</sourcePath>
-          <sourcePath>/entries/390/payload_json/features/56</sourcePath>
-          <sourcePath>/entries/392/payload_text/@decoded/features/0</sourcePath>
-          <sourcePath>/entries/392/payload_json/features/0</sourcePath>
+          <sourcePath>/entries/389/payload_text/@decoded/features/244</sourcePath>
+          <sourcePath>/entries/389/payload_json/features/244</sourcePath>
+          <sourcePath>/entries/391/payload_text/@decoded/features/0</sourcePath>
+          <sourcePath>/entries/391/payload_json/features/0</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026yltogv" snapshotUtc="2026-12-11T09:34:55.993449+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026yltogv" snapshotUtc="2026-12-12T02:49:42.058957+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="aka2026yltogv" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-12T02:48:47.084956Z" occurredUtc="2026-12-11T05:00:44.616000+00:00">
+            <title>M 5.2 - 8 km NNW of Minto, Alaska</title>
+            <latitude>65.228</latitude>
+            <longitude>-149.4</longitude>
+            <depthKm>5</depthKm>
+            <magnitude>5.2</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yltogv</providerUrl>
+            <sourcePath>/entries/389/payload_text/@decoded/features/244</sourcePath>
+            <sourcePath>/entries/389/payload_json/features/244</sourcePath>
+          </record>
+          <record provider="USGS" eventId="aka2026yltogv" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/significant_day.geojson" capturedUtc="2026-12-12T02:48:47.085101Z" occurredUtc="2026-12-11T05:00:44.616000+00:00">
+            <title>M 5.2 - 8 km NNW of Minto, Alaska</title>
+            <latitude>65.228</latitude>
+            <longitude>-149.4</longitude>
+            <depthKm>5</depthKm>
+            <magnitude>5.2</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yltogv</providerUrl>
+            <sourcePath>/entries/391/payload_text/@decoded/features/0</sourcePath>
+            <sourcePath>/entries/391/payload_json/features/0</sourcePath>
+          </record>
           <record provider="USGS" eventId="aka2026yltogv" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-11T09:34:12.898304Z" occurredUtc="2026-12-11T05:00:44.616000+00:00">
             <title>M 5.2 - 8 km NNW of Minto, Alaska</title>
             <latitude>65.228</latitude>
@@ -71,6 +93,17 @@
           </record>
         </officialRecords>
         <seamClusters>
+          <cluster id="CLUSTER-000047" snapshotUtc="2026-12-12T02:49:42.058957+00:00" nativeMemberCount="1" linkedMemberCount="1">
+            <state>FOLLOW</state>
+            <coherence>0.6981</coherence>
+            <latitude>65.228</latitude>
+            <longitude>-149.4</longitude>
+            <firstCapturedUtc>2026-12-12T02:48:47.085101+00:00</firstCapturedUtc>
+            <lastCapturedUtc>2026-12-12T02:48:47.085101+00:00</lastCapturedUtc>
+            <magnitude status="unresolved" />
+            <depthKm status="unresolved" />
+            <member nativeEventId="SEAM — Systemic Empirical Atomic Mode — Systemic Empirical Atomic Mode-69d4774758416395317c763c" sourceFile="seismic/2026/12/12/USGS-EQ-SIG-DAY/20261212T024847.085101Z_90c4b80cb6d4c86e.geojson" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/significant_day.geojson" capturedUtc="2026-12-12T02:48:47.085101Z" />
+          </cluster>
           <cluster id="CLUSTER-000049" snapshotUtc="2026-12-11T09:34:55.993449+00:00" nativeMemberCount="1" linkedMemberCount="1">
             <state>FOLLOW</state>
             <coherence>0.6981</coherence>
