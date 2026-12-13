@@ -35,18 +35,27 @@
       <observation utc="2026-12-13T06:06:38.071000Z">
         <magnitude type="mb">4.5</magnitude>
         <depth unit="km">115.297</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/389/payload_text/@decoded/features/6">us7000u5yi</sourceRef>
-        <retainedOccurrenceCount>4</retainedOccurrenceCount>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/388/payload_text/@decoded/features/150">us7000u5yi</sourceRef>
+        <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/389/payload_text/@decoded/features/6</sourcePath>
-          <sourcePath>/entries/389/payload_json/features/6</sourcePath>
-          <sourcePath>/entries/390/payload_text/@decoded/features/6</sourcePath>
-          <sourcePath>/entries/390/payload_json/features/6</sourcePath>
+          <sourcePath>/entries/388/payload_text/@decoded/features/150</sourcePath>
+          <sourcePath>/entries/388/payload_json/features/150</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us7000u5yi" snapshotUtc="2026-12-13T07:00:55.278603+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us7000u5yi" snapshotUtc="2026-12-13T22:44:44.600380+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="us7000u5yi" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-13T22:43:48.454267Z" occurredUtc="2026-12-13T06:06:38.071000+00:00">
+            <title>M 4.5 - 83 km SSE of Amahai, Indonesia</title>
+            <latitude>-4.0636</latitude>
+            <longitude>129.1467</longitude>
+            <depthKm>115.297</depthKm>
+            <magnitude>4.5</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5yi</providerUrl>
+            <sourcePath>/entries/388/payload_text/@decoded/features/150</sourcePath>
+            <sourcePath>/entries/388/payload_json/features/150</sourcePath>
+          </record>
           <record provider="USGS" eventId="us7000u5yi" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-13T07:00:13.205120Z" occurredUtc="2026-12-13T06:06:38.071000+00:00">
             <title>M 4.5 - 83 km SSE of Amahai, Indonesia</title>
             <latitude>-4.0636</latitude>
