@@ -1,0 +1,92 @@
+<?xml version='1.0' encoding='utf-8'?>
+<event id="official:recorded-feed:aka2026ypoxpc" regime="seismic" recordKind="historical-observation" idStatus="provider-identity">
+      <phenomenon>Earthquake</phenomenon>
+      <eventStatus>reported-observation</eventStatus>
+      <localization level="observed-point">
+        <expectation centerRole="epicenter">
+          <region status="unresolved" />
+          <latitude unit="degrees" status="unresolved" />
+          <longitude unit="degrees" status="unresolved" />
+          <radius unit="km" status="unresolved" />
+        </expectation>
+        <eventLocation coordinateRole="epicenter">
+          <region status="unresolved" />
+          <country status="unresolved" />
+          <stateOrProvince status="unresolved" />
+          <cityOrLocality>50 km WNW of Anchor Point, Alaska</cityOrLocality>
+          <latitude>59.962</latitude>
+          <longitude>-152.647</longitude>
+        </eventLocation>
+      </localization>
+      <progression>
+        <state status="unresolved" />
+        <publicRating status="unresolved" />
+        <coherence scale="0-1" status="unresolved" />
+        <reinforcementAcceleration status="unresolved" />
+        <trendDirection status="unresolved" />
+        <pointOfNoReturn status="unresolved" />
+        <history status="unavailable" />
+      </progression>
+      <track status="unresolved">
+        <direction status="unresolved" />
+        <speed status="unresolved" />
+        <observedUtc status="unresolved" />
+      </track>
+      <observation utc="2026-12-13T06:40:07.875000Z">
+        <magnitude type="ml">2.7</magnitude>
+        <depth unit="km">103.1</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/389/payload_text/@decoded/features/0">aka2026ypoxpc</sourceRef>
+        <retainedOccurrenceCount>4</retainedOccurrenceCount>
+        <retainedReferences>
+          <sourcePath>/entries/389/payload_text/@decoded/features/0</sourcePath>
+          <sourcePath>/entries/389/payload_json/features/0</sourcePath>
+          <sourcePath>/entries/390/payload_text/@decoded/features/0</sourcePath>
+          <sourcePath>/entries/390/payload_json/features/0</sourcePath>
+        </retainedReferences>
+      </observation>
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026ypoxpc" snapshotUtc="2026-12-13T07:00:55.278603+00:00">
+        <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
+        <officialRecords>
+          <record provider="USGS" eventId="aka2026ypoxpc" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-13T07:00:13.205120Z" occurredUtc="2026-12-13T06:40:07.875000+00:00">
+            <title>M 2.7 - 50 km WNW of Anchor Point, Alaska</title>
+            <latitude>59.962</latitude>
+            <longitude>-152.647</longitude>
+            <depthKm>103.1</depthKm>
+            <magnitude>2.7</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ypoxpc</providerUrl>
+            <sourcePath>/entries/389/payload_text/@decoded/features/0</sourcePath>
+            <sourcePath>/entries/389/payload_json/features/0</sourcePath>
+          </record>
+          <record provider="USGS" eventId="aka2026ypoxpc" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_hour.geojson" capturedUtc="2026-12-13T07:00:13.204818Z" occurredUtc="2026-12-13T06:40:07.875000+00:00">
+            <title>M 2.7 - 50 km WNW of Anchor Point, Alaska</title>
+            <latitude>59.962</latitude>
+            <longitude>-152.647</longitude>
+            <depthKm>103.1</depthKm>
+            <magnitude>2.7</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ypoxpc</providerUrl>
+            <sourcePath>/entries/390/payload_text/@decoded/features/0</sourcePath>
+            <sourcePath>/entries/390/payload_json/features/0</sourcePath>
+          </record>
+        </officialRecords>
+        <seamClusters>
+          <cluster id="CLUSTER-000047" snapshotUtc="2026-12-13T07:00:55.278603+00:00" nativeMemberCount="2" linkedMemberCount="2">
+            <state>FOLLOW</state>
+            <coherence>0.7086</coherence>
+            <latitude>59.962</latitude>
+            <longitude>-152.647</longitude>
+            <firstCapturedUtc>2026-12-13T07:00:13.204818+00:00</firstCapturedUtc>
+            <lastCapturedUtc>2026-12-13T07:00:13.205120+00:00</lastCapturedUtc>
+            <magnitude status="unresolved" />
+            <depthKm status="unresolved" />
+            <member nativeEventId="SEAM — Systemic Empirical Atomic Mode — Systemic Empirical Atomic Mode-e57df08813bca060221d0850" sourceFile="seismic/2026/12/13/USGS-EQ-ALL-HOUR/20261213T070013.204818Z_f0a91dbe94dfd39f.geojson" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_hour.geojson" capturedUtc="2026-12-13T07:00:13.204818Z" />
+            <member nativeEventId="SEAM — Systemic Empirical Atomic Mode — Systemic Empirical Atomic Mode-cc16a3b4e2becefe16748ffc" sourceFile="seismic/2026/12/13/USGS-EQ-ALL-DAY/20261213T070013.205120Z_f5669689d8bf9b98.geojson" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-13T07:00:13.205120Z" />
+          </cluster>
+        </seamClusters>
+        <matchBasis>Exact source-file lineage and first-feature coordinates</matchBasis>
+        <independence>Native and official sides use the same captured provider evidence; not independent detections.</independence>
+      </clusteredRecord>
+      <lifecycle>official_only</lifecycle>
+    <displayState>past</displayState></event>
+    

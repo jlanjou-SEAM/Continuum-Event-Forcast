@@ -35,16 +35,27 @@
       <observation utc="2026-12-12T11:26:18.151000Z">
         <magnitude type="ml">2.5</magnitude>
         <depth unit="km">36.3</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/389/payload_text/@decoded/features/40">aka2026yoclbw</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/389/payload_text/@decoded/features/148">aka2026yoclbw</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/389/payload_text/@decoded/features/40</sourcePath>
-          <sourcePath>/entries/389/payload_json/features/40</sourcePath>
+          <sourcePath>/entries/389/payload_text/@decoded/features/148</sourcePath>
+          <sourcePath>/entries/389/payload_json/features/148</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026yoclbw" snapshotUtc="2026-12-12T17:27:33.120544+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026yoclbw" snapshotUtc="2026-12-13T07:00:55.278603+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="aka2026yoclbw" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-13T07:00:13.205120Z" occurredUtc="2026-12-12T11:26:18.151000+00:00">
+            <title>M 2.5 - 79 km N of Chickaloon, Alaska</title>
+            <latitude>62.502</latitude>
+            <longitude>-148.295</longitude>
+            <depthKm>36.3</depthKm>
+            <magnitude>2.5</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yoclbw</providerUrl>
+            <sourcePath>/entries/389/payload_text/@decoded/features/148</sourcePath>
+            <sourcePath>/entries/389/payload_json/features/148</sourcePath>
+          </record>
           <record provider="USGS" eventId="aka2026yoclbw" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-12T17:26:45.694353Z" occurredUtc="2026-12-12T11:26:18.151000+00:00">
             <title>M 2.5 - 79 km N of Chickaloon, Alaska</title>
             <latitude>62.502</latitude>

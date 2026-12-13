@@ -35,16 +35,27 @@
       <observation utc="2026-12-12T09:27:47.617000Z">
         <magnitude type="mb">4.9</magnitude>
         <depth unit="km">207.319</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/389/payload_text/@decoded/features/59">us7000u5u2</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/389/payload_text/@decoded/features/167">us7000u5u2</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/389/payload_text/@decoded/features/59</sourcePath>
-          <sourcePath>/entries/389/payload_json/features/59</sourcePath>
+          <sourcePath>/entries/389/payload_text/@decoded/features/167</sourcePath>
+          <sourcePath>/entries/389/payload_json/features/167</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us7000u5u2" snapshotUtc="2026-12-12T17:27:33.120544+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us7000u5u2" snapshotUtc="2026-12-13T07:00:55.278603+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="us7000u5u2" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-13T07:00:13.205120Z" occurredUtc="2026-12-12T09:27:47.617000+00:00">
+            <title>M 4.9 - 12 km ESE of Bukid, Philippines</title>
+            <latitude>5.5154</latitude>
+            <longitude>125.4989</longitude>
+            <depthKm>207.319</depthKm>
+            <magnitude>4.9</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5u2</providerUrl>
+            <sourcePath>/entries/389/payload_text/@decoded/features/167</sourcePath>
+            <sourcePath>/entries/389/payload_json/features/167</sourcePath>
+          </record>
           <record provider="USGS" eventId="us7000u5u2" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-12T17:26:45.694353Z" occurredUtc="2026-12-12T09:27:47.617000+00:00">
             <title>M 4.9 - 12 km ESE of Bukid, Philippines</title>
             <latitude>5.5154</latitude>

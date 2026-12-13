@@ -35,16 +35,27 @@
       <observation utc="2026-12-12T07:04:55.331000Z">
         <magnitude type="ml">2.5</magnitude>
         <depth unit="km">2.5</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/389/payload_text/@decoded/features/77">aka2026yntssx</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/389/payload_text/@decoded/features/185">aka2026yntssx</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/389/payload_text/@decoded/features/77</sourcePath>
-          <sourcePath>/entries/389/payload_json/features/77</sourcePath>
+          <sourcePath>/entries/389/payload_text/@decoded/features/185</sourcePath>
+          <sourcePath>/entries/389/payload_json/features/185</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026yntssx" snapshotUtc="2026-12-12T17:27:33.120544+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026yntssx" snapshotUtc="2026-12-13T07:00:55.278603+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="aka2026yntssx" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-13T07:00:13.205120Z" occurredUtc="2026-12-12T07:04:55.331000+00:00">
+            <title>M 2.5 - 143 km ESE of Chignik, Alaska</title>
+            <latitude>55.975</latitude>
+            <longitude>-156.16</longitude>
+            <depthKm>2.5</depthKm>
+            <magnitude>2.5</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yntssx</providerUrl>
+            <sourcePath>/entries/389/payload_text/@decoded/features/185</sourcePath>
+            <sourcePath>/entries/389/payload_json/features/185</sourcePath>
+          </record>
           <record provider="USGS" eventId="aka2026yntssx" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-12T17:26:45.694353Z" occurredUtc="2026-12-12T07:04:55.331000+00:00">
             <title>M 2.5 - 143 km ESE of Chignik, Alaska</title>
             <latitude>55.975</latitude>
