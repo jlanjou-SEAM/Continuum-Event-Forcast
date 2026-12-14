@@ -35,16 +35,27 @@
       <observation utc="2026-12-13T11:05:52.360000Z">
         <magnitude type="ml">1.55</magnitude>
         <depth unit="km">7.41</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/388/payload_text/@decoded/features/103">ci41589608</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/388/payload_text/@decoded/features/205">ci41589608</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/388/payload_text/@decoded/features/103</sourcePath>
-          <sourcePath>/entries/388/payload_json/features/103</sourcePath>
+          <sourcePath>/entries/388/payload_text/@decoded/features/205</sourcePath>
+          <sourcePath>/entries/388/payload_json/features/205</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41589608" snapshotUtc="2026-12-13T22:44:44.600380+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41589608" snapshotUtc="2026-12-14T10:17:42.013405+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="ci41589608" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-14T10:16:42.134918Z" occurredUtc="2026-12-13T11:05:52.360000+00:00">
+            <title>M 1.6 - 17 km WNW of Progreso, B.C., MX</title>
+            <latitude>32.62067</latitude>
+            <longitude>-115.7535</longitude>
+            <depthKm>7.41</depthKm>
+            <magnitude>1.55</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/ci41589608</providerUrl>
+            <sourcePath>/entries/388/payload_text/@decoded/features/205</sourcePath>
+            <sourcePath>/entries/388/payload_json/features/205</sourcePath>
+          </record>
           <record provider="USGS" eventId="ci41589608" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-13T22:43:48.454267Z" occurredUtc="2026-12-13T11:05:52.360000+00:00">
             <title>M 1.6 - 17 km WNW of Progreso, B.C., MX</title>
             <latitude>32.62067</latitude>

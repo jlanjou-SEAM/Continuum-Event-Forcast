@@ -35,16 +35,27 @@
       <observation utc="2026-12-13T10:28:01.280000Z">
         <magnitude type="md">2.2</magnitude>
         <depth unit="km">6.3899998664856</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/388/payload_text/@decoded/features/109">nc75477666</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/388/payload_text/@decoded/features/211">nc75477666</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/388/payload_text/@decoded/features/109</sourcePath>
-          <sourcePath>/entries/388/payload_json/features/109</sourcePath>
+          <sourcePath>/entries/388/payload_text/@decoded/features/211</sourcePath>
+          <sourcePath>/entries/388/payload_json/features/211</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="nc75477666" snapshotUtc="2026-12-13T22:44:44.600380+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="nc75477666" snapshotUtc="2026-12-14T10:17:42.013405+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="nc75477666" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-14T10:16:42.134918Z" occurredUtc="2026-12-13T10:28:01.280000+00:00">
+            <title>M 2.2 - 2 km E of Hayward, CA</title>
+            <latitude>37.6445007324219</latitude>
+            <longitude>-122.053497314453</longitude>
+            <depthKm>6.3899998664856</depthKm>
+            <magnitude>2.2</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/nc75477666</providerUrl>
+            <sourcePath>/entries/388/payload_text/@decoded/features/211</sourcePath>
+            <sourcePath>/entries/388/payload_json/features/211</sourcePath>
+          </record>
           <record provider="USGS" eventId="nc75477666" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-13T22:43:48.454267Z" occurredUtc="2026-12-13T10:28:01.280000+00:00">
             <title>M 2.2 - 2 km E of Hayward, CA</title>
             <latitude>37.6445007324219</latitude>

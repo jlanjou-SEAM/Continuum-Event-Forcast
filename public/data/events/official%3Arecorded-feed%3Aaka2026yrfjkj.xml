@@ -1,0 +1,66 @@
+<?xml version='1.0' encoding='utf-8'?>
+<event id="official:recorded-feed:aka2026yrfjkj" regime="seismic" recordKind="historical-observation" idStatus="provider-identity">
+      <phenomenon>Earthquake</phenomenon>
+      <eventStatus>reported-observation</eventStatus>
+      <localization level="observed-point">
+        <expectation centerRole="epicenter">
+          <region status="unresolved" />
+          <latitude unit="degrees" status="unresolved" />
+          <longitude unit="degrees" status="unresolved" />
+          <radius unit="km" status="unresolved" />
+        </expectation>
+        <eventLocation coordinateRole="epicenter">
+          <region status="unresolved" />
+          <country status="unresolved" />
+          <stateOrProvince status="unresolved" />
+          <cityOrLocality>40 km NNE of Chase, Alaska</cityOrLocality>
+          <latitude>62.789</latitude>
+          <longitude>-149.834</longitude>
+        </eventLocation>
+      </localization>
+      <progression>
+        <state status="unresolved" />
+        <publicRating status="unresolved" />
+        <coherence scale="0-1" status="unresolved" />
+        <reinforcementAcceleration status="unresolved" />
+        <trendDirection status="unresolved" />
+        <pointOfNoReturn status="unresolved" />
+        <history status="unavailable" />
+      </progression>
+      <track status="unresolved">
+        <direction status="unresolved" />
+        <speed status="unresolved" />
+        <observedUtc status="unresolved" />
+      </track>
+      <observation utc="2026-12-14T03:53:12.041000Z">
+        <magnitude type="ml">1.9</magnitude>
+        <depth unit="km">71.5</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/388/payload_text/@decoded/features/47">aka2026yrfjkj</sourceRef>
+        <retainedOccurrenceCount>2</retainedOccurrenceCount>
+        <retainedReferences>
+          <sourcePath>/entries/388/payload_text/@decoded/features/47</sourcePath>
+          <sourcePath>/entries/388/payload_json/features/47</sourcePath>
+        </retainedReferences>
+      </observation>
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026yrfjkj" snapshotUtc="2026-12-14T10:17:42.013405+00:00">
+        <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
+        <officialRecords>
+          <record provider="USGS" eventId="aka2026yrfjkj" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-14T10:16:42.134918Z" occurredUtc="2026-12-14T03:53:12.041000+00:00">
+            <title>M 1.9 - 40 km NNE of Chase, Alaska</title>
+            <latitude>62.789</latitude>
+            <longitude>-149.834</longitude>
+            <depthKm>71.5</depthKm>
+            <magnitude>1.9</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yrfjkj</providerUrl>
+            <sourcePath>/entries/388/payload_text/@decoded/features/47</sourcePath>
+            <sourcePath>/entries/388/payload_json/features/47</sourcePath>
+          </record>
+        </officialRecords>
+        <seamClusters />
+        <matchBasis>No resolved native identity match in this capture</matchBasis>
+        <independence>Native and official sides use the same captured provider evidence; not independent detections.</independence>
+      </clusteredRecord>
+      <lifecycle>official_only</lifecycle>
+    <displayState>past</displayState></event>
+    

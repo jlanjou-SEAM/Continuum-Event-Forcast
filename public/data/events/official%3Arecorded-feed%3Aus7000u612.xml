@@ -35,16 +35,27 @@
       <observation utc="2026-12-13T17:13:02.362000Z">
         <magnitude type="mb">4.8</magnitude>
         <depth unit="km">232.822</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/388/payload_text/@decoded/features/50">us7000u612</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/388/payload_text/@decoded/features/151">us7000u612</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/388/payload_text/@decoded/features/50</sourcePath>
-          <sourcePath>/entries/388/payload_json/features/50</sourcePath>
+          <sourcePath>/entries/388/payload_text/@decoded/features/151</sourcePath>
+          <sourcePath>/entries/388/payload_json/features/151</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us7000u612" snapshotUtc="2026-12-13T22:44:44.600380+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us7000u612" snapshotUtc="2026-12-14T10:17:42.013405+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="us7000u612" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-14T10:16:42.134918Z" occurredUtc="2026-12-13T17:13:02.362000+00:00">
+            <title>M 4.8 - 150 km W of Houma, Tonga</title>
+            <latitude>-21.2741</latitude>
+            <longitude>-176.7433</longitude>
+            <depthKm>232.822</depthKm>
+            <magnitude>4.8</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/us7000u612</providerUrl>
+            <sourcePath>/entries/388/payload_text/@decoded/features/151</sourcePath>
+            <sourcePath>/entries/388/payload_json/features/151</sourcePath>
+          </record>
           <record provider="USGS" eventId="us7000u612" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-13T22:43:48.454267Z" occurredUtc="2026-12-13T17:13:02.362000+00:00">
             <title>M 4.8 - 150 km W of Houma, Tonga</title>
             <latitude>-21.2741</latitude>

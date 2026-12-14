@@ -13,9 +13,9 @@
           <region status="unresolved" />
           <country status="unresolved" />
           <stateOrProvince status="unresolved" />
-          <cityOrLocality>72 km ENE of Dingxi, China</cityOrLocality>
-          <latitude>35.9115</latitude>
-          <longitude>105.3053</longitude>
+          <cityOrLocality>73 km ENE of Dingxi, China</cityOrLocality>
+          <latitude>35.8443</latitude>
+          <longitude>105.3684</longitude>
         </eventLocation>
       </localization>
       <progression>
@@ -32,21 +32,43 @@
         <speed status="unresolved" />
         <observedUtc status="unresolved" />
       </track>
-      <observation utc="2026-12-13T21:13:21.268000Z">
+      <observation utc="2026-12-13T21:13:20.947000Z">
         <magnitude type="mww">5.4</magnitude>
         <depth unit="km">10</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/388/payload_text/@decoded/features/17">us7000u61t</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/388/payload_text/@decoded/features/118">us7000u61t</sourceRef>
         <retainedOccurrenceCount>4</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/388/payload_text/@decoded/features/17</sourcePath>
-          <sourcePath>/entries/388/payload_json/features/17</sourcePath>
+          <sourcePath>/entries/388/payload_text/@decoded/features/118</sourcePath>
+          <sourcePath>/entries/388/payload_json/features/118</sourcePath>
           <sourcePath>/entries/390/payload_text/@decoded/features/0</sourcePath>
           <sourcePath>/entries/390/payload_json/features/0</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us7000u61t" snapshotUtc="2026-12-13T22:44:44.600380+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us7000u61t" snapshotUtc="2026-12-14T10:17:42.013405+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="us7000u61t" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-14T10:16:42.134918Z" occurredUtc="2026-12-13T21:13:20.947000+00:00">
+            <title>M 5.4 - 73 km ENE of Dingxi, China</title>
+            <latitude>35.8443</latitude>
+            <longitude>105.3684</longitude>
+            <depthKm>10</depthKm>
+            <magnitude>5.4</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61t</providerUrl>
+            <sourcePath>/entries/388/payload_text/@decoded/features/118</sourcePath>
+            <sourcePath>/entries/388/payload_json/features/118</sourcePath>
+          </record>
+          <record provider="USGS" eventId="us7000u61t" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/significant_day.geojson" capturedUtc="2026-12-14T10:16:42.135051Z" occurredUtc="2026-12-13T21:13:20.947000+00:00">
+            <title>M 5.4 - 73 km ENE of Dingxi, China</title>
+            <latitude>35.8443</latitude>
+            <longitude>105.3684</longitude>
+            <depthKm>10</depthKm>
+            <magnitude>5.4</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61t</providerUrl>
+            <sourcePath>/entries/390/payload_text/@decoded/features/0</sourcePath>
+            <sourcePath>/entries/390/payload_json/features/0</sourcePath>
+          </record>
           <record provider="USGS" eventId="us7000u61t" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-13T22:43:48.454267Z" occurredUtc="2026-12-13T21:13:21.268000+00:00">
             <title>M 5.4 - 72 km ENE of Dingxi, China</title>
             <latitude>35.9115</latitude>
@@ -71,6 +93,17 @@
           </record>
         </officialRecords>
         <seamClusters>
+          <cluster id="CLUSTER-000049" snapshotUtc="2026-12-14T10:17:42.013405+00:00" nativeMemberCount="1" linkedMemberCount="1">
+            <state>FOLLOW</state>
+            <coherence>0.6981</coherence>
+            <latitude>35.8443</latitude>
+            <longitude>105.3684</longitude>
+            <firstCapturedUtc>2026-12-14T10:16:42.135051+00:00</firstCapturedUtc>
+            <lastCapturedUtc>2026-12-14T10:16:42.135051+00:00</lastCapturedUtc>
+            <magnitude status="unresolved" />
+            <depthKm status="unresolved" />
+            <member nativeEventId="SEAM — Systemic Empirical Atomic Mode — Systemic Empirical Atomic Mode-7e4b0c9b59ee6aeb5861589e" sourceFile="seismic/2026/12/14/USGS-EQ-SIG-DAY/20261214T101642.135051Z_386ba731105fc28f.geojson" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/significant_day.geojson" capturedUtc="2026-12-14T10:16:42.135051Z" />
+          </cluster>
           <cluster id="CLUSTER-000048" snapshotUtc="2026-12-13T22:44:44.600380+00:00" nativeMemberCount="1" linkedMemberCount="1">
             <state>FOLLOW</state>
             <coherence>0.6981</coherence>

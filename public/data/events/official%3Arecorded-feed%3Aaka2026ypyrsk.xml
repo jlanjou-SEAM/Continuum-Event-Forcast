@@ -35,16 +35,27 @@
       <observation utc="2026-12-13T11:33:13.889000Z">
         <magnitude type="ml">1.8</magnitude>
         <depth unit="km">66.1</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/388/payload_text/@decoded/features/96">aka2026ypyrsk</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/388/payload_text/@decoded/features/197">aka2026ypyrsk</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/388/payload_text/@decoded/features/96</sourcePath>
-          <sourcePath>/entries/388/payload_json/features/96</sourcePath>
+          <sourcePath>/entries/388/payload_text/@decoded/features/197</sourcePath>
+          <sourcePath>/entries/388/payload_json/features/197</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026ypyrsk" snapshotUtc="2026-12-13T22:44:44.600380+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026ypyrsk" snapshotUtc="2026-12-14T10:17:42.013405+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="aka2026ypyrsk" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-14T10:16:42.134918Z" occurredUtc="2026-12-13T11:33:13.889000+00:00">
+            <title>M 1.8 - 10 km SSW of Trapper Creek, Alaska</title>
+            <latitude>62.231</latitude>
+            <longitude>-150.309</longitude>
+            <depthKm>66.1</depthKm>
+            <magnitude>1.8</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ypyrsk</providerUrl>
+            <sourcePath>/entries/388/payload_text/@decoded/features/197</sourcePath>
+            <sourcePath>/entries/388/payload_json/features/197</sourcePath>
+          </record>
           <record provider="USGS" eventId="aka2026ypyrsk" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-13T22:43:48.454267Z" occurredUtc="2026-12-13T11:33:13.889000+00:00">
             <title>M 1.8 - 10 km SSW of Trapper Creek, Alaska</title>
             <latitude>62.231</latitude>
