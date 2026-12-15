@@ -13,8 +13,8 @@
           <region status="unresolved" />
           <country status="unresolved" />
           <stateOrProvince status="unresolved" />
-          <cityOrLocality>35 km SSE of Eureka Roadhouse, Alaska</cityOrLocality>
-          <latitude>61.67</latitude>
+          <cityOrLocality>36 km SSE of Eureka Roadhouse, Alaska</cityOrLocality>
+          <latitude>61.666</latitude>
           <longitude>-146.8</longitude>
         </eventLocation>
       </localization>
@@ -32,19 +32,30 @@
         <speed status="unresolved" />
         <observedUtc status="unresolved" />
       </track>
-      <observation utc="2026-12-14T08:54:03.559000Z">
-        <magnitude type="ml">1.9</magnitude>
-        <depth unit="km">18.1</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/388/payload_text/@decoded/features/11">aka2026yrpkgv</sourceRef>
+      <observation utc="2026-12-14T08:54:03.678000Z">
+        <magnitude type="ml">2.2</magnitude>
+        <depth unit="km">18.5</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/389/payload_text/@decoded/features/211">aka2026yrpkgv</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/388/payload_text/@decoded/features/11</sourcePath>
-          <sourcePath>/entries/388/payload_json/features/11</sourcePath>
+          <sourcePath>/entries/389/payload_text/@decoded/features/211</sourcePath>
+          <sourcePath>/entries/389/payload_json/features/211</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026yrpkgv" snapshotUtc="2026-12-14T10:17:42.013405+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026yrpkgv" snapshotUtc="2026-12-15T07:45:37.588010+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="aka2026yrpkgv" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-15T07:44:23.010630Z" occurredUtc="2026-12-14T08:54:03.678000+00:00">
+            <title>M 2.2 - 36 km SSE of Eureka Roadhouse, Alaska</title>
+            <latitude>61.666</latitude>
+            <longitude>-146.8</longitude>
+            <depthKm>18.5</depthKm>
+            <magnitude>2.2</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yrpkgv</providerUrl>
+            <sourcePath>/entries/389/payload_text/@decoded/features/211</sourcePath>
+            <sourcePath>/entries/389/payload_json/features/211</sourcePath>
+          </record>
           <record provider="USGS" eventId="aka2026yrpkgv" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-14T10:16:42.134918Z" occurredUtc="2026-12-14T08:54:03.559000+00:00">
             <title>M 1.9 - 35 km SSE of Eureka Roadhouse, Alaska</title>
             <latitude>61.67</latitude>

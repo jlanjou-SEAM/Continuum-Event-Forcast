@@ -13,9 +13,9 @@
           <region status="unresolved" />
           <country status="unresolved" />
           <stateOrProvince status="unresolved" />
-          <cityOrLocality>78 km ESE of Egegik, Alaska</cityOrLocality>
-          <latitude>57.923</latitude>
-          <longitude>-156.158</longitude>
+          <cityOrLocality>77 km ESE of Egegik, Alaska</cityOrLocality>
+          <latitude>57.933</latitude>
+          <longitude>-156.174</longitude>
         </eventLocation>
       </localization>
       <progression>
@@ -32,19 +32,30 @@
         <speed status="unresolved" />
         <observedUtc status="unresolved" />
       </track>
-      <observation utc="2026-12-14T08:20:28.656000Z">
-        <magnitude type="ml">3.6</magnitude>
-        <depth unit="km">136</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/388/payload_text/@decoded/features/17">aka2026yrohei</sourceRef>
+      <observation utc="2026-12-14T08:20:28.738000Z">
+        <magnitude type="ml">3.7</magnitude>
+        <depth unit="km">134.1</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/389/payload_text/@decoded/features/218">aka2026yrohei</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/388/payload_text/@decoded/features/17</sourcePath>
-          <sourcePath>/entries/388/payload_json/features/17</sourcePath>
+          <sourcePath>/entries/389/payload_text/@decoded/features/218</sourcePath>
+          <sourcePath>/entries/389/payload_json/features/218</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026yrohei" snapshotUtc="2026-12-14T10:17:42.013405+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026yrohei" snapshotUtc="2026-12-15T07:45:37.588010+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="aka2026yrohei" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-15T07:44:23.010630Z" occurredUtc="2026-12-14T08:20:28.738000+00:00">
+            <title>M 3.7 - 77 km ESE of Egegik, Alaska</title>
+            <latitude>57.933</latitude>
+            <longitude>-156.174</longitude>
+            <depthKm>134.1</depthKm>
+            <magnitude>3.7</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yrohei</providerUrl>
+            <sourcePath>/entries/389/payload_text/@decoded/features/218</sourcePath>
+            <sourcePath>/entries/389/payload_json/features/218</sourcePath>
+          </record>
           <record provider="USGS" eventId="aka2026yrohei" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-14T10:16:42.134918Z" occurredUtc="2026-12-14T08:20:28.656000+00:00">
             <title>M 3.6 - 78 km ESE of Egegik, Alaska</title>
             <latitude>57.923</latitude>
