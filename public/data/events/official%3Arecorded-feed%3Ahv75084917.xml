@@ -14,8 +14,8 @@
           <country status="unresolved" />
           <stateOrProvince status="unresolved" />
           <cityOrLocality>19 km ESE of Naalehu, Hawaii</cityOrLocality>
-          <latitude>19.0053329467773</latitude>
-          <longitude>-155.410339355469</longitude>
+          <latitude>19.0176666666667</latitude>
+          <longitude>-155.406166666667</longitude>
         </eventLocation>
       </localization>
       <progression>
@@ -32,19 +32,30 @@
         <speed status="unresolved" />
         <observedUtc status="unresolved" />
       </track>
-      <observation utc="2026-12-15T03:33:11.850000Z">
-        <magnitude type="md">2.46</magnitude>
-        <depth unit="km">35.810001373291</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/389/payload_text/@decoded/features/35">hv75084917</sourceRef>
+      <observation utc="2026-12-15T03:33:11.860000Z">
+        <magnitude type="ml">2.33</magnitude>
+        <depth unit="km">37.89</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/237">hv75084917</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/389/payload_text/@decoded/features/35</sourcePath>
-          <sourcePath>/entries/389/payload_json/features/35</sourcePath>
+          <sourcePath>/entries/383/payload_text/@decoded/features/237</sourcePath>
+          <sourcePath>/entries/383/payload_json/features/237</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="hv75084917" snapshotUtc="2026-12-15T07:45:37.588010+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="hv75084917" snapshotUtc="2026-12-16T03:15:21.509736+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="hv75084917" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-16T03:14:33.615298Z" occurredUtc="2026-12-15T03:33:11.860000+00:00">
+            <title>M 2.3 - 19 km ESE of Naalehu, Hawaii</title>
+            <latitude>19.0176666666667</latitude>
+            <longitude>-155.406166666667</longitude>
+            <depthKm>37.89</depthKm>
+            <magnitude>2.33</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/hv75084917</providerUrl>
+            <sourcePath>/entries/383/payload_text/@decoded/features/237</sourcePath>
+            <sourcePath>/entries/383/payload_json/features/237</sourcePath>
+          </record>
           <record provider="USGS" eventId="hv75084917" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-15T07:44:23.010630Z" occurredUtc="2026-12-15T03:33:11.850000+00:00">
             <title>M 2.5 - 19 km ESE of Naalehu, Hawaii</title>
             <latitude>19.0053329467773</latitude>

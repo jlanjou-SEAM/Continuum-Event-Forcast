@@ -35,16 +35,27 @@
       <observation utc="2026-12-15T06:40:04.634000Z">
         <magnitude type="ml">2.1</magnitude>
         <depth unit="km">30.6</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/389/payload_text/@decoded/features/5">aka2026ytgyqw</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/201">aka2026ytgyqw</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/389/payload_text/@decoded/features/5</sourcePath>
-          <sourcePath>/entries/389/payload_json/features/5</sourcePath>
+          <sourcePath>/entries/383/payload_text/@decoded/features/201</sourcePath>
+          <sourcePath>/entries/383/payload_json/features/201</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026ytgyqw" snapshotUtc="2026-12-15T07:45:37.588010+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026ytgyqw" snapshotUtc="2026-12-16T03:15:21.509736+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="aka2026ytgyqw" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-16T03:14:33.615298Z" occurredUtc="2026-12-15T06:40:04.634000+00:00">
+            <title>M 2.1 - 17 km N of Cooper Landing, Alaska</title>
+            <latitude>60.647</latitude>
+            <longitude>-149.873</longitude>
+            <depthKm>30.6</depthKm>
+            <magnitude>2.1</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ytgyqw</providerUrl>
+            <sourcePath>/entries/383/payload_text/@decoded/features/201</sourcePath>
+            <sourcePath>/entries/383/payload_json/features/201</sourcePath>
+          </record>
           <record provider="USGS" eventId="aka2026ytgyqw" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-15T07:44:23.010630Z" occurredUtc="2026-12-15T06:40:04.634000+00:00">
             <title>M 2.1 - 17 km N of Cooper Landing, Alaska</title>
             <latitude>60.647</latitude>
