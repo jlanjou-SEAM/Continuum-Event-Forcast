@@ -14,8 +14,8 @@
           <country status="unresolved" />
           <stateOrProvince status="unresolved" />
           <cityOrLocality>15 km ENE of Thousand Palms, CA</cityOrLocality>
-          <latitude>33.8865</latitude>
-          <longitude>-116.25066</longitude>
+          <latitude>33.88633</latitude>
+          <longitude>-116.2495</longitude>
         </eventLocation>
       </localization>
       <progression>
@@ -33,18 +33,29 @@
         <observedUtc status="unresolved" />
       </track>
       <observation utc="2026-12-16T00:55:46.880000Z">
-        <magnitude type="ml">1.25</magnitude>
-        <depth unit="km">1.69</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/384/payload_text/@decoded/features/107">ci41590728</sourceRef>
+        <magnitude type="ml">0.96</magnitude>
+        <depth unit="km">2.79</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/384/payload_text/@decoded/features/186">ci41590728</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/384/payload_text/@decoded/features/107</sourcePath>
-          <sourcePath>/entries/384/payload_json/features/107</sourcePath>
+          <sourcePath>/entries/384/payload_text/@decoded/features/186</sourcePath>
+          <sourcePath>/entries/384/payload_json/features/186</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41590728" snapshotUtc="2026-12-16T14:28:06.973568+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41590728" snapshotUtc="2026-12-16T22:18:47.649332+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="ci41590728" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-16T22:17:42.781215Z" occurredUtc="2026-12-16T00:55:46.880000+00:00">
+            <title>M 1.0 - 15 km ENE of Thousand Palms, CA</title>
+            <latitude>33.88633</latitude>
+            <longitude>-116.2495</longitude>
+            <depthKm>2.79</depthKm>
+            <magnitude>0.96</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/ci41590728</providerUrl>
+            <sourcePath>/entries/384/payload_text/@decoded/features/186</sourcePath>
+            <sourcePath>/entries/384/payload_json/features/186</sourcePath>
+          </record>
           <record provider="USGS" eventId="ci41590728" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-16T14:27:08.932751Z" occurredUtc="2026-12-16T00:55:46.880000+00:00">
             <title>M 1.3 - 15 km ENE of Thousand Palms, CA</title>
             <latitude>33.8865</latitude>

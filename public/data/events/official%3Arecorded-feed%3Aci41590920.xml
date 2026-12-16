@@ -13,9 +13,9 @@
           <region status="unresolved" />
           <country status="unresolved" />
           <stateOrProvince status="unresolved" />
-          <cityOrLocality>8 km SW of Corona, CA</cityOrLocality>
-          <latitude>33.81467</latitude>
-          <longitude>-117.62283</longitude>
+          <cityOrLocality>9 km SW of Corona, CA</cityOrLocality>
+          <latitude>33.81</latitude>
+          <longitude>-117.62833</longitude>
         </eventLocation>
       </localization>
       <progression>
@@ -32,19 +32,30 @@
         <speed status="unresolved" />
         <observedUtc status="unresolved" />
       </track>
-      <observation utc="2026-12-16T12:26:05.960000Z">
-        <magnitude type="ml">1.11</magnitude>
-        <depth unit="km">4.65</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/384/payload_text/@decoded/features/8">ci41590920</sourceRef>
+      <observation utc="2026-12-16T12:26:05.890000Z">
+        <magnitude type="ml">1.12</magnitude>
+        <depth unit="km">4.99</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/384/payload_text/@decoded/features/74">ci41590920</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/384/payload_text/@decoded/features/8</sourcePath>
-          <sourcePath>/entries/384/payload_json/features/8</sourcePath>
+          <sourcePath>/entries/384/payload_text/@decoded/features/74</sourcePath>
+          <sourcePath>/entries/384/payload_json/features/74</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41590920" snapshotUtc="2026-12-16T14:28:06.973568+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41590920" snapshotUtc="2026-12-16T22:18:47.649332+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="ci41590920" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-16T22:17:42.781215Z" occurredUtc="2026-12-16T12:26:05.890000+00:00">
+            <title>M 1.1 - 9 km SW of Corona, CA</title>
+            <latitude>33.81</latitude>
+            <longitude>-117.62833</longitude>
+            <depthKm>4.99</depthKm>
+            <magnitude>1.12</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/ci41590920</providerUrl>
+            <sourcePath>/entries/384/payload_text/@decoded/features/74</sourcePath>
+            <sourcePath>/entries/384/payload_json/features/74</sourcePath>
+          </record>
           <record provider="USGS" eventId="ci41590920" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-16T14:27:08.932751Z" occurredUtc="2026-12-16T12:26:05.960000+00:00">
             <title>M 1.1 - 8 km SW of Corona, CA</title>
             <latitude>33.81467</latitude>

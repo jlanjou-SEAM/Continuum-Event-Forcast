@@ -13,9 +13,9 @@
           <region status="unresolved" />
           <country status="unresolved" />
           <stateOrProvince status="unresolved" />
-          <cityOrLocality>12 km NE of Cabazon, CA</cityOrLocality>
-          <latitude>33.9905</latitude>
-          <longitude>-116.6955</longitude>
+          <cityOrLocality>9 km NE of Cabazon, CA</cityOrLocality>
+          <latitude>33.97583</latitude>
+          <longitude>-116.71733</longitude>
         </eventLocation>
       </localization>
       <progression>
@@ -32,19 +32,30 @@
         <speed status="unresolved" />
         <observedUtc status="unresolved" />
       </track>
-      <observation utc="2026-12-16T00:44:38.830000Z">
-        <magnitude type="ml">1.15</magnitude>
-        <depth unit="km">18.74</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/384/payload_text/@decoded/features/110">ci41590720</sourceRef>
+      <observation utc="2026-12-16T00:44:39.300000Z">
+        <magnitude type="ml">0.74</magnitude>
+        <depth unit="km">14</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/384/payload_text/@decoded/features/189">ci41590720</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/384/payload_text/@decoded/features/110</sourcePath>
-          <sourcePath>/entries/384/payload_json/features/110</sourcePath>
+          <sourcePath>/entries/384/payload_text/@decoded/features/189</sourcePath>
+          <sourcePath>/entries/384/payload_json/features/189</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41590720" snapshotUtc="2026-12-16T14:28:06.973568+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41590720" snapshotUtc="2026-12-16T22:18:47.649332+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="ci41590720" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-16T22:17:42.781215Z" occurredUtc="2026-12-16T00:44:39.300000+00:00">
+            <title>M 0.7 - 9 km NE of Cabazon, CA</title>
+            <latitude>33.97583</latitude>
+            <longitude>-116.71733</longitude>
+            <depthKm>14</depthKm>
+            <magnitude>0.74</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/ci41590720</providerUrl>
+            <sourcePath>/entries/384/payload_text/@decoded/features/189</sourcePath>
+            <sourcePath>/entries/384/payload_json/features/189</sourcePath>
+          </record>
           <record provider="USGS" eventId="ci41590720" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-16T14:27:08.932751Z" occurredUtc="2026-12-16T00:44:38.830000+00:00">
             <title>M 1.2 - 12 km NE of Cabazon, CA</title>
             <latitude>33.9905</latitude>

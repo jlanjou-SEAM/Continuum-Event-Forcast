@@ -35,16 +35,27 @@
       <observation utc="2026-12-16T04:46:30.540000Z">
         <magnitude type="md">1.11</magnitude>
         <depth unit="km">6.34999990463257</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/384/payload_text/@decoded/features/77">nc75478911</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/384/payload_text/@decoded/features/153">nc75478911</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/384/payload_text/@decoded/features/77</sourcePath>
-          <sourcePath>/entries/384/payload_json/features/77</sourcePath>
+          <sourcePath>/entries/384/payload_text/@decoded/features/153</sourcePath>
+          <sourcePath>/entries/384/payload_json/features/153</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="nc75478911" snapshotUtc="2026-12-16T14:28:06.973568+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="nc75478911" snapshotUtc="2026-12-16T22:18:47.649332+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="nc75478911" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-16T22:17:42.781215Z" occurredUtc="2026-12-16T04:46:30.540000+00:00">
+            <title>M 1.1 - 16 km E of San Martin, CA</title>
+            <latitude>37.1119995117188</latitude>
+            <longitude>-121.436164855957</longitude>
+            <depthKm>6.34999990463257</depthKm>
+            <magnitude>1.11</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/nc75478911</providerUrl>
+            <sourcePath>/entries/384/payload_text/@decoded/features/153</sourcePath>
+            <sourcePath>/entries/384/payload_json/features/153</sourcePath>
+          </record>
           <record provider="USGS" eventId="nc75478911" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-16T14:27:08.932751Z" occurredUtc="2026-12-16T04:46:30.540000+00:00">
             <title>M 1.1 - 16 km E of San Martin, CA</title>
             <latitude>37.1119995117188</latitude>

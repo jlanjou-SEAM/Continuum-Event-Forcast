@@ -14,8 +14,8 @@
           <country status="unresolved" />
           <stateOrProvince status="unresolved" />
           <cityOrLocality>9 km SW of Idyllwild, CA</cityOrLocality>
-          <latitude>33.681</latitude>
-          <longitude>-116.78316</longitude>
+          <latitude>33.677</latitude>
+          <longitude>-116.78233</longitude>
         </eventLocation>
       </localization>
       <progression>
@@ -32,19 +32,30 @@
         <speed status="unresolved" />
         <observedUtc status="unresolved" />
       </track>
-      <observation utc="2026-12-16T03:16:54.700000Z">
-        <magnitude type="ml">1.25</magnitude>
-        <depth unit="km">15.66</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/384/payload_text/@decoded/features/85">ci41590768</sourceRef>
+      <observation utc="2026-12-16T03:16:54.740000Z">
+        <magnitude type="ml">0.73</magnitude>
+        <depth unit="km">15.16</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/384/payload_text/@decoded/features/162">ci41590768</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/384/payload_text/@decoded/features/85</sourcePath>
-          <sourcePath>/entries/384/payload_json/features/85</sourcePath>
+          <sourcePath>/entries/384/payload_text/@decoded/features/162</sourcePath>
+          <sourcePath>/entries/384/payload_json/features/162</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41590768" snapshotUtc="2026-12-16T14:28:06.973568+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41590768" snapshotUtc="2026-12-16T22:18:47.649332+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="ci41590768" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-16T22:17:42.781215Z" occurredUtc="2026-12-16T03:16:54.740000+00:00">
+            <title>M 0.7 - 9 km SW of Idyllwild, CA</title>
+            <latitude>33.677</latitude>
+            <longitude>-116.78233</longitude>
+            <depthKm>15.16</depthKm>
+            <magnitude>0.73</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/ci41590768</providerUrl>
+            <sourcePath>/entries/384/payload_text/@decoded/features/162</sourcePath>
+            <sourcePath>/entries/384/payload_json/features/162</sourcePath>
+          </record>
           <record provider="USGS" eventId="ci41590768" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-16T14:27:08.932751Z" occurredUtc="2026-12-16T03:16:54.700000+00:00">
             <title>M 1.3 - 9 km SW of Idyllwild, CA</title>
             <latitude>33.681</latitude>

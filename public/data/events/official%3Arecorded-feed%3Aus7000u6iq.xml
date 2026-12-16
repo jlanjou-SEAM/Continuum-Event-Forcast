@@ -35,16 +35,27 @@
       <observation utc="2026-12-16T11:51:36.872000Z">
         <magnitude type="mb">4.9</magnitude>
         <depth unit="km">10</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/384/payload_text/@decoded/features/14">us7000u6iq</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/384/payload_text/@decoded/features/80">us7000u6iq</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/384/payload_text/@decoded/features/14</sourcePath>
-          <sourcePath>/entries/384/payload_json/features/14</sourcePath>
+          <sourcePath>/entries/384/payload_text/@decoded/features/80</sourcePath>
+          <sourcePath>/entries/384/payload_json/features/80</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us7000u6iq" snapshotUtc="2026-12-16T14:28:06.973568+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us7000u6iq" snapshotUtc="2026-12-16T22:18:47.649332+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="us7000u6iq" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-16T22:17:42.781215Z" occurredUtc="2026-12-16T11:51:36.872000+00:00">
+            <title>M 4.9 - 27 km E of Marihatag, Philippines</title>
+            <latitude>8.7919</latitude>
+            <longitude>126.5443</longitude>
+            <depthKm>10</depthKm>
+            <magnitude>4.9</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6iq</providerUrl>
+            <sourcePath>/entries/384/payload_text/@decoded/features/80</sourcePath>
+            <sourcePath>/entries/384/payload_json/features/80</sourcePath>
+          </record>
           <record provider="USGS" eventId="us7000u6iq" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-16T14:27:08.932751Z" occurredUtc="2026-12-16T11:51:36.872000+00:00">
             <title>M 4.9 - 27 km E of Marihatag, Philippines</title>
             <latitude>8.7919</latitude>

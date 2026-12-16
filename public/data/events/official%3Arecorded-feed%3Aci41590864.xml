@@ -13,9 +13,9 @@
           <region status="unresolved" />
           <country status="unresolved" />
           <stateOrProvince status="unresolved" />
-          <cityOrLocality>16 km SSE of Malibu, CA</cityOrLocality>
-          <latitude>33.86917</latitude>
-          <longitude>-118.739</longitude>
+          <cityOrLocality>17 km SSE of Malibu, CA</cityOrLocality>
+          <latitude>33.87367</latitude>
+          <longitude>-118.717</longitude>
         </eventLocation>
       </localization>
       <progression>
@@ -32,19 +32,30 @@
         <speed status="unresolved" />
         <observedUtc status="unresolved" />
       </track>
-      <observation utc="2026-12-16T09:33:15.410000Z">
-        <magnitude type="ml">1.83</magnitude>
-        <depth unit="km">10.88</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/384/payload_text/@decoded/features/34">ci41590864</sourceRef>
+      <observation utc="2026-12-16T09:33:15.460000Z">
+        <magnitude type="ml">1.56</magnitude>
+        <depth unit="km">4.56</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/384/payload_text/@decoded/features/105">ci41590864</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/384/payload_text/@decoded/features/34</sourcePath>
-          <sourcePath>/entries/384/payload_json/features/34</sourcePath>
+          <sourcePath>/entries/384/payload_text/@decoded/features/105</sourcePath>
+          <sourcePath>/entries/384/payload_json/features/105</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41590864" snapshotUtc="2026-12-16T14:28:06.973568+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41590864" snapshotUtc="2026-12-16T22:18:47.649332+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="ci41590864" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-16T22:17:42.781215Z" occurredUtc="2026-12-16T09:33:15.460000+00:00">
+            <title>M 1.6 - 17 km SSE of Malibu, CA</title>
+            <latitude>33.87367</latitude>
+            <longitude>-118.717</longitude>
+            <depthKm>4.56</depthKm>
+            <magnitude>1.56</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/ci41590864</providerUrl>
+            <sourcePath>/entries/384/payload_text/@decoded/features/105</sourcePath>
+            <sourcePath>/entries/384/payload_json/features/105</sourcePath>
+          </record>
           <record provider="USGS" eventId="ci41590864" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-16T14:27:08.932751Z" occurredUtc="2026-12-16T09:33:15.410000+00:00">
             <title>M 1.8 - 16 km SSE of Malibu, CA</title>
             <latitude>33.86917</latitude>

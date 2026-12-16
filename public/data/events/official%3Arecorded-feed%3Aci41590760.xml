@@ -13,9 +13,9 @@
           <region status="unresolved" />
           <country status="unresolved" />
           <stateOrProvince status="unresolved" />
-          <cityOrLocality>3 km SSW of Brawley, CA</cityOrLocality>
-          <latitude>32.9535</latitude>
-          <longitude>-115.53883</longitude>
+          <cityOrLocality>2 km S of Brawley, CA</cityOrLocality>
+          <latitude>32.9595</latitude>
+          <longitude>-115.5275</longitude>
         </eventLocation>
       </localization>
       <progression>
@@ -32,19 +32,30 @@
         <speed status="unresolved" />
         <observedUtc status="unresolved" />
       </track>
-      <observation utc="2026-12-16T02:41:54.830000Z">
-        <magnitude type="ml">1.7</magnitude>
-        <depth unit="km">6.58</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/384/payload_text/@decoded/features/90">ci41590760</sourceRef>
+      <observation utc="2026-12-16T02:41:54.590000Z">
+        <magnitude type="ml">1.48</magnitude>
+        <depth unit="km">8.83</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/384/payload_text/@decoded/features/167">ci41590760</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/384/payload_text/@decoded/features/90</sourcePath>
-          <sourcePath>/entries/384/payload_json/features/90</sourcePath>
+          <sourcePath>/entries/384/payload_text/@decoded/features/167</sourcePath>
+          <sourcePath>/entries/384/payload_json/features/167</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41590760" snapshotUtc="2026-12-16T14:28:06.973568+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41590760" snapshotUtc="2026-12-16T22:18:47.649332+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="ci41590760" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-16T22:17:42.781215Z" occurredUtc="2026-12-16T02:41:54.590000+00:00">
+            <title>M 1.5 - 2 km S of Brawley, CA</title>
+            <latitude>32.9595</latitude>
+            <longitude>-115.5275</longitude>
+            <depthKm>8.83</depthKm>
+            <magnitude>1.48</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/ci41590760</providerUrl>
+            <sourcePath>/entries/384/payload_text/@decoded/features/167</sourcePath>
+            <sourcePath>/entries/384/payload_json/features/167</sourcePath>
+          </record>
           <record provider="USGS" eventId="ci41590760" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-16T14:27:08.932751Z" occurredUtc="2026-12-16T02:41:54.830000+00:00">
             <title>M 1.7 - 3 km SSW of Brawley, CA</title>
             <latitude>32.9535</latitude>

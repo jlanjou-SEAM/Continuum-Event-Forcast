@@ -13,9 +13,9 @@
           <region status="unresolved" />
           <country status="unresolved" />
           <stateOrProvince status="unresolved" />
-          <cityOrLocality>6 km NNW of Belfair, Washington</cityOrLocality>
-          <latitude>47.5106666666667</latitude>
-          <longitude>-122.854833333333</longitude>
+          <cityOrLocality>7 km NNW of Belfair, Washington</cityOrLocality>
+          <latitude>47.5165</latitude>
+          <longitude>-122.860166666667</longitude>
         </eventLocation>
       </localization>
       <progression>
@@ -32,19 +32,30 @@
         <speed status="unresolved" />
         <observedUtc status="unresolved" />
       </track>
-      <observation utc="2026-12-16T01:21:38.310000Z">
-        <magnitude type="ml">2.1</magnitude>
-        <depth unit="km">19.58</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/384/payload_text/@decoded/features/97">uw714149642</sourceRef>
+      <observation utc="2026-12-16T01:21:38.260000Z">
+        <magnitude type="ml">2.05</magnitude>
+        <depth unit="km">20.5</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/384/payload_text/@decoded/features/176">uw714149642</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/384/payload_text/@decoded/features/97</sourcePath>
-          <sourcePath>/entries/384/payload_json/features/97</sourcePath>
+          <sourcePath>/entries/384/payload_text/@decoded/features/176</sourcePath>
+          <sourcePath>/entries/384/payload_json/features/176</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="uw714149642" snapshotUtc="2026-12-16T14:28:06.973568+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="uw714149642" snapshotUtc="2026-12-16T22:18:47.649332+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="uw714149642" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-16T22:17:42.781215Z" occurredUtc="2026-12-16T01:21:38.260000+00:00">
+            <title>M 2.1 - 7 km NNW of Belfair, Washington</title>
+            <latitude>47.5165</latitude>
+            <longitude>-122.860166666667</longitude>
+            <depthKm>20.5</depthKm>
+            <magnitude>2.05</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/uw714149642</providerUrl>
+            <sourcePath>/entries/384/payload_text/@decoded/features/176</sourcePath>
+            <sourcePath>/entries/384/payload_json/features/176</sourcePath>
+          </record>
           <record provider="USGS" eventId="uw714149642" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-16T14:27:08.932751Z" occurredUtc="2026-12-16T01:21:38.310000+00:00">
             <title>M 2.1 - 6 km NNW of Belfair, Washington</title>
             <latitude>47.5106666666667</latitude>

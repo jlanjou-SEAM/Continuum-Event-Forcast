@@ -14,8 +14,8 @@
           <country status="unresolved" />
           <stateOrProvince status="unresolved" />
           <cityOrLocality>3 km NE of Big Bear City, CA</cityOrLocality>
-          <latitude>34.27733</latitude>
-          <longitude>-116.82133</longitude>
+          <latitude>34.276</latitude>
+          <longitude>-116.8245</longitude>
         </eventLocation>
       </localization>
       <progression>
@@ -32,19 +32,30 @@
         <speed status="unresolved" />
         <observedUtc status="unresolved" />
       </track>
-      <observation utc="2026-12-16T12:37:08.520000Z">
-        <magnitude type="ml">1.51</magnitude>
-        <depth unit="km">7.83</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/384/payload_text/@decoded/features/7">ci41590928</sourceRef>
+      <observation utc="2026-12-16T12:37:08.480000Z">
+        <magnitude type="ml">1.36</magnitude>
+        <depth unit="km">8.22</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/384/payload_text/@decoded/features/73">ci41590928</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/384/payload_text/@decoded/features/7</sourcePath>
-          <sourcePath>/entries/384/payload_json/features/7</sourcePath>
+          <sourcePath>/entries/384/payload_text/@decoded/features/73</sourcePath>
+          <sourcePath>/entries/384/payload_json/features/73</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41590928" snapshotUtc="2026-12-16T14:28:06.973568+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41590928" snapshotUtc="2026-12-16T22:18:47.649332+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="ci41590928" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-16T22:17:42.781215Z" occurredUtc="2026-12-16T12:37:08.480000+00:00">
+            <title>M 1.4 - 3 km NE of Big Bear City, CA</title>
+            <latitude>34.276</latitude>
+            <longitude>-116.8245</longitude>
+            <depthKm>8.22</depthKm>
+            <magnitude>1.36</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/ci41590928</providerUrl>
+            <sourcePath>/entries/384/payload_text/@decoded/features/73</sourcePath>
+            <sourcePath>/entries/384/payload_json/features/73</sourcePath>
+          </record>
           <record provider="USGS" eventId="ci41590928" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-16T14:27:08.932751Z" occurredUtc="2026-12-16T12:37:08.520000+00:00">
             <title>M 1.5 - 3 km NE of Big Bear City, CA</title>
             <latitude>34.27733</latitude>
