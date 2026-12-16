@@ -1,0 +1,66 @@
+<?xml version='1.0' encoding='utf-8'?>
+<event id="official:recorded-feed:us7000u6hu" regime="seismic" recordKind="historical-observation" idStatus="provider-identity">
+      <phenomenon>Earthquake</phenomenon>
+      <eventStatus>reported-observation</eventStatus>
+      <localization level="observed-point">
+        <expectation centerRole="epicenter">
+          <region status="unresolved" />
+          <latitude unit="degrees" status="unresolved" />
+          <longitude unit="degrees" status="unresolved" />
+          <radius unit="km" status="unresolved" />
+        </expectation>
+        <eventLocation coordinateRole="epicenter">
+          <region status="unresolved" />
+          <country status="unresolved" />
+          <stateOrProvince status="unresolved" />
+          <cityOrLocality>3 km E of Kimbe, Papua New Guinea</cityOrLocality>
+          <latitude>-5.5514</latitude>
+          <longitude>150.1676</longitude>
+        </eventLocation>
+      </localization>
+      <progression>
+        <state status="unresolved" />
+        <publicRating status="unresolved" />
+        <coherence scale="0-1" status="unresolved" />
+        <reinforcementAcceleration status="unresolved" />
+        <trendDirection status="unresolved" />
+        <pointOfNoReturn status="unresolved" />
+        <history status="unavailable" />
+      </progression>
+      <track status="unresolved">
+        <direction status="unresolved" />
+        <speed status="unresolved" />
+        <observedUtc status="unresolved" />
+      </track>
+      <observation utc="2026-12-16T08:09:02.169000Z">
+        <magnitude type="mb">4.6</magnitude>
+        <depth unit="km">106.562</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/384/payload_text/@decoded/features/43">us7000u6hu</sourceRef>
+        <retainedOccurrenceCount>2</retainedOccurrenceCount>
+        <retainedReferences>
+          <sourcePath>/entries/384/payload_text/@decoded/features/43</sourcePath>
+          <sourcePath>/entries/384/payload_json/features/43</sourcePath>
+        </retainedReferences>
+      </observation>
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us7000u6hu" snapshotUtc="2026-12-16T14:28:06.973568+00:00">
+        <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
+        <officialRecords>
+          <record provider="USGS" eventId="us7000u6hu" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-16T14:27:08.932751Z" occurredUtc="2026-12-16T08:09:02.169000+00:00">
+            <title>M 4.6 - 3 km E of Kimbe, Papua New Guinea</title>
+            <latitude>-5.5514</latitude>
+            <longitude>150.1676</longitude>
+            <depthKm>106.562</depthKm>
+            <magnitude>4.6</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6hu</providerUrl>
+            <sourcePath>/entries/384/payload_text/@decoded/features/43</sourcePath>
+            <sourcePath>/entries/384/payload_json/features/43</sourcePath>
+          </record>
+        </officialRecords>
+        <seamClusters />
+        <matchBasis>No resolved native identity match in this capture</matchBasis>
+        <independence>Native and official sides use the same captured provider evidence; not independent detections.</independence>
+      </clusteredRecord>
+      <lifecycle>official_only</lifecycle>
+    <displayState>past</displayState></event>
+    

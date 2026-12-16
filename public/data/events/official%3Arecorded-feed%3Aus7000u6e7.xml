@@ -13,9 +13,9 @@
           <region status="unresolved" />
           <country status="unresolved" />
           <stateOrProvince status="unresolved" />
-          <cityOrLocality>9 km NW of Guffey, Colorado</cityOrLocality>
-          <latitude>38.8214</latitude>
-          <longitude>-105.59</longitude>
+          <cityOrLocality>12 km NNW of Guffey, Colorado</cityOrLocality>
+          <latitude>38.8544</latitude>
+          <longitude>-105.5774</longitude>
         </eventLocation>
       </localization>
       <progression>
@@ -32,19 +32,30 @@
         <speed status="unresolved" />
         <observedUtc status="unresolved" />
       </track>
-      <observation utc="2026-12-15T17:36:00.176000Z">
-        <magnitude type="ml">2.6</magnitude>
+      <observation utc="2026-12-15T17:36:00.300000Z">
+        <magnitude type="ml">2.5</magnitude>
         <depth unit="km">5</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/95">us7000u6e7</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/384/payload_text/@decoded/features/189">us7000u6e7</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/383/payload_text/@decoded/features/95</sourcePath>
-          <sourcePath>/entries/383/payload_json/features/95</sourcePath>
+          <sourcePath>/entries/384/payload_text/@decoded/features/189</sourcePath>
+          <sourcePath>/entries/384/payload_json/features/189</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us7000u6e7" snapshotUtc="2026-12-16T03:15:21.509736+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us7000u6e7" snapshotUtc="2026-12-16T14:28:06.973568+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="us7000u6e7" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-16T14:27:08.932751Z" occurredUtc="2026-12-15T17:36:00.300000+00:00">
+            <title>M 2.5 - 12 km NNW of Guffey, Colorado</title>
+            <latitude>38.8544</latitude>
+            <longitude>-105.5774</longitude>
+            <depthKm>5</depthKm>
+            <magnitude>2.5</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6e7</providerUrl>
+            <sourcePath>/entries/384/payload_text/@decoded/features/189</sourcePath>
+            <sourcePath>/entries/384/payload_json/features/189</sourcePath>
+          </record>
           <record provider="USGS" eventId="us7000u6e7" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-16T03:14:33.615298Z" occurredUtc="2026-12-15T17:36:00.176000+00:00">
             <title>M 2.6 - 9 km NW of Guffey, Colorado</title>
             <latitude>38.8214</latitude>

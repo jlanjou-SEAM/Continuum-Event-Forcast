@@ -35,16 +35,27 @@
       <observation utc="2026-12-15T15:26:45.436000Z">
         <magnitude type="mb">4.5</magnitude>
         <depth unit="km">48.9</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/105">us7000u6ca</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/384/payload_text/@decoded/features/200">us7000u6ca</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/383/payload_text/@decoded/features/105</sourcePath>
-          <sourcePath>/entries/383/payload_json/features/105</sourcePath>
+          <sourcePath>/entries/384/payload_text/@decoded/features/200</sourcePath>
+          <sourcePath>/entries/384/payload_json/features/200</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us7000u6ca" snapshotUtc="2026-12-16T03:15:21.509736+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us7000u6ca" snapshotUtc="2026-12-16T14:28:06.973568+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="us7000u6ca" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-16T14:27:08.932751Z" occurredUtc="2026-12-15T15:26:45.436000+00:00">
+            <title>M 4.5 - 40 km W of Palaióchora, Greece</title>
+            <latitude>35.2901</latitude>
+            <longitude>23.2459</longitude>
+            <depthKm>48.9</depthKm>
+            <magnitude>4.5</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ca</providerUrl>
+            <sourcePath>/entries/384/payload_text/@decoded/features/200</sourcePath>
+            <sourcePath>/entries/384/payload_json/features/200</sourcePath>
+          </record>
           <record provider="USGS" eventId="us7000u6ca" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-16T03:14:33.615298Z" occurredUtc="2026-12-15T15:26:45.436000+00:00">
             <title>M 4.5 - 40 km W of Palaióchora, Greece</title>
             <latitude>35.2901</latitude>

@@ -35,16 +35,27 @@
       <observation utc="2026-12-15T20:50:55.151000Z">
         <magnitude type="mb">4.6</magnitude>
         <depth unit="km">10</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/62">us7000u6eh</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/384/payload_text/@decoded/features/155">us7000u6eh</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/383/payload_text/@decoded/features/62</sourcePath>
-          <sourcePath>/entries/383/payload_json/features/62</sourcePath>
+          <sourcePath>/entries/384/payload_text/@decoded/features/155</sourcePath>
+          <sourcePath>/entries/384/payload_json/features/155</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us7000u6eh" snapshotUtc="2026-12-16T03:15:21.509736+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us7000u6eh" snapshotUtc="2026-12-16T14:28:06.973568+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="us7000u6eh" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-16T14:27:08.932751Z" occurredUtc="2026-12-15T20:50:55.151000+00:00">
+            <title>M 4.6 - 181 km SW of Nikolski, Alaska</title>
+            <latitude>51.8352</latitude>
+            <longitude>-170.8146</longitude>
+            <depthKm>10</depthKm>
+            <magnitude>4.6</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6eh</providerUrl>
+            <sourcePath>/entries/384/payload_text/@decoded/features/155</sourcePath>
+            <sourcePath>/entries/384/payload_json/features/155</sourcePath>
+          </record>
           <record provider="USGS" eventId="us7000u6eh" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-16T03:14:33.615298Z" occurredUtc="2026-12-15T20:50:55.151000+00:00">
             <title>M 4.6 - 181 km SW of Nikolski, Alaska</title>
             <latitude>51.8352</latitude>

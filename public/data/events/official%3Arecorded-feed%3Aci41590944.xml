@@ -1,0 +1,79 @@
+<?xml version='1.0' encoding='utf-8'?>
+<event id="official:recorded-feed:ci41590944" regime="seismic" recordKind="historical-observation" idStatus="provider-identity">
+      <phenomenon>Earthquake</phenomenon>
+      <eventStatus>reported-observation</eventStatus>
+      <localization level="observed-point">
+        <expectation centerRole="epicenter">
+          <region status="unresolved" />
+          <latitude unit="degrees" status="unresolved" />
+          <longitude unit="degrees" status="unresolved" />
+          <radius unit="km" status="unresolved" />
+        </expectation>
+        <eventLocation coordinateRole="epicenter">
+          <region status="unresolved" />
+          <country status="unresolved" />
+          <stateOrProvince status="unresolved" />
+          <cityOrLocality>2 km SSE of Reseda, CA</cityOrLocality>
+          <latitude>34.18267</latitude>
+          <longitude>-118.52683</longitude>
+        </eventLocation>
+      </localization>
+      <progression>
+        <state status="unresolved" />
+        <publicRating status="unresolved" />
+        <coherence scale="0-1" status="unresolved" />
+        <reinforcementAcceleration status="unresolved" />
+        <trendDirection status="unresolved" />
+        <pointOfNoReturn status="unresolved" />
+        <history status="unavailable" />
+      </progression>
+      <track status="unresolved">
+        <direction status="unresolved" />
+        <speed status="unresolved" />
+        <observedUtc status="unresolved" />
+      </track>
+      <observation utc="2026-12-16T13:37:05.120000Z">
+        <magnitude type="ml">1.62</magnitude>
+        <depth unit="km">4.43</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/384/payload_text/@decoded/features/2">ci41590944</sourceRef>
+        <retainedOccurrenceCount>4</retainedOccurrenceCount>
+        <retainedReferences>
+          <sourcePath>/entries/384/payload_text/@decoded/features/2</sourcePath>
+          <sourcePath>/entries/384/payload_json/features/2</sourcePath>
+          <sourcePath>/entries/385/payload_text/@decoded/features/2</sourcePath>
+          <sourcePath>/entries/385/payload_json/features/2</sourcePath>
+        </retainedReferences>
+      </observation>
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41590944" snapshotUtc="2026-12-16T14:28:06.973568+00:00">
+        <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
+        <officialRecords>
+          <record provider="USGS" eventId="ci41590944" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-16T14:27:08.932751Z" occurredUtc="2026-12-16T13:37:05.120000+00:00">
+            <title>M 1.6 - 2 km SSE of Reseda, CA</title>
+            <latitude>34.18267</latitude>
+            <longitude>-118.52683</longitude>
+            <depthKm>4.43</depthKm>
+            <magnitude>1.62</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/ci41590944</providerUrl>
+            <sourcePath>/entries/384/payload_text/@decoded/features/2</sourcePath>
+            <sourcePath>/entries/384/payload_json/features/2</sourcePath>
+          </record>
+          <record provider="USGS" eventId="ci41590944" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_hour.geojson" capturedUtc="2026-12-16T14:27:08.932470Z" occurredUtc="2026-12-16T13:37:05.120000+00:00">
+            <title>M 1.6 - 2 km SSE of Reseda, CA</title>
+            <latitude>34.18267</latitude>
+            <longitude>-118.52683</longitude>
+            <depthKm>4.43</depthKm>
+            <magnitude>1.62</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/ci41590944</providerUrl>
+            <sourcePath>/entries/385/payload_text/@decoded/features/2</sourcePath>
+            <sourcePath>/entries/385/payload_json/features/2</sourcePath>
+          </record>
+        </officialRecords>
+        <seamClusters />
+        <matchBasis>No resolved native identity match in this capture</matchBasis>
+        <independence>Native and official sides use the same captured provider evidence; not independent detections.</independence>
+      </clusteredRecord>
+      <lifecycle>official_only</lifecycle>
+    <displayState>past</displayState></event>
+    
