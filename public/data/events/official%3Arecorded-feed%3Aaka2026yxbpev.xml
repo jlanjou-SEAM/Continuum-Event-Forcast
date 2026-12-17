@@ -35,18 +35,27 @@
       <observation utc="2026-12-17T07:57:57.319000Z">
         <magnitude type="ml">2</magnitude>
         <depth unit="km">23.8</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/9">aka2026yxbpev</sourceRef>
-        <retainedOccurrenceCount>4</retainedOccurrenceCount>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/80">aka2026yxbpev</sourceRef>
+        <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/383/payload_text/@decoded/features/9</sourcePath>
-          <sourcePath>/entries/383/payload_json/features/9</sourcePath>
-          <sourcePath>/entries/384/payload_text/@decoded/features/9</sourcePath>
-          <sourcePath>/entries/384/payload_json/features/9</sourcePath>
+          <sourcePath>/entries/383/payload_text/@decoded/features/80</sourcePath>
+          <sourcePath>/entries/383/payload_json/features/80</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026yxbpev" snapshotUtc="2026-12-17T08:49:13.518759+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026yxbpev" snapshotUtc="2026-12-17T15:27:11.154037+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="aka2026yxbpev" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-17T15:26:10.422482Z" occurredUtc="2026-12-17T07:57:57.319000+00:00">
+            <title>M 2.0 - 49 km S of Nelchina, Alaska</title>
+            <latitude>61.551</latitude>
+            <longitude>-146.676</longitude>
+            <depthKm>23.8</depthKm>
+            <magnitude>2</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yxbpev</providerUrl>
+            <sourcePath>/entries/383/payload_text/@decoded/features/80</sourcePath>
+            <sourcePath>/entries/383/payload_json/features/80</sourcePath>
+          </record>
           <record provider="USGS" eventId="aka2026yxbpev" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-17T08:48:29.433458Z" occurredUtc="2026-12-17T07:57:57.319000+00:00">
             <title>M 2.0 - 49 km S of Nelchina, Alaska</title>
             <latitude>61.551</latitude>

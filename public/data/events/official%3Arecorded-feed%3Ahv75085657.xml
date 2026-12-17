@@ -35,16 +35,27 @@
       <observation utc="2026-12-16T20:05:52.370000Z">
         <magnitude type="md">1.71</magnitude>
         <depth unit="km">16.2900009155273</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/101">hv75085657</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/180">hv75085657</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/383/payload_text/@decoded/features/101</sourcePath>
-          <sourcePath>/entries/383/payload_json/features/101</sourcePath>
+          <sourcePath>/entries/383/payload_text/@decoded/features/180</sourcePath>
+          <sourcePath>/entries/383/payload_json/features/180</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="hv75085657" snapshotUtc="2026-12-17T08:49:13.518759+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="hv75085657" snapshotUtc="2026-12-17T15:27:11.154037+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="hv75085657" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-17T15:26:10.422482Z" occurredUtc="2026-12-16T20:05:52.370000+00:00">
+            <title>M 1.7 - 53 km ESE of Naalehu, Hawaii</title>
+            <latitude>18.8463325500488</latitude>
+            <longitude>-155.132827758789</longitude>
+            <depthKm>16.2900009155273</depthKm>
+            <magnitude>1.71</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/hv75085657</providerUrl>
+            <sourcePath>/entries/383/payload_text/@decoded/features/180</sourcePath>
+            <sourcePath>/entries/383/payload_json/features/180</sourcePath>
+          </record>
           <record provider="USGS" eventId="hv75085657" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-17T08:48:29.433458Z" occurredUtc="2026-12-16T20:05:52.370000+00:00">
             <title>M 1.7 - 53 km ESE of Naalehu, Hawaii</title>
             <latitude>18.8463325500488</latitude>

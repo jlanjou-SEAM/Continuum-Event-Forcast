@@ -35,16 +35,27 @@
       <observation utc="2026-12-16T22:23:11.680000Z">
         <magnitude type="ml">1.5</magnitude>
         <depth unit="km">-0.19</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/70">uw714149832</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/149">uw714149832</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/383/payload_text/@decoded/features/70</sourcePath>
-          <sourcePath>/entries/383/payload_json/features/70</sourcePath>
+          <sourcePath>/entries/383/payload_text/@decoded/features/149</sourcePath>
+          <sourcePath>/entries/383/payload_json/features/149</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="uw714149832" snapshotUtc="2026-12-17T08:49:13.518759+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="uw714149832" snapshotUtc="2026-12-17T15:27:11.154037+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="uw714149832" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-17T15:26:10.422482Z" occurredUtc="2026-12-16T22:23:11.680000+00:00">
+            <title>M 1.5 - 10 km SSW of Shelton, Washington</title>
+            <latitude>47.1381666666667</latitude>
+            <longitude>-123.169333333333</longitude>
+            <depthKm>-0.19</depthKm>
+            <magnitude>1.5</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/uw714149832</providerUrl>
+            <sourcePath>/entries/383/payload_text/@decoded/features/149</sourcePath>
+            <sourcePath>/entries/383/payload_json/features/149</sourcePath>
+          </record>
           <record provider="USGS" eventId="uw714149832" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-17T08:48:29.433458Z" occurredUtc="2026-12-16T22:23:11.680000+00:00">
             <title>M 1.5 - 10 km SSW of Shelton, Washington</title>
             <latitude>47.1381666666667</latitude>

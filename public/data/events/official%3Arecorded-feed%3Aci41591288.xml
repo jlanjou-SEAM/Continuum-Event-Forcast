@@ -35,18 +35,27 @@
       <observation utc="2026-12-17T08:39:53.030000Z">
         <magnitude type="ml">1.13</magnitude>
         <depth unit="km">27.04</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/0">ci41591288</sourceRef>
-        <retainedOccurrenceCount>4</retainedOccurrenceCount>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/70">ci41591288</sourceRef>
+        <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/383/payload_text/@decoded/features/0</sourcePath>
-          <sourcePath>/entries/383/payload_json/features/0</sourcePath>
-          <sourcePath>/entries/384/payload_text/@decoded/features/0</sourcePath>
-          <sourcePath>/entries/384/payload_json/features/0</sourcePath>
+          <sourcePath>/entries/383/payload_text/@decoded/features/70</sourcePath>
+          <sourcePath>/entries/383/payload_json/features/70</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41591288" snapshotUtc="2026-12-17T08:49:13.518759+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41591288" snapshotUtc="2026-12-17T15:27:11.154037+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="ci41591288" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-17T15:26:10.422482Z" occurredUtc="2026-12-17T08:39:53.030000+00:00">
+            <title>M 1.1 - 2 km W of Banning, CA</title>
+            <latitude>33.92417</latitude>
+            <longitude>-116.894</longitude>
+            <depthKm>27.04</depthKm>
+            <magnitude>1.13</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/ci41591288</providerUrl>
+            <sourcePath>/entries/383/payload_text/@decoded/features/70</sourcePath>
+            <sourcePath>/entries/383/payload_json/features/70</sourcePath>
+          </record>
           <record provider="USGS" eventId="ci41591288" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-17T08:48:29.433458Z" occurredUtc="2026-12-17T08:39:53.030000+00:00">
             <title>M 1.1 - 2 km W of Banning, CA</title>
             <latitude>33.92417</latitude>
@@ -84,7 +93,7 @@
             <member nativeEventId="SEAM — Systemic Empirical Atomic Mode — Systemic Empirical Atomic Mode-259ab97ca37a5f49b5b57e49" sourceFile="seismic/2026/12/17/USGS-EQ-ALL-DAY/20261217T084829.433458Z_858f9b3c2309f883.geojson" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-17T08:48:29.433458Z" />
           </cluster>
         </seamClusters>
-        <matchBasis>Exact source-file lineage and first-feature coordinates</matchBasis>
+        <matchBasis>No resolved native identity match in this capture</matchBasis>
         <independence>Native and official sides use the same captured provider evidence; not independent detections.</independence>
       </clusteredRecord>
       <lifecycle>official_only</lifecycle>
