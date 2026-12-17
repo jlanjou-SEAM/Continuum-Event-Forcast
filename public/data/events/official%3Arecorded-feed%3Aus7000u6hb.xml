@@ -35,16 +35,27 @@
       <observation utc="2026-12-16T05:59:49.675000Z">
         <magnitude type="mww">5.4</magnitude>
         <depth unit="km">47.581</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/384/payload_text/@decoded/features/142">us7000u6hb</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/382/payload_text/@decoded/features/179">us7000u6hb</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/384/payload_text/@decoded/features/142</sourcePath>
-          <sourcePath>/entries/384/payload_json/features/142</sourcePath>
+          <sourcePath>/entries/382/payload_text/@decoded/features/179</sourcePath>
+          <sourcePath>/entries/382/payload_json/features/179</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us7000u6hb" snapshotUtc="2026-12-16T22:18:47.649332+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us7000u6hb" snapshotUtc="2026-12-17T02:32:03.123098+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="us7000u6hb" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-17T02:31:20.882809Z" occurredUtc="2026-12-16T05:59:49.675000+00:00">
+            <title>M 5.4 - 91 km SW of El Palmarcito, Mexico</title>
+            <latitude>14.994</latitude>
+            <longitude>-93.887</longitude>
+            <depthKm>47.581</depthKm>
+            <magnitude>5.4</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6hb</providerUrl>
+            <sourcePath>/entries/382/payload_text/@decoded/features/179</sourcePath>
+            <sourcePath>/entries/382/payload_json/features/179</sourcePath>
+          </record>
           <record provider="USGS" eventId="us7000u6hb" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-16T22:17:42.781215Z" occurredUtc="2026-12-16T05:59:49.675000+00:00">
             <title>M 5.4 - 91 km SW of El Palmarcito, Mexico</title>
             <latitude>14.994</latitude>

@@ -35,16 +35,27 @@
       <observation utc="2026-12-16T08:09:02.169000Z">
         <magnitude type="mb">4.6</magnitude>
         <depth unit="km">106.562</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/384/payload_text/@decoded/features/115">us7000u6hu</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/382/payload_text/@decoded/features/152">us7000u6hu</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/384/payload_text/@decoded/features/115</sourcePath>
-          <sourcePath>/entries/384/payload_json/features/115</sourcePath>
+          <sourcePath>/entries/382/payload_text/@decoded/features/152</sourcePath>
+          <sourcePath>/entries/382/payload_json/features/152</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us7000u6hu" snapshotUtc="2026-12-16T22:18:47.649332+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us7000u6hu" snapshotUtc="2026-12-17T02:32:03.123098+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="us7000u6hu" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-17T02:31:20.882809Z" occurredUtc="2026-12-16T08:09:02.169000+00:00">
+            <title>M 4.6 - 3 km E of Kimbe, Papua New Guinea</title>
+            <latitude>-5.5514</latitude>
+            <longitude>150.1676</longitude>
+            <depthKm>106.562</depthKm>
+            <magnitude>4.6</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6hu</providerUrl>
+            <sourcePath>/entries/382/payload_text/@decoded/features/152</sourcePath>
+            <sourcePath>/entries/382/payload_json/features/152</sourcePath>
+          </record>
           <record provider="USGS" eventId="us7000u6hu" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-16T22:17:42.781215Z" occurredUtc="2026-12-16T08:09:02.169000+00:00">
             <title>M 4.6 - 3 km E of Kimbe, Papua New Guinea</title>
             <latitude>-5.5514</latitude>

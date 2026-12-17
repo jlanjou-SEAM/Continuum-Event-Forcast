@@ -35,18 +35,27 @@
       <observation utc="2026-12-16T21:33:25.930000Z">
         <magnitude type="md">3.09</magnitude>
         <depth unit="km">19.99</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/384/payload_text/@decoded/features/4">pr71541713</sourceRef>
-        <retainedOccurrenceCount>4</retainedOccurrenceCount>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/382/payload_text/@decoded/features/33">pr71541713</sourceRef>
+        <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/384/payload_text/@decoded/features/4</sourcePath>
-          <sourcePath>/entries/384/payload_json/features/4</sourcePath>
-          <sourcePath>/entries/385/payload_text/@decoded/features/4</sourcePath>
-          <sourcePath>/entries/385/payload_json/features/4</sourcePath>
+          <sourcePath>/entries/382/payload_text/@decoded/features/33</sourcePath>
+          <sourcePath>/entries/382/payload_json/features/33</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="pr71541713" snapshotUtc="2026-12-16T22:18:47.649332+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="pr71541713" snapshotUtc="2026-12-17T02:32:03.123098+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="pr71541713" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-17T02:31:20.882809Z" occurredUtc="2026-12-16T21:33:25.930000+00:00">
+            <title>M 3.1 - 71 km N of Tierras Nuevas Poniente, Puerto Rico</title>
+            <latitude>19.1033333333333</latitude>
+            <longitude>-66.487</longitude>
+            <depthKm>19.99</depthKm>
+            <magnitude>3.09</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/pr71541713</providerUrl>
+            <sourcePath>/entries/382/payload_text/@decoded/features/33</sourcePath>
+            <sourcePath>/entries/382/payload_json/features/33</sourcePath>
+          </record>
           <record provider="USGS" eventId="pr71541713" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-16T22:17:42.781215Z" occurredUtc="2026-12-16T21:33:25.930000+00:00">
             <title>M 3.1 - 71 km N of Tierras Nuevas Poniente, Puerto Rico</title>
             <latitude>19.1033333333333</latitude>

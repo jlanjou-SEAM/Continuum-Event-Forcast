@@ -35,16 +35,27 @@
       <observation utc="2026-12-16T13:30:11.958000Z">
         <magnitude type="ml">2</magnitude>
         <depth unit="km">13</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/384/payload_text/@decoded/features/67">aka2026yvqqvn</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/382/payload_text/@decoded/features/103">aka2026yvqqvn</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/384/payload_text/@decoded/features/67</sourcePath>
-          <sourcePath>/entries/384/payload_json/features/67</sourcePath>
+          <sourcePath>/entries/382/payload_text/@decoded/features/103</sourcePath>
+          <sourcePath>/entries/382/payload_json/features/103</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026yvqqvn" snapshotUtc="2026-12-16T22:18:47.649332+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026yvqqvn" snapshotUtc="2026-12-17T02:32:03.123098+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="aka2026yvqqvn" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-17T02:31:20.882809Z" occurredUtc="2026-12-16T13:30:11.958000+00:00">
+            <title>M 2.0 - 17 km NE of Chenega, Alaska</title>
+            <latitude>60.162</latitude>
+            <longitude>-147.773</longitude>
+            <depthKm>13</depthKm>
+            <magnitude>2</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yvqqvn</providerUrl>
+            <sourcePath>/entries/382/payload_text/@decoded/features/103</sourcePath>
+            <sourcePath>/entries/382/payload_json/features/103</sourcePath>
+          </record>
           <record provider="USGS" eventId="aka2026yvqqvn" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-16T22:17:42.781215Z" occurredUtc="2026-12-16T13:30:11.958000+00:00">
             <title>M 2.0 - 17 km NE of Chenega, Alaska</title>
             <latitude>60.162</latitude>

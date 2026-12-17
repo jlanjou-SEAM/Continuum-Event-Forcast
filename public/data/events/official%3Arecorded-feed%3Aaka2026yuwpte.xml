@@ -35,16 +35,27 @@
       <observation utc="2026-12-16T03:30:01.389000Z">
         <magnitude type="ml">3.5</magnitude>
         <depth unit="km">5</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/384/payload_text/@decoded/features/161">aka2026yuwpte</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/382/payload_text/@decoded/features/198">aka2026yuwpte</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/384/payload_text/@decoded/features/161</sourcePath>
-          <sourcePath>/entries/384/payload_json/features/161</sourcePath>
+          <sourcePath>/entries/382/payload_text/@decoded/features/198</sourcePath>
+          <sourcePath>/entries/382/payload_json/features/198</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026yuwpte" snapshotUtc="2026-12-16T22:18:47.649332+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026yuwpte" snapshotUtc="2026-12-17T02:32:03.123098+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="aka2026yuwpte" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-17T02:31:20.882809Z" occurredUtc="2026-12-16T03:30:01.389000+00:00">
+            <title>M 3.5 - 226 km SE of Chiniak, Alaska</title>
+            <latitude>56.423</latitude>
+            <longitude>-149.247</longitude>
+            <depthKm>5</depthKm>
+            <magnitude>3.5</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yuwpte</providerUrl>
+            <sourcePath>/entries/382/payload_text/@decoded/features/198</sourcePath>
+            <sourcePath>/entries/382/payload_json/features/198</sourcePath>
+          </record>
           <record provider="USGS" eventId="aka2026yuwpte" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-16T22:17:42.781215Z" occurredUtc="2026-12-16T03:30:01.389000+00:00">
             <title>M 3.5 - 226 km SE of Chiniak, Alaska</title>
             <latitude>56.423</latitude>

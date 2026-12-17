@@ -1,0 +1,79 @@
+<?xml version='1.0' encoding='utf-8'?>
+<event id="official:recorded-feed:ci41591160" regime="seismic" recordKind="historical-observation" idStatus="provider-identity">
+      <phenomenon>Earthquake</phenomenon>
+      <eventStatus>reported-observation</eventStatus>
+      <localization level="observed-point">
+        <expectation centerRole="epicenter">
+          <region status="unresolved" />
+          <latitude unit="degrees" status="unresolved" />
+          <longitude unit="degrees" status="unresolved" />
+          <radius unit="km" status="unresolved" />
+        </expectation>
+        <eventLocation coordinateRole="epicenter">
+          <region status="unresolved" />
+          <country status="unresolved" />
+          <stateOrProvince status="unresolved" />
+          <cityOrLocality>38 km ENE of Ensenada, B.C., MX</cityOrLocality>
+          <latitude>31.959</latitude>
+          <longitude>-116.229</longitude>
+        </eventLocation>
+      </localization>
+      <progression>
+        <state status="unresolved" />
+        <publicRating status="unresolved" />
+        <coherence scale="0-1" status="unresolved" />
+        <reinforcementAcceleration status="unresolved" />
+        <trendDirection status="unresolved" />
+        <pointOfNoReturn status="unresolved" />
+        <history status="unavailable" />
+      </progression>
+      <track status="unresolved">
+        <direction status="unresolved" />
+        <speed status="unresolved" />
+        <observedUtc status="unresolved" />
+      </track>
+      <observation utc="2026-12-17T02:02:58.040000Z">
+        <magnitude type="ml">1.81</magnitude>
+        <depth unit="km">13.64</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/382/payload_text/@decoded/features/1">ci41591160</sourceRef>
+        <retainedOccurrenceCount>4</retainedOccurrenceCount>
+        <retainedReferences>
+          <sourcePath>/entries/382/payload_text/@decoded/features/1</sourcePath>
+          <sourcePath>/entries/382/payload_json/features/1</sourcePath>
+          <sourcePath>/entries/383/payload_text/@decoded/features/1</sourcePath>
+          <sourcePath>/entries/383/payload_json/features/1</sourcePath>
+        </retainedReferences>
+      </observation>
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41591160" snapshotUtc="2026-12-17T02:32:03.123098+00:00">
+        <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
+        <officialRecords>
+          <record provider="USGS" eventId="ci41591160" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-17T02:31:20.882809Z" occurredUtc="2026-12-17T02:02:58.040000+00:00">
+            <title>M 1.8 - 38 km ENE of Ensenada, B.C., MX</title>
+            <latitude>31.959</latitude>
+            <longitude>-116.229</longitude>
+            <depthKm>13.64</depthKm>
+            <magnitude>1.81</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/ci41591160</providerUrl>
+            <sourcePath>/entries/382/payload_text/@decoded/features/1</sourcePath>
+            <sourcePath>/entries/382/payload_json/features/1</sourcePath>
+          </record>
+          <record provider="USGS" eventId="ci41591160" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_hour.geojson" capturedUtc="2026-12-17T02:31:20.882454Z" occurredUtc="2026-12-17T02:02:58.040000+00:00">
+            <title>M 1.8 - 38 km ENE of Ensenada, B.C., MX</title>
+            <latitude>31.959</latitude>
+            <longitude>-116.229</longitude>
+            <depthKm>13.64</depthKm>
+            <magnitude>1.81</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/ci41591160</providerUrl>
+            <sourcePath>/entries/383/payload_text/@decoded/features/1</sourcePath>
+            <sourcePath>/entries/383/payload_json/features/1</sourcePath>
+          </record>
+        </officialRecords>
+        <seamClusters />
+        <matchBasis>No resolved native identity match in this capture</matchBasis>
+        <independence>Native and official sides use the same captured provider evidence; not independent detections.</independence>
+      </clusteredRecord>
+      <lifecycle>official_only</lifecycle>
+    <displayState>past</displayState></event>
+    
