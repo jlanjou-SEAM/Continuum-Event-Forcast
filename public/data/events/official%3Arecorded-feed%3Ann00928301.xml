@@ -35,16 +35,27 @@
       <observation utc="2026-12-16T21:15:35.953000Z">
         <magnitude type="ml">1.83</magnitude>
         <depth unit="km">12.4692</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/382/payload_text/@decoded/features/38">nn00928301</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/84">nn00928301</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/382/payload_text/@decoded/features/38</sourcePath>
-          <sourcePath>/entries/382/payload_json/features/38</sourcePath>
+          <sourcePath>/entries/383/payload_text/@decoded/features/84</sourcePath>
+          <sourcePath>/entries/383/payload_json/features/84</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="nn00928301" snapshotUtc="2026-12-17T02:32:03.123098+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="nn00928301" snapshotUtc="2026-12-17T08:49:13.518759+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="nn00928301" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-17T08:48:29.433458Z" occurredUtc="2026-12-16T21:15:35.953000+00:00">
+            <title>M 1.8 - 35 km NE of Independence, California</title>
+            <latitude>36.9934</latitude>
+            <longitude>-117.8792</longitude>
+            <depthKm>12.4692</depthKm>
+            <magnitude>1.83</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/nn00928301</providerUrl>
+            <sourcePath>/entries/383/payload_text/@decoded/features/84</sourcePath>
+            <sourcePath>/entries/383/payload_json/features/84</sourcePath>
+          </record>
           <record provider="USGS" eventId="nn00928301" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-17T02:31:20.882809Z" occurredUtc="2026-12-16T21:15:35.953000+00:00">
             <title>M 1.8 - 35 km NE of Independence, California</title>
             <latitude>36.9934</latitude>
