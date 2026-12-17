@@ -13,9 +13,9 @@
           <region status="unresolved" />
           <country status="unresolved" />
           <stateOrProvince status="unresolved" />
-          <cityOrLocality>139 km SSE of Perryville, Alaska</cityOrLocality>
-          <latitude>54.793</latitude>
-          <longitude>-158.143</longitude>
+          <cityOrLocality>140 km SSE of Perryville, Alaska</cityOrLocality>
+          <latitude>54.785</latitude>
+          <longitude>-158.15</longitude>
         </eventLocation>
       </localization>
       <progression>
@@ -32,19 +32,30 @@
         <speed status="unresolved" />
         <observedUtc status="unresolved" />
       </track>
-      <observation utc="2026-12-17T12:58:49.186000Z">
-        <magnitude type="ml">3.9</magnitude>
-        <depth unit="km">5</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/20">aka2026yxlqfo</sourceRef>
+      <observation utc="2026-12-17T12:58:50.117000Z">
+        <magnitude type="ml">4</magnitude>
+        <depth unit="km">8.1</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/384/payload_text/@decoded/features/57">aka2026yxlqfo</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/383/payload_text/@decoded/features/20</sourcePath>
-          <sourcePath>/entries/383/payload_json/features/20</sourcePath>
+          <sourcePath>/entries/384/payload_text/@decoded/features/57</sourcePath>
+          <sourcePath>/entries/384/payload_json/features/57</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026yxlqfo" snapshotUtc="2026-12-17T15:27:11.154037+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026yxlqfo" snapshotUtc="2026-12-17T19:53:48.868574+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="aka2026yxlqfo" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-17T19:52:39.784622Z" occurredUtc="2026-12-17T12:58:50.117000+00:00">
+            <title>M 4.0 - 140 km SSE of Perryville, Alaska</title>
+            <latitude>54.785</latitude>
+            <longitude>-158.15</longitude>
+            <depthKm>8.1</depthKm>
+            <magnitude>4</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yxlqfo</providerUrl>
+            <sourcePath>/entries/384/payload_text/@decoded/features/57</sourcePath>
+            <sourcePath>/entries/384/payload_json/features/57</sourcePath>
+          </record>
           <record provider="USGS" eventId="aka2026yxlqfo" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-17T15:26:10.422482Z" occurredUtc="2026-12-17T12:58:49.186000+00:00">
             <title>M 3.9 - 139 km SSE of Perryville, Alaska</title>
             <latitude>54.793</latitude>

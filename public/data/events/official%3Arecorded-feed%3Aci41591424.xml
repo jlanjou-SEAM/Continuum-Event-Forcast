@@ -13,9 +13,9 @@
           <region status="unresolved" />
           <country status="unresolved" />
           <stateOrProvince status="unresolved" />
-          <cityOrLocality>10 km ESE of Yorba Linda, CA</cityOrLocality>
-          <latitude>33.8615</latitude>
-          <longitude>-117.71517</longitude>
+          <cityOrLocality>9 km ESE of Yorba Linda, CA</cityOrLocality>
+          <latitude>33.861</latitude>
+          <longitude>-117.71617</longitude>
         </eventLocation>
       </localization>
       <progression>
@@ -32,21 +32,30 @@
         <speed status="unresolved" />
         <observedUtc status="unresolved" />
       </track>
-      <observation utc="2026-12-17T15:14:19.750000Z">
-        <magnitude type="ml">1.87</magnitude>
-        <depth unit="km">4.08</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/0">ci41591424</sourceRef>
-        <retainedOccurrenceCount>4</retainedOccurrenceCount>
+      <observation utc="2026-12-17T15:14:19.710000Z">
+        <magnitude type="ml">1.84</magnitude>
+        <depth unit="km">4.65</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/384/payload_text/@decoded/features/32">ci41591424</sourceRef>
+        <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/383/payload_text/@decoded/features/0</sourcePath>
-          <sourcePath>/entries/383/payload_json/features/0</sourcePath>
-          <sourcePath>/entries/384/payload_text/@decoded/features/0</sourcePath>
-          <sourcePath>/entries/384/payload_json/features/0</sourcePath>
+          <sourcePath>/entries/384/payload_text/@decoded/features/32</sourcePath>
+          <sourcePath>/entries/384/payload_json/features/32</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41591424" snapshotUtc="2026-12-17T15:27:11.154037+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41591424" snapshotUtc="2026-12-17T19:53:48.868574+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="ci41591424" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-17T19:52:39.784622Z" occurredUtc="2026-12-17T15:14:19.710000+00:00">
+            <title>M 1.8 - 9 km ESE of Yorba Linda, CA</title>
+            <latitude>33.861</latitude>
+            <longitude>-117.71617</longitude>
+            <depthKm>4.65</depthKm>
+            <magnitude>1.84</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/ci41591424</providerUrl>
+            <sourcePath>/entries/384/payload_text/@decoded/features/32</sourcePath>
+            <sourcePath>/entries/384/payload_json/features/32</sourcePath>
+          </record>
           <record provider="USGS" eventId="ci41591424" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-17T15:26:10.422482Z" occurredUtc="2026-12-17T15:14:19.750000+00:00">
             <title>M 1.9 - 10 km ESE of Yorba Linda, CA</title>
             <latitude>33.8615</latitude>
@@ -84,7 +93,7 @@
             <member nativeEventId="SEAM — Systemic Empirical Atomic Mode — Systemic Empirical Atomic Mode-50d0be7600a28aeacebe9b1e" sourceFile="seismic/2026/12/17/USGS-EQ-ALL-DAY/20261217T152610.422482Z_fe7551833f310e3f.geojson" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-17T15:26:10.422482Z" />
           </cluster>
         </seamClusters>
-        <matchBasis>Exact source-file lineage and first-feature coordinates</matchBasis>
+        <matchBasis>No resolved native identity match in this capture</matchBasis>
         <independence>Native and official sides use the same captured provider evidence; not independent detections.</independence>
       </clusteredRecord>
       <lifecycle>official_only</lifecycle>
