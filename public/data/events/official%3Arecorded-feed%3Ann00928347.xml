@@ -1,0 +1,92 @@
+<?xml version='1.0' encoding='utf-8'?>
+<event id="official:recorded-feed:nn00928347" regime="seismic" recordKind="historical-observation" idStatus="provider-identity">
+      <phenomenon>Earthquake</phenomenon>
+      <eventStatus>reported-observation</eventStatus>
+      <localization level="observed-point">
+        <expectation centerRole="epicenter">
+          <region status="unresolved" />
+          <latitude unit="degrees" status="unresolved" />
+          <longitude unit="degrees" status="unresolved" />
+          <radius unit="km" status="unresolved" />
+        </expectation>
+        <eventLocation coordinateRole="epicenter">
+          <region status="unresolved" />
+          <country status="unresolved" />
+          <stateOrProvince status="unresolved" />
+          <cityOrLocality>11 km N of Indian Springs, Nevada</cityOrLocality>
+          <latitude>36.6776</latitude>
+          <longitude>-115.6704</longitude>
+        </eventLocation>
+      </localization>
+      <progression>
+        <state status="unresolved" />
+        <publicRating status="unresolved" />
+        <coherence scale="0-1" status="unresolved" />
+        <reinforcementAcceleration status="unresolved" />
+        <trendDirection status="unresolved" />
+        <pointOfNoReturn status="unresolved" />
+        <history status="unavailable" />
+      </progression>
+      <track status="unresolved">
+        <direction status="unresolved" />
+        <speed status="unresolved" />
+        <observedUtc status="unresolved" />
+      </track>
+      <observation utc="2026-12-17T23:08:49.903000Z">
+        <magnitude type="ml">2.18</magnitude>
+        <depth unit="km">2.0027</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/0">nn00928347</sourceRef>
+        <retainedOccurrenceCount>4</retainedOccurrenceCount>
+        <retainedReferences>
+          <sourcePath>/entries/383/payload_text/@decoded/features/0</sourcePath>
+          <sourcePath>/entries/383/payload_json/features/0</sourcePath>
+          <sourcePath>/entries/384/payload_text/@decoded/features/0</sourcePath>
+          <sourcePath>/entries/384/payload_json/features/0</sourcePath>
+        </retainedReferences>
+      </observation>
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="nn00928347" snapshotUtc="2026-12-17T23:12:18.207860+00:00">
+        <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
+        <officialRecords>
+          <record provider="USGS" eventId="nn00928347" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-17T23:11:32.727957Z" occurredUtc="2026-12-17T23:08:49.903000+00:00">
+            <title>M 2.2 - 11 km N of Indian Springs, Nevada</title>
+            <latitude>36.6776</latitude>
+            <longitude>-115.6704</longitude>
+            <depthKm>2.0027</depthKm>
+            <magnitude>2.18</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/nn00928347</providerUrl>
+            <sourcePath>/entries/383/payload_text/@decoded/features/0</sourcePath>
+            <sourcePath>/entries/383/payload_json/features/0</sourcePath>
+          </record>
+          <record provider="USGS" eventId="nn00928347" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_hour.geojson" capturedUtc="2026-12-17T23:11:32.727697Z" occurredUtc="2026-12-17T23:08:49.903000+00:00">
+            <title>M 2.2 - 11 km N of Indian Springs, Nevada</title>
+            <latitude>36.6776</latitude>
+            <longitude>-115.6704</longitude>
+            <depthKm>2.0027</depthKm>
+            <magnitude>2.18</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/nn00928347</providerUrl>
+            <sourcePath>/entries/384/payload_text/@decoded/features/0</sourcePath>
+            <sourcePath>/entries/384/payload_json/features/0</sourcePath>
+          </record>
+        </officialRecords>
+        <seamClusters>
+          <cluster id="CLUSTER-000048" snapshotUtc="2026-12-17T23:12:18.207860+00:00" nativeMemberCount="2" linkedMemberCount="2">
+            <state>FOLLOW</state>
+            <coherence>0.7086</coherence>
+            <latitude>36.6776</latitude>
+            <longitude>-115.6704</longitude>
+            <firstCapturedUtc>2026-12-17T23:11:32.727697+00:00</firstCapturedUtc>
+            <lastCapturedUtc>2026-12-17T23:11:32.727957+00:00</lastCapturedUtc>
+            <magnitude status="unresolved" />
+            <depthKm status="unresolved" />
+            <member nativeEventId="SEAM — Systemic Empirical Atomic Mode — Systemic Empirical Atomic Mode-a095ffdf1c48733dd8c41e4d" sourceFile="seismic/2026/12/17/USGS-EQ-ALL-HOUR/20261217T231132.727697Z_435715a0f0de93f8.geojson" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_hour.geojson" capturedUtc="2026-12-17T23:11:32.727697Z" />
+            <member nativeEventId="SEAM — Systemic Empirical Atomic Mode — Systemic Empirical Atomic Mode-251b5da536cfac7de4ae0eef" sourceFile="seismic/2026/12/17/USGS-EQ-ALL-DAY/20261217T231132.727957Z_4223e72f514bd59b.geojson" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-17T23:11:32.727957Z" />
+          </cluster>
+        </seamClusters>
+        <matchBasis>Exact source-file lineage and first-feature coordinates</matchBasis>
+        <independence>Native and official sides use the same captured provider evidence; not independent detections.</independence>
+      </clusteredRecord>
+      <lifecycle>official_only</lifecycle>
+    <displayState>past</displayState></event>
+    

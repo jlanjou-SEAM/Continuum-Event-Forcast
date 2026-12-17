@@ -35,16 +35,27 @@
       <observation utc="2026-12-17T05:52:45.330000Z">
         <magnitude type="ml">1.13</magnitude>
         <depth unit="km">10.24</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/384/payload_text/@decoded/features/137">ci41591248</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/173">ci41591248</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/384/payload_text/@decoded/features/137</sourcePath>
-          <sourcePath>/entries/384/payload_json/features/137</sourcePath>
+          <sourcePath>/entries/383/payload_text/@decoded/features/173</sourcePath>
+          <sourcePath>/entries/383/payload_json/features/173</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41591248" snapshotUtc="2026-12-17T19:53:48.868574+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41591248" snapshotUtc="2026-12-17T23:12:18.207860+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="ci41591248" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-17T23:11:32.727957Z" occurredUtc="2026-12-17T05:52:45.330000+00:00">
+            <title>M 1.1 - 3 km SE of Lytle Creek, CA</title>
+            <latitude>34.24433</latitude>
+            <longitude>-117.47767</longitude>
+            <depthKm>10.24</depthKm>
+            <magnitude>1.13</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/ci41591248</providerUrl>
+            <sourcePath>/entries/383/payload_text/@decoded/features/173</sourcePath>
+            <sourcePath>/entries/383/payload_json/features/173</sourcePath>
+          </record>
           <record provider="USGS" eventId="ci41591248" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-17T19:52:39.784622Z" occurredUtc="2026-12-17T05:52:45.330000+00:00">
             <title>M 1.1 - 3 km SE of Lytle Creek, CA</title>
             <latitude>34.24433</latitude>

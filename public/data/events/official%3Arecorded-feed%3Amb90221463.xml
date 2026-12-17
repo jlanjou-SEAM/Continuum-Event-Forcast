@@ -35,16 +35,27 @@
       <observation utc="2026-12-17T13:46:22.670000Z">
         <magnitude type="ml">0.14</magnitude>
         <depth unit="km">9.74</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/384/payload_text/@decoded/features/49">mb90221463</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/80">mb90221463</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/384/payload_text/@decoded/features/49</sourcePath>
-          <sourcePath>/entries/384/payload_json/features/49</sourcePath>
+          <sourcePath>/entries/383/payload_text/@decoded/features/80</sourcePath>
+          <sourcePath>/entries/383/payload_json/features/80</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="mb90221463" snapshotUtc="2026-12-17T19:53:48.868574+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="mb90221463" snapshotUtc="2026-12-17T23:12:18.207860+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="mb90221463" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-17T23:11:32.727957Z" occurredUtc="2026-12-17T13:46:22.670000+00:00">
+            <title>M 0.1 - 2 km S of Hebgen Lake Estates, Montana</title>
+            <latitude>44.7496666666667</latitude>
+            <longitude>-111.191666666667</longitude>
+            <depthKm>9.74</depthKm>
+            <magnitude>0.14</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/mb90221463</providerUrl>
+            <sourcePath>/entries/383/payload_text/@decoded/features/80</sourcePath>
+            <sourcePath>/entries/383/payload_json/features/80</sourcePath>
+          </record>
           <record provider="USGS" eventId="mb90221463" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-17T19:52:39.784622Z" occurredUtc="2026-12-17T13:46:22.670000+00:00">
             <title>M 0.1 - 2 km S of Hebgen Lake Estates, Montana</title>
             <latitude>44.7496666666667</latitude>

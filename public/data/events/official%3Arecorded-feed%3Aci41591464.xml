@@ -35,16 +35,27 @@
       <observation utc="2026-12-17T18:13:29.210000Z">
         <magnitude type="ml">0.66</magnitude>
         <depth unit="km">12.83</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/384/payload_text/@decoded/features/8">ci41591464</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/35">ci41591464</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/384/payload_text/@decoded/features/8</sourcePath>
-          <sourcePath>/entries/384/payload_json/features/8</sourcePath>
+          <sourcePath>/entries/383/payload_text/@decoded/features/35</sourcePath>
+          <sourcePath>/entries/383/payload_json/features/35</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41591464" snapshotUtc="2026-12-17T19:53:48.868574+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41591464" snapshotUtc="2026-12-17T23:12:18.207860+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="ci41591464" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-17T23:11:32.727957Z" occurredUtc="2026-12-17T18:13:29.210000+00:00">
+            <title>M 0.7 - 6 km NNE of Lake Henshaw, CA</title>
+            <latitude>33.28933</latitude>
+            <longitude>-116.7405</longitude>
+            <depthKm>12.83</depthKm>
+            <magnitude>0.66</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/ci41591464</providerUrl>
+            <sourcePath>/entries/383/payload_text/@decoded/features/35</sourcePath>
+            <sourcePath>/entries/383/payload_json/features/35</sourcePath>
+          </record>
           <record provider="USGS" eventId="ci41591464" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-17T19:52:39.784622Z" occurredUtc="2026-12-17T18:13:29.210000+00:00">
             <title>M 0.7 - 6 km NNE of Lake Henshaw, CA</title>
             <latitude>33.28933</latitude>

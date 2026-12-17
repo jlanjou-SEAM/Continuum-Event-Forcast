@@ -35,18 +35,27 @@
       <observation utc="2026-12-17T18:57:20.125000Z">
         <magnitude type="mb">4.8</magnitude>
         <depth unit="km">103.648</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/384/payload_text/@decoded/features/2">usd001616m</sourceRef>
-        <retainedOccurrenceCount>4</retainedOccurrenceCount>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/29">usd001616m</sourceRef>
+        <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/384/payload_text/@decoded/features/2</sourcePath>
-          <sourcePath>/entries/384/payload_json/features/2</sourcePath>
-          <sourcePath>/entries/385/payload_text/@decoded/features/2</sourcePath>
-          <sourcePath>/entries/385/payload_json/features/2</sourcePath>
+          <sourcePath>/entries/383/payload_text/@decoded/features/29</sourcePath>
+          <sourcePath>/entries/383/payload_json/features/29</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="usd001616m" snapshotUtc="2026-12-17T19:53:48.868574+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="usd001616m" snapshotUtc="2026-12-17T23:12:18.207860+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="usd001616m" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-17T23:11:32.727957Z" occurredUtc="2026-12-17T18:57:20.125000+00:00">
+            <title>M 4.8 - South Sandwich Islands region</title>
+            <latitude>-58.9473</latitude>
+            <longitude>-25.6355</longitude>
+            <depthKm>103.648</depthKm>
+            <magnitude>4.8</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/usd001616m</providerUrl>
+            <sourcePath>/entries/383/payload_text/@decoded/features/29</sourcePath>
+            <sourcePath>/entries/383/payload_json/features/29</sourcePath>
+          </record>
           <record provider="USGS" eventId="usd001616m" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-17T19:52:39.784622Z" occurredUtc="2026-12-17T18:57:20.125000+00:00">
             <title>M 4.8 - South Sandwich Islands region</title>
             <latitude>-58.9473</latitude>
