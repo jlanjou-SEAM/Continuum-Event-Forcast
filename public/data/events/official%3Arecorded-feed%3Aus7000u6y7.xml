@@ -35,16 +35,27 @@
       <observation utc="2026-12-18T03:11:21.365000Z">
         <magnitude type="mww">5.2</magnitude>
         <depth unit="km">10</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/38">us7000u6y7</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/380/payload_text/@decoded/features/83">us7000u6y7</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/383/payload_text/@decoded/features/38</sourcePath>
-          <sourcePath>/entries/383/payload_json/features/38</sourcePath>
+          <sourcePath>/entries/380/payload_text/@decoded/features/83</sourcePath>
+          <sourcePath>/entries/380/payload_json/features/83</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us7000u6y7" snapshotUtc="2026-12-18T08:28:29.472149+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us7000u6y7" snapshotUtc="2026-12-18T15:14:47.244563+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="us7000u6y7" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-18T15:13:45.203467Z" occurredUtc="2026-12-18T03:11:21.365000+00:00">
+            <title>M 5.2 - 59 km ENE of Ossora, Russia</title>
+            <latitude>59.425</latitude>
+            <longitude>164.0558</longitude>
+            <depthKm>10</depthKm>
+            <magnitude>5.2</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6y7</providerUrl>
+            <sourcePath>/entries/380/payload_text/@decoded/features/83</sourcePath>
+            <sourcePath>/entries/380/payload_json/features/83</sourcePath>
+          </record>
           <record provider="USGS" eventId="us7000u6y7" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-18T08:27:39.207423Z" occurredUtc="2026-12-18T03:11:21.365000+00:00">
             <title>M 5.2 - 59 km ENE of Ossora, Russia</title>
             <latitude>59.425</latitude>

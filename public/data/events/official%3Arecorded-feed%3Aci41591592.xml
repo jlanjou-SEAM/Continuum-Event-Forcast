@@ -35,16 +35,27 @@
       <observation utc="2026-12-17T22:16:15.970000Z">
         <magnitude type="ml">0.99</magnitude>
         <depth unit="km">12.13</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/70">ci41591592</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/380/payload_text/@decoded/features/115">ci41591592</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/383/payload_text/@decoded/features/70</sourcePath>
-          <sourcePath>/entries/383/payload_json/features/70</sourcePath>
+          <sourcePath>/entries/380/payload_text/@decoded/features/115</sourcePath>
+          <sourcePath>/entries/380/payload_json/features/115</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41591592" snapshotUtc="2026-12-18T08:28:29.472149+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41591592" snapshotUtc="2026-12-18T15:14:47.244563+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="ci41591592" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-18T15:13:45.203467Z" occurredUtc="2026-12-17T22:16:15.970000+00:00">
+            <title>M 1.0 - 13 km NNE of Banning, CA</title>
+            <latitude>34.03333</latitude>
+            <longitude>-116.83517</longitude>
+            <depthKm>12.13</depthKm>
+            <magnitude>0.99</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/ci41591592</providerUrl>
+            <sourcePath>/entries/380/payload_text/@decoded/features/115</sourcePath>
+            <sourcePath>/entries/380/payload_json/features/115</sourcePath>
+          </record>
           <record provider="USGS" eventId="ci41591592" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-18T08:27:39.207423Z" occurredUtc="2026-12-17T22:16:15.970000+00:00">
             <title>M 1.0 - 13 km NNE of Banning, CA</title>
             <latitude>34.03333</latitude>

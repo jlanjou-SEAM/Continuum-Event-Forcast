@@ -1,0 +1,92 @@
+<?xml version='1.0' encoding='utf-8'?>
+<event id="official:recorded-feed:aka2026yzlyxt" regime="seismic" recordKind="historical-observation" idStatus="provider-identity">
+      <phenomenon>Earthquake</phenomenon>
+      <eventStatus>reported-observation</eventStatus>
+      <localization level="observed-point">
+        <expectation centerRole="epicenter">
+          <region status="unresolved" />
+          <latitude unit="degrees" status="unresolved" />
+          <longitude unit="degrees" status="unresolved" />
+          <radius unit="km" status="unresolved" />
+        </expectation>
+        <eventLocation coordinateRole="epicenter">
+          <region status="unresolved" />
+          <country status="unresolved" />
+          <stateOrProvince status="unresolved" />
+          <cityOrLocality>62 km WNW of Tyonek, Alaska</cityOrLocality>
+          <latitude>61.273</latitude>
+          <longitude>-152.225</longitude>
+        </eventLocation>
+      </localization>
+      <progression>
+        <state status="unresolved" />
+        <publicRating status="unresolved" />
+        <coherence scale="0-1" status="unresolved" />
+        <reinforcementAcceleration status="unresolved" />
+        <trendDirection status="unresolved" />
+        <pointOfNoReturn status="unresolved" />
+        <history status="unavailable" />
+      </progression>
+      <track status="unresolved">
+        <direction status="unresolved" />
+        <speed status="unresolved" />
+        <observedUtc status="unresolved" />
+      </track>
+      <observation utc="2026-12-18T15:08:11.809000Z">
+        <magnitude type="ml">0.8</magnitude>
+        <depth unit="km">22.9</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/380/payload_text/@decoded/features/0">aka2026yzlyxt</sourceRef>
+        <retainedOccurrenceCount>4</retainedOccurrenceCount>
+        <retainedReferences>
+          <sourcePath>/entries/380/payload_text/@decoded/features/0</sourcePath>
+          <sourcePath>/entries/380/payload_json/features/0</sourcePath>
+          <sourcePath>/entries/381/payload_text/@decoded/features/0</sourcePath>
+          <sourcePath>/entries/381/payload_json/features/0</sourcePath>
+        </retainedReferences>
+      </observation>
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026yzlyxt" snapshotUtc="2026-12-18T15:14:47.244563+00:00">
+        <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
+        <officialRecords>
+          <record provider="USGS" eventId="aka2026yzlyxt" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-18T15:13:45.203467Z" occurredUtc="2026-12-18T15:08:11.809000+00:00">
+            <title>M 0.8 - 62 km WNW of Tyonek, Alaska</title>
+            <latitude>61.273</latitude>
+            <longitude>-152.225</longitude>
+            <depthKm>22.9</depthKm>
+            <magnitude>0.8</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yzlyxt</providerUrl>
+            <sourcePath>/entries/380/payload_text/@decoded/features/0</sourcePath>
+            <sourcePath>/entries/380/payload_json/features/0</sourcePath>
+          </record>
+          <record provider="USGS" eventId="aka2026yzlyxt" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_hour.geojson" capturedUtc="2026-12-18T15:13:45.203255Z" occurredUtc="2026-12-18T15:08:11.809000+00:00">
+            <title>M 0.8 - 62 km WNW of Tyonek, Alaska</title>
+            <latitude>61.273</latitude>
+            <longitude>-152.225</longitude>
+            <depthKm>22.9</depthKm>
+            <magnitude>0.8</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yzlyxt</providerUrl>
+            <sourcePath>/entries/381/payload_text/@decoded/features/0</sourcePath>
+            <sourcePath>/entries/381/payload_json/features/0</sourcePath>
+          </record>
+        </officialRecords>
+        <seamClusters>
+          <cluster id="CLUSTER-000047" snapshotUtc="2026-12-18T15:14:47.244563+00:00" nativeMemberCount="2" linkedMemberCount="2">
+            <state>FOLLOW</state>
+            <coherence>0.7086</coherence>
+            <latitude>61.273</latitude>
+            <longitude>-152.225</longitude>
+            <firstCapturedUtc>2026-12-18T15:13:45.203255+00:00</firstCapturedUtc>
+            <lastCapturedUtc>2026-12-18T15:13:45.203467+00:00</lastCapturedUtc>
+            <magnitude status="unresolved" />
+            <depthKm status="unresolved" />
+            <member nativeEventId="SEAM — Systemic Empirical Atomic Mode — Systemic Empirical Atomic Mode-7537b6d30a3519b5aa6bf7cb" sourceFile="seismic/2026/12/18/USGS-EQ-ALL-HOUR/20261218T151345.203255Z_f6cf879c677bffbb.geojson" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_hour.geojson" capturedUtc="2026-12-18T15:13:45.203255Z" />
+            <member nativeEventId="SEAM — Systemic Empirical Atomic Mode — Systemic Empirical Atomic Mode-b22b163b2259a72ae557a21b" sourceFile="seismic/2026/12/18/USGS-EQ-ALL-DAY/20261218T151345.203467Z_097e117b3ade5667.geojson" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-18T15:13:45.203467Z" />
+          </cluster>
+        </seamClusters>
+        <matchBasis>Exact source-file lineage and first-feature coordinates</matchBasis>
+        <independence>Native and official sides use the same captured provider evidence; not independent detections.</independence>
+      </clusteredRecord>
+      <lifecycle>official_only</lifecycle>
+    <displayState>past</displayState></event>
+    

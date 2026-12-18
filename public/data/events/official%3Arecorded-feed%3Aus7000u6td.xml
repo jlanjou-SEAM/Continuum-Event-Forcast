@@ -35,16 +35,27 @@
       <observation utc="2026-12-17T15:42:26.109000Z">
         <magnitude type="mb">4.8</magnitude>
         <depth unit="km">10</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/125">us7000u6td</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/380/payload_text/@decoded/features/173">us7000u6td</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/383/payload_text/@decoded/features/125</sourcePath>
-          <sourcePath>/entries/383/payload_json/features/125</sourcePath>
+          <sourcePath>/entries/380/payload_text/@decoded/features/173</sourcePath>
+          <sourcePath>/entries/380/payload_json/features/173</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us7000u6td" snapshotUtc="2026-12-18T08:28:29.472149+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us7000u6td" snapshotUtc="2026-12-18T15:14:47.244563+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="us7000u6td" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-18T15:13:45.203467Z" occurredUtc="2026-12-17T15:42:26.109000+00:00">
+            <title>M 4.8 - 94 km N of Ruteng, Indonesia</title>
+            <latitude>-7.7548</latitude>
+            <longitude>120.4365</longitude>
+            <depthKm>10</depthKm>
+            <magnitude>4.8</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6td</providerUrl>
+            <sourcePath>/entries/380/payload_text/@decoded/features/173</sourcePath>
+            <sourcePath>/entries/380/payload_json/features/173</sourcePath>
+          </record>
           <record provider="USGS" eventId="us7000u6td" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-18T08:27:39.207423Z" occurredUtc="2026-12-17T15:42:26.109000+00:00">
             <title>M 4.8 - 94 km N of Ruteng, Indonesia</title>
             <latitude>-7.7548</latitude>

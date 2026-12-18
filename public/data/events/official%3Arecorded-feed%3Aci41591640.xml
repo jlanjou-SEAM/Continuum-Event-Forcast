@@ -35,16 +35,27 @@
       <observation utc="2026-12-17T23:16:09.180000Z">
         <magnitude type="ml">1.6</magnitude>
         <depth unit="km">1.76</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/58">ci41591640</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/380/payload_text/@decoded/features/103">ci41591640</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/383/payload_text/@decoded/features/58</sourcePath>
-          <sourcePath>/entries/383/payload_json/features/58</sourcePath>
+          <sourcePath>/entries/380/payload_text/@decoded/features/103</sourcePath>
+          <sourcePath>/entries/380/payload_json/features/103</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41591640" snapshotUtc="2026-12-18T08:28:29.472149+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41591640" snapshotUtc="2026-12-18T15:14:47.244563+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="ci41591640" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-18T15:13:45.203467Z" occurredUtc="2026-12-17T23:16:09.180000+00:00">
+            <title>M 1.6 - 27 km NNE of Montecito, CA</title>
+            <latitude>34.6645</latitude>
+            <longitude>-119.54</longitude>
+            <depthKm>1.76</depthKm>
+            <magnitude>1.6</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/ci41591640</providerUrl>
+            <sourcePath>/entries/380/payload_text/@decoded/features/103</sourcePath>
+            <sourcePath>/entries/380/payload_json/features/103</sourcePath>
+          </record>
           <record provider="USGS" eventId="ci41591640" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-18T08:27:39.207423Z" occurredUtc="2026-12-17T23:16:09.180000+00:00">
             <title>M 1.6 - 27 km NNE of Montecito, CA</title>
             <latitude>34.6645</latitude>
