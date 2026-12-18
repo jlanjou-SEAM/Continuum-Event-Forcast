@@ -1,0 +1,79 @@
+<?xml version='1.0' encoding='utf-8'?>
+<event id="official:recorded-feed:us7000u76t" regime="seismic" recordKind="historical-observation" idStatus="provider-identity">
+      <phenomenon>Earthquake</phenomenon>
+      <eventStatus>reported-observation</eventStatus>
+      <localization level="observed-point">
+        <expectation centerRole="epicenter">
+          <region status="unresolved" />
+          <latitude unit="degrees" status="unresolved" />
+          <longitude unit="degrees" status="unresolved" />
+          <radius unit="km" status="unresolved" />
+        </expectation>
+        <eventLocation coordinateRole="epicenter">
+          <region status="unresolved" />
+          <country status="unresolved" />
+          <stateOrProvince status="unresolved" />
+          <cityOrLocality>100 km W of El Aguilar, Argentina</cityOrLocality>
+          <latitude>-23.1934</latitude>
+          <longitude>-66.6654</longitude>
+        </eventLocation>
+      </localization>
+      <progression>
+        <state status="unresolved" />
+        <publicRating status="unresolved" />
+        <coherence scale="0-1" status="unresolved" />
+        <reinforcementAcceleration status="unresolved" />
+        <trendDirection status="unresolved" />
+        <pointOfNoReturn status="unresolved" />
+        <history status="unavailable" />
+      </progression>
+      <track status="unresolved">
+        <direction status="unresolved" />
+        <speed status="unresolved" />
+        <observedUtc status="unresolved" />
+      </track>
+      <observation utc="2026-12-18T22:38:17.823000Z">
+        <magnitude type="mb">5.1</magnitude>
+        <depth unit="km">202.816</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/3">us7000u76t</sourceRef>
+        <retainedOccurrenceCount>4</retainedOccurrenceCount>
+        <retainedReferences>
+          <sourcePath>/entries/383/payload_text/@decoded/features/3</sourcePath>
+          <sourcePath>/entries/383/payload_json/features/3</sourcePath>
+          <sourcePath>/entries/384/payload_text/@decoded/features/3</sourcePath>
+          <sourcePath>/entries/384/payload_json/features/3</sourcePath>
+        </retainedReferences>
+      </observation>
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us7000u76t" snapshotUtc="2026-12-18T23:10:12.869692+00:00">
+        <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
+        <officialRecords>
+          <record provider="USGS" eventId="us7000u76t" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-18T23:09:13.134891Z" occurredUtc="2026-12-18T22:38:17.823000+00:00">
+            <title>M 5.1 - 100 km W of El Aguilar, Argentina</title>
+            <latitude>-23.1934</latitude>
+            <longitude>-66.6654</longitude>
+            <depthKm>202.816</depthKm>
+            <magnitude>5.1</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/us7000u76t</providerUrl>
+            <sourcePath>/entries/383/payload_text/@decoded/features/3</sourcePath>
+            <sourcePath>/entries/383/payload_json/features/3</sourcePath>
+          </record>
+          <record provider="USGS" eventId="us7000u76t" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_hour.geojson" capturedUtc="2026-12-18T23:09:13.134640Z" occurredUtc="2026-12-18T22:38:17.823000+00:00">
+            <title>M 5.1 - 100 km W of El Aguilar, Argentina</title>
+            <latitude>-23.1934</latitude>
+            <longitude>-66.6654</longitude>
+            <depthKm>202.816</depthKm>
+            <magnitude>5.1</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/us7000u76t</providerUrl>
+            <sourcePath>/entries/384/payload_text/@decoded/features/3</sourcePath>
+            <sourcePath>/entries/384/payload_json/features/3</sourcePath>
+          </record>
+        </officialRecords>
+        <seamClusters />
+        <matchBasis>No resolved native identity match in this capture</matchBasis>
+        <independence>Native and official sides use the same captured provider evidence; not independent detections.</independence>
+      </clusteredRecord>
+      <lifecycle>official_only</lifecycle>
+    <displayState>past</displayState></event>
+  

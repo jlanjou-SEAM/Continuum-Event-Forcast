@@ -35,16 +35,27 @@
       <observation utc="2026-12-18T11:14:26.699000Z">
         <magnitude type="ml">2.4</magnitude>
         <depth unit="km">54.2</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/67">aka2026yzedva</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/101">aka2026yzedva</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/383/payload_text/@decoded/features/67</sourcePath>
-          <sourcePath>/entries/383/payload_json/features/67</sourcePath>
+          <sourcePath>/entries/383/payload_text/@decoded/features/101</sourcePath>
+          <sourcePath>/entries/383/payload_json/features/101</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026yzedva" snapshotUtc="2026-12-18T19:47:35.930412+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026yzedva" snapshotUtc="2026-12-18T23:10:12.869692+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="aka2026yzedva" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-18T23:09:13.134891Z" occurredUtc="2026-12-18T11:14:26.699000+00:00">
+            <title>M 2.4 - 37 km NE of Larsen Bay, Alaska</title>
+            <latitude>57.806</latitude>
+            <longitude>-153.584</longitude>
+            <depthKm>54.2</depthKm>
+            <magnitude>2.4</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yzedva</providerUrl>
+            <sourcePath>/entries/383/payload_text/@decoded/features/101</sourcePath>
+            <sourcePath>/entries/383/payload_json/features/101</sourcePath>
+          </record>
           <record provider="USGS" eventId="aka2026yzedva" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-18T19:46:30.065551Z" occurredUtc="2026-12-18T11:14:26.699000+00:00">
             <title>M 2.4 - 37 km NE of Larsen Bay, Alaska</title>
             <latitude>57.806</latitude>

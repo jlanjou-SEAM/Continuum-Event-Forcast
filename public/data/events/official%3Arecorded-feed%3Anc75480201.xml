@@ -35,16 +35,27 @@
       <observation utc="2026-12-18T16:11:51.490000Z">
         <magnitude type="md">1.74</magnitude>
         <depth unit="km">26.9099998474121</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/29">nc75480201</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/59">nc75480201</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/383/payload_text/@decoded/features/29</sourcePath>
-          <sourcePath>/entries/383/payload_json/features/29</sourcePath>
+          <sourcePath>/entries/383/payload_text/@decoded/features/59</sourcePath>
+          <sourcePath>/entries/383/payload_json/features/59</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="nc75480201" snapshotUtc="2026-12-18T19:47:35.930412+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="nc75480201" snapshotUtc="2026-12-18T23:10:12.869692+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="nc75480201" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-18T23:09:13.134891Z" occurredUtc="2026-12-18T16:11:51.490000+00:00">
+            <title>M 1.7 - 10 km SE of Tres Pinos, CA</title>
+            <latitude>36.7211685180664</latitude>
+            <longitude>-121.248336791992</longitude>
+            <depthKm>26.9099998474121</depthKm>
+            <magnitude>1.74</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/nc75480201</providerUrl>
+            <sourcePath>/entries/383/payload_text/@decoded/features/59</sourcePath>
+            <sourcePath>/entries/383/payload_json/features/59</sourcePath>
+          </record>
           <record provider="USGS" eventId="nc75480201" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-18T19:46:30.065551Z" occurredUtc="2026-12-18T16:11:51.490000+00:00">
             <title>M 1.7 - 10 km SE of Tres Pinos, CA</title>
             <latitude>36.7211685180664</latitude>
