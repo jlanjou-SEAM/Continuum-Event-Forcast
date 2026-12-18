@@ -35,16 +35,27 @@
       <observation utc="2026-12-17T16:10:10.505000Z">
         <magnitude type="ml">1.5</magnitude>
         <depth unit="km">6.4331</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/384/payload_text/@decoded/features/75">tx2026ytshru</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/121">tx2026ytshru</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/384/payload_text/@decoded/features/75</sourcePath>
-          <sourcePath>/entries/384/payload_json/features/75</sourcePath>
+          <sourcePath>/entries/383/payload_text/@decoded/features/121</sourcePath>
+          <sourcePath>/entries/383/payload_json/features/121</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="tx2026ytshru" snapshotUtc="2026-12-18T02:18:48.815686+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="tx2026ytshru" snapshotUtc="2026-12-18T08:28:29.472149+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="tx2026ytshru" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-18T08:27:39.207423Z" occurredUtc="2026-12-17T16:10:10.505000+00:00">
+            <title>M 1.5 - 56 km S of Whites City, New Mexico</title>
+            <latitude>31.666</latitude>
+            <longitude>-104.362</longitude>
+            <depthKm>6.4331</depthKm>
+            <magnitude>1.5</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/tx2026ytshru</providerUrl>
+            <sourcePath>/entries/383/payload_text/@decoded/features/121</sourcePath>
+            <sourcePath>/entries/383/payload_json/features/121</sourcePath>
+          </record>
           <record provider="USGS" eventId="tx2026ytshru" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-18T02:17:55.515270Z" occurredUtc="2026-12-17T16:10:10.505000+00:00">
             <title>M 1.5 - 56 km S of Whites City, New Mexico</title>
             <latitude>31.666</latitude>
