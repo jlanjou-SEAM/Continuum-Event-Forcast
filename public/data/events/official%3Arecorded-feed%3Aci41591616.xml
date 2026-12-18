@@ -35,16 +35,27 @@
       <observation utc="2026-12-17T22:40:47.160000Z">
         <magnitude type="ml">2.56</magnitude>
         <depth unit="km">15.55</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/380/payload_text/@decoded/features/110">ci41591616</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/160">ci41591616</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/380/payload_text/@decoded/features/110</sourcePath>
-          <sourcePath>/entries/380/payload_json/features/110</sourcePath>
+          <sourcePath>/entries/383/payload_text/@decoded/features/160</sourcePath>
+          <sourcePath>/entries/383/payload_json/features/160</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41591616" snapshotUtc="2026-12-18T15:14:47.244563+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41591616" snapshotUtc="2026-12-18T19:47:35.930412+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="ci41591616" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-18T19:46:30.065551Z" occurredUtc="2026-12-17T22:40:47.160000+00:00">
+            <title>M 2.6 - 8 km SSW of Holtville, CA</title>
+            <latitude>32.75167</latitude>
+            <longitude>-115.41933</longitude>
+            <depthKm>15.55</depthKm>
+            <magnitude>2.56</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/ci41591616</providerUrl>
+            <sourcePath>/entries/383/payload_text/@decoded/features/160</sourcePath>
+            <sourcePath>/entries/383/payload_json/features/160</sourcePath>
+          </record>
           <record provider="USGS" eventId="ci41591616" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-18T15:13:45.203467Z" occurredUtc="2026-12-17T22:40:47.160000+00:00">
             <title>M 2.6 - 8 km SSW of Holtville, CA</title>
             <latitude>32.75167</latitude>

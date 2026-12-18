@@ -14,8 +14,8 @@
           <country status="unresolved" />
           <stateOrProvince status="unresolved" />
           <cityOrLocality>7 km NE of Cabazon, CA</cityOrLocality>
-          <latitude>33.96367</latitude>
-          <longitude>-116.7405</longitude>
+          <latitude>33.964</latitude>
+          <longitude>-116.74217</longitude>
         </eventLocation>
       </localization>
       <progression>
@@ -32,19 +32,30 @@
         <speed status="unresolved" />
         <observedUtc status="unresolved" />
       </track>
-      <observation utc="2026-12-18T02:50:53.860000Z">
-        <magnitude type="ml">2.48</magnitude>
-        <depth unit="km">3.6</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/380/payload_text/@decoded/features/86">ci41591672</sourceRef>
+      <observation utc="2026-12-18T02:50:53.880000Z">
+        <magnitude type="ml">2.47</magnitude>
+        <depth unit="km">4.6</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/134">ci41591672</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/380/payload_text/@decoded/features/86</sourcePath>
-          <sourcePath>/entries/380/payload_json/features/86</sourcePath>
+          <sourcePath>/entries/383/payload_text/@decoded/features/134</sourcePath>
+          <sourcePath>/entries/383/payload_json/features/134</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41591672" snapshotUtc="2026-12-18T15:14:47.244563+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41591672" snapshotUtc="2026-12-18T19:47:35.930412+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="ci41591672" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-18T19:46:30.065551Z" occurredUtc="2026-12-18T02:50:53.880000+00:00">
+            <title>M 2.5 - 7 km NE of Cabazon, CA</title>
+            <latitude>33.964</latitude>
+            <longitude>-116.74217</longitude>
+            <depthKm>4.6</depthKm>
+            <magnitude>2.47</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/ci41591672</providerUrl>
+            <sourcePath>/entries/383/payload_text/@decoded/features/134</sourcePath>
+            <sourcePath>/entries/383/payload_json/features/134</sourcePath>
+          </record>
           <record provider="USGS" eventId="ci41591672" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-18T15:13:45.203467Z" occurredUtc="2026-12-18T02:50:53.860000+00:00">
             <title>M 2.5 - 7 km NE of Cabazon, CA</title>
             <latitude>33.96367</latitude>

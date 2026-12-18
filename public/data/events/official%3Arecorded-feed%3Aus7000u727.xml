@@ -35,18 +35,40 @@
       <observation utc="2026-12-18T12:54:45.853000Z">
         <magnitude type="mww">7.1</magnitude>
         <depth unit="km">79.744</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/380/payload_text/@decoded/features/14">us7000u727</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/53">us7000u727</sourceRef>
         <retainedOccurrenceCount>4</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/380/payload_text/@decoded/features/14</sourcePath>
-          <sourcePath>/entries/380/payload_json/features/14</sourcePath>
-          <sourcePath>/entries/382/payload_text/@decoded/features/0</sourcePath>
-          <sourcePath>/entries/382/payload_json/features/0</sourcePath>
+          <sourcePath>/entries/383/payload_text/@decoded/features/53</sourcePath>
+          <sourcePath>/entries/383/payload_json/features/53</sourcePath>
+          <sourcePath>/entries/385/payload_text/@decoded/features/0</sourcePath>
+          <sourcePath>/entries/385/payload_json/features/0</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us7000u727" snapshotUtc="2026-12-18T15:14:47.244563+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us7000u727" snapshotUtc="2026-12-18T19:47:35.930412+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="us7000u727" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-18T19:46:30.065551Z" occurredUtc="2026-12-18T12:54:45.853000+00:00">
+            <title>M 7.1 - East of Hokkaido, Japan</title>
+            <latitude>44.0264</latitude>
+            <longitude>147.6085</longitude>
+            <depthKm>79.744</depthKm>
+            <magnitude>7.1</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727</providerUrl>
+            <sourcePath>/entries/383/payload_text/@decoded/features/53</sourcePath>
+            <sourcePath>/entries/383/payload_json/features/53</sourcePath>
+          </record>
+          <record provider="USGS" eventId="us7000u727" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/significant_day.geojson" capturedUtc="2026-12-18T19:46:30.065701Z" occurredUtc="2026-12-18T12:54:45.853000+00:00">
+            <title>M 7.1 - East of Hokkaido, Japan</title>
+            <latitude>44.0264</latitude>
+            <longitude>147.6085</longitude>
+            <depthKm>79.744</depthKm>
+            <magnitude>7.1</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727</providerUrl>
+            <sourcePath>/entries/385/payload_text/@decoded/features/0</sourcePath>
+            <sourcePath>/entries/385/payload_json/features/0</sourcePath>
+          </record>
           <record provider="USGS" eventId="us7000u727" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-18T15:13:45.203467Z" occurredUtc="2026-12-18T12:54:45.853000+00:00">
             <title>M 7.1 - East of Hokkaido, Japan</title>
             <latitude>44.0264</latitude>
@@ -71,6 +93,17 @@
           </record>
         </officialRecords>
         <seamClusters>
+          <cluster id="CLUSTER-000048" snapshotUtc="2026-12-18T19:47:35.930412+00:00" nativeMemberCount="1" linkedMemberCount="1">
+            <state>FOLLOW</state>
+            <coherence>0.6981</coherence>
+            <latitude>44.0264</latitude>
+            <longitude>147.6085</longitude>
+            <firstCapturedUtc>2026-12-18T19:46:30.065701+00:00</firstCapturedUtc>
+            <lastCapturedUtc>2026-12-18T19:46:30.065701+00:00</lastCapturedUtc>
+            <magnitude status="unresolved" />
+            <depthKm status="unresolved" />
+            <member nativeEventId="SEAM — Systemic Empirical Atomic Mode — Systemic Empirical Atomic Mode-6677645238bb938cb24919d3" sourceFile="seismic/2026/12/18/USGS-EQ-SIG-DAY/20261218T194630.065701Z_32f1c3f6aec99ab0.geojson" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/significant_day.geojson" capturedUtc="2026-12-18T19:46:30.065701Z" />
+          </cluster>
           <cluster id="CLUSTER-000048" snapshotUtc="2026-12-18T15:14:47.244563+00:00" nativeMemberCount="1" linkedMemberCount="1">
             <state>FOLLOW</state>
             <coherence>0.6981</coherence>

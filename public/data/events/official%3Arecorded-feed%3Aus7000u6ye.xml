@@ -35,16 +35,27 @@
       <observation utc="2026-12-18T04:21:35.403000Z">
         <magnitude type="mb">4.8</magnitude>
         <depth unit="km">59.617</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/380/payload_text/@decoded/features/75">us7000u6ye</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/121">us7000u6ye</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/380/payload_text/@decoded/features/75</sourcePath>
-          <sourcePath>/entries/380/payload_json/features/75</sourcePath>
+          <sourcePath>/entries/383/payload_text/@decoded/features/121</sourcePath>
+          <sourcePath>/entries/383/payload_json/features/121</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us7000u6ye" snapshotUtc="2026-12-18T15:14:47.244563+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us7000u6ye" snapshotUtc="2026-12-18T19:47:35.930412+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="us7000u6ye" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-18T19:46:30.065551Z" occurredUtc="2026-12-18T04:21:35.403000+00:00">
+            <title>M 4.8 - 98 km WNW of Kirakira, Solomon Islands</title>
+            <latitude>-10.2636</latitude>
+            <longitude>161.043</longitude>
+            <depthKm>59.617</depthKm>
+            <magnitude>4.8</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ye</providerUrl>
+            <sourcePath>/entries/383/payload_text/@decoded/features/121</sourcePath>
+            <sourcePath>/entries/383/payload_json/features/121</sourcePath>
+          </record>
           <record provider="USGS" eventId="us7000u6ye" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-18T15:13:45.203467Z" occurredUtc="2026-12-18T04:21:35.403000+00:00">
             <title>M 4.8 - 98 km WNW of Kirakira, Solomon Islands</title>
             <latitude>-10.2636</latitude>

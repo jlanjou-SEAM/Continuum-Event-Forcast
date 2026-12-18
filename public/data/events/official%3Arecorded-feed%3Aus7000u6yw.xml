@@ -35,16 +35,27 @@
       <observation utc="2026-12-18T06:52:10.377000Z">
         <magnitude type="mb">4.6</magnitude>
         <depth unit="km">523.549</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/380/payload_text/@decoded/features/57">us7000u6yw</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/100">us7000u6yw</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/380/payload_text/@decoded/features/57</sourcePath>
-          <sourcePath>/entries/380/payload_json/features/57</sourcePath>
+          <sourcePath>/entries/383/payload_text/@decoded/features/100</sourcePath>
+          <sourcePath>/entries/383/payload_json/features/100</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us7000u6yw" snapshotUtc="2026-12-18T15:14:47.244563+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us7000u6yw" snapshotUtc="2026-12-18T19:47:35.930412+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="us7000u6yw" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-18T19:46:30.065551Z" occurredUtc="2026-12-18T06:52:10.377000+00:00">
+            <title>M 4.6 - south of the Fiji Islands</title>
+            <latitude>-24.3155</latitude>
+            <longitude>-179.9781</longitude>
+            <depthKm>523.549</depthKm>
+            <magnitude>4.6</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6yw</providerUrl>
+            <sourcePath>/entries/383/payload_text/@decoded/features/100</sourcePath>
+            <sourcePath>/entries/383/payload_json/features/100</sourcePath>
+          </record>
           <record provider="USGS" eventId="us7000u6yw" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-18T15:13:45.203467Z" occurredUtc="2026-12-18T06:52:10.377000+00:00">
             <title>M 4.6 - south of the Fiji Islands</title>
             <latitude>-24.3155</latitude>
