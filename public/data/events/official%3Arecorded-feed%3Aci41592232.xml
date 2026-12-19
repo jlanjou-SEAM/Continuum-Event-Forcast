@@ -35,16 +35,27 @@
       <observation utc="2026-12-19T11:54:40.110000Z">
         <magnitude type="ml">2.03</magnitude>
         <depth unit="km">4.7</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/47">ci41592232</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/382/payload_text/@decoded/features/69">ci41592232</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/383/payload_text/@decoded/features/47</sourcePath>
-          <sourcePath>/entries/383/payload_json/features/47</sourcePath>
+          <sourcePath>/entries/382/payload_text/@decoded/features/69</sourcePath>
+          <sourcePath>/entries/382/payload_json/features/69</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41592232" snapshotUtc="2026-12-19T17:55:11.534510+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41592232" snapshotUtc="2026-12-19T20:41:55.495113+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="ci41592232" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-19T20:41:10.504929Z" occurredUtc="2026-12-19T11:54:40.110000+00:00">
+            <title>M 2.0 - 19 km NNE of Indio, CA</title>
+            <latitude>33.889</latitude>
+            <longitude>-116.16883</longitude>
+            <depthKm>4.7</depthKm>
+            <magnitude>2.03</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/ci41592232</providerUrl>
+            <sourcePath>/entries/382/payload_text/@decoded/features/69</sourcePath>
+            <sourcePath>/entries/382/payload_json/features/69</sourcePath>
+          </record>
           <record provider="USGS" eventId="ci41592232" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-19T17:54:07.435298Z" occurredUtc="2026-12-19T11:54:40.110000+00:00">
             <title>M 2.0 - 19 km NNE of Indio, CA</title>
             <latitude>33.889</latitude>

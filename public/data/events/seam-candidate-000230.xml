@@ -21,11 +21,11 @@
       <progression>
         <state>FOLLOW</state>
         <publicRating>ADVISORY</publicRating>
-        <coherence scale="0-1">0.6981</coherence>
+        <coherence scale="0-1">0.6021</coherence>
         <reinforcementAcceleration>1.0</reinforcementAcceleration>
-        <trendDirection>strengthening</trendDirection>
+        <trendDirection>weakening</trendDirection>
         <pointOfNoReturn status="unresolved" />
-        <history status="accumulating" samples="26">
+        <history status="accumulating" samples="27">
           <sample capturedUtc="2026-11-30T22:39:09.321893+00:00" coherence="0.6981" state="FOLLOW" clusterId="CLUSTER-000100" />
           <sample capturedUtc="2026-12-10T03:39:51.282052+00:00" coherence="0.6981" state="FOLLOW" clusterId="CLUSTER-000100" />
           <sample capturedUtc="2026-12-10T18:57:36.287612+00:00" coherence="0.6981" state="FOLLOW" clusterId="CLUSTER-000101" />
@@ -52,6 +52,7 @@
           <sample capturedUtc="2026-12-19T02:05:51.796589+00:00" coherence="0.6021" state="FOLLOW" clusterId="CLUSTER-000101" />
           <sample capturedUtc="2026-12-19T13:39:07.831592+00:00" coherence="0.6021" state="FOLLOW" clusterId="CLUSTER-000100" />
           <sample capturedUtc="2026-12-19T17:55:11.534510+00:00" coherence="0.6981" state="FOLLOW" clusterId="CLUSTER-000101" />
+          <sample capturedUtc="2026-12-19T20:41:55.495113+00:00" coherence="0.6021" state="FOLLOW" clusterId="CLUSTER-000100" />
         </history>
       </progression>
       <track status="unresolved">
@@ -59,14 +60,14 @@
         <speed status="unresolved" />
         <observedUtc status="unresolved" />
       </track>
-      <clusterRef>CLUSTER-000101</clusterRef>
+      <clusterRef>CLUSTER-000100</clusterRef>
       <tracking threshold="0.5" status="tracked">
         <firstSeenUtc>2026-11-30T22:39:09.321893+00:00</firstSeenUtc>
-        <lastSeenUtc>2026-12-19T17:55:11.534510+00:00</lastSeenUtc>
-        <sampleCount>26</sampleCount>
+        <lastSeenUtc>2026-12-19T20:41:55.495113+00:00</lastSeenUtc>
+        <sampleCount>27</sampleCount>
         <memberCount>1</memberCount>
         <identityBasis>Native regime, reference region and source lineage; provisional candidate continuity</identityBasis>
-        <scoreChange>0.096</scoreChange>
+        <scoreChange>-0.096</scoreChange>
         <etaStatus>No event-time estimate supplied by native output</etaStatus>
       </tracking>
       <lifecycle>seam_candidate</lifecycle>

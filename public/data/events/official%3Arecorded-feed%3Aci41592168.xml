@@ -35,16 +35,27 @@
       <observation utc="2026-12-19T08:56:01.860000Z">
         <magnitude type="ml">1.24</magnitude>
         <depth unit="km">9.91</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/78">ci41592168</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/382/payload_text/@decoded/features/100">ci41592168</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/383/payload_text/@decoded/features/78</sourcePath>
-          <sourcePath>/entries/383/payload_json/features/78</sourcePath>
+          <sourcePath>/entries/382/payload_text/@decoded/features/100</sourcePath>
+          <sourcePath>/entries/382/payload_json/features/100</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41592168" snapshotUtc="2026-12-19T17:55:11.534510+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41592168" snapshotUtc="2026-12-19T20:41:55.495113+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="ci41592168" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-19T20:41:10.504929Z" occurredUtc="2026-12-19T08:56:01.860000+00:00">
+            <title>M 1.2 - 16 km N of Borrego Springs, CA</title>
+            <latitude>33.40383</latitude>
+            <longitude>-116.372</longitude>
+            <depthKm>9.91</depthKm>
+            <magnitude>1.24</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/ci41592168</providerUrl>
+            <sourcePath>/entries/382/payload_text/@decoded/features/100</sourcePath>
+            <sourcePath>/entries/382/payload_json/features/100</sourcePath>
+          </record>
           <record provider="USGS" eventId="ci41592168" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-19T17:54:07.435298Z" occurredUtc="2026-12-19T08:56:01.860000+00:00">
             <title>M 1.2 - 16 km N of Borrego Springs, CA</title>
             <latitude>33.40383</latitude>

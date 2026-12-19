@@ -35,16 +35,27 @@
       <observation utc="2026-12-19T14:13:58.751000Z">
         <magnitude type="mb">4.5</magnitude>
         <depth unit="km">210.61</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/29">us7000u7ac</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/382/payload_text/@decoded/features/51">us7000u7ac</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/383/payload_text/@decoded/features/29</sourcePath>
-          <sourcePath>/entries/383/payload_json/features/29</sourcePath>
+          <sourcePath>/entries/382/payload_text/@decoded/features/51</sourcePath>
+          <sourcePath>/entries/382/payload_json/features/51</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us7000u7ac" snapshotUtc="2026-12-19T17:55:11.534510+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us7000u7ac" snapshotUtc="2026-12-19T20:41:55.495113+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="us7000u7ac" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-19T20:41:10.504929Z" occurredUtc="2026-12-19T14:13:58.751000+00:00">
+            <title>M 4.5 - 45 km S of Jurm, Afghanistan</title>
+            <latitude>36.46</latitude>
+            <longitude>70.8944</longitude>
+            <depthKm>210.61</depthKm>
+            <magnitude>4.5</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7ac</providerUrl>
+            <sourcePath>/entries/382/payload_text/@decoded/features/51</sourcePath>
+            <sourcePath>/entries/382/payload_json/features/51</sourcePath>
+          </record>
           <record provider="USGS" eventId="us7000u7ac" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-19T17:54:07.435298Z" occurredUtc="2026-12-19T14:13:58.751000+00:00">
             <title>M 4.5 - 45 km S of Jurm, Afghanistan</title>
             <latitude>36.46</latitude>

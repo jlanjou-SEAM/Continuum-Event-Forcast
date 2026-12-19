@@ -35,16 +35,27 @@
       <observation utc="2026-12-19T12:35:25.890000Z">
         <magnitude type="ml">1.16</magnitude>
         <depth unit="km">16.13</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/40">ci41592248</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/382/payload_text/@decoded/features/62">ci41592248</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/383/payload_text/@decoded/features/40</sourcePath>
-          <sourcePath>/entries/383/payload_json/features/40</sourcePath>
+          <sourcePath>/entries/382/payload_text/@decoded/features/62</sourcePath>
+          <sourcePath>/entries/382/payload_json/features/62</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41592248" snapshotUtc="2026-12-19T17:55:11.534510+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41592248" snapshotUtc="2026-12-19T20:41:55.495113+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="ci41592248" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-19T20:41:10.504929Z" occurredUtc="2026-12-19T12:35:25.890000+00:00">
+            <title>M 1.2 - 2 km N of Colton, CA</title>
+            <latitude>34.094</latitude>
+            <longitude>-117.31167</longitude>
+            <depthKm>16.13</depthKm>
+            <magnitude>1.16</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/ci41592248</providerUrl>
+            <sourcePath>/entries/382/payload_text/@decoded/features/62</sourcePath>
+            <sourcePath>/entries/382/payload_json/features/62</sourcePath>
+          </record>
           <record provider="USGS" eventId="ci41592248" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-19T17:54:07.435298Z" occurredUtc="2026-12-19T12:35:25.890000+00:00">
             <title>M 1.2 - 2 km N of Colton, CA</title>
             <latitude>34.094</latitude>

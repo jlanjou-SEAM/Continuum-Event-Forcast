@@ -35,16 +35,27 @@
       <observation utc="2026-12-19T06:16:59.489000Z">
         <magnitude type="mb">4.4</magnitude>
         <depth unit="km">10</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/103">us7000u78k</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/382/payload_text/@decoded/features/125">us7000u78k</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/383/payload_text/@decoded/features/103</sourcePath>
-          <sourcePath>/entries/383/payload_json/features/103</sourcePath>
+          <sourcePath>/entries/382/payload_text/@decoded/features/125</sourcePath>
+          <sourcePath>/entries/382/payload_json/features/125</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us7000u78k" snapshotUtc="2026-12-19T17:55:11.534510+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us7000u78k" snapshotUtc="2026-12-19T20:41:55.495113+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="us7000u78k" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-19T20:41:10.504929Z" occurredUtc="2026-12-19T06:16:59.489000+00:00">
+            <title>M 4.4 - 29 km ENE of Palekastro, Greece</title>
+            <latitude>35.2683</latitude>
+            <longitude>26.5693</longitude>
+            <depthKm>10</depthKm>
+            <magnitude>4.4</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/us7000u78k</providerUrl>
+            <sourcePath>/entries/382/payload_text/@decoded/features/125</sourcePath>
+            <sourcePath>/entries/382/payload_json/features/125</sourcePath>
+          </record>
           <record provider="USGS" eventId="us7000u78k" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-19T17:54:07.435298Z" occurredUtc="2026-12-19T06:16:59.489000+00:00">
             <title>M 4.4 - 29 km ENE of Palekastro, Greece</title>
             <latitude>35.2683</latitude>

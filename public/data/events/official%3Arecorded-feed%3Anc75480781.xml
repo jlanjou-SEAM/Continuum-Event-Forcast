@@ -1,0 +1,92 @@
+<?xml version='1.0' encoding='utf-8'?>
+<event id="official:recorded-feed:nc75480781" regime="seismic" recordKind="historical-observation" idStatus="provider-identity">
+      <phenomenon>Earthquake</phenomenon>
+      <eventStatus>reported-observation</eventStatus>
+      <localization level="observed-point">
+        <expectation centerRole="epicenter">
+          <region status="unresolved" />
+          <latitude unit="degrees" status="unresolved" />
+          <longitude unit="degrees" status="unresolved" />
+          <radius unit="km" status="unresolved" />
+        </expectation>
+        <eventLocation coordinateRole="epicenter">
+          <region status="unresolved" />
+          <country status="unresolved" />
+          <stateOrProvince status="unresolved" />
+          <cityOrLocality>8 km NW of The Geysers, CA</cityOrLocality>
+          <latitude>38.8331680297852</latitude>
+          <longitude>-122.814834594727</longitude>
+        </eventLocation>
+      </localization>
+      <progression>
+        <state status="unresolved" />
+        <publicRating status="unresolved" />
+        <coherence scale="0-1" status="unresolved" />
+        <reinforcementAcceleration status="unresolved" />
+        <trendDirection status="unresolved" />
+        <pointOfNoReturn status="unresolved" />
+        <history status="unavailable" />
+      </progression>
+      <track status="unresolved">
+        <direction status="unresolved" />
+        <speed status="unresolved" />
+        <observedUtc status="unresolved" />
+      </track>
+      <observation utc="2026-12-19T20:34:09.020000Z">
+        <magnitude type="md">0.76</magnitude>
+        <depth unit="km">1.45000004768372</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/382/payload_text/@decoded/features/0">nc75480781</sourceRef>
+        <retainedOccurrenceCount>4</retainedOccurrenceCount>
+        <retainedReferences>
+          <sourcePath>/entries/382/payload_text/@decoded/features/0</sourcePath>
+          <sourcePath>/entries/382/payload_json/features/0</sourcePath>
+          <sourcePath>/entries/383/payload_text/@decoded/features/0</sourcePath>
+          <sourcePath>/entries/383/payload_json/features/0</sourcePath>
+        </retainedReferences>
+      </observation>
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="nc75480781" snapshotUtc="2026-12-19T20:41:55.495113+00:00">
+        <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
+        <officialRecords>
+          <record provider="USGS" eventId="nc75480781" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-19T20:41:10.504929Z" occurredUtc="2026-12-19T20:34:09.020000+00:00">
+            <title>M 0.8 - 8 km NW of The Geysers, CA</title>
+            <latitude>38.8331680297852</latitude>
+            <longitude>-122.814834594727</longitude>
+            <depthKm>1.45000004768372</depthKm>
+            <magnitude>0.76</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/nc75480781</providerUrl>
+            <sourcePath>/entries/382/payload_text/@decoded/features/0</sourcePath>
+            <sourcePath>/entries/382/payload_json/features/0</sourcePath>
+          </record>
+          <record provider="USGS" eventId="nc75480781" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_hour.geojson" capturedUtc="2026-12-19T20:41:10.504669Z" occurredUtc="2026-12-19T20:34:09.020000+00:00">
+            <title>M 0.8 - 8 km NW of The Geysers, CA</title>
+            <latitude>38.8331680297852</latitude>
+            <longitude>-122.814834594727</longitude>
+            <depthKm>1.45000004768372</depthKm>
+            <magnitude>0.76</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/nc75480781</providerUrl>
+            <sourcePath>/entries/383/payload_text/@decoded/features/0</sourcePath>
+            <sourcePath>/entries/383/payload_json/features/0</sourcePath>
+          </record>
+        </officialRecords>
+        <seamClusters>
+          <cluster id="CLUSTER-000046" snapshotUtc="2026-12-19T20:41:55.495113+00:00" nativeMemberCount="2" linkedMemberCount="2">
+            <state>FOLLOW</state>
+            <coherence>0.7086</coherence>
+            <latitude>38.833168</latitude>
+            <longitude>-122.814835</longitude>
+            <firstCapturedUtc>2026-12-19T20:41:10.504669+00:00</firstCapturedUtc>
+            <lastCapturedUtc>2026-12-19T20:41:10.504929+00:00</lastCapturedUtc>
+            <magnitude status="unresolved" />
+            <depthKm status="unresolved" />
+            <member nativeEventId="SEAM — Systemic Empirical Atomic Mode — Systemic Empirical Atomic Mode-0415b8d2f99f33b1dd1c4dea" sourceFile="seismic/2026/12/19/USGS-EQ-ALL-HOUR/20261219T204110.504669Z_a23eaf5e11e9f1d5.geojson" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_hour.geojson" capturedUtc="2026-12-19T20:41:10.504669Z" />
+            <member nativeEventId="SEAM — Systemic Empirical Atomic Mode — Systemic Empirical Atomic Mode-355c0128277ce590a40a0f3f" sourceFile="seismic/2026/12/19/USGS-EQ-ALL-DAY/20261219T204110.504929Z_5b2db51ff861bc4a.geojson" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-19T20:41:10.504929Z" />
+          </cluster>
+        </seamClusters>
+        <matchBasis>Exact source-file lineage and first-feature coordinates</matchBasis>
+        <independence>Native and official sides use the same captured provider evidence; not independent detections.</independence>
+      </clusteredRecord>
+      <lifecycle>official_only</lifecycle>
+    <displayState>past</displayState></event>
+    
