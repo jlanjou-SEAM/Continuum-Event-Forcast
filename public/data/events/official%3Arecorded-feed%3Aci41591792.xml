@@ -35,16 +35,27 @@
       <observation utc="2026-12-18T12:24:23.080000Z">
         <magnitude type="ml">1.45</magnitude>
         <depth unit="km">9.79</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/92">ci41591792</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/121">ci41591792</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/383/payload_text/@decoded/features/92</sourcePath>
-          <sourcePath>/entries/383/payload_json/features/92</sourcePath>
+          <sourcePath>/entries/383/payload_text/@decoded/features/121</sourcePath>
+          <sourcePath>/entries/383/payload_json/features/121</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41591792" snapshotUtc="2026-12-18T23:10:12.869692+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41591792" snapshotUtc="2026-12-19T02:05:51.796589+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="ci41591792" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-19T02:04:43.393992Z" occurredUtc="2026-12-18T12:24:23.080000+00:00">
+            <title>M 1.5 - 4 km SSE of Mentone, CA</title>
+            <latitude>34.0355</latitude>
+            <longitude>-117.116</longitude>
+            <depthKm>9.79</depthKm>
+            <magnitude>1.45</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/ci41591792</providerUrl>
+            <sourcePath>/entries/383/payload_text/@decoded/features/121</sourcePath>
+            <sourcePath>/entries/383/payload_json/features/121</sourcePath>
+          </record>
           <record provider="USGS" eventId="ci41591792" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-18T23:09:13.134891Z" occurredUtc="2026-12-18T12:24:23.080000+00:00">
             <title>M 1.5 - 4 km SSE of Mentone, CA</title>
             <latitude>34.0355</latitude>

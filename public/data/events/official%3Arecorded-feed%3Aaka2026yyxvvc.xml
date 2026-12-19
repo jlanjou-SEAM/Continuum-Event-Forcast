@@ -35,16 +35,27 @@
       <observation utc="2026-12-18T08:04:45.790000Z">
         <magnitude type="ml">1.7</magnitude>
         <depth unit="km">90.3</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/120">aka2026yyxvvc</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/153">aka2026yyxvvc</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/383/payload_text/@decoded/features/120</sourcePath>
-          <sourcePath>/entries/383/payload_json/features/120</sourcePath>
+          <sourcePath>/entries/383/payload_text/@decoded/features/153</sourcePath>
+          <sourcePath>/entries/383/payload_json/features/153</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026yyxvvc" snapshotUtc="2026-12-18T23:10:12.869692+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026yyxvvc" snapshotUtc="2026-12-19T02:05:51.796589+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="aka2026yyxvvc" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-19T02:04:43.393992Z" occurredUtc="2026-12-18T08:04:45.790000+00:00">
+            <title>M 1.7 - 49 km WNW of Clam Gulch, Alaska</title>
+            <latitude>60.42</latitude>
+            <longitude>-152.2</longitude>
+            <depthKm>90.3</depthKm>
+            <magnitude>1.7</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yyxvvc</providerUrl>
+            <sourcePath>/entries/383/payload_text/@decoded/features/153</sourcePath>
+            <sourcePath>/entries/383/payload_json/features/153</sourcePath>
+          </record>
           <record provider="USGS" eventId="aka2026yyxvvc" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-18T23:09:13.134891Z" occurredUtc="2026-12-18T08:04:45.790000+00:00">
             <title>M 1.7 - 49 km WNW of Clam Gulch, Alaska</title>
             <latitude>60.42</latitude>

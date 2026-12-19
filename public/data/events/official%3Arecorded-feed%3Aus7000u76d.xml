@@ -35,18 +35,27 @@
       <observation utc="2026-12-18T22:11:23.794000Z">
         <magnitude type="mww">5</magnitude>
         <depth unit="km">86.06</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/5">us7000u76d</sourceRef>
-        <retainedOccurrenceCount>4</retainedOccurrenceCount>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/29">us7000u76d</sourceRef>
+        <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/383/payload_text/@decoded/features/5</sourcePath>
-          <sourcePath>/entries/383/payload_json/features/5</sourcePath>
-          <sourcePath>/entries/384/payload_text/@decoded/features/5</sourcePath>
-          <sourcePath>/entries/384/payload_json/features/5</sourcePath>
+          <sourcePath>/entries/383/payload_text/@decoded/features/29</sourcePath>
+          <sourcePath>/entries/383/payload_json/features/29</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us7000u76d" snapshotUtc="2026-12-18T23:10:12.869692+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us7000u76d" snapshotUtc="2026-12-19T02:05:51.796589+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="us7000u76d" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-19T02:04:43.393992Z" occurredUtc="2026-12-18T22:11:23.794000+00:00">
+            <title>M 5.0 - 57 km WSW of Puerto Madero, Mexico</title>
+            <latitude>14.553</latitude>
+            <longitude>-92.9272</longitude>
+            <depthKm>86.06</depthKm>
+            <magnitude>5</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/us7000u76d</providerUrl>
+            <sourcePath>/entries/383/payload_text/@decoded/features/29</sourcePath>
+            <sourcePath>/entries/383/payload_json/features/29</sourcePath>
+          </record>
           <record provider="USGS" eventId="us7000u76d" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-18T23:09:13.134891Z" occurredUtc="2026-12-18T22:11:23.794000+00:00">
             <title>M 5.0 - 57 km WSW of Puerto Madero, Mexico</title>
             <latitude>14.553</latitude>
