@@ -35,16 +35,27 @@
       <observation utc="2026-12-18T13:30:25.430000Z">
         <magnitude type="md">1.74</magnitude>
         <depth unit="km">0.07</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/111">uu80167961</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/154">uu80167961</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/383/payload_text/@decoded/features/111</sourcePath>
-          <sourcePath>/entries/383/payload_json/features/111</sourcePath>
+          <sourcePath>/entries/383/payload_text/@decoded/features/154</sourcePath>
+          <sourcePath>/entries/383/payload_json/features/154</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="uu80167961" snapshotUtc="2026-12-19T02:05:51.796589+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="uu80167961" snapshotUtc="2026-12-19T07:47:03.461965+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="uu80167961" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-19T07:46:05.691410Z" occurredUtc="2026-12-18T13:30:25.430000+00:00">
+            <title>M 1.7 - 12 km N of Beryl Junction, Utah</title>
+            <latitude>37.8201666666667</latitude>
+            <longitude>-113.6655</longitude>
+            <depthKm>0.07</depthKm>
+            <magnitude>1.74</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/uu80167961</providerUrl>
+            <sourcePath>/entries/383/payload_text/@decoded/features/154</sourcePath>
+            <sourcePath>/entries/383/payload_json/features/154</sourcePath>
+          </record>
           <record provider="USGS" eventId="uu80167961" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-19T02:04:43.393992Z" occurredUtc="2026-12-18T13:30:25.430000+00:00">
             <title>M 1.7 - 12 km N of Beryl Junction, Utah</title>
             <latitude>37.8201666666667</latitude>
