@@ -35,16 +35,27 @@
       <observation utc="2026-12-19T10:34:09.090000Z">
         <magnitude type="mlr">3.57</magnitude>
         <depth unit="km">10.15</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/382/payload_text/@decoded/features/79">ci41592192</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/382/payload_text/@decoded/features/100">ci41592192</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/382/payload_text/@decoded/features/79</sourcePath>
-          <sourcePath>/entries/382/payload_json/features/79</sourcePath>
+          <sourcePath>/entries/382/payload_text/@decoded/features/100</sourcePath>
+          <sourcePath>/entries/382/payload_json/features/100</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41592192" snapshotUtc="2026-12-19T20:41:55.495113+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41592192" snapshotUtc="2026-12-19T23:34:02.244682+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="ci41592192" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-19T23:32:54.722025Z" occurredUtc="2026-12-19T10:34:09.090000+00:00">
+            <title>M 3.6 - 6 km ENE of Simi Valley, CA</title>
+            <latitude>34.29783</latitude>
+            <longitude>-118.68716</longitude>
+            <depthKm>10.15</depthKm>
+            <magnitude>3.57</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/ci41592192</providerUrl>
+            <sourcePath>/entries/382/payload_text/@decoded/features/100</sourcePath>
+            <sourcePath>/entries/382/payload_json/features/100</sourcePath>
+          </record>
           <record provider="USGS" eventId="ci41592192" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-19T20:41:10.504929Z" occurredUtc="2026-12-19T10:34:09.090000+00:00">
             <title>M 3.6 - 6 km ENE of Simi Valley, CA</title>
             <latitude>34.29783</latitude>

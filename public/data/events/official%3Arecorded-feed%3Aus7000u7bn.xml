@@ -1,0 +1,91 @@
+<?xml version='1.0' encoding='utf-8'?>
+<event id="official:recorded-feed:us7000u7bn" regime="seismic" recordKind="historical-observation" idStatus="provider-identity">
+      <phenomenon>Earthquake</phenomenon>
+      <eventStatus>reported-observation</eventStatus>
+      <localization level="observed-point">
+        <expectation centerRole="epicenter">
+          <region status="unresolved" />
+          <latitude unit="degrees" status="unresolved" />
+          <longitude unit="degrees" status="unresolved" />
+          <radius unit="km" status="unresolved" />
+        </expectation>
+        <eventLocation coordinateRole="epicenter">
+          <region status="unresolved" />
+          <country status="unresolved" />
+          <stateOrProvince status="unresolved" />
+          <cityOrLocality>34 km ESE of Erciş, Turkey</cityOrLocality>
+          <latitude>38.91</latitude>
+          <longitude>43.7259</longitude>
+        </eventLocation>
+      </localization>
+      <progression>
+        <state status="unresolved" />
+        <publicRating status="unresolved" />
+        <coherence scale="0-1" status="unresolved" />
+        <reinforcementAcceleration status="unresolved" />
+        <trendDirection status="unresolved" />
+        <pointOfNoReturn status="unresolved" />
+        <history status="unavailable" />
+      </progression>
+      <track status="unresolved">
+        <direction status="unresolved" />
+        <speed status="unresolved" />
+        <observedUtc status="unresolved" />
+      </track>
+      <observation utc="2026-12-19T21:36:22.332000Z">
+        <magnitude type="mww">5.8</magnitude>
+        <depth unit="km">10</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/382/payload_text/@decoded/features/17">us7000u7bn</sourceRef>
+        <retainedOccurrenceCount>4</retainedOccurrenceCount>
+        <retainedReferences>
+          <sourcePath>/entries/382/payload_text/@decoded/features/17</sourcePath>
+          <sourcePath>/entries/382/payload_json/features/17</sourcePath>
+          <sourcePath>/entries/384/payload_text/@decoded/features/0</sourcePath>
+          <sourcePath>/entries/384/payload_json/features/0</sourcePath>
+        </retainedReferences>
+      </observation>
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us7000u7bn" snapshotUtc="2026-12-19T23:34:02.244682+00:00">
+        <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
+        <officialRecords>
+          <record provider="USGS" eventId="us7000u7bn" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-19T23:32:54.722025Z" occurredUtc="2026-12-19T21:36:22.332000+00:00">
+            <title>M 5.8 - 34 km ESE of Erciş, Turkey</title>
+            <latitude>38.91</latitude>
+            <longitude>43.7259</longitude>
+            <depthKm>10</depthKm>
+            <magnitude>5.8</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bn</providerUrl>
+            <sourcePath>/entries/382/payload_text/@decoded/features/17</sourcePath>
+            <sourcePath>/entries/382/payload_json/features/17</sourcePath>
+          </record>
+          <record provider="USGS" eventId="us7000u7bn" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/significant_day.geojson" capturedUtc="2026-12-19T23:32:54.722187Z" occurredUtc="2026-12-19T21:36:22.332000+00:00">
+            <title>M 5.8 - 34 km ESE of Erciş, Turkey</title>
+            <latitude>38.91</latitude>
+            <longitude>43.7259</longitude>
+            <depthKm>10</depthKm>
+            <magnitude>5.8</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bn</providerUrl>
+            <sourcePath>/entries/384/payload_text/@decoded/features/0</sourcePath>
+            <sourcePath>/entries/384/payload_json/features/0</sourcePath>
+          </record>
+        </officialRecords>
+        <seamClusters>
+          <cluster id="CLUSTER-000050" snapshotUtc="2026-12-19T23:34:02.244682+00:00" nativeMemberCount="1" linkedMemberCount="1">
+            <state>FOLLOW</state>
+            <coherence>0.6981</coherence>
+            <latitude>38.91</latitude>
+            <longitude>43.7259</longitude>
+            <firstCapturedUtc>2026-12-19T23:32:54.722187+00:00</firstCapturedUtc>
+            <lastCapturedUtc>2026-12-19T23:32:54.722187+00:00</lastCapturedUtc>
+            <magnitude status="unresolved" />
+            <depthKm status="unresolved" />
+            <member nativeEventId="SEAM — Systemic Empirical Atomic Mode — Systemic Empirical Atomic Mode-6f391ab279d4ece409c78668" sourceFile="seismic/2026/12/19/USGS-EQ-SIG-DAY/20261219T233254.722187Z_1781f550554b2ced.geojson" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/significant_day.geojson" capturedUtc="2026-12-19T23:32:54.722187Z" />
+          </cluster>
+        </seamClusters>
+        <matchBasis>Exact source-file lineage and first-feature coordinates</matchBasis>
+        <independence>Native and official sides use the same captured provider evidence; not independent detections.</independence>
+      </clusteredRecord>
+      <lifecycle>official_only</lifecycle>
+    <displayState>past</displayState></event>
+    

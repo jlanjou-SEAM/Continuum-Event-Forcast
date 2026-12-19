@@ -35,16 +35,27 @@
       <observation utc="2026-12-19T04:12:31.922000Z">
         <magnitude type="mww">5.3</magnitude>
         <depth unit="km">35</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/382/payload_text/@decoded/features/138">us7000u78b</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/382/payload_text/@decoded/features/159">us7000u78b</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/382/payload_text/@decoded/features/138</sourcePath>
-          <sourcePath>/entries/382/payload_json/features/138</sourcePath>
+          <sourcePath>/entries/382/payload_text/@decoded/features/159</sourcePath>
+          <sourcePath>/entries/382/payload_json/features/159</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us7000u78b" snapshotUtc="2026-12-19T20:41:55.495113+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us7000u78b" snapshotUtc="2026-12-19T23:34:02.244682+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="us7000u78b" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-19T23:32:54.722025Z" occurredUtc="2026-12-19T04:12:31.922000+00:00">
+            <title>M 5.3 - 45 km SSE of Champerico, Guatemala</title>
+            <latitude>13.8943</latitude>
+            <longitude>-91.8242</longitude>
+            <depthKm>35</depthKm>
+            <magnitude>5.3</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/us7000u78b</providerUrl>
+            <sourcePath>/entries/382/payload_text/@decoded/features/159</sourcePath>
+            <sourcePath>/entries/382/payload_json/features/159</sourcePath>
+          </record>
           <record provider="USGS" eventId="us7000u78b" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-19T20:41:10.504929Z" occurredUtc="2026-12-19T04:12:31.922000+00:00">
             <title>M 5.3 - 45 km SSE of Champerico, Guatemala</title>
             <latitude>13.8943</latitude>

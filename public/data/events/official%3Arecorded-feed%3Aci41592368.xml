@@ -35,16 +35,27 @@
       <observation utc="2026-12-19T16:26:10.460000Z">
         <magnitude type="ml">1.77</magnitude>
         <depth unit="km">7.96</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/382/payload_text/@decoded/features/36">ci41592368</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/382/payload_text/@decoded/features/57">ci41592368</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/382/payload_text/@decoded/features/36</sourcePath>
-          <sourcePath>/entries/382/payload_json/features/36</sourcePath>
+          <sourcePath>/entries/382/payload_text/@decoded/features/57</sourcePath>
+          <sourcePath>/entries/382/payload_json/features/57</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41592368" snapshotUtc="2026-12-19T20:41:55.495113+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41592368" snapshotUtc="2026-12-19T23:34:02.244682+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="ci41592368" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-19T23:32:54.722025Z" occurredUtc="2026-12-19T16:26:10.460000+00:00">
+            <title>M 1.8 - 6 km SSW of Pearblossom, CA</title>
+            <latitude>34.4525</latitude>
+            <longitude>-117.92917</longitude>
+            <depthKm>7.96</depthKm>
+            <magnitude>1.77</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/ci41592368</providerUrl>
+            <sourcePath>/entries/382/payload_text/@decoded/features/57</sourcePath>
+            <sourcePath>/entries/382/payload_json/features/57</sourcePath>
+          </record>
           <record provider="USGS" eventId="ci41592368" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-19T20:41:10.504929Z" occurredUtc="2026-12-19T16:26:10.460000+00:00">
             <title>M 1.8 - 6 km SSW of Pearblossom, CA</title>
             <latitude>34.4525</latitude>
