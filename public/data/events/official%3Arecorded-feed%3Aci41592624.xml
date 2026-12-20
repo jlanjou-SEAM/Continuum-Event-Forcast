@@ -13,9 +13,9 @@
           <region status="unresolved" />
           <country status="unresolved" />
           <stateOrProvince status="unresolved" />
-          <cityOrLocality>2 km NNW of Universal City, CA</cityOrLocality>
-          <latitude>34.15517</latitude>
-          <longitude>-118.36067</longitude>
+          <cityOrLocality>2 km SSE of North Hollywood, CA</cityOrLocality>
+          <latitude>34.15683</latitude>
+          <longitude>-118.36533</longitude>
         </eventLocation>
       </localization>
       <progression>
@@ -32,19 +32,30 @@
         <speed status="unresolved" />
         <observedUtc status="unresolved" />
       </track>
-      <observation utc="2026-12-20T06:20:39.460000Z">
+      <observation utc="2026-12-20T06:20:39.360000Z">
         <magnitude type="ml">1.08</magnitude>
-        <depth unit="km">10.34</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/382/payload_text/@decoded/features/94">ci41592624</sourceRef>
+        <depth unit="km">10.75</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/129">ci41592624</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/382/payload_text/@decoded/features/94</sourcePath>
-          <sourcePath>/entries/382/payload_json/features/94</sourcePath>
+          <sourcePath>/entries/383/payload_text/@decoded/features/129</sourcePath>
+          <sourcePath>/entries/383/payload_json/features/129</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41592624" snapshotUtc="2026-12-20T14:43:25.286156+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41592624" snapshotUtc="2026-12-20T18:51:58.827000+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="ci41592624" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-20T18:51:03.261054Z" occurredUtc="2026-12-20T06:20:39.360000+00:00">
+            <title>M 1.1 - 2 km SSE of North Hollywood, CA</title>
+            <latitude>34.15683</latitude>
+            <longitude>-118.36533</longitude>
+            <depthKm>10.75</depthKm>
+            <magnitude>1.08</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/ci41592624</providerUrl>
+            <sourcePath>/entries/383/payload_text/@decoded/features/129</sourcePath>
+            <sourcePath>/entries/383/payload_json/features/129</sourcePath>
+          </record>
           <record provider="USGS" eventId="ci41592624" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-20T14:42:33.907562Z" occurredUtc="2026-12-20T06:20:39.460000+00:00">
             <title>M 1.1 - 2 km NNW of Universal City, CA</title>
             <latitude>34.15517</latitude>

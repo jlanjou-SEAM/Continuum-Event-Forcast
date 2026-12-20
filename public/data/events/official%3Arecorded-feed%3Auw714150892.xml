@@ -13,9 +13,9 @@
           <region status="unresolved" />
           <country status="unresolved" />
           <stateOrProvince status="unresolved" />
-          <cityOrLocality>4 km SSW of Mesa, Washington</cityOrLocality>
-          <latitude>46.542667388916</latitude>
-          <longitude>-119.038330078125</longitude>
+          <cityOrLocality>5 km SW of Mesa, Washington</cityOrLocality>
+          <latitude>46.5366666666667</latitude>
+          <longitude>-119.051833333333</longitude>
         </eventLocation>
       </localization>
       <progression>
@@ -32,21 +32,30 @@
         <speed status="unresolved" />
         <observedUtc status="unresolved" />
       </track>
-      <observation utc="2026-12-20T13:46:05.920000Z">
-        <magnitude type="ml">1.94327414035797</magnitude>
-        <depth unit="km">5.8899998664856</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/382/payload_text/@decoded/features/7">uw714150892</sourceRef>
-        <retainedOccurrenceCount>4</retainedOccurrenceCount>
+      <observation utc="2026-12-20T13:46:05.970000Z">
+        <magnitude type="ml">1.64</magnitude>
+        <depth unit="km">5.99</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/41">uw714150892</sourceRef>
+        <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/382/payload_text/@decoded/features/7</sourcePath>
-          <sourcePath>/entries/382/payload_json/features/7</sourcePath>
-          <sourcePath>/entries/383/payload_text/@decoded/features/7</sourcePath>
-          <sourcePath>/entries/383/payload_json/features/7</sourcePath>
+          <sourcePath>/entries/383/payload_text/@decoded/features/41</sourcePath>
+          <sourcePath>/entries/383/payload_json/features/41</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="uw714150892" snapshotUtc="2026-12-20T14:43:25.286156+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="uw714150892" snapshotUtc="2026-12-20T18:51:58.827000+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="uw714150892" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-20T18:51:03.261054Z" occurredUtc="2026-12-20T13:46:05.970000+00:00">
+            <title>M 1.6 - 5 km SW of Mesa, Washington</title>
+            <latitude>46.5366666666667</latitude>
+            <longitude>-119.051833333333</longitude>
+            <depthKm>5.99</depthKm>
+            <magnitude>1.64</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/uw714150892</providerUrl>
+            <sourcePath>/entries/383/payload_text/@decoded/features/41</sourcePath>
+            <sourcePath>/entries/383/payload_json/features/41</sourcePath>
+          </record>
           <record provider="USGS" eventId="uw714150892" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-20T14:42:33.907562Z" occurredUtc="2026-12-20T13:46:05.920000+00:00">
             <title>M 1.9 - 4 km SSW of Mesa, Washington</title>
             <latitude>46.542667388916</latitude>
@@ -76,4 +85,4 @@
       </clusteredRecord>
       <lifecycle>official_only</lifecycle>
     <displayState>past</displayState></event>
-  
+    

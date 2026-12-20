@@ -1,0 +1,79 @@
+<?xml version='1.0' encoding='utf-8'?>
+<event id="official:recorded-feed:nc75481266" regime="seismic" recordKind="historical-observation" idStatus="provider-identity">
+      <phenomenon>Earthquake</phenomenon>
+      <eventStatus>reported-observation</eventStatus>
+      <localization level="observed-point">
+        <expectation centerRole="epicenter">
+          <region status="unresolved" />
+          <latitude unit="degrees" status="unresolved" />
+          <longitude unit="degrees" status="unresolved" />
+          <radius unit="km" status="unresolved" />
+        </expectation>
+        <eventLocation coordinateRole="epicenter">
+          <region status="unresolved" />
+          <country status="unresolved" />
+          <stateOrProvince status="unresolved" />
+          <cityOrLocality>22 km NNE of San Lucas, CA</cityOrLocality>
+          <latitude>36.3004989624023</latitude>
+          <longitude>-120.885330200195</longitude>
+        </eventLocation>
+      </localization>
+      <progression>
+        <state status="unresolved" />
+        <publicRating status="unresolved" />
+        <coherence scale="0-1" status="unresolved" />
+        <reinforcementAcceleration status="unresolved" />
+        <trendDirection status="unresolved" />
+        <pointOfNoReturn status="unresolved" />
+        <history status="unavailable" />
+      </progression>
+      <track status="unresolved">
+        <direction status="unresolved" />
+        <speed status="unresolved" />
+        <observedUtc status="unresolved" />
+      </track>
+      <observation utc="2026-12-20T18:09:52.940000Z">
+        <magnitude type="md">2.04</magnitude>
+        <depth unit="km">5.55000019073486</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/4">nc75481266</sourceRef>
+        <retainedOccurrenceCount>4</retainedOccurrenceCount>
+        <retainedReferences>
+          <sourcePath>/entries/383/payload_text/@decoded/features/4</sourcePath>
+          <sourcePath>/entries/383/payload_json/features/4</sourcePath>
+          <sourcePath>/entries/384/payload_text/@decoded/features/4</sourcePath>
+          <sourcePath>/entries/384/payload_json/features/4</sourcePath>
+        </retainedReferences>
+      </observation>
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="nc75481266" snapshotUtc="2026-12-20T18:51:58.827000+00:00">
+        <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
+        <officialRecords>
+          <record provider="USGS" eventId="nc75481266" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-20T18:51:03.261054Z" occurredUtc="2026-12-20T18:09:52.940000+00:00">
+            <title>M 2.0 - 22 km NNE of San Lucas, CA</title>
+            <latitude>36.3004989624023</latitude>
+            <longitude>-120.885330200195</longitude>
+            <depthKm>5.55000019073486</depthKm>
+            <magnitude>2.04</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/nc75481266</providerUrl>
+            <sourcePath>/entries/383/payload_text/@decoded/features/4</sourcePath>
+            <sourcePath>/entries/383/payload_json/features/4</sourcePath>
+          </record>
+          <record provider="USGS" eventId="nc75481266" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_hour.geojson" capturedUtc="2026-12-20T18:51:03.260816Z" occurredUtc="2026-12-20T18:09:52.940000+00:00">
+            <title>M 2.0 - 22 km NNE of San Lucas, CA</title>
+            <latitude>36.3004989624023</latitude>
+            <longitude>-120.885330200195</longitude>
+            <depthKm>5.55000019073486</depthKm>
+            <magnitude>2.04</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/nc75481266</providerUrl>
+            <sourcePath>/entries/384/payload_text/@decoded/features/4</sourcePath>
+            <sourcePath>/entries/384/payload_json/features/4</sourcePath>
+          </record>
+        </officialRecords>
+        <seamClusters />
+        <matchBasis>No resolved native identity match in this capture</matchBasis>
+        <independence>Native and official sides use the same captured provider evidence; not independent detections.</independence>
+      </clusteredRecord>
+      <lifecycle>official_only</lifecycle>
+    <displayState>past</displayState></event>
+    
