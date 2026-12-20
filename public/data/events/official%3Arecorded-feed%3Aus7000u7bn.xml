@@ -35,18 +35,40 @@
       <observation utc="2026-12-19T21:36:22.332000Z">
         <magnitude type="mww">5.8</magnitude>
         <depth unit="km">10</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/83">us7000u7bn</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/382/payload_text/@decoded/features/161">us7000u7bn</sourceRef>
         <retainedOccurrenceCount>4</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/383/payload_text/@decoded/features/83</sourcePath>
-          <sourcePath>/entries/383/payload_json/features/83</sourcePath>
-          <sourcePath>/entries/385/payload_text/@decoded/features/0</sourcePath>
-          <sourcePath>/entries/385/payload_json/features/0</sourcePath>
+          <sourcePath>/entries/382/payload_text/@decoded/features/161</sourcePath>
+          <sourcePath>/entries/382/payload_json/features/161</sourcePath>
+          <sourcePath>/entries/384/payload_text/@decoded/features/0</sourcePath>
+          <sourcePath>/entries/384/payload_json/features/0</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us7000u7bn" snapshotUtc="2026-12-20T08:20:27.058416+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us7000u7bn" snapshotUtc="2026-12-20T14:43:25.286156+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="us7000u7bn" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-20T14:42:33.907562Z" occurredUtc="2026-12-19T21:36:22.332000+00:00">
+            <title>M 5.8 - 34 km ESE of Erciş, Turkey</title>
+            <latitude>38.91</latitude>
+            <longitude>43.7259</longitude>
+            <depthKm>10</depthKm>
+            <magnitude>5.8</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bn</providerUrl>
+            <sourcePath>/entries/382/payload_text/@decoded/features/161</sourcePath>
+            <sourcePath>/entries/382/payload_json/features/161</sourcePath>
+          </record>
+          <record provider="USGS" eventId="us7000u7bn" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/significant_day.geojson" capturedUtc="2026-12-20T14:42:33.907808Z" occurredUtc="2026-12-19T21:36:22.332000+00:00">
+            <title>M 5.8 - 34 km ESE of Erciş, Turkey</title>
+            <latitude>38.91</latitude>
+            <longitude>43.7259</longitude>
+            <depthKm>10</depthKm>
+            <magnitude>5.8</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bn</providerUrl>
+            <sourcePath>/entries/384/payload_text/@decoded/features/0</sourcePath>
+            <sourcePath>/entries/384/payload_json/features/0</sourcePath>
+          </record>
           <record provider="USGS" eventId="us7000u7bn" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-20T08:19:40.059770Z" occurredUtc="2026-12-19T21:36:22.332000+00:00">
             <title>M 5.8 - 34 km ESE of Erciş, Turkey</title>
             <latitude>38.91</latitude>
@@ -115,6 +137,17 @@
           </record>
         </officialRecords>
         <seamClusters>
+          <cluster id="CLUSTER-000048" snapshotUtc="2026-12-20T14:43:25.286156+00:00" nativeMemberCount="1" linkedMemberCount="1">
+            <state>FOLLOW</state>
+            <coherence>0.6981</coherence>
+            <latitude>38.91</latitude>
+            <longitude>43.7259</longitude>
+            <firstCapturedUtc>2026-12-20T14:42:33.907808+00:00</firstCapturedUtc>
+            <lastCapturedUtc>2026-12-20T14:42:33.907808+00:00</lastCapturedUtc>
+            <magnitude status="unresolved" />
+            <depthKm status="unresolved" />
+            <member nativeEventId="SEAM — Systemic Empirical Atomic Mode — Systemic Empirical Atomic Mode-ef7f1539be42c48db3c05620" sourceFile="seismic/2026/12/20/USGS-EQ-SIG-DAY/20261220T144233.907808Z_457a96228b4bd59e.geojson" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/significant_day.geojson" capturedUtc="2026-12-20T14:42:33.907808Z" />
+          </cluster>
           <cluster id="CLUSTER-000050" snapshotUtc="2026-12-20T08:20:27.058416+00:00" nativeMemberCount="1" linkedMemberCount="1">
             <state>FOLLOW</state>
             <coherence>0.6981</coherence>

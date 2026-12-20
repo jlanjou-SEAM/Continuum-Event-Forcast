@@ -35,16 +35,27 @@
       <observation utc="2026-12-19T20:53:19.061000Z">
         <magnitude type="mb">4.7</magnitude>
         <depth unit="km">61.97</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/86">us7000u7bi</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/382/payload_text/@decoded/features/164">us7000u7bi</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/383/payload_text/@decoded/features/86</sourcePath>
-          <sourcePath>/entries/383/payload_json/features/86</sourcePath>
+          <sourcePath>/entries/382/payload_text/@decoded/features/164</sourcePath>
+          <sourcePath>/entries/382/payload_json/features/164</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us7000u7bi" snapshotUtc="2026-12-20T08:20:27.058416+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us7000u7bi" snapshotUtc="2026-12-20T14:43:25.286156+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="us7000u7bi" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-20T14:42:33.907562Z" occurredUtc="2026-12-19T20:53:19.061000+00:00">
+            <title>M 4.7 - 181 km SSW of Severo-Kuril’sk, Russia</title>
+            <latitude>49.1678</latitude>
+            <longitude>155.1675</longitude>
+            <depthKm>61.97</depthKm>
+            <magnitude>4.7</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bi</providerUrl>
+            <sourcePath>/entries/382/payload_text/@decoded/features/164</sourcePath>
+            <sourcePath>/entries/382/payload_json/features/164</sourcePath>
+          </record>
           <record provider="USGS" eventId="us7000u7bi" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-20T08:19:40.059770Z" occurredUtc="2026-12-19T20:53:19.061000+00:00">
             <title>M 4.7 - 181 km SSW of Severo-Kuril’sk, Russia</title>
             <latitude>49.1678</latitude>
