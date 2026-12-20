@@ -35,18 +35,27 @@
       <observation utc="2026-12-20T02:11:27.350000Z">
         <magnitude type="md">1.28</magnitude>
         <depth unit="km">1.94000005722046</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/382/payload_text/@decoded/features/0">nc75480881</sourceRef>
-        <retainedOccurrenceCount>4</retainedOccurrenceCount>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/43">nc75480881</sourceRef>
+        <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/382/payload_text/@decoded/features/0</sourcePath>
-          <sourcePath>/entries/382/payload_json/features/0</sourcePath>
-          <sourcePath>/entries/383/payload_text/@decoded/features/0</sourcePath>
-          <sourcePath>/entries/383/payload_json/features/0</sourcePath>
+          <sourcePath>/entries/383/payload_text/@decoded/features/43</sourcePath>
+          <sourcePath>/entries/383/payload_json/features/43</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="nc75480881" snapshotUtc="2026-12-20T02:18:16.358213+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="nc75480881" snapshotUtc="2026-12-20T08:20:27.058416+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="nc75480881" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-20T08:19:40.059770Z" occurredUtc="2026-12-20T02:11:27.350000+00:00">
+            <title>M 1.3 - 2 km W of Anderson Springs, CA</title>
+            <latitude>38.7788314819336</latitude>
+            <longitude>-122.717834472656</longitude>
+            <depthKm>1.94000005722046</depthKm>
+            <magnitude>1.28</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/nc75480881</providerUrl>
+            <sourcePath>/entries/383/payload_text/@decoded/features/43</sourcePath>
+            <sourcePath>/entries/383/payload_json/features/43</sourcePath>
+          </record>
           <record provider="USGS" eventId="nc75480881" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-20T02:17:28.661535Z" occurredUtc="2026-12-20T02:11:27.350000+00:00">
             <title>M 1.3 - 2 km W of Anderson Springs, CA</title>
             <latitude>38.7788314819336</latitude>
@@ -84,7 +93,7 @@
             <member nativeEventId="SEAM — Systemic Empirical Atomic Mode — Systemic Empirical Atomic Mode-aec7aff06bd846fc0ef116b2" sourceFile="seismic/2026/12/20/USGS-EQ-ALL-DAY/20261220T021728.661535Z_82789d801b8788af.geojson" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-20T02:17:28.661535Z" />
           </cluster>
         </seamClusters>
-        <matchBasis>Exact source-file lineage and first-feature coordinates</matchBasis>
+        <matchBasis>No resolved native identity match in this capture</matchBasis>
         <independence>Native and official sides use the same captured provider evidence; not independent detections.</independence>
       </clusteredRecord>
       <lifecycle>official_only</lifecycle>
