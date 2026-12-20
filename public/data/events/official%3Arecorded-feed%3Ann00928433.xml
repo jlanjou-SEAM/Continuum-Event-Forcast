@@ -35,16 +35,27 @@
       <observation utc="2026-12-20T06:49:42.220000Z">
         <magnitude type="ml">2.01</magnitude>
         <depth unit="km">4.7263</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/125">nn00928433</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/153">nn00928433</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/383/payload_text/@decoded/features/125</sourcePath>
-          <sourcePath>/entries/383/payload_json/features/125</sourcePath>
+          <sourcePath>/entries/383/payload_text/@decoded/features/153</sourcePath>
+          <sourcePath>/entries/383/payload_json/features/153</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="nn00928433" snapshotUtc="2026-12-20T18:51:58.827000+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="nn00928433" snapshotUtc="2026-12-20T22:00:19.218343+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="nn00928433" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-20T21:59:22.038321Z" occurredUtc="2026-12-20T06:49:42.220000+00:00">
+            <title>M 2.0 - 61 km NNE of Keeler, California</title>
+            <latitude>36.9655</latitude>
+            <longitude>-117.5364</longitude>
+            <depthKm>4.7263</depthKm>
+            <magnitude>2.01</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/nn00928433</providerUrl>
+            <sourcePath>/entries/383/payload_text/@decoded/features/153</sourcePath>
+            <sourcePath>/entries/383/payload_json/features/153</sourcePath>
+          </record>
           <record provider="USGS" eventId="nn00928433" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-20T18:51:03.261054Z" occurredUtc="2026-12-20T06:49:42.220000+00:00">
             <title>M 2.0 - 61 km NNE of Keeler, California</title>
             <latitude>36.9655</latitude>

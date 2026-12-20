@@ -1,0 +1,92 @@
+<?xml version='1.0' encoding='utf-8'?>
+<event id="official:recorded-feed:aka2026zdrdbk" regime="seismic" recordKind="historical-observation" idStatus="provider-identity">
+      <phenomenon>Earthquake</phenomenon>
+      <eventStatus>reported-observation</eventStatus>
+      <localization level="observed-point">
+        <expectation centerRole="epicenter">
+          <region status="unresolved" />
+          <latitude unit="degrees" status="unresolved" />
+          <longitude unit="degrees" status="unresolved" />
+          <radius unit="km" status="unresolved" />
+        </expectation>
+        <eventLocation coordinateRole="epicenter">
+          <region status="unresolved" />
+          <country status="unresolved" />
+          <stateOrProvince status="unresolved" />
+          <cityOrLocality>29 km WSW of Susitna, Alaska</cityOrLocality>
+          <latitude>61.491</latitude>
+          <longitude>-151.055</longitude>
+        </eventLocation>
+      </localization>
+      <progression>
+        <state status="unresolved" />
+        <publicRating status="unresolved" />
+        <coherence scale="0-1" status="unresolved" />
+        <reinforcementAcceleration status="unresolved" />
+        <trendDirection status="unresolved" />
+        <pointOfNoReturn status="unresolved" />
+        <history status="unavailable" />
+      </progression>
+      <track status="unresolved">
+        <direction status="unresolved" />
+        <speed status="unresolved" />
+        <observedUtc status="unresolved" />
+      </track>
+      <observation utc="2026-12-20T21:41:28.716000Z">
+        <magnitude type="ml">1.8</magnitude>
+        <depth unit="km">63.7</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/0">aka2026zdrdbk</sourceRef>
+        <retainedOccurrenceCount>4</retainedOccurrenceCount>
+        <retainedReferences>
+          <sourcePath>/entries/383/payload_text/@decoded/features/0</sourcePath>
+          <sourcePath>/entries/383/payload_json/features/0</sourcePath>
+          <sourcePath>/entries/384/payload_text/@decoded/features/0</sourcePath>
+          <sourcePath>/entries/384/payload_json/features/0</sourcePath>
+        </retainedReferences>
+      </observation>
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026zdrdbk" snapshotUtc="2026-12-20T22:00:19.218343+00:00">
+        <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
+        <officialRecords>
+          <record provider="USGS" eventId="aka2026zdrdbk" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-20T21:59:22.038321Z" occurredUtc="2026-12-20T21:41:28.716000+00:00">
+            <title>M 1.8 - 29 km WSW of Susitna, Alaska</title>
+            <latitude>61.491</latitude>
+            <longitude>-151.055</longitude>
+            <depthKm>63.7</depthKm>
+            <magnitude>1.8</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zdrdbk</providerUrl>
+            <sourcePath>/entries/383/payload_text/@decoded/features/0</sourcePath>
+            <sourcePath>/entries/383/payload_json/features/0</sourcePath>
+          </record>
+          <record provider="USGS" eventId="aka2026zdrdbk" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_hour.geojson" capturedUtc="2026-12-20T21:59:22.038095Z" occurredUtc="2026-12-20T21:41:28.716000+00:00">
+            <title>M 1.8 - 29 km WSW of Susitna, Alaska</title>
+            <latitude>61.491</latitude>
+            <longitude>-151.055</longitude>
+            <depthKm>63.7</depthKm>
+            <magnitude>1.8</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zdrdbk</providerUrl>
+            <sourcePath>/entries/384/payload_text/@decoded/features/0</sourcePath>
+            <sourcePath>/entries/384/payload_json/features/0</sourcePath>
+          </record>
+        </officialRecords>
+        <seamClusters>
+          <cluster id="CLUSTER-000048" snapshotUtc="2026-12-20T22:00:19.218343+00:00" nativeMemberCount="2" linkedMemberCount="2">
+            <state>FOLLOW</state>
+            <coherence>0.7086</coherence>
+            <latitude>61.491</latitude>
+            <longitude>-151.055</longitude>
+            <firstCapturedUtc>2026-12-20T21:59:22.038095+00:00</firstCapturedUtc>
+            <lastCapturedUtc>2026-12-20T21:59:22.038321+00:00</lastCapturedUtc>
+            <magnitude status="unresolved" />
+            <depthKm status="unresolved" />
+            <member nativeEventId="SEAM — Systemic Empirical Atomic Mode — Systemic Empirical Atomic Mode-e14a35adb1e778ab2a8754d4" sourceFile="seismic/2026/12/20/USGS-EQ-ALL-HOUR/20261220T215922.038095Z_42767c56b40eff68.geojson" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_hour.geojson" capturedUtc="2026-12-20T21:59:22.038095Z" />
+            <member nativeEventId="SEAM — Systemic Empirical Atomic Mode — Systemic Empirical Atomic Mode-77b3b6860960691bcd925329" sourceFile="seismic/2026/12/20/USGS-EQ-ALL-DAY/20261220T215922.038321Z_c2d2782f3582ab92.geojson" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-20T21:59:22.038321Z" />
+          </cluster>
+        </seamClusters>
+        <matchBasis>Exact source-file lineage and first-feature coordinates</matchBasis>
+        <independence>Native and official sides use the same captured provider evidence; not independent detections.</independence>
+      </clusteredRecord>
+      <lifecycle>official_only</lifecycle>
+    <displayState>past</displayState></event>
+    

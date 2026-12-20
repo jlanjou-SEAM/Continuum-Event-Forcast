@@ -35,16 +35,27 @@
       <observation utc="2026-12-20T01:29:41.250000Z">
         <magnitude type="ml">1.03</magnitude>
         <depth unit="km">8.23</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/160">ci41592568</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/189">ci41592568</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/383/payload_text/@decoded/features/160</sourcePath>
-          <sourcePath>/entries/383/payload_json/features/160</sourcePath>
+          <sourcePath>/entries/383/payload_text/@decoded/features/189</sourcePath>
+          <sourcePath>/entries/383/payload_json/features/189</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41592568" snapshotUtc="2026-12-20T18:51:58.827000+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41592568" snapshotUtc="2026-12-20T22:00:19.218343+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="ci41592568" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-20T21:59:22.038321Z" occurredUtc="2026-12-20T01:29:41.250000+00:00">
+            <title>M 1.0 - 2 km NNE of Frazier Park, CA</title>
+            <latitude>34.8395</latitude>
+            <longitude>-118.93617</longitude>
+            <depthKm>8.23</depthKm>
+            <magnitude>1.03</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/ci41592568</providerUrl>
+            <sourcePath>/entries/383/payload_text/@decoded/features/189</sourcePath>
+            <sourcePath>/entries/383/payload_json/features/189</sourcePath>
+          </record>
           <record provider="USGS" eventId="ci41592568" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-20T18:51:03.261054Z" occurredUtc="2026-12-20T01:29:41.250000+00:00">
             <title>M 1.0 - 2 km NNE of Frazier Park, CA</title>
             <latitude>34.8395</latitude>

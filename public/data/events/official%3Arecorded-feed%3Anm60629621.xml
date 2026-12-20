@@ -35,16 +35,27 @@
       <observation utc="2026-12-20T10:35:53.020000Z">
         <magnitude type="md">1.71</magnitude>
         <depth unit="km">9.49</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/85">nm60629621</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/113">nm60629621</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/383/payload_text/@decoded/features/85</sourcePath>
-          <sourcePath>/entries/383/payload_json/features/85</sourcePath>
+          <sourcePath>/entries/383/payload_text/@decoded/features/113</sourcePath>
+          <sourcePath>/entries/383/payload_json/features/113</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="nm60629621" snapshotUtc="2026-12-20T18:51:58.827000+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="nm60629621" snapshotUtc="2026-12-20T22:00:19.218343+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="nm60629621" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-20T21:59:22.038321Z" occurredUtc="2026-12-20T10:35:53.020000+00:00">
+            <title>M 1.7 - 8 km ESE of Matthews, Missouri</title>
+            <latitude>36.7333333333333</latitude>
+            <longitude>-89.498</longitude>
+            <depthKm>9.49</depthKm>
+            <magnitude>1.71</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/nm60629621</providerUrl>
+            <sourcePath>/entries/383/payload_text/@decoded/features/113</sourcePath>
+            <sourcePath>/entries/383/payload_json/features/113</sourcePath>
+          </record>
           <record provider="USGS" eventId="nm60629621" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-20T18:51:03.261054Z" occurredUtc="2026-12-20T10:35:53.020000+00:00">
             <title>M 1.7 - 8 km ESE of Matthews, Missouri</title>
             <latitude>36.7333333333333</latitude>
