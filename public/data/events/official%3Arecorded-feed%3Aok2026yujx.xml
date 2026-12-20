@@ -35,16 +35,27 @@
       <observation utc="2026-12-19T16:34:56.308000Z">
         <magnitude type="ml">1.69</magnitude>
         <depth unit="km">12.01450443</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/382/payload_text/@decoded/features/54">ok2026yujx</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/382/payload_text/@decoded/features/79">ok2026yujx</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/382/payload_text/@decoded/features/54</sourcePath>
-          <sourcePath>/entries/382/payload_json/features/54</sourcePath>
+          <sourcePath>/entries/382/payload_text/@decoded/features/79</sourcePath>
+          <sourcePath>/entries/382/payload_json/features/79</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ok2026yujx" snapshotUtc="2026-12-19T23:34:02.244682+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ok2026yujx" snapshotUtc="2026-12-20T02:18:16.358213+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="ok2026yujx" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-20T02:17:28.661535Z" occurredUtc="2026-12-19T16:34:56.308000+00:00">
+            <title>M 1.7 - 2 km WNW of Slaughterville, Oklahoma</title>
+            <latitude>35.09781265</latitude>
+            <longitude>-97.36273193</longitude>
+            <depthKm>12.01450443</depthKm>
+            <magnitude>1.69</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/ok2026yujx</providerUrl>
+            <sourcePath>/entries/382/payload_text/@decoded/features/79</sourcePath>
+            <sourcePath>/entries/382/payload_json/features/79</sourcePath>
+          </record>
           <record provider="USGS" eventId="ok2026yujx" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-19T23:32:54.722025Z" occurredUtc="2026-12-19T16:34:56.308000+00:00">
             <title>M 1.7 - 2 km WNW of Slaughterville, Oklahoma</title>
             <latitude>35.09781265</latitude>

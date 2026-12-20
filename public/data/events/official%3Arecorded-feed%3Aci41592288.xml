@@ -35,16 +35,27 @@
       <observation utc="2026-12-19T13:27:23.710000Z">
         <magnitude type="ml">1.09</magnitude>
         <depth unit="km">11.64</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/382/payload_text/@decoded/features/75">ci41592288</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/382/payload_text/@decoded/features/100">ci41592288</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/382/payload_text/@decoded/features/75</sourcePath>
-          <sourcePath>/entries/382/payload_json/features/75</sourcePath>
+          <sourcePath>/entries/382/payload_text/@decoded/features/100</sourcePath>
+          <sourcePath>/entries/382/payload_json/features/100</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41592288" snapshotUtc="2026-12-19T23:34:02.244682+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41592288" snapshotUtc="2026-12-20T02:18:16.358213+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="ci41592288" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-20T02:17:28.661535Z" occurredUtc="2026-12-19T13:27:23.710000+00:00">
+            <title>M 1.1 - 6 km SSE of Loma Linda, CA</title>
+            <latitude>33.99733</latitude>
+            <longitude>-117.23533</longitude>
+            <depthKm>11.64</depthKm>
+            <magnitude>1.09</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/ci41592288</providerUrl>
+            <sourcePath>/entries/382/payload_text/@decoded/features/100</sourcePath>
+            <sourcePath>/entries/382/payload_json/features/100</sourcePath>
+          </record>
           <record provider="USGS" eventId="ci41592288" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-19T23:32:54.722025Z" occurredUtc="2026-12-19T13:27:23.710000+00:00">
             <title>M 1.1 - 6 km SSE of Loma Linda, CA</title>
             <latitude>33.99733</latitude>

@@ -35,16 +35,27 @@
       <observation utc="2026-12-19T11:34:04.310000Z">
         <magnitude type="ml">2.57</magnitude>
         <depth unit="km">1.9</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/382/payload_text/@decoded/features/91">ci41592224</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/382/payload_text/@decoded/features/116">ci41592224</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/382/payload_text/@decoded/features/91</sourcePath>
-          <sourcePath>/entries/382/payload_json/features/91</sourcePath>
+          <sourcePath>/entries/382/payload_text/@decoded/features/116</sourcePath>
+          <sourcePath>/entries/382/payload_json/features/116</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41592224" snapshotUtc="2026-12-19T23:34:02.244682+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41592224" snapshotUtc="2026-12-20T02:18:16.358213+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="ci41592224" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-20T02:17:28.661535Z" occurredUtc="2026-12-19T11:34:04.310000+00:00">
+            <title>M 2.6 - 17 km S of Rancho Palos Verdes, CA</title>
+            <latitude>33.59633</latitude>
+            <longitude>-118.36133</longitude>
+            <depthKm>1.9</depthKm>
+            <magnitude>2.57</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/ci41592224</providerUrl>
+            <sourcePath>/entries/382/payload_text/@decoded/features/116</sourcePath>
+            <sourcePath>/entries/382/payload_json/features/116</sourcePath>
+          </record>
           <record provider="USGS" eventId="ci41592224" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-19T23:32:54.722025Z" occurredUtc="2026-12-19T11:34:04.310000+00:00">
             <title>M 2.6 - 17 km S of Rancho Palos Verdes, CA</title>
             <latitude>33.59633</latitude>
