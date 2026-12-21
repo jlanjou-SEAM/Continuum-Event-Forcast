@@ -35,16 +35,27 @@
       <observation utc="2026-12-20T20:42:27.499000Z">
         <magnitude type="mb">4.3</magnitude>
         <depth unit="km">188.006</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/29">us7000u7h9</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/72">us7000u7h9</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/383/payload_text/@decoded/features/29</sourcePath>
-          <sourcePath>/entries/383/payload_json/features/29</sourcePath>
+          <sourcePath>/entries/383/payload_text/@decoded/features/72</sourcePath>
+          <sourcePath>/entries/383/payload_json/features/72</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us7000u7h9" snapshotUtc="2026-12-21T00:59:39.561381+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us7000u7h9" snapshotUtc="2026-12-21T07:02:08.444772+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="us7000u7h9" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-21T06:58:35.626087Z" occurredUtc="2026-12-20T20:42:27.499000+00:00">
+            <title>M 4.3 - 94 km E of Ollagüe, Chile</title>
+            <latitude>-21.2464</latitude>
+            <longitude>-67.3412</longitude>
+            <depthKm>188.006</depthKm>
+            <magnitude>4.3</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7h9</providerUrl>
+            <sourcePath>/entries/383/payload_text/@decoded/features/72</sourcePath>
+            <sourcePath>/entries/383/payload_json/features/72</sourcePath>
+          </record>
           <record provider="USGS" eventId="us7000u7h9" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-21T00:58:55.628747Z" occurredUtc="2026-12-20T20:42:27.499000+00:00">
             <title>M 4.3 - 94 km E of Ollagüe, Chile</title>
             <latitude>-21.2464</latitude>

@@ -35,16 +35,27 @@
       <observation utc="2026-12-20T09:10:31.190000Z">
         <magnitude type="ml">2.7</magnitude>
         <depth unit="km">105.3</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/148">aka2026zcscal</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/192">aka2026zcscal</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/383/payload_text/@decoded/features/148</sourcePath>
-          <sourcePath>/entries/383/payload_json/features/148</sourcePath>
+          <sourcePath>/entries/383/payload_text/@decoded/features/192</sourcePath>
+          <sourcePath>/entries/383/payload_json/features/192</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026zcscal" snapshotUtc="2026-12-21T00:59:39.561381+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026zcscal" snapshotUtc="2026-12-21T07:02:08.444772+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="aka2026zcscal" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-21T06:58:35.626087Z" occurredUtc="2026-12-20T09:10:31.190000+00:00">
+            <title>M 2.7 - 58 km W of Anchor Point, Alaska</title>
+            <latitude>59.798</latitude>
+            <longitude>-152.865</longitude>
+            <depthKm>105.3</depthKm>
+            <magnitude>2.7</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zcscal</providerUrl>
+            <sourcePath>/entries/383/payload_text/@decoded/features/192</sourcePath>
+            <sourcePath>/entries/383/payload_json/features/192</sourcePath>
+          </record>
           <record provider="USGS" eventId="aka2026zcscal" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-21T00:58:55.628747Z" occurredUtc="2026-12-20T09:10:31.190000+00:00">
             <title>M 2.7 - 58 km W of Anchor Point, Alaska</title>
             <latitude>59.798</latitude>

@@ -35,16 +35,27 @@
       <observation utc="2026-12-20T22:33:45.790000Z">
         <magnitude type="mb">4.4</magnitude>
         <depth unit="km">198.638</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/15">us7000u7hy</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/58">us7000u7hy</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/383/payload_text/@decoded/features/15</sourcePath>
-          <sourcePath>/entries/383/payload_json/features/15</sourcePath>
+          <sourcePath>/entries/383/payload_text/@decoded/features/58</sourcePath>
+          <sourcePath>/entries/383/payload_json/features/58</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us7000u7hy" snapshotUtc="2026-12-21T00:59:39.561381+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us7000u7hy" snapshotUtc="2026-12-21T07:02:08.444772+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="us7000u7hy" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-21T06:58:35.626087Z" occurredUtc="2026-12-20T22:33:45.790000+00:00">
+            <title>M 4.4 - Banda Sea</title>
+            <latitude>-6.429</latitude>
+            <longitude>129.1208</longitude>
+            <depthKm>198.638</depthKm>
+            <magnitude>4.4</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7hy</providerUrl>
+            <sourcePath>/entries/383/payload_text/@decoded/features/58</sourcePath>
+            <sourcePath>/entries/383/payload_json/features/58</sourcePath>
+          </record>
           <record provider="USGS" eventId="us7000u7hy" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-21T00:58:55.628747Z" occurredUtc="2026-12-20T22:33:45.790000+00:00">
             <title>M 4.4 - Banda Sea</title>
             <latitude>-6.429</latitude>

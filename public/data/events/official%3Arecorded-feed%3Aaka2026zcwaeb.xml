@@ -35,16 +35,27 @@
       <observation utc="2026-12-20T11:09:23.919000Z">
         <magnitude type="ml">1.7</magnitude>
         <depth unit="km">129.7</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/129">aka2026zcwaeb</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/173">aka2026zcwaeb</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/383/payload_text/@decoded/features/129</sourcePath>
-          <sourcePath>/entries/383/payload_json/features/129</sourcePath>
+          <sourcePath>/entries/383/payload_text/@decoded/features/173</sourcePath>
+          <sourcePath>/entries/383/payload_json/features/173</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026zcwaeb" snapshotUtc="2026-12-21T00:59:39.561381+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026zcwaeb" snapshotUtc="2026-12-21T07:02:08.444772+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="aka2026zcwaeb" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-21T06:58:35.626087Z" occurredUtc="2026-12-20T11:09:23.919000+00:00">
+            <title>M 1.7 - 49 km WNW of Ivanof Bay, Alaska</title>
+            <latitude>56.065</latitude>
+            <longitude>-160.218</longitude>
+            <depthKm>129.7</depthKm>
+            <magnitude>1.7</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zcwaeb</providerUrl>
+            <sourcePath>/entries/383/payload_text/@decoded/features/173</sourcePath>
+            <sourcePath>/entries/383/payload_json/features/173</sourcePath>
+          </record>
           <record provider="USGS" eventId="aka2026zcwaeb" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-21T00:58:55.628747Z" occurredUtc="2026-12-20T11:09:23.919000+00:00">
             <title>M 1.7 - 49 km WNW of Ivanof Bay, Alaska</title>
             <latitude>56.065</latitude>

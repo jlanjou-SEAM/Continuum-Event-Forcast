@@ -1,0 +1,79 @@
+<?xml version='1.0' encoding='utf-8'?>
+<event id="official:recorded-feed:aka2026zeigur" regime="seismic" recordKind="historical-observation" idStatus="provider-identity">
+      <phenomenon>Earthquake</phenomenon>
+      <eventStatus>reported-observation</eventStatus>
+      <localization level="observed-point">
+        <expectation centerRole="epicenter">
+          <region status="unresolved" />
+          <latitude unit="degrees" status="unresolved" />
+          <longitude unit="degrees" status="unresolved" />
+          <radius unit="km" status="unresolved" />
+        </expectation>
+        <eventLocation coordinateRole="epicenter">
+          <region status="unresolved" />
+          <country status="unresolved" />
+          <stateOrProvince status="unresolved" />
+          <cityOrLocality>58 km NW of Eureka Roadhouse, Alaska</cityOrLocality>
+          <latitude>62.338</latitude>
+          <longitude>-147.885</longitude>
+        </eventLocation>
+      </localization>
+      <progression>
+        <state status="unresolved" />
+        <publicRating status="unresolved" />
+        <coherence scale="0-1" status="unresolved" />
+        <reinforcementAcceleration status="unresolved" />
+        <trendDirection status="unresolved" />
+        <pointOfNoReturn status="unresolved" />
+        <history status="unavailable" />
+      </progression>
+      <track status="unresolved">
+        <direction status="unresolved" />
+        <speed status="unresolved" />
+        <observedUtc status="unresolved" />
+      </track>
+      <observation utc="2026-12-21T06:15:31.825000Z">
+        <magnitude type="ml">2.5</magnitude>
+        <depth unit="km">1</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/4">aka2026zeigur</sourceRef>
+        <retainedOccurrenceCount>4</retainedOccurrenceCount>
+        <retainedReferences>
+          <sourcePath>/entries/383/payload_text/@decoded/features/4</sourcePath>
+          <sourcePath>/entries/383/payload_json/features/4</sourcePath>
+          <sourcePath>/entries/384/payload_text/@decoded/features/4</sourcePath>
+          <sourcePath>/entries/384/payload_json/features/4</sourcePath>
+        </retainedReferences>
+      </observation>
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026zeigur" snapshotUtc="2026-12-21T07:02:08.444772+00:00">
+        <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
+        <officialRecords>
+          <record provider="USGS" eventId="aka2026zeigur" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-21T06:58:35.626087Z" occurredUtc="2026-12-21T06:15:31.825000+00:00">
+            <title>M 2.5 - 58 km NW of Eureka Roadhouse, Alaska</title>
+            <latitude>62.338</latitude>
+            <longitude>-147.885</longitude>
+            <depthKm>1</depthKm>
+            <magnitude>2.5</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zeigur</providerUrl>
+            <sourcePath>/entries/383/payload_text/@decoded/features/4</sourcePath>
+            <sourcePath>/entries/383/payload_json/features/4</sourcePath>
+          </record>
+          <record provider="USGS" eventId="aka2026zeigur" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_hour.geojson" capturedUtc="2026-12-21T06:58:35.625859Z" occurredUtc="2026-12-21T06:15:31.825000+00:00">
+            <title>M 2.5 - 58 km NW of Eureka Roadhouse, Alaska</title>
+            <latitude>62.338</latitude>
+            <longitude>-147.885</longitude>
+            <depthKm>1</depthKm>
+            <magnitude>2.5</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zeigur</providerUrl>
+            <sourcePath>/entries/384/payload_text/@decoded/features/4</sourcePath>
+            <sourcePath>/entries/384/payload_json/features/4</sourcePath>
+          </record>
+        </officialRecords>
+        <seamClusters />
+        <matchBasis>No resolved native identity match in this capture</matchBasis>
+        <independence>Native and official sides use the same captured provider evidence; not independent detections.</independence>
+      </clusteredRecord>
+      <lifecycle>official_only</lifecycle>
+    <displayState>past</displayState></event>
+    

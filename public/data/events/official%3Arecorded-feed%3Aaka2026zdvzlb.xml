@@ -35,18 +35,27 @@
       <observation utc="2026-12-21T00:07:12.099000Z">
         <magnitude type="ml">1.2</magnitude>
         <depth unit="km">96</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/4">aka2026zdvzlb</sourceRef>
-        <retainedOccurrenceCount>4</retainedOccurrenceCount>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/47">aka2026zdvzlb</sourceRef>
+        <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/383/payload_text/@decoded/features/4</sourcePath>
-          <sourcePath>/entries/383/payload_json/features/4</sourcePath>
-          <sourcePath>/entries/384/payload_text/@decoded/features/4</sourcePath>
-          <sourcePath>/entries/384/payload_json/features/4</sourcePath>
+          <sourcePath>/entries/383/payload_text/@decoded/features/47</sourcePath>
+          <sourcePath>/entries/383/payload_json/features/47</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026zdvzlb" snapshotUtc="2026-12-21T00:59:39.561381+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026zdvzlb" snapshotUtc="2026-12-21T07:02:08.444772+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="aka2026zdvzlb" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-21T06:58:35.626087Z" occurredUtc="2026-12-21T00:07:12.099000+00:00">
+            <title>M 1.2 - 90 km WNW of Karluk, Alaska</title>
+            <latitude>57.785</latitude>
+            <longitude>-155.916</longitude>
+            <depthKm>96</depthKm>
+            <magnitude>1.2</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zdvzlb</providerUrl>
+            <sourcePath>/entries/383/payload_text/@decoded/features/47</sourcePath>
+            <sourcePath>/entries/383/payload_json/features/47</sourcePath>
+          </record>
           <record provider="USGS" eventId="aka2026zdvzlb" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-21T00:58:55.628747Z" occurredUtc="2026-12-21T00:07:12.099000+00:00">
             <title>M 1.2 - 90 km WNW of Karluk, Alaska</title>
             <latitude>57.785</latitude>

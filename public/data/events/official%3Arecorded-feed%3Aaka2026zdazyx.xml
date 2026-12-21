@@ -35,16 +35,27 @@
       <observation utc="2026-12-20T13:38:06.457000Z">
         <magnitude type="ml">2.5</magnitude>
         <depth unit="km">5</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/92">aka2026zdazyx</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/135">aka2026zdazyx</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/383/payload_text/@decoded/features/92</sourcePath>
-          <sourcePath>/entries/383/payload_json/features/92</sourcePath>
+          <sourcePath>/entries/383/payload_text/@decoded/features/135</sourcePath>
+          <sourcePath>/entries/383/payload_json/features/135</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026zdazyx" snapshotUtc="2026-12-21T00:59:39.561381+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026zdazyx" snapshotUtc="2026-12-21T07:02:08.444772+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="aka2026zdazyx" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-21T06:58:35.626087Z" occurredUtc="2026-12-20T13:38:06.457000+00:00">
+            <title>M 2.5 - 3 km WNW of Willow, Alaska</title>
+            <latitude>61.76</latitude>
+            <longitude>-150.089</longitude>
+            <depthKm>5</depthKm>
+            <magnitude>2.5</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zdazyx</providerUrl>
+            <sourcePath>/entries/383/payload_text/@decoded/features/135</sourcePath>
+            <sourcePath>/entries/383/payload_json/features/135</sourcePath>
+          </record>
           <record provider="USGS" eventId="aka2026zdazyx" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-21T00:58:55.628747Z" occurredUtc="2026-12-20T13:38:06.457000+00:00">
             <title>M 2.5 - 3 km WNW of Willow, Alaska</title>
             <latitude>61.76</latitude>
