@@ -35,16 +35,27 @@
       <observation utc="2026-12-20T18:14:38.176000Z">
         <magnitude type="ml">1.1</magnitude>
         <depth unit="km">4.2</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/92">aka2026zdkfsy</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/180">aka2026zdkfsy</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/383/payload_text/@decoded/features/92</sourcePath>
-          <sourcePath>/entries/383/payload_json/features/92</sourcePath>
+          <sourcePath>/entries/383/payload_text/@decoded/features/180</sourcePath>
+          <sourcePath>/entries/383/payload_json/features/180</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026zdkfsy" snapshotUtc="2026-12-21T07:02:08.444772+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026zdkfsy" snapshotUtc="2026-12-21T16:40:41.936243+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="aka2026zdkfsy" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-21T16:39:55.020674Z" occurredUtc="2026-12-20T18:14:38.176000+00:00">
+            <title>M 1.1 - 83 km NW of Ninilchik, Alaska</title>
+            <latitude>60.493</latitude>
+            <longitude>-152.89</longitude>
+            <depthKm>4.2</depthKm>
+            <magnitude>1.1</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zdkfsy</providerUrl>
+            <sourcePath>/entries/383/payload_text/@decoded/features/180</sourcePath>
+            <sourcePath>/entries/383/payload_json/features/180</sourcePath>
+          </record>
           <record provider="USGS" eventId="aka2026zdkfsy" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-21T06:58:35.626087Z" occurredUtc="2026-12-20T18:14:38.176000+00:00">
             <title>M 1.1 - 83 km NW of Ninilchik, Alaska</title>
             <latitude>60.493</latitude>

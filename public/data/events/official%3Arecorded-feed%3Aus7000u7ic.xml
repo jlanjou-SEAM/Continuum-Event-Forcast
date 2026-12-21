@@ -35,16 +35,27 @@
       <observation utc="2026-12-21T00:06:19.742000Z">
         <magnitude type="mb">4.8</magnitude>
         <depth unit="km">10</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/48">us7000u7ic</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/134">us7000u7ic</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/383/payload_text/@decoded/features/48</sourcePath>
-          <sourcePath>/entries/383/payload_json/features/48</sourcePath>
+          <sourcePath>/entries/383/payload_text/@decoded/features/134</sourcePath>
+          <sourcePath>/entries/383/payload_json/features/134</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us7000u7ic" snapshotUtc="2026-12-21T07:02:08.444772+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us7000u7ic" snapshotUtc="2026-12-21T16:40:41.936243+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="us7000u7ic" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-21T16:39:55.020674Z" occurredUtc="2026-12-21T00:06:19.742000+00:00">
+            <title>M 4.8 - 150 km NW of Puerto Villamil, Ecuador</title>
+            <latitude>-0.0743</latitude>
+            <longitude>-92.0008</longitude>
+            <depthKm>10</depthKm>
+            <magnitude>4.8</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7ic</providerUrl>
+            <sourcePath>/entries/383/payload_text/@decoded/features/134</sourcePath>
+            <sourcePath>/entries/383/payload_json/features/134</sourcePath>
+          </record>
           <record provider="USGS" eventId="us7000u7ic" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-21T06:58:35.626087Z" occurredUtc="2026-12-21T00:06:19.742000+00:00">
             <title>M 4.8 - 150 km NW of Puerto Villamil, Ecuador</title>
             <latitude>-0.0743</latitude>

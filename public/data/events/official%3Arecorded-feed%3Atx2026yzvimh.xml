@@ -1,0 +1,66 @@
+<?xml version='1.0' encoding='utf-8'?>
+<event id="official:recorded-feed:tx2026yzvimh" regime="seismic" recordKind="historical-observation" idStatus="provider-identity">
+      <phenomenon>Earthquake</phenomenon>
+      <eventStatus>reported-observation</eventStatus>
+      <localization level="observed-point">
+        <expectation centerRole="epicenter">
+          <region status="unresolved" />
+          <latitude unit="degrees" status="unresolved" />
+          <longitude unit="degrees" status="unresolved" />
+          <radius unit="km" status="unresolved" />
+        </expectation>
+        <eventLocation coordinateRole="epicenter">
+          <region status="unresolved" />
+          <country status="unresolved" />
+          <stateOrProvince status="unresolved" />
+          <cityOrLocality>5 km SSW of Shiner, Texas</cityOrLocality>
+          <latitude>29.382</latitude>
+          <longitude>-97.2</longitude>
+        </eventLocation>
+      </localization>
+      <progression>
+        <state status="unresolved" />
+        <publicRating status="unresolved" />
+        <coherence scale="0-1" status="unresolved" />
+        <reinforcementAcceleration status="unresolved" />
+        <trendDirection status="unresolved" />
+        <pointOfNoReturn status="unresolved" />
+        <history status="unavailable" />
+      </progression>
+      <track status="unresolved">
+        <direction status="unresolved" />
+        <speed status="unresolved" />
+        <observedUtc status="unresolved" />
+      </track>
+      <observation utc="2026-12-21T00:08:10.573000Z">
+        <magnitude type="ml">1.7</magnitude>
+        <depth unit="km">6.0172</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/132">tx2026yzvimh</sourceRef>
+        <retainedOccurrenceCount>2</retainedOccurrenceCount>
+        <retainedReferences>
+          <sourcePath>/entries/383/payload_text/@decoded/features/132</sourcePath>
+          <sourcePath>/entries/383/payload_json/features/132</sourcePath>
+        </retainedReferences>
+      </observation>
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="tx2026yzvimh" snapshotUtc="2026-12-21T16:40:41.936243+00:00">
+        <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
+        <officialRecords>
+          <record provider="USGS" eventId="tx2026yzvimh" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-21T16:39:55.020674Z" occurredUtc="2026-12-21T00:08:10.573000+00:00">
+            <title>M 1.7 - 5 km SSW of Shiner, Texas</title>
+            <latitude>29.382</latitude>
+            <longitude>-97.2</longitude>
+            <depthKm>6.0172</depthKm>
+            <magnitude>1.7</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/tx2026yzvimh</providerUrl>
+            <sourcePath>/entries/383/payload_text/@decoded/features/132</sourcePath>
+            <sourcePath>/entries/383/payload_json/features/132</sourcePath>
+          </record>
+        </officialRecords>
+        <seamClusters />
+        <matchBasis>No resolved native identity match in this capture</matchBasis>
+        <independence>Native and official sides use the same captured provider evidence; not independent detections.</independence>
+      </clusteredRecord>
+      <lifecycle>official_only</lifecycle>
+    <displayState>past</displayState></event>
+    

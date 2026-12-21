@@ -14,8 +14,8 @@
           <country status="unresolved" />
           <stateOrProvince status="unresolved" />
           <cityOrLocality>4 km W of Lake Elsinore, CA</cityOrLocality>
-          <latitude>33.66717</latitude>
-          <longitude>-117.367</longitude>
+          <latitude>33.669</latitude>
+          <longitude>-117.36867</longitude>
         </eventLocation>
       </localization>
       <progression>
@@ -32,19 +32,30 @@
         <speed status="unresolved" />
         <observedUtc status="unresolved" />
       </track>
-      <observation utc="2026-12-21T01:22:56.770000Z">
+      <observation utc="2026-12-21T01:22:56.730000Z">
         <magnitude type="ml">1.24</magnitude>
-        <depth unit="km">10.11</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/37">ci41592880</sourceRef>
+        <depth unit="km">10.71</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/122">ci41592880</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/383/payload_text/@decoded/features/37</sourcePath>
-          <sourcePath>/entries/383/payload_json/features/37</sourcePath>
+          <sourcePath>/entries/383/payload_text/@decoded/features/122</sourcePath>
+          <sourcePath>/entries/383/payload_json/features/122</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41592880" snapshotUtc="2026-12-21T07:02:08.444772+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41592880" snapshotUtc="2026-12-21T16:40:41.936243+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="ci41592880" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-21T16:39:55.020674Z" occurredUtc="2026-12-21T01:22:56.730000+00:00">
+            <title>M 1.2 - 4 km W of Lake Elsinore, CA</title>
+            <latitude>33.669</latitude>
+            <longitude>-117.36867</longitude>
+            <depthKm>10.71</depthKm>
+            <magnitude>1.24</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/ci41592880</providerUrl>
+            <sourcePath>/entries/383/payload_text/@decoded/features/122</sourcePath>
+            <sourcePath>/entries/383/payload_json/features/122</sourcePath>
+          </record>
           <record provider="USGS" eventId="ci41592880" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-21T06:58:35.626087Z" occurredUtc="2026-12-21T01:22:56.770000+00:00">
             <title>M 1.2 - 4 km W of Lake Elsinore, CA</title>
             <latitude>33.66717</latitude>
