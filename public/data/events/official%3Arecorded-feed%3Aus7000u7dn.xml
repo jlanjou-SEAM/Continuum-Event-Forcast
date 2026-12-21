@@ -35,16 +35,27 @@
       <observation utc="2026-12-20T05:48:14.452000Z">
         <magnitude type="mww">4.9</magnitude>
         <depth unit="km">123.393</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/161">us7000u7dn</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/183">us7000u7dn</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/383/payload_text/@decoded/features/161</sourcePath>
-          <sourcePath>/entries/383/payload_json/features/161</sourcePath>
+          <sourcePath>/entries/383/payload_text/@decoded/features/183</sourcePath>
+          <sourcePath>/entries/383/payload_json/features/183</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us7000u7dn" snapshotUtc="2026-12-20T22:00:19.218343+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us7000u7dn" snapshotUtc="2026-12-21T00:59:39.561381+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="us7000u7dn" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-21T00:58:55.628747Z" occurredUtc="2026-12-20T05:48:14.452000+00:00">
+            <title>M 4.9 - 6 km E of Corinto, Nicaragua</title>
+            <latitude>12.4815</latitude>
+            <longitude>-87.1141</longitude>
+            <depthKm>123.393</depthKm>
+            <magnitude>4.9</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7dn</providerUrl>
+            <sourcePath>/entries/383/payload_text/@decoded/features/183</sourcePath>
+            <sourcePath>/entries/383/payload_json/features/183</sourcePath>
+          </record>
           <record provider="USGS" eventId="us7000u7dn" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-20T21:59:22.038321Z" occurredUtc="2026-12-20T05:48:14.452000+00:00">
             <title>M 4.9 - 6 km E of Corinto, Nicaragua</title>
             <latitude>12.4815</latitude>

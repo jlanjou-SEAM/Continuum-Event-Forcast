@@ -35,18 +35,27 @@
       <observation utc="2026-12-20T21:08:04.764000Z">
         <magnitude type="ml">1.6</magnitude>
         <depth unit="km">136.6</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/4">aka2026zdqacz</sourceRef>
-        <retainedOccurrenceCount>4</retainedOccurrenceCount>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/25">aka2026zdqacz</sourceRef>
+        <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/383/payload_text/@decoded/features/4</sourcePath>
-          <sourcePath>/entries/383/payload_json/features/4</sourcePath>
-          <sourcePath>/entries/384/payload_text/@decoded/features/4</sourcePath>
-          <sourcePath>/entries/384/payload_json/features/4</sourcePath>
+          <sourcePath>/entries/383/payload_text/@decoded/features/25</sourcePath>
+          <sourcePath>/entries/383/payload_json/features/25</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026zdqacz" snapshotUtc="2026-12-20T22:00:19.218343+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026zdqacz" snapshotUtc="2026-12-21T00:59:39.561381+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="aka2026zdqacz" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-21T00:58:55.628747Z" occurredUtc="2026-12-20T21:08:04.764000+00:00">
+            <title>M 1.6 - 38 km ENE of Pedro Bay, Alaska</title>
+            <latitude>59.88</latitude>
+            <longitude>-153.444</longitude>
+            <depthKm>136.6</depthKm>
+            <magnitude>1.6</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zdqacz</providerUrl>
+            <sourcePath>/entries/383/payload_text/@decoded/features/25</sourcePath>
+            <sourcePath>/entries/383/payload_json/features/25</sourcePath>
+          </record>
           <record provider="USGS" eventId="aka2026zdqacz" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-20T21:59:22.038321Z" occurredUtc="2026-12-20T21:08:04.764000+00:00">
             <title>M 1.6 - 38 km ENE of Pedro Bay, Alaska</title>
             <latitude>59.88</latitude>

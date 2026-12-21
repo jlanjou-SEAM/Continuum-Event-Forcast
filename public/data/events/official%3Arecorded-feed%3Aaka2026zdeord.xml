@@ -35,16 +35,27 @@
       <observation utc="2026-12-20T15:25:01.902000Z">
         <magnitude type="ml">2.1</magnitude>
         <depth unit="km">65.2</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/54">aka2026zdeord</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/76">aka2026zdeord</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/383/payload_text/@decoded/features/54</sourcePath>
-          <sourcePath>/entries/383/payload_json/features/54</sourcePath>
+          <sourcePath>/entries/383/payload_text/@decoded/features/76</sourcePath>
+          <sourcePath>/entries/383/payload_json/features/76</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026zdeord" snapshotUtc="2026-12-20T22:00:19.218343+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026zdeord" snapshotUtc="2026-12-21T00:59:39.561381+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="aka2026zdeord" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-21T00:58:55.628747Z" occurredUtc="2026-12-20T15:25:01.902000+00:00">
+            <title>M 2.1 - 52 km SSW of Cantwell, Alaska</title>
+            <latitude>62.936</latitude>
+            <longitude>-149.232</longitude>
+            <depthKm>65.2</depthKm>
+            <magnitude>2.1</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zdeord</providerUrl>
+            <sourcePath>/entries/383/payload_text/@decoded/features/76</sourcePath>
+            <sourcePath>/entries/383/payload_json/features/76</sourcePath>
+          </record>
           <record provider="USGS" eventId="aka2026zdeord" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-20T21:59:22.038321Z" occurredUtc="2026-12-20T15:25:01.902000+00:00">
             <title>M 2.1 - 52 km SSW of Cantwell, Alaska</title>
             <latitude>62.936</latitude>

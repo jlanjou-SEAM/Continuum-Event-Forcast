@@ -35,16 +35,27 @@
       <observation utc="2026-12-20T14:37:03.001000Z">
         <magnitude type="mb">4.6</magnitude>
         <depth unit="km">10</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/61">us7000u7fl</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/83">us7000u7fl</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/383/payload_text/@decoded/features/61</sourcePath>
-          <sourcePath>/entries/383/payload_json/features/61</sourcePath>
+          <sourcePath>/entries/383/payload_text/@decoded/features/83</sourcePath>
+          <sourcePath>/entries/383/payload_json/features/83</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us7000u7fl" snapshotUtc="2026-12-20T22:00:19.218343+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us7000u7fl" snapshotUtc="2026-12-21T00:59:39.561381+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="us7000u7fl" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-21T00:58:55.628747Z" occurredUtc="2026-12-20T14:37:03.001000+00:00">
+            <title>M 4.6 - 117 km SSE of Kūh Sefīd, Iran</title>
+            <latitude>28.2863</latitude>
+            <longitude>57.2327</longitude>
+            <depthKm>10</depthKm>
+            <magnitude>4.6</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7fl</providerUrl>
+            <sourcePath>/entries/383/payload_text/@decoded/features/83</sourcePath>
+            <sourcePath>/entries/383/payload_json/features/83</sourcePath>
+          </record>
           <record provider="USGS" eventId="us7000u7fl" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-20T21:59:22.038321Z" occurredUtc="2026-12-20T14:37:03.001000+00:00">
             <title>M 4.6 - 117 km SSE of Kūh Sefīd, Iran</title>
             <latitude>28.2863</latitude>

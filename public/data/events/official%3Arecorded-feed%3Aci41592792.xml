@@ -35,16 +35,27 @@
       <observation utc="2026-12-20T16:51:47.730000Z">
         <magnitude type="ml">1.54</magnitude>
         <depth unit="km">8</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/38">ci41592792</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/60">ci41592792</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/383/payload_text/@decoded/features/38</sourcePath>
-          <sourcePath>/entries/383/payload_json/features/38</sourcePath>
+          <sourcePath>/entries/383/payload_text/@decoded/features/60</sourcePath>
+          <sourcePath>/entries/383/payload_json/features/60</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41592792" snapshotUtc="2026-12-20T22:00:19.218343+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41592792" snapshotUtc="2026-12-21T00:59:39.561381+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="ci41592792" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-21T00:58:55.628747Z" occurredUtc="2026-12-20T16:51:47.730000+00:00">
+            <title>M 1.5 - 10 km W of Calipatria, CA</title>
+            <latitude>33.13433</latitude>
+            <longitude>-115.61917</longitude>
+            <depthKm>8</depthKm>
+            <magnitude>1.54</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/ci41592792</providerUrl>
+            <sourcePath>/entries/383/payload_text/@decoded/features/60</sourcePath>
+            <sourcePath>/entries/383/payload_json/features/60</sourcePath>
+          </record>
           <record provider="USGS" eventId="ci41592792" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-20T21:59:22.038321Z" occurredUtc="2026-12-20T16:51:47.730000+00:00">
             <title>M 1.5 - 10 km W of Calipatria, CA</title>
             <latitude>33.13433</latitude>
