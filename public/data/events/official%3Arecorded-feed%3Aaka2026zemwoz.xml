@@ -35,16 +35,27 @@
       <observation utc="2026-12-21T08:33:40.689000Z">
         <magnitude type="ml">2</magnitude>
         <depth unit="km">5</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/64">aka2026zemwoz</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/139">aka2026zemwoz</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/383/payload_text/@decoded/features/64</sourcePath>
-          <sourcePath>/entries/383/payload_json/features/64</sourcePath>
+          <sourcePath>/entries/383/payload_text/@decoded/features/139</sourcePath>
+          <sourcePath>/entries/383/payload_json/features/139</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026zemwoz" snapshotUtc="2026-12-21T16:40:41.936243+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026zemwoz" snapshotUtc="2026-12-21T23:17:08.252435+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="aka2026zemwoz" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-21T23:16:17.580793Z" occurredUtc="2026-12-21T08:33:40.689000+00:00">
+            <title>M 2.0 - 30 km NE of Paxson, Alaska</title>
+            <latitude>63.308</latitude>
+            <longitude>-145.239</longitude>
+            <depthKm>5</depthKm>
+            <magnitude>2</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zemwoz</providerUrl>
+            <sourcePath>/entries/383/payload_text/@decoded/features/139</sourcePath>
+            <sourcePath>/entries/383/payload_json/features/139</sourcePath>
+          </record>
           <record provider="USGS" eventId="aka2026zemwoz" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-21T16:39:55.020674Z" occurredUtc="2026-12-21T08:33:40.689000+00:00">
             <title>M 2.0 - 30 km NE of Paxson, Alaska</title>
             <latitude>63.308</latitude>

@@ -35,16 +35,27 @@
       <observation utc="2026-12-21T13:35:09.859000Z">
         <magnitude type="mb">4.2</magnitude>
         <depth unit="km">10</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/23">us7000u7lu</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/96">us7000u7lu</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/383/payload_text/@decoded/features/23</sourcePath>
-          <sourcePath>/entries/383/payload_json/features/23</sourcePath>
+          <sourcePath>/entries/383/payload_text/@decoded/features/96</sourcePath>
+          <sourcePath>/entries/383/payload_json/features/96</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us7000u7lu" snapshotUtc="2026-12-21T16:40:41.936243+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us7000u7lu" snapshotUtc="2026-12-21T23:17:08.252435+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="us7000u7lu" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-21T23:16:17.580793Z" occurredUtc="2026-12-21T13:35:09.859000+00:00">
+            <title>M 4.2 - 56 km WNW of Lebu, Chile</title>
+            <latitude>-37.349</latitude>
+            <longitude>-74.202</longitude>
+            <depthKm>10</depthKm>
+            <magnitude>4.2</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7lu</providerUrl>
+            <sourcePath>/entries/383/payload_text/@decoded/features/96</sourcePath>
+            <sourcePath>/entries/383/payload_json/features/96</sourcePath>
+          </record>
           <record provider="USGS" eventId="us7000u7lu" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-21T16:39:55.020674Z" occurredUtc="2026-12-21T13:35:09.859000+00:00">
             <title>M 4.2 - 56 km WNW of Lebu, Chile</title>
             <latitude>-37.349</latitude>

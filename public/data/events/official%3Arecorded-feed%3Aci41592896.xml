@@ -13,9 +13,9 @@
           <region status="unresolved" />
           <country status="unresolved" />
           <stateOrProvince status="unresolved" />
-          <cityOrLocality>1 km ESE of Santa Fe Springs, CA</cityOrLocality>
-          <latitude>33.94217</latitude>
-          <longitude>-118.07267</longitude>
+          <cityOrLocality>2 km SE of Santa Fe Springs, CA</cityOrLocality>
+          <latitude>33.9375</latitude>
+          <longitude>-118.07017</longitude>
         </eventLocation>
       </localization>
       <progression>
@@ -32,19 +32,30 @@
         <speed status="unresolved" />
         <observedUtc status="unresolved" />
       </track>
-      <observation utc="2026-12-21T03:01:06.590000Z">
-        <magnitude type="ml">1.54</magnitude>
-        <depth unit="km">15.22</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/115">ci41592896</sourceRef>
+      <observation utc="2026-12-21T03:01:06.510000Z">
+        <magnitude type="ml">1.68</magnitude>
+        <depth unit="km">15.73</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/196">ci41592896</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/383/payload_text/@decoded/features/115</sourcePath>
-          <sourcePath>/entries/383/payload_json/features/115</sourcePath>
+          <sourcePath>/entries/383/payload_text/@decoded/features/196</sourcePath>
+          <sourcePath>/entries/383/payload_json/features/196</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41592896" snapshotUtc="2026-12-21T16:40:41.936243+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41592896" snapshotUtc="2026-12-21T23:17:08.252435+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="ci41592896" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-21T23:16:17.580793Z" occurredUtc="2026-12-21T03:01:06.510000+00:00">
+            <title>M 1.7 - 2 km SE of Santa Fe Springs, CA</title>
+            <latitude>33.9375</latitude>
+            <longitude>-118.07017</longitude>
+            <depthKm>15.73</depthKm>
+            <magnitude>1.68</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/ci41592896</providerUrl>
+            <sourcePath>/entries/383/payload_text/@decoded/features/196</sourcePath>
+            <sourcePath>/entries/383/payload_json/features/196</sourcePath>
+          </record>
           <record provider="USGS" eventId="ci41592896" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-21T16:39:55.020674Z" occurredUtc="2026-12-21T03:01:06.590000+00:00">
             <title>M 1.5 - 1 km ESE of Santa Fe Springs, CA</title>
             <latitude>33.94217</latitude>

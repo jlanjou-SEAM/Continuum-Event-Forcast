@@ -35,16 +35,27 @@
       <observation utc="2026-12-20T23:56:11.340000Z">
         <magnitude type="md">2.39</magnitude>
         <depth unit="km">2.69000005722046</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/137">nc75481381</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/222">nc75481381</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/383/payload_text/@decoded/features/137</sourcePath>
-          <sourcePath>/entries/383/payload_json/features/137</sourcePath>
+          <sourcePath>/entries/383/payload_text/@decoded/features/222</sourcePath>
+          <sourcePath>/entries/383/payload_json/features/222</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="nc75481381" snapshotUtc="2026-12-21T16:40:41.936243+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="nc75481381" snapshotUtc="2026-12-21T23:17:08.252435+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="nc75481381" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-21T23:16:17.580793Z" occurredUtc="2026-12-20T23:56:11.340000+00:00">
+            <title>M 2.4 - 13 km SE of Sunol, CA</title>
+            <latitude>37.5241661071777</latitude>
+            <longitude>-121.786003112793</longitude>
+            <depthKm>2.69000005722046</depthKm>
+            <magnitude>2.39</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/nc75481381</providerUrl>
+            <sourcePath>/entries/383/payload_text/@decoded/features/222</sourcePath>
+            <sourcePath>/entries/383/payload_json/features/222</sourcePath>
+          </record>
           <record provider="USGS" eventId="nc75481381" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-21T16:39:55.020674Z" occurredUtc="2026-12-20T23:56:11.340000+00:00">
             <title>M 2.4 - 13 km SE of Sunol, CA</title>
             <latitude>37.5241661071777</latitude>

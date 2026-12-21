@@ -14,8 +14,8 @@
           <country status="unresolved" />
           <stateOrProvince status="unresolved" />
           <cityOrLocality>24 km SE of Campo, CA</cityOrLocality>
-          <latitude>32.44183</latitude>
-          <longitude>-116.30467</longitude>
+          <latitude>32.443</latitude>
+          <longitude>-116.3025</longitude>
         </eventLocation>
       </localization>
       <progression>
@@ -32,19 +32,30 @@
         <speed status="unresolved" />
         <observedUtc status="unresolved" />
       </track>
-      <observation utc="2026-12-21T14:59:58.590000Z">
-        <magnitude type="ml">1.55</magnitude>
-        <depth unit="km">15.71</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/12">ci41593048</sourceRef>
+      <observation utc="2026-12-21T14:59:58.560000Z">
+        <magnitude type="ml">1.47</magnitude>
+        <depth unit="km">16.44</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/84">ci41593048</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/383/payload_text/@decoded/features/12</sourcePath>
-          <sourcePath>/entries/383/payload_json/features/12</sourcePath>
+          <sourcePath>/entries/383/payload_text/@decoded/features/84</sourcePath>
+          <sourcePath>/entries/383/payload_json/features/84</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41593048" snapshotUtc="2026-12-21T16:40:41.936243+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41593048" snapshotUtc="2026-12-21T23:17:08.252435+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="ci41593048" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-21T23:16:17.580793Z" occurredUtc="2026-12-21T14:59:58.560000+00:00">
+            <title>M 1.5 - 24 km SE of Campo, CA</title>
+            <latitude>32.443</latitude>
+            <longitude>-116.3025</longitude>
+            <depthKm>16.44</depthKm>
+            <magnitude>1.47</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/ci41593048</providerUrl>
+            <sourcePath>/entries/383/payload_text/@decoded/features/84</sourcePath>
+            <sourcePath>/entries/383/payload_json/features/84</sourcePath>
+          </record>
           <record provider="USGS" eventId="ci41593048" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-21T16:39:55.020674Z" occurredUtc="2026-12-21T14:59:58.590000+00:00">
             <title>M 1.6 - 24 km SE of Campo, CA</title>
             <latitude>32.44183</latitude>

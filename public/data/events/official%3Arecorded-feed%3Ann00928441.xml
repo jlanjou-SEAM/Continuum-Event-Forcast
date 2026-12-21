@@ -14,8 +14,8 @@
           <country status="unresolved" />
           <stateOrProvince status="unresolved" />
           <cityOrLocality>48 km WSW of Rachel, Nevada</cityOrLocality>
-          <latitude>37.5397</latitude>
-          <longitude>-116.2737</longitude>
+          <latitude>37.5109</latitude>
+          <longitude>-116.2691</longitude>
         </eventLocation>
       </localization>
       <progression>
@@ -32,19 +32,30 @@
         <speed status="unresolved" />
         <observedUtc status="unresolved" />
       </track>
-      <observation utc="2026-12-21T08:42:29.514000Z">
-        <magnitude type="ml">1.84</magnitude>
-        <depth unit="km">0.0256</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/63">nn00928441</sourceRef>
+      <observation utc="2026-12-21T08:42:31.147000Z">
+        <magnitude type="ml">1.72</magnitude>
+        <depth unit="km">9.0296</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/138">nn00928441</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/383/payload_text/@decoded/features/63</sourcePath>
-          <sourcePath>/entries/383/payload_json/features/63</sourcePath>
+          <sourcePath>/entries/383/payload_text/@decoded/features/138</sourcePath>
+          <sourcePath>/entries/383/payload_json/features/138</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="nn00928441" snapshotUtc="2026-12-21T16:40:41.936243+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="nn00928441" snapshotUtc="2026-12-21T23:17:08.252435+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="nn00928441" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-21T23:16:17.580793Z" occurredUtc="2026-12-21T08:42:31.147000+00:00">
+            <title>M 1.7 - 48 km WSW of Rachel, Nevada</title>
+            <latitude>37.5109</latitude>
+            <longitude>-116.2691</longitude>
+            <depthKm>9.0296</depthKm>
+            <magnitude>1.72</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/nn00928441</providerUrl>
+            <sourcePath>/entries/383/payload_text/@decoded/features/138</sourcePath>
+            <sourcePath>/entries/383/payload_json/features/138</sourcePath>
+          </record>
           <record provider="USGS" eventId="nn00928441" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-21T16:39:55.020674Z" occurredUtc="2026-12-21T08:42:29.514000+00:00">
             <title>M 1.8 - 48 km WSW of Rachel, Nevada</title>
             <latitude>37.5397</latitude>

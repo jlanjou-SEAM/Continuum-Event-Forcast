@@ -35,16 +35,27 @@
       <observation utc="2026-12-21T01:49:28.490000Z">
         <magnitude type="ml">2.06</magnitude>
         <depth unit="km">8.72</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/118">uu80168121</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/200">uu80168121</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/383/payload_text/@decoded/features/118</sourcePath>
-          <sourcePath>/entries/383/payload_json/features/118</sourcePath>
+          <sourcePath>/entries/383/payload_text/@decoded/features/200</sourcePath>
+          <sourcePath>/entries/383/payload_json/features/200</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="uu80168121" snapshotUtc="2026-12-21T16:40:41.936243+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="uu80168121" snapshotUtc="2026-12-21T23:17:08.252435+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="uu80168121" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-21T23:16:17.580793Z" occurredUtc="2026-12-21T01:49:28.490000+00:00">
+            <title>M 2.1 - 12 km NE of Hildale, Utah</title>
+            <latitude>37.072</latitude>
+            <longitude>-112.856666666667</longitude>
+            <depthKm>8.72</depthKm>
+            <magnitude>2.06</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/uu80168121</providerUrl>
+            <sourcePath>/entries/383/payload_text/@decoded/features/200</sourcePath>
+            <sourcePath>/entries/383/payload_json/features/200</sourcePath>
+          </record>
           <record provider="USGS" eventId="uu80168121" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-21T16:39:55.020674Z" occurredUtc="2026-12-21T01:49:28.490000+00:00">
             <title>M 2.1 - 12 km NE of Hildale, Utah</title>
             <latitude>37.072</latitude>
@@ -63,4 +74,4 @@
       </clusteredRecord>
       <lifecycle>official_only</lifecycle>
     <displayState>past</displayState></event>
-  
+    

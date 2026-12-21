@@ -14,8 +14,8 @@
           <country status="unresolved" />
           <stateOrProvince status="unresolved" />
           <cityOrLocality>7 km S of Houston, Alaska</cityOrLocality>
-          <latitude>61.562</latitude>
-          <longitude>-149.807</longitude>
+          <latitude>61.563</latitude>
+          <longitude>-149.805</longitude>
         </eventLocation>
       </localization>
       <progression>
@@ -32,19 +32,30 @@
         <speed status="unresolved" />
         <observedUtc status="unresolved" />
       </track>
-      <observation utc="2026-12-21T08:16:51.392000Z">
+      <observation utc="2026-12-21T08:16:51.432000Z">
         <magnitude type="ml">2.8</magnitude>
-        <depth unit="km">58.4</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/66">aka2026zemhzn</sourceRef>
+        <depth unit="km">55.9</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/141">aka2026zemhzn</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/383/payload_text/@decoded/features/66</sourcePath>
-          <sourcePath>/entries/383/payload_json/features/66</sourcePath>
+          <sourcePath>/entries/383/payload_text/@decoded/features/141</sourcePath>
+          <sourcePath>/entries/383/payload_json/features/141</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026zemhzn" snapshotUtc="2026-12-21T16:40:41.936243+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026zemhzn" snapshotUtc="2026-12-21T23:17:08.252435+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="aka2026zemhzn" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-21T23:16:17.580793Z" occurredUtc="2026-12-21T08:16:51.432000+00:00">
+            <title>M 2.8 - 7 km S of Houston, Alaska</title>
+            <latitude>61.563</latitude>
+            <longitude>-149.805</longitude>
+            <depthKm>55.9</depthKm>
+            <magnitude>2.8</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zemhzn</providerUrl>
+            <sourcePath>/entries/383/payload_text/@decoded/features/141</sourcePath>
+            <sourcePath>/entries/383/payload_json/features/141</sourcePath>
+          </record>
           <record provider="USGS" eventId="aka2026zemhzn" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-21T16:39:55.020674Z" occurredUtc="2026-12-21T08:16:51.392000+00:00">
             <title>M 2.8 - 7 km S of Houston, Alaska</title>
             <latitude>61.562</latitude>
