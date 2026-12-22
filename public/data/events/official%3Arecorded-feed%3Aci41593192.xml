@@ -14,8 +14,8 @@
           <country status="unresolved" />
           <stateOrProvince status="unresolved" />
           <cityOrLocality>5 km SSW of Calimesa, CA</cityOrLocality>
-          <latitude>33.9445</latitude>
-          <longitude>-117.06717</longitude>
+          <latitude>33.94367</latitude>
+          <longitude>-117.066</longitude>
         </eventLocation>
       </localization>
       <progression>
@@ -32,19 +32,30 @@
         <speed status="unresolved" />
         <observedUtc status="unresolved" />
       </track>
-      <observation utc="2026-12-22T01:01:46.560000Z">
+      <observation utc="2026-12-22T01:01:46.550000Z">
         <magnitude type="ml">1.05</magnitude>
         <depth unit="km">16.12</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/382/payload_text/@decoded/features/57">ci41593192</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/97">ci41593192</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/382/payload_text/@decoded/features/57</sourcePath>
-          <sourcePath>/entries/382/payload_json/features/57</sourcePath>
+          <sourcePath>/entries/383/payload_text/@decoded/features/97</sourcePath>
+          <sourcePath>/entries/383/payload_json/features/97</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41593192" snapshotUtc="2026-12-22T11:01:46.711360+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41593192" snapshotUtc="2026-12-22T17:57:28.402648+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="ci41593192" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-22T17:56:27.980255Z" occurredUtc="2026-12-22T01:01:46.550000+00:00">
+            <title>M 1.1 - 5 km SSW of Calimesa, CA</title>
+            <latitude>33.94367</latitude>
+            <longitude>-117.066</longitude>
+            <depthKm>16.12</depthKm>
+            <magnitude>1.05</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/ci41593192</providerUrl>
+            <sourcePath>/entries/383/payload_text/@decoded/features/97</sourcePath>
+            <sourcePath>/entries/383/payload_json/features/97</sourcePath>
+          </record>
           <record provider="USGS" eventId="ci41593192" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-22T11:00:46.233561Z" occurredUtc="2026-12-22T01:01:46.560000+00:00">
             <title>M 1.1 - 5 km SSW of Calimesa, CA</title>
             <latitude>33.9445</latitude>

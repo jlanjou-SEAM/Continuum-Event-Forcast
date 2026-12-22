@@ -35,16 +35,27 @@
       <observation utc="2026-12-21T23:58:56.664000Z">
         <magnitude type="ml">1.1</magnitude>
         <depth unit="km">7.9346</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/382/payload_text/@decoded/features/62">tx2026zbqtnx</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/103">tx2026zbqtnx</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/382/payload_text/@decoded/features/62</sourcePath>
-          <sourcePath>/entries/382/payload_json/features/62</sourcePath>
+          <sourcePath>/entries/383/payload_text/@decoded/features/103</sourcePath>
+          <sourcePath>/entries/383/payload_json/features/103</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="tx2026zbqtnx" snapshotUtc="2026-12-22T11:01:46.711360+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="tx2026zbqtnx" snapshotUtc="2026-12-22T17:57:28.402648+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="tx2026zbqtnx" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-22T17:56:27.980255Z" occurredUtc="2026-12-21T23:58:56.664000+00:00">
+            <title>M 1.1 - 13 km W of Forsan, Texas</title>
+            <latitude>32.118</latitude>
+            <longitude>-101.508</longitude>
+            <depthKm>7.9346</depthKm>
+            <magnitude>1.1</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/tx2026zbqtnx</providerUrl>
+            <sourcePath>/entries/383/payload_text/@decoded/features/103</sourcePath>
+            <sourcePath>/entries/383/payload_json/features/103</sourcePath>
+          </record>
           <record provider="USGS" eventId="tx2026zbqtnx" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-22T11:00:46.233561Z" occurredUtc="2026-12-21T23:58:56.664000+00:00">
             <title>M 1.1 - 13 km W of Forsan, Texas</title>
             <latitude>32.118</latitude>

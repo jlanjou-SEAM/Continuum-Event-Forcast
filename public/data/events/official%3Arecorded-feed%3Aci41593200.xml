@@ -14,8 +14,8 @@
           <country status="unresolved" />
           <stateOrProvince status="unresolved" />
           <cityOrLocality>21 km SSW of La Quinta, CA</cityOrLocality>
-          <latitude>33.48767</latitude>
-          <longitude>-116.396</longitude>
+          <latitude>33.48833</latitude>
+          <longitude>-116.393</longitude>
         </eventLocation>
       </localization>
       <progression>
@@ -32,19 +32,30 @@
         <speed status="unresolved" />
         <observedUtc status="unresolved" />
       </track>
-      <observation utc="2026-12-22T06:22:54.360000Z">
+      <observation utc="2026-12-22T06:22:54.340000Z">
         <magnitude type="ml">0.81</magnitude>
-        <depth unit="km">10.94</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/382/payload_text/@decoded/features/25">ci41593200</sourceRef>
+        <depth unit="km">10.73</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/64">ci41593200</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/382/payload_text/@decoded/features/25</sourcePath>
-          <sourcePath>/entries/382/payload_json/features/25</sourcePath>
+          <sourcePath>/entries/383/payload_text/@decoded/features/64</sourcePath>
+          <sourcePath>/entries/383/payload_json/features/64</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41593200" snapshotUtc="2026-12-22T11:01:46.711360+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41593200" snapshotUtc="2026-12-22T17:57:28.402648+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="ci41593200" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-22T17:56:27.980255Z" occurredUtc="2026-12-22T06:22:54.340000+00:00">
+            <title>M 0.8 - 21 km SSW of La Quinta, CA</title>
+            <latitude>33.48833</latitude>
+            <longitude>-116.393</longitude>
+            <depthKm>10.73</depthKm>
+            <magnitude>0.81</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/ci41593200</providerUrl>
+            <sourcePath>/entries/383/payload_text/@decoded/features/64</sourcePath>
+            <sourcePath>/entries/383/payload_json/features/64</sourcePath>
+          </record>
           <record provider="USGS" eventId="ci41593200" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-22T11:00:46.233561Z" occurredUtc="2026-12-22T06:22:54.360000+00:00">
             <title>M 0.8 - 21 km SSW of La Quinta, CA</title>
             <latitude>33.48767</latitude>
