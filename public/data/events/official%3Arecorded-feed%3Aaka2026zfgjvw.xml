@@ -35,16 +35,27 @@
       <observation utc="2026-12-21T18:18:45.994000Z">
         <magnitude type="ml">3.3</magnitude>
         <depth unit="km">23</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/83">aka2026zfgjvw</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/382/payload_text/@decoded/features/128">aka2026zfgjvw</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/383/payload_text/@decoded/features/83</sourcePath>
-          <sourcePath>/entries/383/payload_json/features/83</sourcePath>
+          <sourcePath>/entries/382/payload_text/@decoded/features/128</sourcePath>
+          <sourcePath>/entries/382/payload_json/features/128</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026zfgjvw" snapshotUtc="2026-12-22T03:58:45.881932+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026zfgjvw" snapshotUtc="2026-12-22T11:01:46.711360+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="aka2026zfgjvw" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-22T11:00:46.233561Z" occurredUtc="2026-12-21T18:18:45.994000+00:00">
+            <title>M 3.3 - 122 km SSE of Ugashik, Alaska</title>
+            <latitude>56.55</latitude>
+            <longitude>-156.43</longitude>
+            <depthKm>23</depthKm>
+            <magnitude>3.3</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zfgjvw</providerUrl>
+            <sourcePath>/entries/382/payload_text/@decoded/features/128</sourcePath>
+            <sourcePath>/entries/382/payload_json/features/128</sourcePath>
+          </record>
           <record provider="USGS" eventId="aka2026zfgjvw" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-22T03:57:50.451361Z" occurredUtc="2026-12-21T18:18:45.994000+00:00">
             <title>M 3.3 - 122 km SSE of Ugashik, Alaska</title>
             <latitude>56.55</latitude>

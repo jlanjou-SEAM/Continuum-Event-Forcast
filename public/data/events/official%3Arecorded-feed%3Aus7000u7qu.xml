@@ -35,16 +35,27 @@
       <observation utc="2026-12-21T20:47:04.311000Z">
         <magnitude type="mb">5.5</magnitude>
         <depth unit="km">118.503</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/56">us7000u7qu</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/382/payload_text/@decoded/features/98">us7000u7qu</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/383/payload_text/@decoded/features/56</sourcePath>
-          <sourcePath>/entries/383/payload_json/features/56</sourcePath>
+          <sourcePath>/entries/382/payload_text/@decoded/features/98</sourcePath>
+          <sourcePath>/entries/382/payload_json/features/98</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us7000u7qu" snapshotUtc="2026-12-22T03:58:45.881932+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us7000u7qu" snapshotUtc="2026-12-22T11:01:46.711360+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="us7000u7qu" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-22T11:00:46.233561Z" occurredUtc="2026-12-21T20:47:04.311000+00:00">
+            <title>M 5.5 - 54 km W of Atka, Alaska</title>
+            <latitude>52.2169</latitude>
+            <longitude>-174.9995</longitude>
+            <depthKm>118.503</depthKm>
+            <magnitude>5.5</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7qu</providerUrl>
+            <sourcePath>/entries/382/payload_text/@decoded/features/98</sourcePath>
+            <sourcePath>/entries/382/payload_json/features/98</sourcePath>
+          </record>
           <record provider="USGS" eventId="us7000u7qu" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-22T03:57:50.451361Z" occurredUtc="2026-12-21T20:47:04.311000+00:00">
             <title>M 5.5 - 54 km W of Atka, Alaska</title>
             <latitude>52.2169</latitude>
