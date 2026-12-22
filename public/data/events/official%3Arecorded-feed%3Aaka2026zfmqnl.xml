@@ -35,16 +35,27 @@
       <observation utc="2026-12-21T21:26:20.539000Z">
         <magnitude type="ml">1.7</magnitude>
         <depth unit="km">19</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/19">aka2026zfmqnl</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/48">aka2026zfmqnl</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/383/payload_text/@decoded/features/19</sourcePath>
-          <sourcePath>/entries/383/payload_json/features/19</sourcePath>
+          <sourcePath>/entries/383/payload_text/@decoded/features/48</sourcePath>
+          <sourcePath>/entries/383/payload_json/features/48</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026zfmqnl" snapshotUtc="2026-12-21T23:17:08.252435+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026zfmqnl" snapshotUtc="2026-12-22T03:58:45.881932+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="aka2026zfmqnl" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-22T03:57:50.451361Z" occurredUtc="2026-12-21T21:26:20.539000+00:00">
+            <title>M 1.7 - 40 km NE of Chase, Alaska</title>
+            <latitude>62.681</latitude>
+            <longitude>-149.485</longitude>
+            <depthKm>19</depthKm>
+            <magnitude>1.7</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zfmqnl</providerUrl>
+            <sourcePath>/entries/383/payload_text/@decoded/features/48</sourcePath>
+            <sourcePath>/entries/383/payload_json/features/48</sourcePath>
+          </record>
           <record provider="USGS" eventId="aka2026zfmqnl" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-21T23:16:17.580793Z" occurredUtc="2026-12-21T21:26:20.539000+00:00">
             <title>M 1.7 - 40 km NE of Chase, Alaska</title>
             <latitude>62.681</latitude>

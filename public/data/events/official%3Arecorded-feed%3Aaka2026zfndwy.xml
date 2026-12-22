@@ -35,16 +35,27 @@
       <observation utc="2026-12-21T21:41:42.611000Z">
         <magnitude type="ml">1.5</magnitude>
         <depth unit="km">90.8</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/13">aka2026zfndwy</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/42">aka2026zfndwy</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/383/payload_text/@decoded/features/13</sourcePath>
-          <sourcePath>/entries/383/payload_json/features/13</sourcePath>
+          <sourcePath>/entries/383/payload_text/@decoded/features/42</sourcePath>
+          <sourcePath>/entries/383/payload_json/features/42</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026zfndwy" snapshotUtc="2026-12-21T23:17:08.252435+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026zfndwy" snapshotUtc="2026-12-22T03:58:45.881932+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="aka2026zfndwy" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-22T03:57:50.451361Z" occurredUtc="2026-12-21T21:41:42.611000+00:00">
+            <title>M 1.5 - 47 km W of Salamatof, Alaska</title>
+            <latitude>60.699</latitude>
+            <longitude>-152.169</longitude>
+            <depthKm>90.8</depthKm>
+            <magnitude>1.5</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zfndwy</providerUrl>
+            <sourcePath>/entries/383/payload_text/@decoded/features/42</sourcePath>
+            <sourcePath>/entries/383/payload_json/features/42</sourcePath>
+          </record>
           <record provider="USGS" eventId="aka2026zfndwy" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-21T23:16:17.580793Z" occurredUtc="2026-12-21T21:41:42.611000+00:00">
             <title>M 1.5 - 47 km W of Salamatof, Alaska</title>
             <latitude>60.699</latitude>

@@ -35,16 +35,27 @@
       <observation utc="2026-12-21T06:43:11.830000Z">
         <magnitude type="ml">1.58</magnitude>
         <depth unit="km">17.23</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/162">uw714151082</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/205">uw714151082</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/383/payload_text/@decoded/features/162</sourcePath>
-          <sourcePath>/entries/383/payload_json/features/162</sourcePath>
+          <sourcePath>/entries/383/payload_text/@decoded/features/205</sourcePath>
+          <sourcePath>/entries/383/payload_json/features/205</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="uw714151082" snapshotUtc="2026-12-21T23:17:08.252435+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="uw714151082" snapshotUtc="2026-12-22T03:58:45.881932+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="uw714151082" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-22T03:57:50.451361Z" occurredUtc="2026-12-21T06:43:11.830000+00:00">
+            <title>M 1.6 - 13 km ESE of Ravensdale, Washington</title>
+            <latitude>47.2966666666667</latitude>
+            <longitude>-121.823666666667</longitude>
+            <depthKm>17.23</depthKm>
+            <magnitude>1.58</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/uw714151082</providerUrl>
+            <sourcePath>/entries/383/payload_text/@decoded/features/205</sourcePath>
+            <sourcePath>/entries/383/payload_json/features/205</sourcePath>
+          </record>
           <record provider="USGS" eventId="uw714151082" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-21T23:16:17.580793Z" occurredUtc="2026-12-21T06:43:11.830000+00:00">
             <title>M 1.6 - 13 km ESE of Ravensdale, Washington</title>
             <latitude>47.2966666666667</latitude>
@@ -63,4 +74,4 @@
       </clusteredRecord>
       <lifecycle>official_only</lifecycle>
     <displayState>past</displayState></event>
-  
+    

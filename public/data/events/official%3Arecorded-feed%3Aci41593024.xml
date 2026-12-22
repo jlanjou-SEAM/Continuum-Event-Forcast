@@ -35,16 +35,27 @@
       <observation utc="2026-12-21T11:52:15.650000Z">
         <magnitude type="ml">0.78</magnitude>
         <depth unit="km">15.09</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/112">ci41593024</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/145">ci41593024</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/383/payload_text/@decoded/features/112</sourcePath>
-          <sourcePath>/entries/383/payload_json/features/112</sourcePath>
+          <sourcePath>/entries/383/payload_text/@decoded/features/145</sourcePath>
+          <sourcePath>/entries/383/payload_json/features/145</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41593024" snapshotUtc="2026-12-21T23:17:08.252435+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41593024" snapshotUtc="2026-12-22T03:58:45.881932+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="ci41593024" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-22T03:57:50.451361Z" occurredUtc="2026-12-21T11:52:15.650000+00:00">
+            <title>M 0.8 - 6 km SSE of Banning, CA</title>
+            <latitude>33.877</latitude>
+            <longitude>-116.85167</longitude>
+            <depthKm>15.09</depthKm>
+            <magnitude>0.78</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/ci41593024</providerUrl>
+            <sourcePath>/entries/383/payload_text/@decoded/features/145</sourcePath>
+            <sourcePath>/entries/383/payload_json/features/145</sourcePath>
+          </record>
           <record provider="USGS" eventId="ci41593024" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-21T23:16:17.580793Z" occurredUtc="2026-12-21T11:52:15.650000+00:00">
             <title>M 0.8 - 6 km SSE of Banning, CA</title>
             <latitude>33.877</latitude>

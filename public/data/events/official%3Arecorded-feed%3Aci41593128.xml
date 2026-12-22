@@ -14,8 +14,8 @@
           <country status="unresolved" />
           <stateOrProvince status="unresolved" />
           <cityOrLocality>14 km NE of Thousand Palms, CA</cityOrLocality>
-          <latitude>33.9075</latitude>
-          <longitude>-116.282</longitude>
+          <latitude>33.90583</latitude>
+          <longitude>-116.28233</longitude>
         </eventLocation>
       </localization>
       <progression>
@@ -32,19 +32,30 @@
         <speed status="unresolved" />
         <observedUtc status="unresolved" />
       </track>
-      <observation utc="2026-12-21T20:37:36.780000Z">
-        <magnitude type="ml">1.84</magnitude>
-        <depth unit="km">8.47</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/31">ci41593128</sourceRef>
+      <observation utc="2026-12-21T20:37:36.720000Z">
+        <magnitude type="ml">1.93</magnitude>
+        <depth unit="km">8.37</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/60">ci41593128</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/383/payload_text/@decoded/features/31</sourcePath>
-          <sourcePath>/entries/383/payload_json/features/31</sourcePath>
+          <sourcePath>/entries/383/payload_text/@decoded/features/60</sourcePath>
+          <sourcePath>/entries/383/payload_json/features/60</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41593128" snapshotUtc="2026-12-21T23:17:08.252435+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41593128" snapshotUtc="2026-12-22T03:58:45.881932+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="ci41593128" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-22T03:57:50.451361Z" occurredUtc="2026-12-21T20:37:36.720000+00:00">
+            <title>M 1.9 - 14 km NE of Thousand Palms, CA</title>
+            <latitude>33.90583</latitude>
+            <longitude>-116.28233</longitude>
+            <depthKm>8.37</depthKm>
+            <magnitude>1.93</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/ci41593128</providerUrl>
+            <sourcePath>/entries/383/payload_text/@decoded/features/60</sourcePath>
+            <sourcePath>/entries/383/payload_json/features/60</sourcePath>
+          </record>
           <record provider="USGS" eventId="ci41593128" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-21T23:16:17.580793Z" occurredUtc="2026-12-21T20:37:36.780000+00:00">
             <title>M 1.8 - 14 km NE of Thousand Palms, CA</title>
             <latitude>33.9075</latitude>

@@ -14,8 +14,8 @@
           <country status="unresolved" />
           <stateOrProvince status="unresolved" />
           <cityOrLocality>20 km E of Boron, CA</cityOrLocality>
-          <latitude>35.01233</latitude>
-          <longitude>-117.43383</longitude>
+          <latitude>35.01367</latitude>
+          <longitude>-117.43433</longitude>
         </eventLocation>
       </localization>
       <progression>
@@ -32,19 +32,30 @@
         <speed status="unresolved" />
         <observedUtc status="unresolved" />
       </track>
-      <observation utc="2026-12-21T20:59:35.030000Z">
-        <magnitude type="ml">2.16</magnitude>
-        <depth unit="km">2.06</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/24">ci41593144</sourceRef>
+      <observation utc="2026-12-21T20:59:35.050000Z">
+        <magnitude type="ml">2.33</magnitude>
+        <depth unit="km">3.06</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/53">ci41593144</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/383/payload_text/@decoded/features/24</sourcePath>
-          <sourcePath>/entries/383/payload_json/features/24</sourcePath>
+          <sourcePath>/entries/383/payload_text/@decoded/features/53</sourcePath>
+          <sourcePath>/entries/383/payload_json/features/53</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41593144" snapshotUtc="2026-12-21T23:17:08.252435+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41593144" snapshotUtc="2026-12-22T03:58:45.881932+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="ci41593144" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-22T03:57:50.451361Z" occurredUtc="2026-12-21T20:59:35.050000+00:00">
+            <title>M 2.3 - 20 km E of Boron, CA</title>
+            <latitude>35.01367</latitude>
+            <longitude>-117.43433</longitude>
+            <depthKm>3.06</depthKm>
+            <magnitude>2.33</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/ci41593144</providerUrl>
+            <sourcePath>/entries/383/payload_text/@decoded/features/53</sourcePath>
+            <sourcePath>/entries/383/payload_json/features/53</sourcePath>
+          </record>
           <record provider="USGS" eventId="ci41593144" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-21T23:16:17.580793Z" occurredUtc="2026-12-21T20:59:35.030000+00:00">
             <title>M 2.2 - 20 km E of Boron, CA</title>
             <latitude>35.01233</latitude>

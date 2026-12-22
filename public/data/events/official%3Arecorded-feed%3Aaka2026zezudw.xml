@@ -35,16 +35,27 @@
       <observation utc="2026-12-21T15:00:42.666000Z">
         <magnitude type="ml">1.9</magnitude>
         <depth unit="km">22.1</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/83">aka2026zezudw</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/112">aka2026zezudw</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/383/payload_text/@decoded/features/83</sourcePath>
-          <sourcePath>/entries/383/payload_json/features/83</sourcePath>
+          <sourcePath>/entries/383/payload_text/@decoded/features/112</sourcePath>
+          <sourcePath>/entries/383/payload_json/features/112</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026zezudw" snapshotUtc="2026-12-21T23:17:08.252435+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026zezudw" snapshotUtc="2026-12-22T03:58:45.881932+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="aka2026zezudw" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-22T03:57:50.451361Z" occurredUtc="2026-12-21T15:00:42.666000+00:00">
+            <title>M 1.9 - 8 km SSW of Point Possession, Alaska</title>
+            <latitude>60.852</latitude>
+            <longitude>-150.732</longitude>
+            <depthKm>22.1</depthKm>
+            <magnitude>1.9</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zezudw</providerUrl>
+            <sourcePath>/entries/383/payload_text/@decoded/features/112</sourcePath>
+            <sourcePath>/entries/383/payload_json/features/112</sourcePath>
+          </record>
           <record provider="USGS" eventId="aka2026zezudw" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-21T23:16:17.580793Z" occurredUtc="2026-12-21T15:00:42.666000+00:00">
             <title>M 1.9 - 8 km SSW of Point Possession, Alaska</title>
             <latitude>60.852</latitude>

@@ -35,16 +35,27 @@
       <observation utc="2026-12-21T21:55:33.603000Z">
         <magnitude type="ml">1.6</magnitude>
         <depth unit="km">7.3</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/10">aka2026zfnpwd</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/39">aka2026zfnpwd</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/383/payload_text/@decoded/features/10</sourcePath>
-          <sourcePath>/entries/383/payload_json/features/10</sourcePath>
+          <sourcePath>/entries/383/payload_text/@decoded/features/39</sourcePath>
+          <sourcePath>/entries/383/payload_json/features/39</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026zfnpwd" snapshotUtc="2026-12-21T23:17:08.252435+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026zfnpwd" snapshotUtc="2026-12-22T03:58:45.881932+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="aka2026zfnpwd" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-22T03:57:50.451361Z" occurredUtc="2026-12-21T21:55:33.603000+00:00">
+            <title>M 1.6 - 60 km ESE of Denali Park, Alaska</title>
+            <latitude>63.552</latitude>
+            <longitude>-147.766</longitude>
+            <depthKm>7.3</depthKm>
+            <magnitude>1.6</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zfnpwd</providerUrl>
+            <sourcePath>/entries/383/payload_text/@decoded/features/39</sourcePath>
+            <sourcePath>/entries/383/payload_json/features/39</sourcePath>
+          </record>
           <record provider="USGS" eventId="aka2026zfnpwd" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-21T23:16:17.580793Z" occurredUtc="2026-12-21T21:55:33.603000+00:00">
             <title>M 1.6 - 60 km ESE of Denali Park, Alaska</title>
             <latitude>63.552</latitude>
