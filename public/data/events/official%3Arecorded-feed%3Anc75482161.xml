@@ -1,0 +1,79 @@
+<?xml version='1.0' encoding='utf-8'?>
+<event id="official:recorded-feed:nc75482161" regime="seismic" recordKind="historical-observation" idStatus="provider-identity">
+      <phenomenon>Earthquake</phenomenon>
+      <eventStatus>reported-observation</eventStatus>
+      <localization level="observed-point">
+        <expectation centerRole="epicenter">
+          <region status="unresolved" />
+          <latitude unit="degrees" status="unresolved" />
+          <longitude unit="degrees" status="unresolved" />
+          <radius unit="km" status="unresolved" />
+        </expectation>
+        <eventLocation coordinateRole="epicenter">
+          <region status="unresolved" />
+          <country status="unresolved" />
+          <stateOrProvince status="unresolved" />
+          <cityOrLocality>2 km NE of San Ramon, CA</cityOrLocality>
+          <latitude>37.7934989929199</latitude>
+          <longitude>-121.957168579102</longitude>
+        </eventLocation>
+      </localization>
+      <progression>
+        <state status="unresolved" />
+        <publicRating status="unresolved" />
+        <coherence scale="0-1" status="unresolved" />
+        <reinforcementAcceleration status="unresolved" />
+        <trendDirection status="unresolved" />
+        <pointOfNoReturn status="unresolved" />
+        <history status="unavailable" />
+      </progression>
+      <track status="unresolved">
+        <direction status="unresolved" />
+        <speed status="unresolved" />
+        <observedUtc status="unresolved" />
+      </track>
+      <observation utc="2026-12-22T22:18:57.120000Z">
+        <magnitude type="md">1.33</magnitude>
+        <depth unit="km">6.98000001907349</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/382/payload_text/@decoded/features/5">nc75482161</sourceRef>
+        <retainedOccurrenceCount>4</retainedOccurrenceCount>
+        <retainedReferences>
+          <sourcePath>/entries/382/payload_text/@decoded/features/5</sourcePath>
+          <sourcePath>/entries/382/payload_json/features/5</sourcePath>
+          <sourcePath>/entries/383/payload_text/@decoded/features/5</sourcePath>
+          <sourcePath>/entries/383/payload_json/features/5</sourcePath>
+        </retainedReferences>
+      </observation>
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="nc75482161" snapshotUtc="2026-12-22T22:42:34.588970+00:00">
+        <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
+        <officialRecords>
+          <record provider="USGS" eventId="nc75482161" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-22T22:41:26.741876Z" occurredUtc="2026-12-22T22:18:57.120000+00:00">
+            <title>M 1.3 - 2 km NE of San Ramon, CA</title>
+            <latitude>37.7934989929199</latitude>
+            <longitude>-121.957168579102</longitude>
+            <depthKm>6.98000001907349</depthKm>
+            <magnitude>1.33</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/nc75482161</providerUrl>
+            <sourcePath>/entries/382/payload_text/@decoded/features/5</sourcePath>
+            <sourcePath>/entries/382/payload_json/features/5</sourcePath>
+          </record>
+          <record provider="USGS" eventId="nc75482161" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_hour.geojson" capturedUtc="2026-12-22T22:41:26.741497Z" occurredUtc="2026-12-22T22:18:57.120000+00:00">
+            <title>M 1.3 - 2 km NE of San Ramon, CA</title>
+            <latitude>37.7934989929199</latitude>
+            <longitude>-121.957168579102</longitude>
+            <depthKm>6.98000001907349</depthKm>
+            <magnitude>1.33</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/nc75482161</providerUrl>
+            <sourcePath>/entries/383/payload_text/@decoded/features/5</sourcePath>
+            <sourcePath>/entries/383/payload_json/features/5</sourcePath>
+          </record>
+        </officialRecords>
+        <seamClusters />
+        <matchBasis>No resolved native identity match in this capture</matchBasis>
+        <independence>Native and official sides use the same captured provider evidence; not independent detections.</independence>
+      </clusteredRecord>
+      <lifecycle>official_only</lifecycle>
+    <displayState>past</displayState></event>
+    

@@ -35,16 +35,27 @@
       <observation utc="2026-12-22T02:20:41.181000Z">
         <magnitude type="mb">4.5</magnitude>
         <depth unit="km">32.091</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/84">us7000u7tr</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/382/payload_text/@decoded/features/126">us7000u7tr</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/383/payload_text/@decoded/features/84</sourcePath>
-          <sourcePath>/entries/383/payload_json/features/84</sourcePath>
+          <sourcePath>/entries/382/payload_text/@decoded/features/126</sourcePath>
+          <sourcePath>/entries/382/payload_json/features/126</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us7000u7tr" snapshotUtc="2026-12-22T17:57:28.402648+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us7000u7tr" snapshotUtc="2026-12-22T22:42:34.588970+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="us7000u7tr" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-22T22:41:26.741876Z" occurredUtc="2026-12-22T02:20:41.181000+00:00">
+            <title>M 4.5 - 53 km WSW of Carahue, Chile</title>
+            <latitude>-38.8972</latitude>
+            <longitude>-73.7341</longitude>
+            <depthKm>32.091</depthKm>
+            <magnitude>4.5</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7tr</providerUrl>
+            <sourcePath>/entries/382/payload_text/@decoded/features/126</sourcePath>
+            <sourcePath>/entries/382/payload_json/features/126</sourcePath>
+          </record>
           <record provider="USGS" eventId="us7000u7tr" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-22T17:56:27.980255Z" occurredUtc="2026-12-22T02:20:41.181000+00:00">
             <title>M 4.5 - 53 km WSW of Carahue, Chile</title>
             <latitude>-38.8972</latitude>
