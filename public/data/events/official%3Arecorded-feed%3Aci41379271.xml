@@ -14,8 +14,8 @@
           <country status="unresolved" />
           <stateOrProvince status="unresolved" />
           <cityOrLocality>5 km NNW of Running Springs, CA</cityOrLocality>
-          <latitude>34.24517</latitude>
-          <longitude>-117.13133</longitude>
+          <latitude>34.244</latitude>
+          <longitude>-117.13267</longitude>
         </eventLocation>
       </localization>
       <progression>
@@ -32,19 +32,30 @@
         <speed status="unresolved" />
         <observedUtc status="unresolved" />
       </track>
-      <observation utc="2026-12-23T03:53:01.960000Z">
-        <magnitude type="ml">1.72</magnitude>
-        <depth unit="km">1.17</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/123">ci41379271</sourceRef>
+      <observation utc="2026-12-23T03:53:02.070000Z">
+        <magnitude type="ml">1.77</magnitude>
+        <depth unit="km">2.56</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/382/payload_text/@decoded/features/172">ci41379271</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/383/payload_text/@decoded/features/123</sourcePath>
-          <sourcePath>/entries/383/payload_json/features/123</sourcePath>
+          <sourcePath>/entries/382/payload_text/@decoded/features/172</sourcePath>
+          <sourcePath>/entries/382/payload_json/features/172</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41379271" snapshotUtc="2026-12-23T16:52:30.311580+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41379271" snapshotUtc="2026-12-23T21:41:37.475330+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="ci41379271" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-23T21:40:35.254691Z" occurredUtc="2026-12-23T03:53:02.070000+00:00">
+            <title>M 1.8 - 5 km NNW of Running Springs, CA</title>
+            <latitude>34.244</latitude>
+            <longitude>-117.13267</longitude>
+            <depthKm>2.56</depthKm>
+            <magnitude>1.77</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/ci41379271</providerUrl>
+            <sourcePath>/entries/382/payload_text/@decoded/features/172</sourcePath>
+            <sourcePath>/entries/382/payload_json/features/172</sourcePath>
+          </record>
           <record provider="USGS" eventId="ci41379271" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-23T16:51:21.812284Z" occurredUtc="2026-12-23T03:53:01.960000+00:00">
             <title>M 1.7 - 5 km NNW of Running Springs, CA</title>
             <latitude>34.24517</latitude>

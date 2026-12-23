@@ -13,9 +13,9 @@
           <region status="unresolved" />
           <country status="unresolved" />
           <stateOrProvince status="unresolved" />
-          <cityOrLocality>60 km SSW of Goldfield, Nevada</cityOrLocality>
-          <latitude>37.1722</latitude>
-          <longitude>-117.3707</longitude>
+          <cityOrLocality>61 km SSW of Goldfield, Nevada</cityOrLocality>
+          <latitude>37.1669</latitude>
+          <longitude>-117.3806</longitude>
         </eventLocation>
       </localization>
       <progression>
@@ -32,19 +32,30 @@
         <speed status="unresolved" />
         <observedUtc status="unresolved" />
       </track>
-      <observation utc="2026-12-23T11:18:52.199000Z">
-        <magnitude type="ml">1.52</magnitude>
-        <depth unit="km">3.0166</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/56">nn00928495</sourceRef>
+      <observation utc="2026-12-23T11:18:52.619000Z">
+        <magnitude type="ml">1.59</magnitude>
+        <depth unit="km">11.4036</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/382/payload_text/@decoded/features/103">nn00928495</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/383/payload_text/@decoded/features/56</sourcePath>
-          <sourcePath>/entries/383/payload_json/features/56</sourcePath>
+          <sourcePath>/entries/382/payload_text/@decoded/features/103</sourcePath>
+          <sourcePath>/entries/382/payload_json/features/103</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="nn00928495" snapshotUtc="2026-12-23T16:52:30.311580+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="nn00928495" snapshotUtc="2026-12-23T21:41:37.475330+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="nn00928495" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-23T21:40:35.254691Z" occurredUtc="2026-12-23T11:18:52.619000+00:00">
+            <title>M 1.6 - 61 km SSW of Goldfield, Nevada</title>
+            <latitude>37.1669</latitude>
+            <longitude>-117.3806</longitude>
+            <depthKm>11.4036</depthKm>
+            <magnitude>1.59</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/nn00928495</providerUrl>
+            <sourcePath>/entries/382/payload_text/@decoded/features/103</sourcePath>
+            <sourcePath>/entries/382/payload_json/features/103</sourcePath>
+          </record>
           <record provider="USGS" eventId="nn00928495" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-23T16:51:21.812284Z" occurredUtc="2026-12-23T11:18:52.199000+00:00">
             <title>M 1.5 - 60 km SSW of Goldfield, Nevada</title>
             <latitude>37.1722</latitude>

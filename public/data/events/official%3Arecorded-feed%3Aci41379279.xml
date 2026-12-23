@@ -13,9 +13,9 @@
           <region status="unresolved" />
           <country status="unresolved" />
           <stateOrProvince status="unresolved" />
-          <cityOrLocality>3 km NE of Ojai, CA</cityOrLocality>
-          <latitude>34.47217</latitude>
-          <longitude>-119.22283</longitude>
+          <cityOrLocality>2 km NE of Ojai, CA</cityOrLocality>
+          <latitude>34.46333</latitude>
+          <longitude>-119.224</longitude>
         </eventLocation>
       </localization>
       <progression>
@@ -32,19 +32,30 @@
         <speed status="unresolved" />
         <observedUtc status="unresolved" />
       </track>
-      <observation utc="2026-12-23T04:07:56.820000Z">
-        <magnitude type="ml">1.5</magnitude>
-        <depth unit="km">6.26</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/120">ci41379279</sourceRef>
+      <observation utc="2026-12-23T04:07:56.690000Z">
+        <magnitude type="ml">1.58</magnitude>
+        <depth unit="km">7.25</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/382/payload_text/@decoded/features/169">ci41379279</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/383/payload_text/@decoded/features/120</sourcePath>
-          <sourcePath>/entries/383/payload_json/features/120</sourcePath>
+          <sourcePath>/entries/382/payload_text/@decoded/features/169</sourcePath>
+          <sourcePath>/entries/382/payload_json/features/169</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41379279" snapshotUtc="2026-12-23T16:52:30.311580+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41379279" snapshotUtc="2026-12-23T21:41:37.475330+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="ci41379279" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-23T21:40:35.254691Z" occurredUtc="2026-12-23T04:07:56.690000+00:00">
+            <title>M 1.6 - 2 km NE of Ojai, CA</title>
+            <latitude>34.46333</latitude>
+            <longitude>-119.224</longitude>
+            <depthKm>7.25</depthKm>
+            <magnitude>1.58</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/ci41379279</providerUrl>
+            <sourcePath>/entries/382/payload_text/@decoded/features/169</sourcePath>
+            <sourcePath>/entries/382/payload_json/features/169</sourcePath>
+          </record>
           <record provider="USGS" eventId="ci41379279" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-23T16:51:21.812284Z" occurredUtc="2026-12-23T04:07:56.820000+00:00">
             <title>M 1.5 - 3 km NE of Ojai, CA</title>
             <latitude>34.47217</latitude>

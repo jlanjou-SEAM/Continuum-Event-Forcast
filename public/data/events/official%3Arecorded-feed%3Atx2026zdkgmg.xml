@@ -35,16 +35,27 @@
       <observation utc="2026-12-22T22:51:44.815000Z">
         <magnitude type="ml">1.1</magnitude>
         <depth unit="km">7.4875</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/208">tx2026zdkgmg</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/382/payload_text/@decoded/features/259">tx2026zdkgmg</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/383/payload_text/@decoded/features/208</sourcePath>
-          <sourcePath>/entries/383/payload_json/features/208</sourcePath>
+          <sourcePath>/entries/382/payload_text/@decoded/features/259</sourcePath>
+          <sourcePath>/entries/382/payload_json/features/259</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="tx2026zdkgmg" snapshotUtc="2026-12-23T16:52:30.311580+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="tx2026zdkgmg" snapshotUtc="2026-12-23T21:41:37.475330+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="tx2026zdkgmg" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-23T21:40:35.254691Z" occurredUtc="2026-12-22T22:51:44.815000+00:00">
+            <title>M 1.1 - 17 km SSW of Nixon, Texas</title>
+            <latitude>29.116</latitude>
+            <longitude>-97.809</longitude>
+            <depthKm>7.4875</depthKm>
+            <magnitude>1.1</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/tx2026zdkgmg</providerUrl>
+            <sourcePath>/entries/382/payload_text/@decoded/features/259</sourcePath>
+            <sourcePath>/entries/382/payload_json/features/259</sourcePath>
+          </record>
           <record provider="USGS" eventId="tx2026zdkgmg" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-23T16:51:21.812284Z" occurredUtc="2026-12-22T22:51:44.815000+00:00">
             <title>M 1.1 - 17 km SSW of Nixon, Texas</title>
             <latitude>29.116</latitude>
