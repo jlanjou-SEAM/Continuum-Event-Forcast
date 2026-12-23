@@ -35,16 +35,27 @@
       <observation utc="2026-12-22T15:00:29.682000Z">
         <magnitude type="mb">4.5</magnitude>
         <depth unit="km">68.056</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/113">us7000u7w9</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/382/payload_text/@decoded/features/174">us7000u7w9</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/383/payload_text/@decoded/features/113</sourcePath>
-          <sourcePath>/entries/383/payload_json/features/113</sourcePath>
+          <sourcePath>/entries/382/payload_text/@decoded/features/174</sourcePath>
+          <sourcePath>/entries/382/payload_json/features/174</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us7000u7w9" snapshotUtc="2026-12-23T02:57:29.984258+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us7000u7w9" snapshotUtc="2026-12-23T09:31:08.040524+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="us7000u7w9" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-23T09:30:17.010135Z" occurredUtc="2026-12-22T15:00:29.682000+00:00">
+            <title>M 4.5 - 46 km SW of Kandrian, Papua New Guinea</title>
+            <latitude>-6.5535</latitude>
+            <longitude>149.3026</longitude>
+            <depthKm>68.056</depthKm>
+            <magnitude>4.5</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7w9</providerUrl>
+            <sourcePath>/entries/382/payload_text/@decoded/features/174</sourcePath>
+            <sourcePath>/entries/382/payload_json/features/174</sourcePath>
+          </record>
           <record provider="USGS" eventId="us7000u7w9" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-23T02:56:33.290051Z" occurredUtc="2026-12-22T15:00:29.682000+00:00">
             <title>M 4.5 - 46 km SW of Kandrian, Papua New Guinea</title>
             <latitude>-6.5535</latitude>

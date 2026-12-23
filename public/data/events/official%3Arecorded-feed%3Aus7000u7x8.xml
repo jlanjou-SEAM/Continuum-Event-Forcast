@@ -35,16 +35,27 @@
       <observation utc="2026-12-22T16:37:59.594000Z">
         <magnitude type="mb">4.6</magnitude>
         <depth unit="km">10</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/104">us7000u7x8</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/382/payload_text/@decoded/features/164">us7000u7x8</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/383/payload_text/@decoded/features/104</sourcePath>
-          <sourcePath>/entries/383/payload_json/features/104</sourcePath>
+          <sourcePath>/entries/382/payload_text/@decoded/features/164</sourcePath>
+          <sourcePath>/entries/382/payload_json/features/164</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us7000u7x8" snapshotUtc="2026-12-23T02:57:29.984258+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us7000u7x8" snapshotUtc="2026-12-23T09:31:08.040524+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="us7000u7x8" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-23T09:30:17.010135Z" occurredUtc="2026-12-22T16:37:59.594000+00:00">
+            <title>M 4.6 - Carlsberg Ridge</title>
+            <latitude>-1.3491</latitude>
+            <longitude>67.6018</longitude>
+            <depthKm>10</depthKm>
+            <magnitude>4.6</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7x8</providerUrl>
+            <sourcePath>/entries/382/payload_text/@decoded/features/164</sourcePath>
+            <sourcePath>/entries/382/payload_json/features/164</sourcePath>
+          </record>
           <record provider="USGS" eventId="us7000u7x8" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-23T02:56:33.290051Z" occurredUtc="2026-12-22T16:37:59.594000+00:00">
             <title>M 4.6 - Carlsberg Ridge</title>
             <latitude>-1.3491</latitude>

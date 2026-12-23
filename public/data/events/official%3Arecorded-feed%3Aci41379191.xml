@@ -35,16 +35,27 @@
       <observation utc="2026-12-22T18:57:46.230000Z">
         <magnitude type="ml">1.42</magnitude>
         <depth unit="km">8.52</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/95">ci41379191</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/382/payload_text/@decoded/features/155">ci41379191</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/383/payload_text/@decoded/features/95</sourcePath>
-          <sourcePath>/entries/383/payload_json/features/95</sourcePath>
+          <sourcePath>/entries/382/payload_text/@decoded/features/155</sourcePath>
+          <sourcePath>/entries/382/payload_json/features/155</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41379191" snapshotUtc="2026-12-23T02:57:29.984258+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41379191" snapshotUtc="2026-12-23T09:31:08.040524+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="ci41379191" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-23T09:30:17.010135Z" occurredUtc="2026-12-22T18:57:46.230000+00:00">
+            <title>M 1.4 - 16 km E of Ocotillo, CA</title>
+            <latitude>32.75417</latitude>
+            <longitude>-115.82383</longitude>
+            <depthKm>8.52</depthKm>
+            <magnitude>1.42</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/ci41379191</providerUrl>
+            <sourcePath>/entries/382/payload_text/@decoded/features/155</sourcePath>
+            <sourcePath>/entries/382/payload_json/features/155</sourcePath>
+          </record>
           <record provider="USGS" eventId="ci41379191" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-23T02:56:33.290051Z" occurredUtc="2026-12-22T18:57:46.230000+00:00">
             <title>M 1.4 - 16 km E of Ocotillo, CA</title>
             <latitude>32.75417</latitude>
