@@ -35,16 +35,27 @@
       <observation utc="2026-12-23T03:00:54.310000Z">
         <magnitude type="ml">0.98</magnitude>
         <depth unit="km">7.97</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/382/payload_text/@decoded/features/54">uw714152092</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/137">uw714152092</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/382/payload_text/@decoded/features/54</sourcePath>
-          <sourcePath>/entries/382/payload_json/features/54</sourcePath>
+          <sourcePath>/entries/383/payload_text/@decoded/features/137</sourcePath>
+          <sourcePath>/entries/383/payload_json/features/137</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="uw714152092" snapshotUtc="2026-12-23T09:31:08.040524+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="uw714152092" snapshotUtc="2026-12-23T16:52:30.311580+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="uw714152092" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-23T16:51:21.812284Z" occurredUtc="2026-12-23T03:00:54.310000+00:00">
+            <title>M 1.0 - 4 km SW of Packwood, Washington</title>
+            <latitude>46.582</latitude>
+            <longitude>-121.714833333333</longitude>
+            <depthKm>7.97</depthKm>
+            <magnitude>0.98</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/uw714152092</providerUrl>
+            <sourcePath>/entries/383/payload_text/@decoded/features/137</sourcePath>
+            <sourcePath>/entries/383/payload_json/features/137</sourcePath>
+          </record>
           <record provider="USGS" eventId="uw714152092" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-23T09:30:17.010135Z" occurredUtc="2026-12-23T03:00:54.310000+00:00">
             <title>M 1.0 - 4 km SW of Packwood, Washington</title>
             <latitude>46.582</latitude>
@@ -63,4 +74,4 @@
       </clusteredRecord>
       <lifecycle>official_only</lifecycle>
     <displayState>past</displayState></event>
-  
+    

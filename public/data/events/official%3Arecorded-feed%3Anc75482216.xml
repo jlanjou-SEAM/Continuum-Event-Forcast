@@ -13,9 +13,9 @@
           <region status="unresolved" />
           <country status="unresolved" />
           <stateOrProvince status="unresolved" />
-          <cityOrLocality>3 km NE of San Ramon, CA</cityOrLocality>
-          <latitude>37.7931671142578</latitude>
-          <longitude>-121.953330993652</longitude>
+          <cityOrLocality>2 km ENE of San Ramon, CA</cityOrLocality>
+          <latitude>37.789</latitude>
+          <longitude>-121.960166666667</longitude>
         </eventLocation>
       </localization>
       <progression>
@@ -32,19 +32,30 @@
         <speed status="unresolved" />
         <observedUtc status="unresolved" />
       </track>
-      <observation utc="2026-12-22T23:23:33.440000Z">
+      <observation utc="2026-12-22T23:23:33.530000Z">
         <magnitude type="mw">3.74</magnitude>
-        <depth unit="km">9.14000034332275</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/382/payload_text/@decoded/features/119">nc75482216</sourceRef>
+        <depth unit="km">9.39</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/204">nc75482216</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/382/payload_text/@decoded/features/119</sourcePath>
-          <sourcePath>/entries/382/payload_json/features/119</sourcePath>
+          <sourcePath>/entries/383/payload_text/@decoded/features/204</sourcePath>
+          <sourcePath>/entries/383/payload_json/features/204</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="nc75482216" snapshotUtc="2026-12-23T09:31:08.040524+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="nc75482216" snapshotUtc="2026-12-23T16:52:30.311580+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="nc75482216" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-23T16:51:21.812284Z" occurredUtc="2026-12-22T23:23:33.530000+00:00">
+            <title>M 3.7 - 2 km ENE of San Ramon, CA</title>
+            <latitude>37.789</latitude>
+            <longitude>-121.960166666667</longitude>
+            <depthKm>9.39</depthKm>
+            <magnitude>3.74</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/nc75482216</providerUrl>
+            <sourcePath>/entries/383/payload_text/@decoded/features/204</sourcePath>
+            <sourcePath>/entries/383/payload_json/features/204</sourcePath>
+          </record>
           <record provider="USGS" eventId="nc75482216" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-23T09:30:17.010135Z" occurredUtc="2026-12-22T23:23:33.440000+00:00">
             <title>M 3.7 - 3 km NE of San Ramon, CA</title>
             <latitude>37.7931671142578</latitude>
