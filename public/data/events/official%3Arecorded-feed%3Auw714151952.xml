@@ -35,16 +35,27 @@
       <observation utc="2026-12-22T11:42:25.750000Z">
         <magnitude type="ml">0.94</magnitude>
         <depth unit="km">5.55</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/382/payload_text/@decoded/features/65">uw714151952</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/136">uw714151952</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/382/payload_text/@decoded/features/65</sourcePath>
-          <sourcePath>/entries/382/payload_json/features/65</sourcePath>
+          <sourcePath>/entries/383/payload_text/@decoded/features/136</sourcePath>
+          <sourcePath>/entries/383/payload_json/features/136</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="uw714151952" snapshotUtc="2026-12-22T22:42:34.588970+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="uw714151952" snapshotUtc="2026-12-23T02:57:29.984258+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="uw714151952" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-23T02:56:33.290051Z" occurredUtc="2026-12-22T11:42:25.750000+00:00">
+            <title>M 0.9 - 7 km NNE of Waterville, Washington</title>
+            <latitude>47.7108333333333</latitude>
+            <longitude>-120.034</longitude>
+            <depthKm>5.55</depthKm>
+            <magnitude>0.94</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/uw714151952</providerUrl>
+            <sourcePath>/entries/383/payload_text/@decoded/features/136</sourcePath>
+            <sourcePath>/entries/383/payload_json/features/136</sourcePath>
+          </record>
           <record provider="USGS" eventId="uw714151952" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-22T22:41:26.741876Z" occurredUtc="2026-12-22T11:42:25.750000+00:00">
             <title>M 0.9 - 7 km NNE of Waterville, Washington</title>
             <latitude>47.7108333333333</latitude>
@@ -63,4 +74,4 @@
       </clusteredRecord>
       <lifecycle>official_only</lifecycle>
     <displayState>past</displayState></event>
-  
+    

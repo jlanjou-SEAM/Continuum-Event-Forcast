@@ -35,18 +35,27 @@
       <observation utc="2026-12-22T22:32:50.807000Z">
         <magnitude type="ml">2.3</magnitude>
         <depth unit="km">19.4</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/382/payload_text/@decoded/features/0">aka2026zhkwsz</sourceRef>
-        <retainedOccurrenceCount>4</retainedOccurrenceCount>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/63">aka2026zhkwsz</sourceRef>
+        <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/382/payload_text/@decoded/features/0</sourcePath>
-          <sourcePath>/entries/382/payload_json/features/0</sourcePath>
-          <sourcePath>/entries/383/payload_text/@decoded/features/0</sourcePath>
-          <sourcePath>/entries/383/payload_json/features/0</sourcePath>
+          <sourcePath>/entries/383/payload_text/@decoded/features/63</sourcePath>
+          <sourcePath>/entries/383/payload_json/features/63</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026zhkwsz" snapshotUtc="2026-12-22T22:42:34.588970+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026zhkwsz" snapshotUtc="2026-12-23T02:57:29.984258+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="aka2026zhkwsz" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-23T02:56:33.290051Z" occurredUtc="2026-12-22T22:32:50.807000+00:00">
+            <title>M 2.3 - 48 km NNW of Valdez, Alaska</title>
+            <latitude>61.533</latitude>
+            <longitude>-146.702</longitude>
+            <depthKm>19.4</depthKm>
+            <magnitude>2.3</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zhkwsz</providerUrl>
+            <sourcePath>/entries/383/payload_text/@decoded/features/63</sourcePath>
+            <sourcePath>/entries/383/payload_json/features/63</sourcePath>
+          </record>
           <record provider="USGS" eventId="aka2026zhkwsz" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-22T22:41:26.741876Z" occurredUtc="2026-12-22T22:32:50.807000+00:00">
             <title>M 2.3 - 48 km NNW of Valdez, Alaska</title>
             <latitude>61.533</latitude>
@@ -84,7 +93,7 @@
             <member nativeEventId="SEAM — Systemic Empirical Atomic Mode — Systemic Empirical Atomic Mode-921fcabd77f0b02f8e40e467" sourceFile="seismic/2026/12/22/USGS-EQ-ALL-DAY/20261222T224126.741876Z_7baf41f1db79eb9b.geojson" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-22T22:41:26.741876Z" />
           </cluster>
         </seamClusters>
-        <matchBasis>Exact source-file lineage and first-feature coordinates</matchBasis>
+        <matchBasis>No resolved native identity match in this capture</matchBasis>
         <independence>Native and official sides use the same captured provider evidence; not independent detections.</independence>
       </clusteredRecord>
       <lifecycle>official_only</lifecycle>

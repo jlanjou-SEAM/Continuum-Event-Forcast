@@ -35,16 +35,27 @@
       <observation utc="2026-12-22T09:30:13.456000Z">
         <magnitude type="mb">5</magnitude>
         <depth unit="km">30.82</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/382/payload_text/@decoded/features/82">us7000u7v7</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/153">us7000u7v7</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/382/payload_text/@decoded/features/82</sourcePath>
-          <sourcePath>/entries/382/payload_json/features/82</sourcePath>
+          <sourcePath>/entries/383/payload_text/@decoded/features/153</sourcePath>
+          <sourcePath>/entries/383/payload_json/features/153</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us7000u7v7" snapshotUtc="2026-12-22T22:42:34.588970+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us7000u7v7" snapshotUtc="2026-12-23T02:57:29.984258+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="us7000u7v7" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-23T02:56:33.290051Z" occurredUtc="2026-12-22T09:30:13.456000+00:00">
+            <title>M 5.0 - 111 km SW of Bandar Lampung, Indonesia</title>
+            <latitude>-6.0516</latitude>
+            <longitude>104.4741</longitude>
+            <depthKm>30.82</depthKm>
+            <magnitude>5</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7v7</providerUrl>
+            <sourcePath>/entries/383/payload_text/@decoded/features/153</sourcePath>
+            <sourcePath>/entries/383/payload_json/features/153</sourcePath>
+          </record>
           <record provider="USGS" eventId="us7000u7v7" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-22T22:41:26.741876Z" occurredUtc="2026-12-22T09:30:13.456000+00:00">
             <title>M 5.0 - 111 km SW of Bandar Lampung, Indonesia</title>
             <latitude>-6.0516</latitude>
