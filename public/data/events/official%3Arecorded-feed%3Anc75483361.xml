@@ -1,0 +1,92 @@
+<?xml version='1.0' encoding='utf-8'?>
+<event id="official:recorded-feed:nc75483361" regime="seismic" recordKind="historical-observation" idStatus="provider-identity">
+      <phenomenon>Earthquake</phenomenon>
+      <eventStatus>reported-observation</eventStatus>
+      <localization level="observed-point">
+        <expectation centerRole="epicenter">
+          <region status="unresolved" />
+          <latitude unit="degrees" status="unresolved" />
+          <longitude unit="degrees" status="unresolved" />
+          <radius unit="km" status="unresolved" />
+        </expectation>
+        <eventLocation coordinateRole="epicenter">
+          <region status="unresolved" />
+          <country status="unresolved" />
+          <stateOrProvince status="unresolved" />
+          <cityOrLocality>6 km WNW of Cobb, CA</cityOrLocality>
+          <latitude>38.8376655578613</latitude>
+          <longitude>-122.785331726074</longitude>
+        </eventLocation>
+      </localization>
+      <progression>
+        <state status="unresolved" />
+        <publicRating status="unresolved" />
+        <coherence scale="0-1" status="unresolved" />
+        <reinforcementAcceleration status="unresolved" />
+        <trendDirection status="unresolved" />
+        <pointOfNoReturn status="unresolved" />
+        <history status="unavailable" />
+      </progression>
+      <track status="unresolved">
+        <direction status="unresolved" />
+        <speed status="unresolved" />
+        <observedUtc status="unresolved" />
+      </track>
+      <observation utc="2026-12-24T07:59:24.970000Z">
+        <magnitude type="md">0.36</magnitude>
+        <depth unit="km">1.89999997615814</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/382/payload_text/@decoded/features/0">nc75483361</sourceRef>
+        <retainedOccurrenceCount>4</retainedOccurrenceCount>
+        <retainedReferences>
+          <sourcePath>/entries/382/payload_text/@decoded/features/0</sourcePath>
+          <sourcePath>/entries/382/payload_json/features/0</sourcePath>
+          <sourcePath>/entries/383/payload_text/@decoded/features/0</sourcePath>
+          <sourcePath>/entries/383/payload_json/features/0</sourcePath>
+        </retainedReferences>
+      </observation>
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="nc75483361" snapshotUtc="2026-12-24T08:05:23.041615+00:00">
+        <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
+        <officialRecords>
+          <record provider="USGS" eventId="nc75483361" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-24T08:04:44.033810Z" occurredUtc="2026-12-24T07:59:24.970000+00:00">
+            <title>M 0.4 - 6 km WNW of Cobb, CA</title>
+            <latitude>38.8376655578613</latitude>
+            <longitude>-122.785331726074</longitude>
+            <depthKm>1.89999997615814</depthKm>
+            <magnitude>0.36</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/nc75483361</providerUrl>
+            <sourcePath>/entries/382/payload_text/@decoded/features/0</sourcePath>
+            <sourcePath>/entries/382/payload_json/features/0</sourcePath>
+          </record>
+          <record provider="USGS" eventId="nc75483361" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_hour.geojson" capturedUtc="2026-12-24T08:04:44.033566Z" occurredUtc="2026-12-24T07:59:24.970000+00:00">
+            <title>M 0.4 - 6 km WNW of Cobb, CA</title>
+            <latitude>38.8376655578613</latitude>
+            <longitude>-122.785331726074</longitude>
+            <depthKm>1.89999997615814</depthKm>
+            <magnitude>0.36</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/nc75483361</providerUrl>
+            <sourcePath>/entries/383/payload_text/@decoded/features/0</sourcePath>
+            <sourcePath>/entries/383/payload_json/features/0</sourcePath>
+          </record>
+        </officialRecords>
+        <seamClusters>
+          <cluster id="CLUSTER-000047" snapshotUtc="2026-12-24T08:05:23.041615+00:00" nativeMemberCount="2" linkedMemberCount="2">
+            <state>FOLLOW</state>
+            <coherence>0.7086</coherence>
+            <latitude>38.837666</latitude>
+            <longitude>-122.785332</longitude>
+            <firstCapturedUtc>2026-12-24T08:04:44.033566+00:00</firstCapturedUtc>
+            <lastCapturedUtc>2026-12-24T08:04:44.033810+00:00</lastCapturedUtc>
+            <magnitude status="unresolved" />
+            <depthKm status="unresolved" />
+            <member nativeEventId="SEAM — Systemic Empirical Atomic Mode — Systemic Empirical Atomic Mode-eda583511ff17873a90e93d8" sourceFile="seismic/2026/12/24/USGS-EQ-ALL-HOUR/20261224T080444.033566Z_ae6e0979bc840912.geojson" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_hour.geojson" capturedUtc="2026-12-24T08:04:44.033566Z" />
+            <member nativeEventId="SEAM — Systemic Empirical Atomic Mode — Systemic Empirical Atomic Mode-0d2abfac245683fca225ea2a" sourceFile="seismic/2026/12/24/USGS-EQ-ALL-DAY/20261224T080444.033810Z_1f538f689e4f3d64.geojson" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-24T08:04:44.033810Z" />
+          </cluster>
+        </seamClusters>
+        <matchBasis>Exact source-file lineage and first-feature coordinates</matchBasis>
+        <independence>Native and official sides use the same captured provider evidence; not independent detections.</independence>
+      </clusteredRecord>
+      <lifecycle>official_only</lifecycle>
+    <displayState>past</displayState></event>
+    

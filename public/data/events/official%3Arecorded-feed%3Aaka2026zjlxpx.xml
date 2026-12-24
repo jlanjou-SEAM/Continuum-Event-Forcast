@@ -35,18 +35,27 @@
       <observation utc="2026-12-24T01:03:04.350000Z">
         <magnitude type="ml">2.8</magnitude>
         <depth unit="km">5</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/5">aka2026zjlxpx</sourceRef>
-        <retainedOccurrenceCount>4</retainedOccurrenceCount>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/382/payload_text/@decoded/features/56">aka2026zjlxpx</sourceRef>
+        <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/383/payload_text/@decoded/features/5</sourcePath>
-          <sourcePath>/entries/383/payload_json/features/5</sourcePath>
-          <sourcePath>/entries/384/payload_text/@decoded/features/5</sourcePath>
-          <sourcePath>/entries/384/payload_json/features/5</sourcePath>
+          <sourcePath>/entries/382/payload_text/@decoded/features/56</sourcePath>
+          <sourcePath>/entries/382/payload_json/features/56</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026zjlxpx" snapshotUtc="2026-12-24T01:57:01.824059+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026zjlxpx" snapshotUtc="2026-12-24T08:05:23.041615+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="aka2026zjlxpx" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-24T08:04:44.033810Z" occurredUtc="2026-12-24T01:03:04.350000+00:00">
+            <title>M 2.8 - 134 km SSE of Perryville, Alaska</title>
+            <latitude>54.9</latitude>
+            <longitude>-157.969</longitude>
+            <depthKm>5</depthKm>
+            <magnitude>2.8</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zjlxpx</providerUrl>
+            <sourcePath>/entries/382/payload_text/@decoded/features/56</sourcePath>
+            <sourcePath>/entries/382/payload_json/features/56</sourcePath>
+          </record>
           <record provider="USGS" eventId="aka2026zjlxpx" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-24T01:55:57.649935Z" occurredUtc="2026-12-24T01:03:04.350000+00:00">
             <title>M 2.8 - 134 km SSE of Perryville, Alaska</title>
             <latitude>54.9</latitude>

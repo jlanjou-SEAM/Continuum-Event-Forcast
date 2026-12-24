@@ -35,16 +35,27 @@
       <observation utc="2026-12-23T21:58:43.146000Z">
         <magnitude type="mb">4.8</magnitude>
         <depth unit="km">10</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/42">us7000u87a</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/382/payload_text/@decoded/features/93">us7000u87a</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/383/payload_text/@decoded/features/42</sourcePath>
-          <sourcePath>/entries/383/payload_json/features/42</sourcePath>
+          <sourcePath>/entries/382/payload_text/@decoded/features/93</sourcePath>
+          <sourcePath>/entries/382/payload_json/features/93</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us7000u87a" snapshotUtc="2026-12-24T01:57:01.824059+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us7000u87a" snapshotUtc="2026-12-24T08:05:23.041615+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="us7000u87a" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-24T08:04:44.033810Z" occurredUtc="2026-12-23T21:58:43.146000+00:00">
+            <title>M 4.8 - Kermadec Islands, New Zealand</title>
+            <latitude>-30.1154</latitude>
+            <longitude>-178.4209</longitude>
+            <depthKm>10</depthKm>
+            <magnitude>4.8</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/us7000u87a</providerUrl>
+            <sourcePath>/entries/382/payload_text/@decoded/features/93</sourcePath>
+            <sourcePath>/entries/382/payload_json/features/93</sourcePath>
+          </record>
           <record provider="USGS" eventId="us7000u87a" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-24T01:55:57.649935Z" occurredUtc="2026-12-23T21:58:43.146000+00:00">
             <title>M 4.8 - Kermadec Islands, New Zealand</title>
             <latitude>-30.1154</latitude>

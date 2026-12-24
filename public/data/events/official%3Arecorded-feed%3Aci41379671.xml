@@ -35,16 +35,27 @@
       <observation utc="2026-12-24T00:28:55.180000Z">
         <magnitude type="ml">0.92</magnitude>
         <depth unit="km">10.85</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/12">ci41379671</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/382/payload_text/@decoded/features/63">ci41379671</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/383/payload_text/@decoded/features/12</sourcePath>
-          <sourcePath>/entries/383/payload_json/features/12</sourcePath>
+          <sourcePath>/entries/382/payload_text/@decoded/features/63</sourcePath>
+          <sourcePath>/entries/382/payload_json/features/63</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41379671" snapshotUtc="2026-12-24T01:57:01.824059+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41379671" snapshotUtc="2026-12-24T08:05:23.041615+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="ci41379671" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-24T08:04:44.033810Z" occurredUtc="2026-12-24T00:28:55.180000+00:00">
+            <title>M 0.9 - 8 km SSE of Redlands, CA</title>
+            <latitude>33.98733</latitude>
+            <longitude>-117.1555</longitude>
+            <depthKm>10.85</depthKm>
+            <magnitude>0.92</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/ci41379671</providerUrl>
+            <sourcePath>/entries/382/payload_text/@decoded/features/63</sourcePath>
+            <sourcePath>/entries/382/payload_json/features/63</sourcePath>
+          </record>
           <record provider="USGS" eventId="ci41379671" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-24T01:55:57.649935Z" occurredUtc="2026-12-24T00:28:55.180000+00:00">
             <title>M 0.9 - 8 km SSE of Redlands, CA</title>
             <latitude>33.98733</latitude>

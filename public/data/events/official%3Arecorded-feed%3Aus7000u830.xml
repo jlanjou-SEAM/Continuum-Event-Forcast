@@ -35,16 +35,27 @@
       <observation utc="2026-12-23T13:36:43.256000Z">
         <magnitude type="mb">4.3</magnitude>
         <depth unit="km">10</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/121">us7000u830</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/382/payload_text/@decoded/features/176">us7000u830</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/383/payload_text/@decoded/features/121</sourcePath>
-          <sourcePath>/entries/383/payload_json/features/121</sourcePath>
+          <sourcePath>/entries/382/payload_text/@decoded/features/176</sourcePath>
+          <sourcePath>/entries/382/payload_json/features/176</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us7000u830" snapshotUtc="2026-12-24T01:57:01.824059+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us7000u830" snapshotUtc="2026-12-24T08:05:23.041615+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="us7000u830" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-24T08:04:44.033810Z" occurredUtc="2026-12-23T13:36:43.256000+00:00">
+            <title>M 4.3 - Revilla Gigedo Islands region</title>
+            <latitude>19.567</latitude>
+            <longitude>-109.1358</longitude>
+            <depthKm>10</depthKm>
+            <magnitude>4.3</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/us7000u830</providerUrl>
+            <sourcePath>/entries/382/payload_text/@decoded/features/176</sourcePath>
+            <sourcePath>/entries/382/payload_json/features/176</sourcePath>
+          </record>
           <record provider="USGS" eventId="us7000u830" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-24T01:55:57.649935Z" occurredUtc="2026-12-23T13:36:43.256000+00:00">
             <title>M 4.3 - Revilla Gigedo Islands region</title>
             <latitude>19.567</latitude>

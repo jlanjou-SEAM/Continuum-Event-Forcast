@@ -35,18 +35,27 @@
       <observation utc="2026-12-24T00:57:29.976000Z">
         <magnitude type="ml">2.2</magnitude>
         <depth unit="km">99.6</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/8">aka2026zjlssl</sourceRef>
-        <retainedOccurrenceCount>4</retainedOccurrenceCount>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/382/payload_text/@decoded/features/59">aka2026zjlssl</sourceRef>
+        <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/383/payload_text/@decoded/features/8</sourcePath>
-          <sourcePath>/entries/383/payload_json/features/8</sourcePath>
-          <sourcePath>/entries/384/payload_text/@decoded/features/8</sourcePath>
-          <sourcePath>/entries/384/payload_json/features/8</sourcePath>
+          <sourcePath>/entries/382/payload_text/@decoded/features/59</sourcePath>
+          <sourcePath>/entries/382/payload_json/features/59</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026zjlssl" snapshotUtc="2026-12-24T01:57:01.824059+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026zjlssl" snapshotUtc="2026-12-24T08:05:23.041615+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="aka2026zjlssl" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-24T08:04:44.033810Z" occurredUtc="2026-12-24T00:57:29.976000+00:00">
+            <title>M 2.2 - 49 km WNW of Ninilchik, Alaska</title>
+            <latitude>60.157</latitude>
+            <longitude>-152.541</longitude>
+            <depthKm>99.6</depthKm>
+            <magnitude>2.2</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zjlssl</providerUrl>
+            <sourcePath>/entries/382/payload_text/@decoded/features/59</sourcePath>
+            <sourcePath>/entries/382/payload_json/features/59</sourcePath>
+          </record>
           <record provider="USGS" eventId="aka2026zjlssl" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-24T01:55:57.649935Z" occurredUtc="2026-12-24T00:57:29.976000+00:00">
             <title>M 2.2 - 49 km WNW of Ninilchik, Alaska</title>
             <latitude>60.157</latitude>
