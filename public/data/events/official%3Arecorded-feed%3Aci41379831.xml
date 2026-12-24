@@ -35,18 +35,27 @@
       <observation utc="2026-12-24T15:29:38.510000Z">
         <magnitude type="ml">1.13</magnitude>
         <depth unit="km">6.06</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/0">ci41379831</sourceRef>
-        <retainedOccurrenceCount>4</retainedOccurrenceCount>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/378/payload_text/@decoded/features/51">ci41379831</sourceRef>
+        <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/383/payload_text/@decoded/features/0</sourcePath>
-          <sourcePath>/entries/383/payload_json/features/0</sourcePath>
-          <sourcePath>/entries/384/payload_text/@decoded/features/0</sourcePath>
-          <sourcePath>/entries/384/payload_json/features/0</sourcePath>
+          <sourcePath>/entries/378/payload_text/@decoded/features/51</sourcePath>
+          <sourcePath>/entries/378/payload_json/features/51</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41379831" snapshotUtc="2026-12-24T15:39:33.517670+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41379831" snapshotUtc="2026-12-24T20:52:43.319858+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="ci41379831" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-24T20:51:39.574416Z" occurredUtc="2026-12-24T15:29:38.510000+00:00">
+            <title>M 1.1 - 4 km ENE of Lake Arrowhead, CA</title>
+            <latitude>34.25717</latitude>
+            <longitude>-117.15033</longitude>
+            <depthKm>6.06</depthKm>
+            <magnitude>1.13</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/ci41379831</providerUrl>
+            <sourcePath>/entries/378/payload_text/@decoded/features/51</sourcePath>
+            <sourcePath>/entries/378/payload_json/features/51</sourcePath>
+          </record>
           <record provider="USGS" eventId="ci41379831" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-24T15:38:47.555772Z" occurredUtc="2026-12-24T15:29:38.510000+00:00">
             <title>M 1.1 - 4 km ENE of Lake Arrowhead, CA</title>
             <latitude>34.25717</latitude>
@@ -84,7 +93,7 @@
             <member nativeEventId="SEAM — Systemic Empirical Atomic Mode — Systemic Empirical Atomic Mode-af55c72a132f723bd075eaf0" sourceFile="seismic/2026/12/24/USGS-EQ-ALL-DAY/20261224T153847.555772Z_4ea01d811a9b7b5f.geojson" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-24T15:38:47.555772Z" />
           </cluster>
         </seamClusters>
-        <matchBasis>Exact source-file lineage and first-feature coordinates</matchBasis>
+        <matchBasis>No resolved native identity match in this capture</matchBasis>
         <independence>Native and official sides use the same captured provider evidence; not independent detections.</independence>
       </clusteredRecord>
       <lifecycle>official_only</lifecycle>

@@ -13,9 +13,9 @@
           <region status="unresolved" />
           <country status="unresolved" />
           <stateOrProvince status="unresolved" />
-          <cityOrLocality>7 km NNE of Waterville, Washington</cityOrLocality>
-          <latitude>47.7099990844727</latitude>
-          <longitude>-120.041831970215</longitude>
+          <cityOrLocality>6 km NNE of Waterville, Washington</cityOrLocality>
+          <latitude>47.7065</latitude>
+          <longitude>-120.0465</longitude>
         </eventLocation>
       </localization>
       <progression>
@@ -32,19 +32,30 @@
         <speed status="unresolved" />
         <observedUtc status="unresolved" />
       </track>
-      <observation utc="2026-12-24T05:27:08.230000Z">
-        <magnitude type="ml">1.96153748035431</magnitude>
-        <depth unit="km">-0.579999983310699</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/100">uw714152951</sourceRef>
+      <observation utc="2026-12-24T05:27:08.190000Z">
+        <magnitude type="ml">1.55</magnitude>
+        <depth unit="km">3.65</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/378/payload_text/@decoded/features/156">uw714152951</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/383/payload_text/@decoded/features/100</sourcePath>
-          <sourcePath>/entries/383/payload_json/features/100</sourcePath>
+          <sourcePath>/entries/378/payload_text/@decoded/features/156</sourcePath>
+          <sourcePath>/entries/378/payload_json/features/156</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="uw714152951" snapshotUtc="2026-12-24T15:39:33.517670+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="uw714152951" snapshotUtc="2026-12-24T20:52:43.319858+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="uw714152951" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-24T20:51:39.574416Z" occurredUtc="2026-12-24T05:27:08.190000+00:00">
+            <title>M 1.6 - 6 km NNE of Waterville, Washington</title>
+            <latitude>47.7065</latitude>
+            <longitude>-120.0465</longitude>
+            <depthKm>3.65</depthKm>
+            <magnitude>1.55</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/uw714152951</providerUrl>
+            <sourcePath>/entries/378/payload_text/@decoded/features/156</sourcePath>
+            <sourcePath>/entries/378/payload_json/features/156</sourcePath>
+          </record>
           <record provider="USGS" eventId="uw714152951" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-24T15:38:47.555772Z" occurredUtc="2026-12-24T05:27:08.230000+00:00">
             <title>M 2.0 - 7 km NNE of Waterville, Washington</title>
             <latitude>47.7099990844727</latitude>

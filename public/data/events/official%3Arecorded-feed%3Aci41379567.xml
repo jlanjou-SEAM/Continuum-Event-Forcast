@@ -35,16 +35,27 @@
       <observation utc="2026-12-23T21:44:18.260000Z">
         <magnitude type="ml">0.96</magnitude>
         <depth unit="km">5.29</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/175">ci41379567</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/378/payload_text/@decoded/features/235">ci41379567</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/383/payload_text/@decoded/features/175</sourcePath>
-          <sourcePath>/entries/383/payload_json/features/175</sourcePath>
+          <sourcePath>/entries/378/payload_text/@decoded/features/235</sourcePath>
+          <sourcePath>/entries/378/payload_json/features/235</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41379567" snapshotUtc="2026-12-24T15:39:33.517670+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41379567" snapshotUtc="2026-12-24T20:52:43.319858+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="ci41379567" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-24T20:51:39.574416Z" occurredUtc="2026-12-23T21:44:18.260000+00:00">
+            <title>M 1.0 - 8 km N of Rancho Cucamonga, CA</title>
+            <latitude>34.19517</latitude>
+            <longitude>-117.59183</longitude>
+            <depthKm>5.29</depthKm>
+            <magnitude>0.96</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/ci41379567</providerUrl>
+            <sourcePath>/entries/378/payload_text/@decoded/features/235</sourcePath>
+            <sourcePath>/entries/378/payload_json/features/235</sourcePath>
+          </record>
           <record provider="USGS" eventId="ci41379567" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-24T15:38:47.555772Z" occurredUtc="2026-12-23T21:44:18.260000+00:00">
             <title>M 1.0 - 8 km N of Rancho Cucamonga, CA</title>
             <latitude>34.19517</latitude>
