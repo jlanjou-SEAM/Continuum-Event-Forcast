@@ -13,9 +13,9 @@
           <region status="unresolved" />
           <country status="unresolved" />
           <stateOrProvince status="unresolved" />
-          <cityOrLocality>19 km ESE of Little Lake, CA</cityOrLocality>
-          <latitude>35.87283</latitude>
-          <longitude>-117.71683</longitude>
+          <cityOrLocality>18 km ESE of Little Lake, CA</cityOrLocality>
+          <latitude>35.876</latitude>
+          <longitude>-117.71917</longitude>
         </eventLocation>
       </localization>
       <progression>
@@ -32,19 +32,30 @@
         <speed status="unresolved" />
         <observedUtc status="unresolved" />
       </track>
-      <observation utc="2026-12-23T15:28:21.440000Z">
+      <observation utc="2026-12-23T15:28:21.200000Z">
         <magnitude type="ml">0.71</magnitude>
-        <depth unit="km">8.29</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/382/payload_text/@decoded/features/57">ci41379407</sourceRef>
+        <depth unit="km">10.34</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/108">ci41379407</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/382/payload_text/@decoded/features/57</sourcePath>
-          <sourcePath>/entries/382/payload_json/features/57</sourcePath>
+          <sourcePath>/entries/383/payload_text/@decoded/features/108</sourcePath>
+          <sourcePath>/entries/383/payload_json/features/108</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41379407" snapshotUtc="2026-12-23T21:41:37.475330+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41379407" snapshotUtc="2026-12-24T01:57:01.824059+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="ci41379407" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-24T01:55:57.649935Z" occurredUtc="2026-12-23T15:28:21.200000+00:00">
+            <title>M 0.7 - 18 km ESE of Little Lake, CA</title>
+            <latitude>35.876</latitude>
+            <longitude>-117.71917</longitude>
+            <depthKm>10.34</depthKm>
+            <magnitude>0.71</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/ci41379407</providerUrl>
+            <sourcePath>/entries/383/payload_text/@decoded/features/108</sourcePath>
+            <sourcePath>/entries/383/payload_json/features/108</sourcePath>
+          </record>
           <record provider="USGS" eventId="ci41379407" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-23T21:40:35.254691Z" occurredUtc="2026-12-23T15:28:21.440000+00:00">
             <title>M 0.7 - 19 km ESE of Little Lake, CA</title>
             <latitude>35.87283</latitude>
