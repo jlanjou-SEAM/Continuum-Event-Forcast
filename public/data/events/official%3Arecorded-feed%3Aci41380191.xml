@@ -1,0 +1,102 @@
+<?xml version='1.0' encoding='utf-8'?>
+<event id="official:recorded-feed:ci41380191" regime="seismic" recordKind="historical-observation" idStatus="provider-identity">
+      <phenomenon>Earthquake</phenomenon>
+      <eventStatus>reported-observation</eventStatus>
+      <localization level="observed-point">
+        <expectation centerRole="epicenter">
+          <region status="unresolved" />
+          <latitude unit="degrees" status="unresolved" />
+          <longitude unit="degrees" status="unresolved" />
+          <radius unit="km" status="unresolved" />
+        </expectation>
+        <eventLocation coordinateRole="epicenter">
+          <region status="unresolved" />
+          <country status="unresolved" />
+          <stateOrProvince status="unresolved" />
+          <cityOrLocality>10 km NNE of Indio, CA</cityOrLocality>
+          <latitude>33.79867</latitude>
+          <longitude>-116.16933</longitude>
+        </eventLocation>
+      </localization>
+      <progression>
+        <state status="unresolved" />
+        <publicRating status="unresolved" />
+        <coherence scale="0-1" status="unresolved" />
+        <reinforcementAcceleration status="unresolved" />
+        <trendDirection status="unresolved" />
+        <pointOfNoReturn status="unresolved" />
+        <history status="unavailable" />
+      </progression>
+      <track status="unresolved">
+        <direction status="unresolved" />
+        <speed status="unresolved" />
+        <observedUtc status="unresolved" />
+      </track>
+      <observation utc="2026-12-25T14:48:56.060000Z">
+        <magnitude type="ml">1.37</magnitude>
+        <depth unit="km">6.94</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/0">ci41380191</sourceRef>
+        <retainedOccurrenceCount>4</retainedOccurrenceCount>
+        <retainedReferences>
+          <sourcePath>/entries/383/payload_text/@decoded/features/0</sourcePath>
+          <sourcePath>/entries/383/payload_json/features/0</sourcePath>
+          <sourcePath>/entries/384/payload_text/@decoded/features/0</sourcePath>
+          <sourcePath>/entries/384/payload_json/features/0</sourcePath>
+        </retainedReferences>
+      </observation>
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41380191" snapshotUtc="2026-12-25T14:54:26.226521+00:00">
+        <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
+        <officialRecords>
+          <record provider="USGS" eventId="ci41380191" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-25T14:53:23.277593Z" occurredUtc="2026-12-25T14:48:56.060000+00:00">
+            <title>M 1.4 - 10 km NNE of Indio, CA</title>
+            <latitude>33.79867</latitude>
+            <longitude>-116.16933</longitude>
+            <depthKm>6.94</depthKm>
+            <magnitude>1.37</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/ci41380191</providerUrl>
+            <sourcePath>/entries/383/payload_text/@decoded/features/0</sourcePath>
+            <sourcePath>/entries/383/payload_json/features/0</sourcePath>
+          </record>
+          <record provider="USGS" eventId="ci41380191" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_hour.geojson" capturedUtc="2026-12-25T14:53:23.277481Z" occurredUtc="2026-12-25T14:48:56.010000+00:00">
+            <title>M 1.3 - 9 km NNE of Indio, CA</title>
+            <latitude>33.794</latitude>
+            <longitude>-116.1675</longitude>
+            <depthKm>7.03</depthKm>
+            <magnitude>1.27</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/ci41380191</providerUrl>
+            <sourcePath>/entries/384/payload_text/@decoded/features/0</sourcePath>
+            <sourcePath>/entries/384/payload_json/features/0</sourcePath>
+          </record>
+        </officialRecords>
+        <seamClusters>
+          <cluster id="CLUSTER-000045" snapshotUtc="2026-12-25T14:54:26.226521+00:00" nativeMemberCount="1" linkedMemberCount="1">
+            <state>FOLLOW</state>
+            <coherence>0.6981</coherence>
+            <latitude>33.794</latitude>
+            <longitude>-116.1675</longitude>
+            <firstCapturedUtc>2026-12-25T14:53:23.277481+00:00</firstCapturedUtc>
+            <lastCapturedUtc>2026-12-25T14:53:23.277481+00:00</lastCapturedUtc>
+            <magnitude status="unresolved" />
+            <depthKm status="unresolved" />
+            <member nativeEventId="SEAM — Systemic Empirical Atomic Mode — Systemic Empirical Atomic Mode-18c0f56e3f93e7068d1e2f15" sourceFile="seismic/2026/12/25/USGS-EQ-ALL-HOUR/20261225T145323.277481Z_cbf35fb1fd3b33aa.geojson" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_hour.geojson" capturedUtc="2026-12-25T14:53:23.277481Z" />
+          </cluster>
+          <cluster id="CLUSTER-000046" snapshotUtc="2026-12-25T14:54:26.226521+00:00" nativeMemberCount="1" linkedMemberCount="1">
+            <state>FOLLOW</state>
+            <coherence>0.6981</coherence>
+            <latitude>33.79867</latitude>
+            <longitude>-116.16933</longitude>
+            <firstCapturedUtc>2026-12-25T14:53:23.277593+00:00</firstCapturedUtc>
+            <lastCapturedUtc>2026-12-25T14:53:23.277593+00:00</lastCapturedUtc>
+            <magnitude status="unresolved" />
+            <depthKm status="unresolved" />
+            <member nativeEventId="SEAM — Systemic Empirical Atomic Mode — Systemic Empirical Atomic Mode-94ea01d5ab6cb1676788a275" sourceFile="seismic/2026/12/25/USGS-EQ-ALL-DAY/20261225T145323.277593Z_dad1286e8edf86e6.geojson" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-25T14:53:23.277593Z" />
+          </cluster>
+        </seamClusters>
+        <matchBasis>Exact source-file lineage and first-feature coordinates</matchBasis>
+        <independence>Native and official sides use the same captured provider evidence; not independent detections.</independence>
+      </clusteredRecord>
+      <lifecycle>official_only</lifecycle>
+    <displayState>past</displayState></event>
+    

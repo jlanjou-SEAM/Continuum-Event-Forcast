@@ -35,18 +35,27 @@
       <observation utc="2026-12-25T07:12:20.770000Z">
         <magnitude type="ml">4</magnitude>
         <depth unit="km">105.6</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/382/payload_text/@decoded/features/0">aka2026zlughb</sourceRef>
-        <retainedOccurrenceCount>4</retainedOccurrenceCount>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/72">aka2026zlughb</sourceRef>
+        <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/382/payload_text/@decoded/features/0</sourcePath>
-          <sourcePath>/entries/382/payload_json/features/0</sourcePath>
-          <sourcePath>/entries/383/payload_text/@decoded/features/0</sourcePath>
-          <sourcePath>/entries/383/payload_json/features/0</sourcePath>
+          <sourcePath>/entries/383/payload_text/@decoded/features/72</sourcePath>
+          <sourcePath>/entries/383/payload_json/features/72</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026zlughb" snapshotUtc="2026-12-25T07:18:57.893393+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026zlughb" snapshotUtc="2026-12-25T14:54:26.226521+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="aka2026zlughb" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-25T14:53:23.277593Z" occurredUtc="2026-12-25T07:12:20.770000+00:00">
+            <title>M 4.0 - 41 km W of Anchor Point, Alaska</title>
+            <latitude>59.808</latitude>
+            <longitude>-152.574</longitude>
+            <depthKm>105.6</depthKm>
+            <magnitude>4</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zlughb</providerUrl>
+            <sourcePath>/entries/383/payload_text/@decoded/features/72</sourcePath>
+            <sourcePath>/entries/383/payload_json/features/72</sourcePath>
+          </record>
           <record provider="USGS" eventId="aka2026zlughb" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-25T07:18:16.311786Z" occurredUtc="2026-12-25T07:12:20.770000+00:00">
             <title>M 4.0 - 41 km W of Anchor Point, Alaska</title>
             <latitude>59.808</latitude>
@@ -84,7 +93,7 @@
             <member nativeEventId="SEAM — Systemic Empirical Atomic Mode — Systemic Empirical Atomic Mode-b334ca4e963c3fa8f2e78199" sourceFile="seismic/2026/12/25/USGS-EQ-ALL-DAY/20261225T071816.311786Z_f014fdeec2c57c1b.geojson" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-25T07:18:16.311786Z" />
           </cluster>
         </seamClusters>
-        <matchBasis>Exact source-file lineage and first-feature coordinates</matchBasis>
+        <matchBasis>No resolved native identity match in this capture</matchBasis>
         <independence>Native and official sides use the same captured provider evidence; not independent detections.</independence>
       </clusteredRecord>
       <lifecycle>official_only</lifecycle>
