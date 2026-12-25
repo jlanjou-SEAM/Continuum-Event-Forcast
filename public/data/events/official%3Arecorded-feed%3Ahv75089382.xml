@@ -1,0 +1,92 @@
+<?xml version='1.0' encoding='utf-8'?>
+<event id="official:recorded-feed:hv75089382" regime="seismic" recordKind="historical-observation" idStatus="provider-identity">
+      <phenomenon>Earthquake</phenomenon>
+      <eventStatus>reported-observation</eventStatus>
+      <localization level="observed-point">
+        <expectation centerRole="epicenter">
+          <region status="unresolved" />
+          <latitude unit="degrees" status="unresolved" />
+          <longitude unit="degrees" status="unresolved" />
+          <radius unit="km" status="unresolved" />
+        </expectation>
+        <eventLocation coordinateRole="epicenter">
+          <region status="unresolved" />
+          <country status="unresolved" />
+          <stateOrProvince status="unresolved" />
+          <cityOrLocality>9 km ENE of Honaunau-Napoopoo, Hawaii</cityOrLocality>
+          <latitude>19.4818325042725</latitude>
+          <longitude>-155.780670166016</longitude>
+        </eventLocation>
+      </localization>
+      <progression>
+        <state status="unresolved" />
+        <publicRating status="unresolved" />
+        <coherence scale="0-1" status="unresolved" />
+        <reinforcementAcceleration status="unresolved" />
+        <trendDirection status="unresolved" />
+        <pointOfNoReturn status="unresolved" />
+        <history status="unavailable" />
+      </progression>
+      <track status="unresolved">
+        <direction status="unresolved" />
+        <speed status="unresolved" />
+        <observedUtc status="unresolved" />
+      </track>
+      <observation utc="2026-12-25T19:59:57.530000Z">
+        <magnitude type="ml">2.52</magnitude>
+        <depth unit="km">-2.42000007629395</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/382/payload_text/@decoded/features/0">hv75089382</sourceRef>
+        <retainedOccurrenceCount>4</retainedOccurrenceCount>
+        <retainedReferences>
+          <sourcePath>/entries/382/payload_text/@decoded/features/0</sourcePath>
+          <sourcePath>/entries/382/payload_json/features/0</sourcePath>
+          <sourcePath>/entries/383/payload_text/@decoded/features/0</sourcePath>
+          <sourcePath>/entries/383/payload_json/features/0</sourcePath>
+        </retainedReferences>
+      </observation>
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="hv75089382" snapshotUtc="2026-12-25T20:19:19.199073+00:00">
+        <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
+        <officialRecords>
+          <record provider="USGS" eventId="hv75089382" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-25T20:18:16.278757Z" occurredUtc="2026-12-25T19:59:57.530000+00:00">
+            <title>M 2.5 - 9 km ENE of Honaunau-Napoopoo, Hawaii</title>
+            <latitude>19.4818325042725</latitude>
+            <longitude>-155.780670166016</longitude>
+            <depthKm>-2.42000007629395</depthKm>
+            <magnitude>2.52</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/hv75089382</providerUrl>
+            <sourcePath>/entries/382/payload_text/@decoded/features/0</sourcePath>
+            <sourcePath>/entries/382/payload_json/features/0</sourcePath>
+          </record>
+          <record provider="USGS" eventId="hv75089382" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_hour.geojson" capturedUtc="2026-12-25T20:18:16.278524Z" occurredUtc="2026-12-25T19:59:57.530000+00:00">
+            <title>M 2.5 - 9 km ENE of Honaunau-Napoopoo, Hawaii</title>
+            <latitude>19.4818325042725</latitude>
+            <longitude>-155.780670166016</longitude>
+            <depthKm>-2.42000007629395</depthKm>
+            <magnitude>2.52</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/hv75089382</providerUrl>
+            <sourcePath>/entries/383/payload_text/@decoded/features/0</sourcePath>
+            <sourcePath>/entries/383/payload_json/features/0</sourcePath>
+          </record>
+        </officialRecords>
+        <seamClusters>
+          <cluster id="CLUSTER-000045" snapshotUtc="2026-12-25T20:19:19.199073+00:00" nativeMemberCount="2" linkedMemberCount="2">
+            <state>FOLLOW</state>
+            <coherence>0.7086</coherence>
+            <latitude>19.481833</latitude>
+            <longitude>-155.78067</longitude>
+            <firstCapturedUtc>2026-12-25T20:18:16.278524+00:00</firstCapturedUtc>
+            <lastCapturedUtc>2026-12-25T20:18:16.278757+00:00</lastCapturedUtc>
+            <magnitude status="unresolved" />
+            <depthKm status="unresolved" />
+            <member nativeEventId="SEAM — Systemic Empirical Atomic Mode — Systemic Empirical Atomic Mode-b2e4703a72bae46c03ed053f" sourceFile="seismic/2026/12/25/USGS-EQ-ALL-HOUR/20261225T201816.278524Z_719e815e3e5cec6c.geojson" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_hour.geojson" capturedUtc="2026-12-25T20:18:16.278524Z" />
+            <member nativeEventId="SEAM — Systemic Empirical Atomic Mode — Systemic Empirical Atomic Mode-d48786cc05da49f7f9711833" sourceFile="seismic/2026/12/25/USGS-EQ-ALL-DAY/20261225T201816.278757Z_5fdd759e9129eee5.geojson" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-25T20:18:16.278757Z" />
+          </cluster>
+        </seamClusters>
+        <matchBasis>Exact source-file lineage and first-feature coordinates</matchBasis>
+        <independence>Native and official sides use the same captured provider evidence; not independent detections.</independence>
+      </clusteredRecord>
+      <lifecycle>official_only</lifecycle>
+    <displayState>past</displayState></event>
+    

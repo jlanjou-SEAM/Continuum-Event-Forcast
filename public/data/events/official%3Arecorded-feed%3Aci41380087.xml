@@ -13,9 +13,9 @@
           <region status="unresolved" />
           <country status="unresolved" />
           <stateOrProvince status="unresolved" />
-          <cityOrLocality>9 km NNE of Beaumont, CA</cityOrLocality>
-          <latitude>34.00733</latitude>
-          <longitude>-116.94967</longitude>
+          <cityOrLocality>9 km ESE of Yucaipa, CA</cityOrLocality>
+          <latitude>34.01</latitude>
+          <longitude>-116.9495</longitude>
         </eventLocation>
       </localization>
       <progression>
@@ -32,19 +32,30 @@
         <speed status="unresolved" />
         <observedUtc status="unresolved" />
       </track>
-      <observation utc="2026-12-25T07:09:44.520000Z">
+      <observation utc="2026-12-25T07:09:44.450000Z">
         <magnitude type="ml">0.7</magnitude>
-        <depth unit="km">8.15</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/73">ci41380087</sourceRef>
+        <depth unit="km">9.13</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/382/payload_text/@decoded/features/139">ci41380087</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/383/payload_text/@decoded/features/73</sourcePath>
-          <sourcePath>/entries/383/payload_json/features/73</sourcePath>
+          <sourcePath>/entries/382/payload_text/@decoded/features/139</sourcePath>
+          <sourcePath>/entries/382/payload_json/features/139</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41380087" snapshotUtc="2026-12-25T14:54:26.226521+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41380087" snapshotUtc="2026-12-25T20:19:19.199073+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="ci41380087" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-25T20:18:16.278757Z" occurredUtc="2026-12-25T07:09:44.450000+00:00">
+            <title>M 0.7 - 9 km ESE of Yucaipa, CA</title>
+            <latitude>34.01</latitude>
+            <longitude>-116.9495</longitude>
+            <depthKm>9.13</depthKm>
+            <magnitude>0.7</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/ci41380087</providerUrl>
+            <sourcePath>/entries/382/payload_text/@decoded/features/139</sourcePath>
+            <sourcePath>/entries/382/payload_json/features/139</sourcePath>
+          </record>
           <record provider="USGS" eventId="ci41380087" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-25T14:53:23.277593Z" occurredUtc="2026-12-25T07:09:44.520000+00:00">
             <title>M 0.7 - 9 km NNE of Beaumont, CA</title>
             <latitude>34.00733</latitude>

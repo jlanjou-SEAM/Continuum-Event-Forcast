@@ -35,16 +35,27 @@
       <observation utc="2026-12-24T22:53:02.240000Z">
         <magnitude type="ml">1.33</magnitude>
         <depth unit="km">13.45</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/142">ci41379959</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/382/payload_text/@decoded/features/207">ci41379959</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/383/payload_text/@decoded/features/142</sourcePath>
-          <sourcePath>/entries/383/payload_json/features/142</sourcePath>
+          <sourcePath>/entries/382/payload_text/@decoded/features/207</sourcePath>
+          <sourcePath>/entries/382/payload_json/features/207</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41379959" snapshotUtc="2026-12-25T14:54:26.226521+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41379959" snapshotUtc="2026-12-25T20:19:19.199073+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="ci41379959" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-25T20:18:16.278757Z" occurredUtc="2026-12-24T22:53:02.240000+00:00">
+            <title>M 1.3 - 7 km E of Cabazon, CA</title>
+            <latitude>33.91367</latitude>
+            <longitude>-116.71117</longitude>
+            <depthKm>13.45</depthKm>
+            <magnitude>1.33</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/ci41379959</providerUrl>
+            <sourcePath>/entries/382/payload_text/@decoded/features/207</sourcePath>
+            <sourcePath>/entries/382/payload_json/features/207</sourcePath>
+          </record>
           <record provider="USGS" eventId="ci41379959" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-25T14:53:23.277593Z" occurredUtc="2026-12-24T22:53:02.240000+00:00">
             <title>M 1.3 - 7 km E of Cabazon, CA</title>
             <latitude>33.91367</latitude>

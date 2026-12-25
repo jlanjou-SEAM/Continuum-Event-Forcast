@@ -1,0 +1,79 @@
+<?xml version='1.0' encoding='utf-8'?>
+<event id="official:recorded-feed:ci41380327" regime="seismic" recordKind="historical-observation" idStatus="provider-identity">
+      <phenomenon>Earthquake</phenomenon>
+      <eventStatus>reported-observation</eventStatus>
+      <localization level="observed-point">
+        <expectation centerRole="epicenter">
+          <region status="unresolved" />
+          <latitude unit="degrees" status="unresolved" />
+          <longitude unit="degrees" status="unresolved" />
+          <radius unit="km" status="unresolved" />
+        </expectation>
+        <eventLocation coordinateRole="epicenter">
+          <region status="unresolved" />
+          <country status="unresolved" />
+          <stateOrProvince status="unresolved" />
+          <cityOrLocality>15 km N of Warner Springs, CA</cityOrLocality>
+          <latitude>33.41783</latitude>
+          <longitude>-116.63833</longitude>
+        </eventLocation>
+      </localization>
+      <progression>
+        <state status="unresolved" />
+        <publicRating status="unresolved" />
+        <coherence scale="0-1" status="unresolved" />
+        <reinforcementAcceleration status="unresolved" />
+        <trendDirection status="unresolved" />
+        <pointOfNoReturn status="unresolved" />
+        <history status="unavailable" />
+      </progression>
+      <track status="unresolved">
+        <direction status="unresolved" />
+        <speed status="unresolved" />
+        <observedUtc status="unresolved" />
+      </track>
+      <observation utc="2026-12-25T19:24:39.050000Z">
+        <magnitude type="ml">0.31</magnitude>
+        <depth unit="km">6.85</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/382/payload_text/@decoded/features/4">ci41380327</sourceRef>
+        <retainedOccurrenceCount>4</retainedOccurrenceCount>
+        <retainedReferences>
+          <sourcePath>/entries/382/payload_text/@decoded/features/4</sourcePath>
+          <sourcePath>/entries/382/payload_json/features/4</sourcePath>
+          <sourcePath>/entries/383/payload_text/@decoded/features/4</sourcePath>
+          <sourcePath>/entries/383/payload_json/features/4</sourcePath>
+        </retainedReferences>
+      </observation>
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41380327" snapshotUtc="2026-12-25T20:19:19.199073+00:00">
+        <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
+        <officialRecords>
+          <record provider="USGS" eventId="ci41380327" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-25T20:18:16.278757Z" occurredUtc="2026-12-25T19:24:39.050000+00:00">
+            <title>M 0.3 - 15 km N of Warner Springs, CA</title>
+            <latitude>33.41783</latitude>
+            <longitude>-116.63833</longitude>
+            <depthKm>6.85</depthKm>
+            <magnitude>0.31</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/ci41380327</providerUrl>
+            <sourcePath>/entries/382/payload_text/@decoded/features/4</sourcePath>
+            <sourcePath>/entries/382/payload_json/features/4</sourcePath>
+          </record>
+          <record provider="USGS" eventId="ci41380327" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_hour.geojson" capturedUtc="2026-12-25T20:18:16.278524Z" occurredUtc="2026-12-25T19:24:39.050000+00:00">
+            <title>M 0.3 - 15 km N of Warner Springs, CA</title>
+            <latitude>33.41783</latitude>
+            <longitude>-116.63833</longitude>
+            <depthKm>6.85</depthKm>
+            <magnitude>0.31</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/ci41380327</providerUrl>
+            <sourcePath>/entries/383/payload_text/@decoded/features/4</sourcePath>
+            <sourcePath>/entries/383/payload_json/features/4</sourcePath>
+          </record>
+        </officialRecords>
+        <seamClusters />
+        <matchBasis>No resolved native identity match in this capture</matchBasis>
+        <independence>Native and official sides use the same captured provider evidence; not independent detections.</independence>
+      </clusteredRecord>
+      <lifecycle>official_only</lifecycle>
+    <displayState>past</displayState></event>
+    
