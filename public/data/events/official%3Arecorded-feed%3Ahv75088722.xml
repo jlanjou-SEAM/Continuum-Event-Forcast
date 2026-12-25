@@ -35,16 +35,27 @@
       <observation utc="2026-12-24T05:04:05.880000Z">
         <magnitude type="md">1.94</magnitude>
         <depth unit="km">33.7900009155273</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/378/payload_text/@decoded/features/162">hv75088722</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/191">hv75088722</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/378/payload_text/@decoded/features/162</sourcePath>
-          <sourcePath>/entries/378/payload_json/features/162</sourcePath>
+          <sourcePath>/entries/383/payload_text/@decoded/features/191</sourcePath>
+          <sourcePath>/entries/383/payload_json/features/191</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="hv75088722" snapshotUtc="2026-12-24T20:52:43.319858+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="hv75088722" snapshotUtc="2026-12-25T00:56:46.648786+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="hv75088722" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-25T00:55:45.962319Z" occurredUtc="2026-12-24T05:04:05.880000+00:00">
+            <title>M 1.9 - 2 km W of Kailua-Kona, Hawaii</title>
+            <latitude>19.636833190918</latitude>
+            <longitude>-156.022003173828</longitude>
+            <depthKm>33.7900009155273</depthKm>
+            <magnitude>1.94</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/hv75088722</providerUrl>
+            <sourcePath>/entries/383/payload_text/@decoded/features/191</sourcePath>
+            <sourcePath>/entries/383/payload_json/features/191</sourcePath>
+          </record>
           <record provider="USGS" eventId="hv75088722" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-24T20:51:39.574416Z" occurredUtc="2026-12-24T05:04:05.880000+00:00">
             <title>M 1.9 - 2 km W of Kailua-Kona, Hawaii</title>
             <latitude>19.636833190918</latitude>

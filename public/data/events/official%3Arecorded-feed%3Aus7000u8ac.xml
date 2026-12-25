@@ -35,16 +35,27 @@
       <observation utc="2026-12-24T07:40:46.161000Z">
         <magnitude type="mb">4.5</magnitude>
         <depth unit="km">121.268</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/378/payload_text/@decoded/features/136">us7000u8ac</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/165">us7000u8ac</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/378/payload_text/@decoded/features/136</sourcePath>
-          <sourcePath>/entries/378/payload_json/features/136</sourcePath>
+          <sourcePath>/entries/383/payload_text/@decoded/features/165</sourcePath>
+          <sourcePath>/entries/383/payload_json/features/165</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us7000u8ac" snapshotUtc="2026-12-24T20:52:43.319858+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us7000u8ac" snapshotUtc="2026-12-25T00:56:46.648786+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="us7000u8ac" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-25T00:55:45.962319Z" occurredUtc="2026-12-24T07:40:46.161000+00:00">
+            <title>M 4.5 - 83 km ENE of Puerto Ocopa, Peru</title>
+            <latitude>-10.7401</latitude>
+            <longitude>-73.6635</longitude>
+            <depthKm>121.268</depthKm>
+            <magnitude>4.5</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8ac</providerUrl>
+            <sourcePath>/entries/383/payload_text/@decoded/features/165</sourcePath>
+            <sourcePath>/entries/383/payload_json/features/165</sourcePath>
+          </record>
           <record provider="USGS" eventId="us7000u8ac" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-24T20:51:39.574416Z" occurredUtc="2026-12-24T07:40:46.161000+00:00">
             <title>M 4.5 - 83 km ENE of Puerto Ocopa, Peru</title>
             <latitude>-10.7401</latitude>

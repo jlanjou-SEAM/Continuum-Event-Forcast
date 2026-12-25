@@ -35,16 +35,27 @@
       <observation utc="2026-12-24T19:04:39.996000Z">
         <magnitude type="ml">1.8</magnitude>
         <depth unit="km">95.7</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/378/payload_text/@decoded/features/12">aka2026zkvzke</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/41">aka2026zkvzke</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/378/payload_text/@decoded/features/12</sourcePath>
-          <sourcePath>/entries/378/payload_json/features/12</sourcePath>
+          <sourcePath>/entries/383/payload_text/@decoded/features/41</sourcePath>
+          <sourcePath>/entries/383/payload_json/features/41</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026zkvzke" snapshotUtc="2026-12-24T20:52:43.319858+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026zkvzke" snapshotUtc="2026-12-25T00:56:46.648786+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="aka2026zkvzke" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-25T00:55:45.962319Z" occurredUtc="2026-12-24T19:04:39.996000+00:00">
+            <title>M 1.8 - 35 km NW of Petersville, Alaska</title>
+            <latitude>62.704</latitude>
+            <longitude>-151.286</longitude>
+            <depthKm>95.7</depthKm>
+            <magnitude>1.8</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zkvzke</providerUrl>
+            <sourcePath>/entries/383/payload_text/@decoded/features/41</sourcePath>
+            <sourcePath>/entries/383/payload_json/features/41</sourcePath>
+          </record>
           <record provider="USGS" eventId="aka2026zkvzke" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-24T20:51:39.574416Z" occurredUtc="2026-12-24T19:04:39.996000+00:00">
             <title>M 1.8 - 35 km NW of Petersville, Alaska</title>
             <latitude>62.704</latitude>

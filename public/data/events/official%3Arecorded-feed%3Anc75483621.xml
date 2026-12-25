@@ -35,16 +35,27 @@
       <observation utc="2026-12-24T17:11:19.520000Z">
         <magnitude type="md">0.86</magnitude>
         <depth unit="km">5.13000011444092</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/378/payload_text/@decoded/features/31">nc75483621</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/60">nc75483621</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/378/payload_text/@decoded/features/31</sourcePath>
-          <sourcePath>/entries/378/payload_json/features/31</sourcePath>
+          <sourcePath>/entries/383/payload_text/@decoded/features/60</sourcePath>
+          <sourcePath>/entries/383/payload_json/features/60</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="nc75483621" snapshotUtc="2026-12-24T20:52:43.319858+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="nc75483621" snapshotUtc="2026-12-25T00:56:46.648786+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="nc75483621" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-25T00:55:45.962319Z" occurredUtc="2026-12-24T17:11:19.520000+00:00">
+            <title>M 0.9 - 4 km NW of Parkfield, CA</title>
+            <latitude>35.9264984130859</latitude>
+            <longitude>-120.466667175293</longitude>
+            <depthKm>5.13000011444092</depthKm>
+            <magnitude>0.86</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/nc75483621</providerUrl>
+            <sourcePath>/entries/383/payload_text/@decoded/features/60</sourcePath>
+            <sourcePath>/entries/383/payload_json/features/60</sourcePath>
+          </record>
           <record provider="USGS" eventId="nc75483621" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-24T20:51:39.574416Z" occurredUtc="2026-12-24T17:11:19.520000+00:00">
             <title>M 0.9 - 4 km NW of Parkfield, CA</title>
             <latitude>35.9264984130859</latitude>

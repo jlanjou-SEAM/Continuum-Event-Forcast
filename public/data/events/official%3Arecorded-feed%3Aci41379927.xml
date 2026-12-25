@@ -35,18 +35,27 @@
       <observation utc="2026-12-24T20:06:05.390000Z">
         <magnitude type="ml">0.94</magnitude>
         <depth unit="km">4.43</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/378/payload_text/@decoded/features/3">ci41379927</sourceRef>
-        <retainedOccurrenceCount>4</retainedOccurrenceCount>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/32">ci41379927</sourceRef>
+        <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/378/payload_text/@decoded/features/3</sourcePath>
-          <sourcePath>/entries/378/payload_json/features/3</sourcePath>
-          <sourcePath>/entries/379/payload_text/@decoded/features/3</sourcePath>
-          <sourcePath>/entries/379/payload_json/features/3</sourcePath>
+          <sourcePath>/entries/383/payload_text/@decoded/features/32</sourcePath>
+          <sourcePath>/entries/383/payload_json/features/32</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41379927" snapshotUtc="2026-12-24T20:52:43.319858+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41379927" snapshotUtc="2026-12-25T00:56:46.648786+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="ci41379927" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-25T00:55:45.962319Z" occurredUtc="2026-12-24T20:06:05.390000+00:00">
+            <title>M 0.9 - 3 km SE of Ontario, CA</title>
+            <latitude>34.03533</latitude>
+            <longitude>-117.59683</longitude>
+            <depthKm>4.43</depthKm>
+            <magnitude>0.94</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/ci41379927</providerUrl>
+            <sourcePath>/entries/383/payload_text/@decoded/features/32</sourcePath>
+            <sourcePath>/entries/383/payload_json/features/32</sourcePath>
+          </record>
           <record provider="USGS" eventId="ci41379927" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-24T20:51:39.574416Z" occurredUtc="2026-12-24T20:06:05.390000+00:00">
             <title>M 0.9 - 3 km SE of Ontario, CA</title>
             <latitude>34.03533</latitude>

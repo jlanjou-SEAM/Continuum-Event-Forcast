@@ -35,18 +35,27 @@
       <observation utc="2026-12-24T19:59:50.013000Z">
         <magnitude type="ml">2</magnitude>
         <depth unit="km">0.1003</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/378/payload_text/@decoded/features/5">nn00928564</sourceRef>
-        <retainedOccurrenceCount>4</retainedOccurrenceCount>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/34">nn00928564</sourceRef>
+        <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/378/payload_text/@decoded/features/5</sourcePath>
-          <sourcePath>/entries/378/payload_json/features/5</sourcePath>
-          <sourcePath>/entries/379/payload_text/@decoded/features/5</sourcePath>
-          <sourcePath>/entries/379/payload_json/features/5</sourcePath>
+          <sourcePath>/entries/383/payload_text/@decoded/features/34</sourcePath>
+          <sourcePath>/entries/383/payload_json/features/34</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="nn00928564" snapshotUtc="2026-12-24T20:52:43.319858+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="nn00928564" snapshotUtc="2026-12-25T00:56:46.648786+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="nn00928564" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-25T00:55:45.962319Z" occurredUtc="2026-12-24T19:59:50.013000+00:00">
+            <title>M 2.0 - 10 km SSW of Nixon, Nevada</title>
+            <latitude>39.7404</latitude>
+            <longitude>-119.3834</longitude>
+            <depthKm>0.1003</depthKm>
+            <magnitude>2</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/nn00928564</providerUrl>
+            <sourcePath>/entries/383/payload_text/@decoded/features/34</sourcePath>
+            <sourcePath>/entries/383/payload_json/features/34</sourcePath>
+          </record>
           <record provider="USGS" eventId="nn00928564" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-24T20:51:39.574416Z" occurredUtc="2026-12-24T19:59:50.013000+00:00">
             <title>M 2.0 - 10 km SSW of Nixon, Nevada</title>
             <latitude>39.7404</latitude>

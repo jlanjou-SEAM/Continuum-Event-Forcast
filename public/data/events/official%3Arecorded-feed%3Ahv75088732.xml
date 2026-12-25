@@ -35,16 +35,27 @@
       <observation utc="2026-12-24T05:25:14.940000Z">
         <magnitude type="md">1.95</magnitude>
         <depth unit="km">14.75</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/378/payload_text/@decoded/features/157">hv75088732</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/186">hv75088732</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/378/payload_text/@decoded/features/157</sourcePath>
-          <sourcePath>/entries/378/payload_json/features/157</sourcePath>
+          <sourcePath>/entries/383/payload_text/@decoded/features/186</sourcePath>
+          <sourcePath>/entries/383/payload_json/features/186</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="hv75088732" snapshotUtc="2026-12-24T20:52:43.319858+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="hv75088732" snapshotUtc="2026-12-25T00:56:46.648786+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="hv75088732" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-25T00:55:45.962319Z" occurredUtc="2026-12-24T05:25:14.940000+00:00">
+            <title>M 2.0 - 11 km ESE of Hala‘ula, Hawaii</title>
+            <latitude>20.1818332672119</latitude>
+            <longitude>-155.683166503906</longitude>
+            <depthKm>14.75</depthKm>
+            <magnitude>1.95</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/hv75088732</providerUrl>
+            <sourcePath>/entries/383/payload_text/@decoded/features/186</sourcePath>
+            <sourcePath>/entries/383/payload_json/features/186</sourcePath>
+          </record>
           <record provider="USGS" eventId="hv75088732" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-24T20:51:39.574416Z" occurredUtc="2026-12-24T05:25:14.940000+00:00">
             <title>M 2.0 - 11 km ESE of Hala‘ula, Hawaii</title>
             <latitude>20.1818332672119</latitude>

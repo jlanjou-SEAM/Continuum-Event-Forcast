@@ -35,18 +35,27 @@
       <observation utc="2026-12-24T19:59:54.670000Z">
         <magnitude type="md">1.19</magnitude>
         <depth unit="km">2.76999998092651</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/378/payload_text/@decoded/features/4">nc75483656</sourceRef>
-        <retainedOccurrenceCount>4</retainedOccurrenceCount>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/33">nc75483656</sourceRef>
+        <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/378/payload_text/@decoded/features/4</sourcePath>
-          <sourcePath>/entries/378/payload_json/features/4</sourcePath>
-          <sourcePath>/entries/379/payload_text/@decoded/features/4</sourcePath>
-          <sourcePath>/entries/379/payload_json/features/4</sourcePath>
+          <sourcePath>/entries/383/payload_text/@decoded/features/33</sourcePath>
+          <sourcePath>/entries/383/payload_json/features/33</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="nc75483656" snapshotUtc="2026-12-24T20:52:43.319858+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="nc75483656" snapshotUtc="2026-12-25T00:56:46.648786+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="nc75483656" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-25T00:55:45.962319Z" occurredUtc="2026-12-24T19:59:54.670000+00:00">
+            <title>M 1.2 - 6 km W of Cobb, CA</title>
+            <latitude>38.8250007629395</latitude>
+            <longitude>-122.793830871582</longitude>
+            <depthKm>2.76999998092651</depthKm>
+            <magnitude>1.19</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/nc75483656</providerUrl>
+            <sourcePath>/entries/383/payload_text/@decoded/features/33</sourcePath>
+            <sourcePath>/entries/383/payload_json/features/33</sourcePath>
+          </record>
           <record provider="USGS" eventId="nc75483656" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-24T20:51:39.574416Z" occurredUtc="2026-12-24T19:59:54.670000+00:00">
             <title>M 1.2 - 6 km W of Cobb, CA</title>
             <latitude>38.8250007629395</latitude>

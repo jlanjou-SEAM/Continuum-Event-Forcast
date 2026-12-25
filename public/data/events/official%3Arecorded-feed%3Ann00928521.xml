@@ -35,16 +35,27 @@
       <observation utc="2026-12-24T02:16:49.814000Z">
         <magnitude type="ml">3.17</magnitude>
         <depth unit="km">7.1159</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/378/payload_text/@decoded/features/184">nn00928521</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/213">nn00928521</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/378/payload_text/@decoded/features/184</sourcePath>
-          <sourcePath>/entries/378/payload_json/features/184</sourcePath>
+          <sourcePath>/entries/383/payload_text/@decoded/features/213</sourcePath>
+          <sourcePath>/entries/383/payload_json/features/213</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="nn00928521" snapshotUtc="2026-12-24T20:52:43.319858+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="nn00928521" snapshotUtc="2026-12-25T00:56:46.648786+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="nn00928521" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-25T00:55:45.962319Z" occurredUtc="2026-12-24T02:16:49.814000+00:00">
+            <title>M 3.2 - 18 km SE of Silver Springs, Nevada</title>
+            <latitude>39.3</latitude>
+            <longitude>-119.0737</longitude>
+            <depthKm>7.1159</depthKm>
+            <magnitude>3.17</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/nn00928521</providerUrl>
+            <sourcePath>/entries/383/payload_text/@decoded/features/213</sourcePath>
+            <sourcePath>/entries/383/payload_json/features/213</sourcePath>
+          </record>
           <record provider="USGS" eventId="nn00928521" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-24T20:51:39.574416Z" occurredUtc="2026-12-24T02:16:49.814000+00:00">
             <title>M 3.2 - 18 km SE of Silver Springs, Nevada</title>
             <latitude>39.3</latitude>
