@@ -35,16 +35,27 @@
       <observation utc="2026-12-25T08:55:57.710000Z">
         <magnitude type="md">2.14</magnitude>
         <depth unit="km">30.0300006866455</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/382/payload_text/@decoded/features/123">hv75089237</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/164">hv75089237</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/382/payload_text/@decoded/features/123</sourcePath>
-          <sourcePath>/entries/382/payload_json/features/123</sourcePath>
+          <sourcePath>/entries/383/payload_text/@decoded/features/164</sourcePath>
+          <sourcePath>/entries/383/payload_json/features/164</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="hv75089237" snapshotUtc="2026-12-25T20:19:19.199073+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="hv75089237" snapshotUtc="2026-12-26T00:14:14.310430+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="hv75089237" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-26T00:13:26.596704Z" occurredUtc="2026-12-25T08:55:57.710000+00:00">
+            <title>M 2.1 - 13 km SE of Pāhala, Hawaii</title>
+            <latitude>19.1243324279785</latitude>
+            <longitude>-155.384506225586</longitude>
+            <depthKm>30.0300006866455</depthKm>
+            <magnitude>2.14</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/hv75089237</providerUrl>
+            <sourcePath>/entries/383/payload_text/@decoded/features/164</sourcePath>
+            <sourcePath>/entries/383/payload_json/features/164</sourcePath>
+          </record>
           <record provider="USGS" eventId="hv75089237" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-25T20:18:16.278757Z" occurredUtc="2026-12-25T08:55:57.710000+00:00">
             <title>M 2.1 - 13 km SE of Pāhala, Hawaii</title>
             <latitude>19.1243324279785</latitude>

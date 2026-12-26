@@ -13,9 +13,9 @@
           <region status="unresolved" />
           <country status="unresolved" />
           <stateOrProvince status="unresolved" />
-          <cityOrLocality>40 km E of Yakutat, Alaska</cityOrLocality>
-          <latitude>59.576</latitude>
-          <longitude>-139.01</longitude>
+          <cityOrLocality>41 km E of Yakutat, Alaska</cityOrLocality>
+          <latitude>59.544</latitude>
+          <longitude>-138.994</longitude>
         </eventLocation>
       </localization>
       <progression>
@@ -32,19 +32,30 @@
         <speed status="unresolved" />
         <observedUtc status="unresolved" />
       </track>
-      <observation utc="2026-12-25T15:57:04.909000Z">
+      <observation utc="2026-12-25T15:57:04.284000Z">
         <magnitude type="ml">3.7</magnitude>
-        <depth unit="km">13.5</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/382/payload_text/@decoded/features/54">aka2026zmltiz</sourceRef>
+        <depth unit="km">11</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/90">aka2026zmltiz</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/382/payload_text/@decoded/features/54</sourcePath>
-          <sourcePath>/entries/382/payload_json/features/54</sourcePath>
+          <sourcePath>/entries/383/payload_text/@decoded/features/90</sourcePath>
+          <sourcePath>/entries/383/payload_json/features/90</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026zmltiz" snapshotUtc="2026-12-25T20:19:19.199073+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026zmltiz" snapshotUtc="2026-12-26T00:14:14.310430+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="aka2026zmltiz" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-26T00:13:26.596704Z" occurredUtc="2026-12-25T15:57:04.284000+00:00">
+            <title>M 3.7 - 41 km E of Yakutat, Alaska</title>
+            <latitude>59.544</latitude>
+            <longitude>-138.994</longitude>
+            <depthKm>11</depthKm>
+            <magnitude>3.7</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zmltiz</providerUrl>
+            <sourcePath>/entries/383/payload_text/@decoded/features/90</sourcePath>
+            <sourcePath>/entries/383/payload_json/features/90</sourcePath>
+          </record>
           <record provider="USGS" eventId="aka2026zmltiz" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-25T20:18:16.278757Z" occurredUtc="2026-12-25T15:57:04.909000+00:00">
             <title>M 3.7 - 40 km E of Yakutat, Alaska</title>
             <latitude>59.576</latitude>
