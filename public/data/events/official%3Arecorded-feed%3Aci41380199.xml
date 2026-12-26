@@ -35,16 +35,27 @@
       <observation utc="2026-12-25T14:54:42.860000Z">
         <magnitude type="ml">1.42</magnitude>
         <depth unit="km">10.49</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/155">ci41380199</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/217">ci41380199</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/383/payload_text/@decoded/features/155</sourcePath>
-          <sourcePath>/entries/383/payload_json/features/155</sourcePath>
+          <sourcePath>/entries/383/payload_text/@decoded/features/217</sourcePath>
+          <sourcePath>/entries/383/payload_json/features/217</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41380199" snapshotUtc="2026-12-26T05:54:59.159087+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41380199" snapshotUtc="2026-12-26T12:00:56.356465+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="ci41380199" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-26T12:00:08.440581Z" occurredUtc="2026-12-25T14:54:42.860000+00:00">
+            <title>M 1.4 - 9 km SSE of Wrightwood, CA</title>
+            <latitude>34.28</latitude>
+            <longitude>-117.61283</longitude>
+            <depthKm>10.49</depthKm>
+            <magnitude>1.42</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/ci41380199</providerUrl>
+            <sourcePath>/entries/383/payload_text/@decoded/features/217</sourcePath>
+            <sourcePath>/entries/383/payload_json/features/217</sourcePath>
+          </record>
           <record provider="USGS" eventId="ci41380199" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-26T05:53:55.864806Z" occurredUtc="2026-12-25T14:54:42.860000+00:00">
             <title>M 1.4 - 9 km SSE of Wrightwood, CA</title>
             <latitude>34.28</latitude>

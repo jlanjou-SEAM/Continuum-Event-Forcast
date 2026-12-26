@@ -35,18 +35,27 @@
       <observation utc="2026-12-26T05:40:44.240000Z">
         <magnitude type="ml">0.91</magnitude>
         <depth unit="km">17.11</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/0">ci41380535</sourceRef>
-        <retainedOccurrenceCount>4</retainedOccurrenceCount>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/60">ci41380535</sourceRef>
+        <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/383/payload_text/@decoded/features/0</sourcePath>
-          <sourcePath>/entries/383/payload_json/features/0</sourcePath>
-          <sourcePath>/entries/384/payload_text/@decoded/features/0</sourcePath>
-          <sourcePath>/entries/384/payload_json/features/0</sourcePath>
+          <sourcePath>/entries/383/payload_text/@decoded/features/60</sourcePath>
+          <sourcePath>/entries/383/payload_json/features/60</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41380535" snapshotUtc="2026-12-26T05:54:59.159087+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41380535" snapshotUtc="2026-12-26T12:00:56.356465+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="ci41380535" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-26T12:00:08.440581Z" occurredUtc="2026-12-26T05:40:44.240000+00:00">
+            <title>M 0.9 - 5 km WSW of Idyllwild, CA</title>
+            <latitude>33.722</latitude>
+            <longitude>-116.76367</longitude>
+            <depthKm>17.11</depthKm>
+            <magnitude>0.91</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/ci41380535</providerUrl>
+            <sourcePath>/entries/383/payload_text/@decoded/features/60</sourcePath>
+            <sourcePath>/entries/383/payload_json/features/60</sourcePath>
+          </record>
           <record provider="USGS" eventId="ci41380535" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-26T05:53:55.864806Z" occurredUtc="2026-12-26T05:40:44.240000+00:00">
             <title>M 0.9 - 5 km WSW of Idyllwild, CA</title>
             <latitude>33.722</latitude>
@@ -84,7 +93,7 @@
             <member nativeEventId="SEAM — Systemic Empirical Atomic Mode — Systemic Empirical Atomic Mode-3c39b7352ad1450d0d0a4eeb" sourceFile="seismic/2026/12/26/USGS-EQ-ALL-DAY/20261226T055355.864806Z_8876bd5e4033eca1.geojson" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-26T05:53:55.864806Z" />
           </cluster>
         </seamClusters>
-        <matchBasis>Exact source-file lineage and first-feature coordinates</matchBasis>
+        <matchBasis>No resolved native identity match in this capture</matchBasis>
         <independence>Native and official sides use the same captured provider evidence; not independent detections.</independence>
       </clusteredRecord>
       <lifecycle>official_only</lifecycle>
