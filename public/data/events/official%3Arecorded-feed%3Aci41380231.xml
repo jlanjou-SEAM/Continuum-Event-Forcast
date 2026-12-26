@@ -35,16 +35,27 @@
       <observation utc="2026-12-25T16:43:46.710000Z">
         <magnitude type="ml">0.82</magnitude>
         <depth unit="km">9.07</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/75">ci41380231</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/127">ci41380231</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/383/payload_text/@decoded/features/75</sourcePath>
-          <sourcePath>/entries/383/payload_json/features/75</sourcePath>
+          <sourcePath>/entries/383/payload_text/@decoded/features/127</sourcePath>
+          <sourcePath>/entries/383/payload_json/features/127</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41380231" snapshotUtc="2026-12-26T00:14:14.310430+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41380231" snapshotUtc="2026-12-26T05:54:59.159087+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="ci41380231" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-26T05:53:55.864806Z" occurredUtc="2026-12-25T16:43:46.710000+00:00">
+            <title>M 0.8 - 12 km ENE of Ocotillo Wells, CA</title>
+            <latitude>33.19117</latitude>
+            <longitude>-116.01833</longitude>
+            <depthKm>9.07</depthKm>
+            <magnitude>0.82</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/ci41380231</providerUrl>
+            <sourcePath>/entries/383/payload_text/@decoded/features/127</sourcePath>
+            <sourcePath>/entries/383/payload_json/features/127</sourcePath>
+          </record>
           <record provider="USGS" eventId="ci41380231" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-26T00:13:26.596704Z" occurredUtc="2026-12-25T16:43:46.710000+00:00">
             <title>M 0.8 - 12 km ENE of Ocotillo Wells, CA</title>
             <latitude>33.19117</latitude>
