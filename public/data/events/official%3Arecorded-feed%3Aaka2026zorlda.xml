@@ -1,0 +1,92 @@
+<?xml version='1.0' encoding='utf-8'?>
+<event id="official:recorded-feed:aka2026zorlda" regime="seismic" recordKind="historical-observation" idStatus="provider-identity">
+      <phenomenon>Earthquake</phenomenon>
+      <eventStatus>reported-observation</eventStatus>
+      <localization level="observed-point">
+        <expectation centerRole="epicenter">
+          <region status="unresolved" />
+          <latitude unit="degrees" status="unresolved" />
+          <longitude unit="degrees" status="unresolved" />
+          <radius unit="km" status="unresolved" />
+        </expectation>
+        <eventLocation coordinateRole="epicenter">
+          <region status="unresolved" />
+          <country status="unresolved" />
+          <stateOrProvince status="unresolved" />
+          <cityOrLocality>89 km NNW of Karluk, Alaska</cityOrLocality>
+          <latitude>58.322</latitude>
+          <longitude>-154.959</longitude>
+        </eventLocation>
+      </localization>
+      <progression>
+        <state status="unresolved" />
+        <publicRating status="unresolved" />
+        <coherence scale="0-1" status="unresolved" />
+        <reinforcementAcceleration status="unresolved" />
+        <trendDirection status="unresolved" />
+        <pointOfNoReturn status="unresolved" />
+        <history status="unavailable" />
+      </progression>
+      <track status="unresolved">
+        <direction status="unresolved" />
+        <speed status="unresolved" />
+        <observedUtc status="unresolved" />
+      </track>
+      <observation utc="2026-12-26T20:46:50.954000Z">
+        <magnitude type="ml">0.6</magnitude>
+        <depth unit="km">3.7</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/382/payload_text/@decoded/features/0">aka2026zorlda</sourceRef>
+        <retainedOccurrenceCount>4</retainedOccurrenceCount>
+        <retainedReferences>
+          <sourcePath>/entries/382/payload_text/@decoded/features/0</sourcePath>
+          <sourcePath>/entries/382/payload_json/features/0</sourcePath>
+          <sourcePath>/entries/383/payload_text/@decoded/features/0</sourcePath>
+          <sourcePath>/entries/383/payload_json/features/0</sourcePath>
+        </retainedReferences>
+      </observation>
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026zorlda" snapshotUtc="2026-12-26T21:04:46.935179+00:00">
+        <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
+        <officialRecords>
+          <record provider="USGS" eventId="aka2026zorlda" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-26T21:03:37.538902Z" occurredUtc="2026-12-26T20:46:50.954000+00:00">
+            <title>M 0.6 - 89 km NNW of Karluk, Alaska</title>
+            <latitude>58.322</latitude>
+            <longitude>-154.959</longitude>
+            <depthKm>3.7</depthKm>
+            <magnitude>0.6</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zorlda</providerUrl>
+            <sourcePath>/entries/382/payload_text/@decoded/features/0</sourcePath>
+            <sourcePath>/entries/382/payload_json/features/0</sourcePath>
+          </record>
+          <record provider="USGS" eventId="aka2026zorlda" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_hour.geojson" capturedUtc="2026-12-26T21:03:37.538633Z" occurredUtc="2026-12-26T20:46:50.954000+00:00">
+            <title>M 0.6 - 89 km NNW of Karluk, Alaska</title>
+            <latitude>58.322</latitude>
+            <longitude>-154.959</longitude>
+            <depthKm>3.7</depthKm>
+            <magnitude>0.6</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zorlda</providerUrl>
+            <sourcePath>/entries/383/payload_text/@decoded/features/0</sourcePath>
+            <sourcePath>/entries/383/payload_json/features/0</sourcePath>
+          </record>
+        </officialRecords>
+        <seamClusters>
+          <cluster id="CLUSTER-000046" snapshotUtc="2026-12-26T21:04:46.935179+00:00" nativeMemberCount="2" linkedMemberCount="2">
+            <state>FOLLOW</state>
+            <coherence>0.7086</coherence>
+            <latitude>58.322</latitude>
+            <longitude>-154.959</longitude>
+            <firstCapturedUtc>2026-12-26T21:03:37.538633+00:00</firstCapturedUtc>
+            <lastCapturedUtc>2026-12-26T21:03:37.538902+00:00</lastCapturedUtc>
+            <magnitude status="unresolved" />
+            <depthKm status="unresolved" />
+            <member nativeEventId="SEAM — Systemic Empirical Atomic Mode — Systemic Empirical Atomic Mode-6839daf638acceefc8e031ce" sourceFile="seismic/2026/12/26/USGS-EQ-ALL-HOUR/20261226T210337.538633Z_0286052c9d13bb0c.geojson" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_hour.geojson" capturedUtc="2026-12-26T21:03:37.538633Z" />
+            <member nativeEventId="SEAM — Systemic Empirical Atomic Mode — Systemic Empirical Atomic Mode-d3c017c9adc7d5dec1ba4bba" sourceFile="seismic/2026/12/26/USGS-EQ-ALL-DAY/20261226T210337.538902Z_92479cb8b2ae2957.geojson" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-26T21:03:37.538902Z" />
+          </cluster>
+        </seamClusters>
+        <matchBasis>Exact source-file lineage and first-feature coordinates</matchBasis>
+        <independence>Native and official sides use the same captured provider evidence; not independent detections.</independence>
+      </clusteredRecord>
+      <lifecycle>official_only</lifecycle>
+    <displayState>past</displayState></event>
+    

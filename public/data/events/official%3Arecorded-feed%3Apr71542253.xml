@@ -1,0 +1,79 @@
+<?xml version='1.0' encoding='utf-8'?>
+<event id="official:recorded-feed:pr71542253" regime="seismic" recordKind="historical-observation" idStatus="provider-identity">
+      <phenomenon>Earthquake</phenomenon>
+      <eventStatus>reported-observation</eventStatus>
+      <localization level="observed-point">
+        <expectation centerRole="epicenter">
+          <region status="unresolved" />
+          <latitude unit="degrees" status="unresolved" />
+          <longitude unit="degrees" status="unresolved" />
+          <radius unit="km" status="unresolved" />
+        </expectation>
+        <eventLocation coordinateRole="epicenter">
+          <region status="unresolved" />
+          <country status="unresolved" />
+          <stateOrProvince status="unresolved" />
+          <cityOrLocality>5 km SSE of Indios, Puerto Rico</cityOrLocality>
+          <latitude>17.9443333333333</latitude>
+          <longitude>-66.8013333333333</longitude>
+        </eventLocation>
+      </localization>
+      <progression>
+        <state status="unresolved" />
+        <publicRating status="unresolved" />
+        <coherence scale="0-1" status="unresolved" />
+        <reinforcementAcceleration status="unresolved" />
+        <trendDirection status="unresolved" />
+        <pointOfNoReturn status="unresolved" />
+        <history status="unavailable" />
+      </progression>
+      <track status="unresolved">
+        <direction status="unresolved" />
+        <speed status="unresolved" />
+        <observedUtc status="unresolved" />
+      </track>
+      <observation utc="2026-12-26T20:30:22.910000Z">
+        <magnitude type="md">2.22</magnitude>
+        <depth unit="km">10.05</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/382/payload_text/@decoded/features/5">pr71542253</sourceRef>
+        <retainedOccurrenceCount>4</retainedOccurrenceCount>
+        <retainedReferences>
+          <sourcePath>/entries/382/payload_text/@decoded/features/5</sourcePath>
+          <sourcePath>/entries/382/payload_json/features/5</sourcePath>
+          <sourcePath>/entries/383/payload_text/@decoded/features/5</sourcePath>
+          <sourcePath>/entries/383/payload_json/features/5</sourcePath>
+        </retainedReferences>
+      </observation>
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="pr71542253" snapshotUtc="2026-12-26T21:04:46.935179+00:00">
+        <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
+        <officialRecords>
+          <record provider="USGS" eventId="pr71542253" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-26T21:03:37.538902Z" occurredUtc="2026-12-26T20:30:22.910000+00:00">
+            <title>M 2.2 - 5 km SSE of Indios, Puerto Rico</title>
+            <latitude>17.9443333333333</latitude>
+            <longitude>-66.8013333333333</longitude>
+            <depthKm>10.05</depthKm>
+            <magnitude>2.22</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/pr71542253</providerUrl>
+            <sourcePath>/entries/382/payload_text/@decoded/features/5</sourcePath>
+            <sourcePath>/entries/382/payload_json/features/5</sourcePath>
+          </record>
+          <record provider="USGS" eventId="pr71542253" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_hour.geojson" capturedUtc="2026-12-26T21:03:37.538633Z" occurredUtc="2026-12-26T20:30:22.910000+00:00">
+            <title>M 2.2 - 5 km SSE of Indios, Puerto Rico</title>
+            <latitude>17.9443333333333</latitude>
+            <longitude>-66.8013333333333</longitude>
+            <depthKm>10.05</depthKm>
+            <magnitude>2.22</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/pr71542253</providerUrl>
+            <sourcePath>/entries/383/payload_text/@decoded/features/5</sourcePath>
+            <sourcePath>/entries/383/payload_json/features/5</sourcePath>
+          </record>
+        </officialRecords>
+        <seamClusters />
+        <matchBasis>No resolved native identity match in this capture</matchBasis>
+        <independence>Native and official sides use the same captured provider evidence; not independent detections.</independence>
+      </clusteredRecord>
+      <lifecycle>official_only</lifecycle>
+    <displayState>past</displayState></event>
+    

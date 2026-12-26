@@ -35,18 +35,27 @@
       <observation utc="2026-12-26T16:53:49.817000Z">
         <magnitude type="ml">1.7</magnitude>
         <depth unit="km">7</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/1">aka2026zojrbn</sourceRef>
-        <retainedOccurrenceCount>4</retainedOccurrenceCount>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/382/payload_text/@decoded/features/25">aka2026zojrbn</sourceRef>
+        <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/383/payload_text/@decoded/features/1</sourcePath>
-          <sourcePath>/entries/383/payload_json/features/1</sourcePath>
-          <sourcePath>/entries/384/payload_text/@decoded/features/1</sourcePath>
-          <sourcePath>/entries/384/payload_json/features/1</sourcePath>
+          <sourcePath>/entries/382/payload_text/@decoded/features/25</sourcePath>
+          <sourcePath>/entries/382/payload_json/features/25</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026zojrbn" snapshotUtc="2026-12-26T17:32:23.000702+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026zojrbn" snapshotUtc="2026-12-26T21:04:46.935179+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="aka2026zojrbn" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-26T21:03:37.538902Z" occurredUtc="2026-12-26T16:53:49.817000+00:00">
+            <title>M 1.7 - 49 km WNW of Tatitlek, Alaska</title>
+            <latitude>61.063</latitude>
+            <longitude>-147.501</longitude>
+            <depthKm>7</depthKm>
+            <magnitude>1.7</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zojrbn</providerUrl>
+            <sourcePath>/entries/382/payload_text/@decoded/features/25</sourcePath>
+            <sourcePath>/entries/382/payload_json/features/25</sourcePath>
+          </record>
           <record provider="USGS" eventId="aka2026zojrbn" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-26T17:31:07.325014Z" occurredUtc="2026-12-26T16:53:49.817000+00:00">
             <title>M 1.7 - 49 km WNW of Tatitlek, Alaska</title>
             <latitude>61.063</latitude>

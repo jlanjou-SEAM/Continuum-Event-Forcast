@@ -35,16 +35,27 @@
       <observation utc="2026-12-26T05:05:02.791000Z">
         <magnitude type="mb">4.6</magnitude>
         <depth unit="km">10</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/100">us7000u8ly</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/382/payload_text/@decoded/features/124">us7000u8ly</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/383/payload_text/@decoded/features/100</sourcePath>
-          <sourcePath>/entries/383/payload_json/features/100</sourcePath>
+          <sourcePath>/entries/382/payload_text/@decoded/features/124</sourcePath>
+          <sourcePath>/entries/382/payload_json/features/124</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us7000u8ly" snapshotUtc="2026-12-26T17:32:23.000702+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us7000u8ly" snapshotUtc="2026-12-26T21:04:46.935179+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="us7000u8ly" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-26T21:03:37.538902Z" occurredUtc="2026-12-26T05:05:02.791000+00:00">
+            <title>M 4.6 - 183 km SE of Gizo, Solomon Islands</title>
+            <latitude>-9.2832</latitude>
+            <longitude>158.0181</longitude>
+            <depthKm>10</depthKm>
+            <magnitude>4.6</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8ly</providerUrl>
+            <sourcePath>/entries/382/payload_text/@decoded/features/124</sourcePath>
+            <sourcePath>/entries/382/payload_json/features/124</sourcePath>
+          </record>
           <record provider="USGS" eventId="us7000u8ly" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-26T17:31:07.325014Z" occurredUtc="2026-12-26T05:05:02.791000+00:00">
             <title>M 4.6 - 183 km SE of Gizo, Solomon Islands</title>
             <latitude>-9.2832</latitude>

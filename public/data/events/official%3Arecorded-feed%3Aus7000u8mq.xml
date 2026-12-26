@@ -35,16 +35,27 @@
       <observation utc="2026-12-26T08:58:07.116000Z">
         <magnitude type="mb">5.1</magnitude>
         <depth unit="km">10</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/58">us7000u8mq</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/382/payload_text/@decoded/features/82">us7000u8mq</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/383/payload_text/@decoded/features/58</sourcePath>
-          <sourcePath>/entries/383/payload_json/features/58</sourcePath>
+          <sourcePath>/entries/382/payload_text/@decoded/features/82</sourcePath>
+          <sourcePath>/entries/382/payload_json/features/82</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us7000u8mq" snapshotUtc="2026-12-26T17:32:23.000702+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us7000u8mq" snapshotUtc="2026-12-26T21:04:46.935179+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="us7000u8mq" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-26T21:03:37.538902Z" occurredUtc="2026-12-26T08:58:07.116000+00:00">
+            <title>M 5.1 - 0 km WNW of Yunjin, China</title>
+            <latitude>29.0843</latitude>
+            <longitude>105.6369</longitude>
+            <depthKm>10</depthKm>
+            <magnitude>5.1</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8mq</providerUrl>
+            <sourcePath>/entries/382/payload_text/@decoded/features/82</sourcePath>
+            <sourcePath>/entries/382/payload_json/features/82</sourcePath>
+          </record>
           <record provider="USGS" eventId="us7000u8mq" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-26T17:31:07.325014Z" occurredUtc="2026-12-26T08:58:07.116000+00:00">
             <title>M 5.1 - 0 km WNW of Yunjin, China</title>
             <latitude>29.0843</latitude>
