@@ -14,8 +14,8 @@
           <country status="unresolved" />
           <stateOrProvince status="unresolved" />
           <cityOrLocality>6 km SSW of Redlands, CA</cityOrLocality>
-          <latitude>34.00117</latitude>
-          <longitude>-117.208</longitude>
+          <latitude>34.004</latitude>
+          <longitude>-117.21067</longitude>
         </eventLocation>
       </localization>
       <progression>
@@ -32,21 +32,30 @@
         <speed status="unresolved" />
         <observedUtc status="unresolved" />
       </track>
-      <observation utc="2026-12-26T11:43:42.270000Z">
+      <observation utc="2026-12-26T11:43:42.230000Z">
         <magnitude type="ml">0.64</magnitude>
-        <depth unit="km">9.37</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/0">ci41380727</sourceRef>
-        <retainedOccurrenceCount>4</retainedOccurrenceCount>
+        <depth unit="km">9.34</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/33">ci41380727</sourceRef>
+        <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/383/payload_text/@decoded/features/0</sourcePath>
-          <sourcePath>/entries/383/payload_json/features/0</sourcePath>
-          <sourcePath>/entries/384/payload_text/@decoded/features/1</sourcePath>
-          <sourcePath>/entries/384/payload_json/features/1</sourcePath>
+          <sourcePath>/entries/383/payload_text/@decoded/features/33</sourcePath>
+          <sourcePath>/entries/383/payload_json/features/33</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41380727" snapshotUtc="2026-12-26T12:00:56.356465+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41380727" snapshotUtc="2026-12-26T17:32:23.000702+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="ci41380727" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-26T17:31:07.325014Z" occurredUtc="2026-12-26T11:43:42.230000+00:00">
+            <title>M 0.6 - 6 km SSW of Redlands, CA</title>
+            <latitude>34.004</latitude>
+            <longitude>-117.21067</longitude>
+            <depthKm>9.34</depthKm>
+            <magnitude>0.64</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/ci41380727</providerUrl>
+            <sourcePath>/entries/383/payload_text/@decoded/features/33</sourcePath>
+            <sourcePath>/entries/383/payload_json/features/33</sourcePath>
+          </record>
           <record provider="USGS" eventId="ci41380727" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-26T12:00:08.440581Z" occurredUtc="2026-12-26T11:43:42.270000+00:00">
             <title>M 0.6 - 6 km SSW of Redlands, CA</title>
             <latitude>34.00117</latitude>
@@ -83,7 +92,7 @@
             <member nativeEventId="SEAM — Systemic Empirical Atomic Mode — Systemic Empirical Atomic Mode-b3ccebf41cc1864d60481dc7" sourceFile="seismic/2026/12/26/USGS-EQ-ALL-DAY/20261226T120008.440581Z_93635e9b9015a2f1.geojson" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-26T12:00:08.440581Z" />
           </cluster>
         </seamClusters>
-        <matchBasis>Exact source-file lineage and first-feature coordinates</matchBasis>
+        <matchBasis>No resolved native identity match in this capture</matchBasis>
         <independence>Native and official sides use the same captured provider evidence; not independent detections.</independence>
       </clusteredRecord>
       <lifecycle>official_only</lifecycle>

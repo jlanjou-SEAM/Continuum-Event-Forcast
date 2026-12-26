@@ -35,16 +35,27 @@
       <observation utc="2026-12-25T18:10:33.650000Z">
         <magnitude type="md">1.11</magnitude>
         <depth unit="km">5.46999979019165</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/163">nc75484101</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/196">nc75484101</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/383/payload_text/@decoded/features/163</sourcePath>
-          <sourcePath>/entries/383/payload_json/features/163</sourcePath>
+          <sourcePath>/entries/383/payload_text/@decoded/features/196</sourcePath>
+          <sourcePath>/entries/383/payload_json/features/196</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="nc75484101" snapshotUtc="2026-12-26T12:00:56.356465+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="nc75484101" snapshotUtc="2026-12-26T17:32:23.000702+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="nc75484101" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-26T17:31:07.325014Z" occurredUtc="2026-12-25T18:10:33.650000+00:00">
+            <title>M 1.1 - 10 km SSW of Ridgemark, CA</title>
+            <latitude>36.7285003662109</latitude>
+            <longitude>-121.411666870117</longitude>
+            <depthKm>5.46999979019165</depthKm>
+            <magnitude>1.11</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/nc75484101</providerUrl>
+            <sourcePath>/entries/383/payload_text/@decoded/features/196</sourcePath>
+            <sourcePath>/entries/383/payload_json/features/196</sourcePath>
+          </record>
           <record provider="USGS" eventId="nc75484101" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-26T12:00:08.440581Z" occurredUtc="2026-12-25T18:10:33.650000+00:00">
             <title>M 1.1 - 10 km SSW of Ridgemark, CA</title>
             <latitude>36.7285003662109</latitude>

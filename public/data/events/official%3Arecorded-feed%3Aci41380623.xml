@@ -13,9 +13,9 @@
           <region status="unresolved" />
           <country status="unresolved" />
           <stateOrProvince status="unresolved" />
-          <cityOrLocality>7 km W of Muscoy, CA</cityOrLocality>
-          <latitude>34.15933</latitude>
-          <longitude>-117.4215</longitude>
+          <cityOrLocality>7 km SSW of Devore, CA</cityOrLocality>
+          <latitude>34.16067</latitude>
+          <longitude>-117.42033</longitude>
         </eventLocation>
       </localization>
       <progression>
@@ -32,19 +32,30 @@
         <speed status="unresolved" />
         <observedUtc status="unresolved" />
       </track>
-      <observation utc="2026-12-26T08:19:11.970000Z">
+      <observation utc="2026-12-26T08:19:11.950000Z">
         <magnitude type="ml">1.1</magnitude>
-        <depth unit="km">6.09</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/37">ci41380623</sourceRef>
+        <depth unit="km">6.32</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/70">ci41380623</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/383/payload_text/@decoded/features/37</sourcePath>
-          <sourcePath>/entries/383/payload_json/features/37</sourcePath>
+          <sourcePath>/entries/383/payload_text/@decoded/features/70</sourcePath>
+          <sourcePath>/entries/383/payload_json/features/70</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41380623" snapshotUtc="2026-12-26T12:00:56.356465+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41380623" snapshotUtc="2026-12-26T17:32:23.000702+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="ci41380623" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-26T17:31:07.325014Z" occurredUtc="2026-12-26T08:19:11.950000+00:00">
+            <title>M 1.1 - 7 km SSW of Devore, CA</title>
+            <latitude>34.16067</latitude>
+            <longitude>-117.42033</longitude>
+            <depthKm>6.32</depthKm>
+            <magnitude>1.1</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/ci41380623</providerUrl>
+            <sourcePath>/entries/383/payload_text/@decoded/features/70</sourcePath>
+            <sourcePath>/entries/383/payload_json/features/70</sourcePath>
+          </record>
           <record provider="USGS" eventId="ci41380623" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-26T12:00:08.440581Z" occurredUtc="2026-12-26T08:19:11.970000+00:00">
             <title>M 1.1 - 7 km W of Muscoy, CA</title>
             <latitude>34.15933</latitude>

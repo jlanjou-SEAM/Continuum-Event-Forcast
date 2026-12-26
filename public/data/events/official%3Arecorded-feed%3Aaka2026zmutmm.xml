@@ -35,16 +35,27 @@
       <observation utc="2026-12-25T20:27:07.848000Z">
         <magnitude type="ml">2.1</magnitude>
         <depth unit="km">121.7</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/143">aka2026zmutmm</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/383/payload_text/@decoded/features/176">aka2026zmutmm</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/383/payload_text/@decoded/features/143</sourcePath>
-          <sourcePath>/entries/383/payload_json/features/143</sourcePath>
+          <sourcePath>/entries/383/payload_text/@decoded/features/176</sourcePath>
+          <sourcePath>/entries/383/payload_json/features/176</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026zmutmm" snapshotUtc="2026-12-26T12:00:56.356465+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026zmutmm" snapshotUtc="2026-12-26T17:32:23.000702+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="aka2026zmutmm" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-26T17:31:07.325014Z" occurredUtc="2026-12-25T20:27:07.848000+00:00">
+            <title>M 2.1 - 75 km S of Kokhanok, Alaska</title>
+            <latitude>58.772</latitude>
+            <longitude>-154.564</longitude>
+            <depthKm>121.7</depthKm>
+            <magnitude>2.1</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zmutmm</providerUrl>
+            <sourcePath>/entries/383/payload_text/@decoded/features/176</sourcePath>
+            <sourcePath>/entries/383/payload_json/features/176</sourcePath>
+          </record>
           <record provider="USGS" eventId="aka2026zmutmm" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-26T12:00:08.440581Z" occurredUtc="2026-12-25T20:27:07.848000+00:00">
             <title>M 2.1 - 75 km S of Kokhanok, Alaska</title>
             <latitude>58.772</latitude>
