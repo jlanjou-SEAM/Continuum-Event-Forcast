@@ -35,16 +35,27 @@
       <observation utc="2026-12-27T04:03:08.377000Z">
         <magnitude type="mb">5.4</magnitude>
         <depth unit="km">10</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/382/payload_text/@decoded/features/19">us7000u8rs</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/381/payload_text/@decoded/features/94">us7000u8rs</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/382/payload_text/@decoded/features/19</sourcePath>
-          <sourcePath>/entries/382/payload_json/features/19</sourcePath>
+          <sourcePath>/entries/381/payload_text/@decoded/features/94</sourcePath>
+          <sourcePath>/entries/381/payload_json/features/94</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us7000u8rs" snapshotUtc="2026-12-27T06:28:05.559879+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us7000u8rs" snapshotUtc="2026-12-27T13:50:07.292749+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="us7000u8rs" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-27T13:49:09.876100Z" occurredUtc="2026-12-27T04:03:08.377000+00:00">
+            <title>M 5.4 - 124 km WNW of Ambon, Indonesia</title>
+            <latitude>-3.1129</latitude>
+            <longitude>127.2231</longitude>
+            <depthKm>10</depthKm>
+            <magnitude>5.4</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8rs</providerUrl>
+            <sourcePath>/entries/381/payload_text/@decoded/features/94</sourcePath>
+            <sourcePath>/entries/381/payload_json/features/94</sourcePath>
+          </record>
           <record provider="USGS" eventId="us7000u8rs" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-27T06:27:12.772944Z" occurredUtc="2026-12-27T04:03:08.377000+00:00">
             <title>M 5.4 - 124 km WNW of Ambon, Indonesia</title>
             <latitude>-3.1129</latitude>

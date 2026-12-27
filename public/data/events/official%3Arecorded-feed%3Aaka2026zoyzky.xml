@@ -13,9 +13,9 @@
           <region status="unresolved" />
           <country status="unresolved" />
           <stateOrProvince status="unresolved" />
-          <cityOrLocality>7 km E of Fox, Alaska</cityOrLocality>
-          <latitude>64.971</latitude>
-          <longitude>-147.461</longitude>
+          <cityOrLocality>8 km E of Fox, Alaska</cityOrLocality>
+          <latitude>64.966</latitude>
+          <longitude>-147.448</longitude>
         </eventLocation>
       </localization>
       <progression>
@@ -32,19 +32,30 @@
         <speed status="unresolved" />
         <observedUtc status="unresolved" />
       </track>
-      <observation utc="2026-12-27T00:33:15.443000Z">
-        <magnitude type="ml">1.4</magnitude>
-        <depth unit="km">5</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/382/payload_text/@decoded/features/49">aka2026zoyzky</sourceRef>
+      <observation utc="2026-12-27T00:33:15.242000Z">
+        <magnitude type="ml">1.5</magnitude>
+        <depth unit="km">1.5</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/381/payload_text/@decoded/features/126">aka2026zoyzky</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/382/payload_text/@decoded/features/49</sourcePath>
-          <sourcePath>/entries/382/payload_json/features/49</sourcePath>
+          <sourcePath>/entries/381/payload_text/@decoded/features/126</sourcePath>
+          <sourcePath>/entries/381/payload_json/features/126</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026zoyzky" snapshotUtc="2026-12-27T06:28:05.559879+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026zoyzky" snapshotUtc="2026-12-27T13:50:07.292749+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="aka2026zoyzky" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-27T13:49:09.876100Z" occurredUtc="2026-12-27T00:33:15.242000+00:00">
+            <title>M 1.5 - 8 km E of Fox, Alaska</title>
+            <latitude>64.966</latitude>
+            <longitude>-147.448</longitude>
+            <depthKm>1.5</depthKm>
+            <magnitude>1.5</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zoyzky</providerUrl>
+            <sourcePath>/entries/381/payload_text/@decoded/features/126</sourcePath>
+            <sourcePath>/entries/381/payload_json/features/126</sourcePath>
+          </record>
           <record provider="USGS" eventId="aka2026zoyzky" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-27T06:27:12.772944Z" occurredUtc="2026-12-27T00:33:15.443000+00:00">
             <title>M 1.4 - 7 km E of Fox, Alaska</title>
             <latitude>64.971</latitude>

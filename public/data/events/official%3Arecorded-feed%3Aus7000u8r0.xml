@@ -35,16 +35,27 @@
       <observation utc="2026-12-27T00:48:10.903000Z">
         <magnitude type="mb">4.4</magnitude>
         <depth unit="km">104.18</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/382/payload_text/@decoded/features/48">us7000u8r0</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/381/payload_text/@decoded/features/125">us7000u8r0</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/382/payload_text/@decoded/features/48</sourcePath>
-          <sourcePath>/entries/382/payload_json/features/48</sourcePath>
+          <sourcePath>/entries/381/payload_text/@decoded/features/125</sourcePath>
+          <sourcePath>/entries/381/payload_json/features/125</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us7000u8r0" snapshotUtc="2026-12-27T06:28:05.559879+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us7000u8r0" snapshotUtc="2026-12-27T13:50:07.292749+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="us7000u8r0" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-27T13:49:09.876100Z" occurredUtc="2026-12-27T00:48:10.903000+00:00">
+            <title>M 4.4 - 8 km W of Colbún, Chile</title>
+            <latitude>-35.686</latitude>
+            <longitude>-71.495</longitude>
+            <depthKm>104.18</depthKm>
+            <magnitude>4.4</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8r0</providerUrl>
+            <sourcePath>/entries/381/payload_text/@decoded/features/125</sourcePath>
+            <sourcePath>/entries/381/payload_json/features/125</sourcePath>
+          </record>
           <record provider="USGS" eventId="us7000u8r0" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-27T06:27:12.772944Z" occurredUtc="2026-12-27T00:48:10.903000+00:00">
             <title>M 4.4 - 8 km W of Colbún, Chile</title>
             <latitude>-35.686</latitude>
