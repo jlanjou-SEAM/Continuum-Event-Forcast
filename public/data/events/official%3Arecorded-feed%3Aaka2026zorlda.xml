@@ -13,9 +13,9 @@
           <region status="unresolved" />
           <country status="unresolved" />
           <stateOrProvince status="unresolved" />
-          <cityOrLocality>89 km NNW of Karluk, Alaska</cityOrLocality>
-          <latitude>58.322</latitude>
-          <longitude>-154.959</longitude>
+          <cityOrLocality>84 km NNW of Karluk, Alaska</cityOrLocality>
+          <latitude>58.298</latitude>
+          <longitude>-154.864</longitude>
         </eventLocation>
       </localization>
       <progression>
@@ -32,21 +32,30 @@
         <speed status="unresolved" />
         <observedUtc status="unresolved" />
       </track>
-      <observation utc="2026-12-26T20:46:50.954000Z">
-        <magnitude type="ml">0.6</magnitude>
-        <depth unit="km">3.7</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/382/payload_text/@decoded/features/0">aka2026zorlda</sourceRef>
-        <retainedOccurrenceCount>4</retainedOccurrenceCount>
+      <observation utc="2026-12-26T20:46:50.059000Z">
+        <magnitude type="ml">0.8</magnitude>
+        <depth unit="km">5.4</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/382/payload_text/@decoded/features/29">aka2026zorlda</sourceRef>
+        <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/382/payload_text/@decoded/features/0</sourcePath>
-          <sourcePath>/entries/382/payload_json/features/0</sourcePath>
-          <sourcePath>/entries/383/payload_text/@decoded/features/0</sourcePath>
-          <sourcePath>/entries/383/payload_json/features/0</sourcePath>
+          <sourcePath>/entries/382/payload_text/@decoded/features/29</sourcePath>
+          <sourcePath>/entries/382/payload_json/features/29</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026zorlda" snapshotUtc="2026-12-26T21:04:46.935179+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026zorlda" snapshotUtc="2026-12-27T00:36:03.967507+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="aka2026zorlda" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-27T00:35:03.488674Z" occurredUtc="2026-12-26T20:46:50.059000+00:00">
+            <title>M 0.8 - 84 km NNW of Karluk, Alaska</title>
+            <latitude>58.298</latitude>
+            <longitude>-154.864</longitude>
+            <depthKm>5.4</depthKm>
+            <magnitude>0.8</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zorlda</providerUrl>
+            <sourcePath>/entries/382/payload_text/@decoded/features/29</sourcePath>
+            <sourcePath>/entries/382/payload_json/features/29</sourcePath>
+          </record>
           <record provider="USGS" eventId="aka2026zorlda" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-26T21:03:37.538902Z" occurredUtc="2026-12-26T20:46:50.954000+00:00">
             <title>M 0.6 - 89 km NNW of Karluk, Alaska</title>
             <latitude>58.322</latitude>
@@ -84,7 +93,7 @@
             <member nativeEventId="SEAM — Systemic Empirical Atomic Mode — Systemic Empirical Atomic Mode-d3c017c9adc7d5dec1ba4bba" sourceFile="seismic/2026/12/26/USGS-EQ-ALL-DAY/20261226T210337.538902Z_92479cb8b2ae2957.geojson" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-26T21:03:37.538902Z" />
           </cluster>
         </seamClusters>
-        <matchBasis>Exact source-file lineage and first-feature coordinates</matchBasis>
+        <matchBasis>No resolved native identity match in this capture</matchBasis>
         <independence>Native and official sides use the same captured provider evidence; not independent detections.</independence>
       </clusteredRecord>
       <lifecycle>official_only</lifecycle>
