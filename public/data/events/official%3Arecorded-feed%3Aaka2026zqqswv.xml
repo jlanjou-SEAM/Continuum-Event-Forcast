@@ -1,0 +1,92 @@
+<?xml version='1.0' encoding='utf-8'?>
+<event id="official:recorded-feed:aka2026zqqswv" regime="seismic" recordKind="historical-observation" idStatus="provider-identity">
+      <phenomenon>Earthquake</phenomenon>
+      <eventStatus>reported-observation</eventStatus>
+      <localization level="observed-point">
+        <expectation centerRole="epicenter">
+          <region status="unresolved" />
+          <latitude unit="degrees" status="unresolved" />
+          <longitude unit="degrees" status="unresolved" />
+          <radius unit="km" status="unresolved" />
+        </expectation>
+        <eventLocation coordinateRole="epicenter">
+          <region status="unresolved" />
+          <country status="unresolved" />
+          <stateOrProvince status="unresolved" />
+          <cityOrLocality>67 km WNW of Beluga, Alaska</cityOrLocality>
+          <latitude>61.354</latitude>
+          <longitude>-152.25</longitude>
+        </eventLocation>
+      </localization>
+      <progression>
+        <state status="unresolved" />
+        <publicRating status="unresolved" />
+        <coherence scale="0-1" status="unresolved" />
+        <reinforcementAcceleration status="unresolved" />
+        <trendDirection status="unresolved" />
+        <pointOfNoReturn status="unresolved" />
+        <history status="unavailable" />
+      </progression>
+      <track status="unresolved">
+        <direction status="unresolved" />
+        <speed status="unresolved" />
+        <observedUtc status="unresolved" />
+      </track>
+      <observation utc="2026-12-27T22:25:06.265000Z">
+        <magnitude type="ml">0.7</magnitude>
+        <depth unit="km">5</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/378/payload_text/@decoded/features/0">aka2026zqqswv</sourceRef>
+        <retainedOccurrenceCount>4</retainedOccurrenceCount>
+        <retainedReferences>
+          <sourcePath>/entries/378/payload_text/@decoded/features/0</sourcePath>
+          <sourcePath>/entries/378/payload_json/features/0</sourcePath>
+          <sourcePath>/entries/379/payload_text/@decoded/features/0</sourcePath>
+          <sourcePath>/entries/379/payload_json/features/0</sourcePath>
+        </retainedReferences>
+      </observation>
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026zqqswv" snapshotUtc="2026-12-27T22:40:44.299869+00:00">
+        <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
+        <officialRecords>
+          <record provider="USGS" eventId="aka2026zqqswv" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-27T22:39:37.278898Z" occurredUtc="2026-12-27T22:25:06.265000+00:00">
+            <title>M 0.7 - 67 km WNW of Beluga, Alaska</title>
+            <latitude>61.354</latitude>
+            <longitude>-152.25</longitude>
+            <depthKm>5</depthKm>
+            <magnitude>0.7</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zqqswv</providerUrl>
+            <sourcePath>/entries/378/payload_text/@decoded/features/0</sourcePath>
+            <sourcePath>/entries/378/payload_json/features/0</sourcePath>
+          </record>
+          <record provider="USGS" eventId="aka2026zqqswv" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_hour.geojson" capturedUtc="2026-12-27T22:39:37.278676Z" occurredUtc="2026-12-27T22:25:06.265000+00:00">
+            <title>M 0.7 - 67 km WNW of Beluga, Alaska</title>
+            <latitude>61.354</latitude>
+            <longitude>-152.25</longitude>
+            <depthKm>5</depthKm>
+            <magnitude>0.7</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zqqswv</providerUrl>
+            <sourcePath>/entries/379/payload_text/@decoded/features/0</sourcePath>
+            <sourcePath>/entries/379/payload_json/features/0</sourcePath>
+          </record>
+        </officialRecords>
+        <seamClusters>
+          <cluster id="CLUSTER-000045" snapshotUtc="2026-12-27T22:40:44.299869+00:00" nativeMemberCount="2" linkedMemberCount="2">
+            <state>FOLLOW</state>
+            <coherence>0.7086</coherence>
+            <latitude>61.354</latitude>
+            <longitude>-152.25</longitude>
+            <firstCapturedUtc>2026-12-27T22:39:37.278676+00:00</firstCapturedUtc>
+            <lastCapturedUtc>2026-12-27T22:39:37.278898+00:00</lastCapturedUtc>
+            <magnitude status="unresolved" />
+            <depthKm status="unresolved" />
+            <member nativeEventId="SEAM — Systemic Empirical Atomic Mode — Systemic Empirical Atomic Mode-706d62301d1a5390c7aace9f" sourceFile="seismic/2026/12/27/USGS-EQ-ALL-HOUR/20261227T223937.278676Z_2267700f56be393a.geojson" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_hour.geojson" capturedUtc="2026-12-27T22:39:37.278676Z" />
+            <member nativeEventId="SEAM — Systemic Empirical Atomic Mode — Systemic Empirical Atomic Mode-2a7c700e646701ef3cab645b" sourceFile="seismic/2026/12/27/USGS-EQ-ALL-DAY/20261227T223937.278898Z_28e8c66dc75ea188.geojson" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-27T22:39:37.278898Z" />
+          </cluster>
+        </seamClusters>
+        <matchBasis>Exact source-file lineage and first-feature coordinates</matchBasis>
+        <independence>Native and official sides use the same captured provider evidence; not independent detections.</independence>
+      </clusteredRecord>
+      <lifecycle>official_only</lifecycle>
+    <displayState>past</displayState></event>
+    

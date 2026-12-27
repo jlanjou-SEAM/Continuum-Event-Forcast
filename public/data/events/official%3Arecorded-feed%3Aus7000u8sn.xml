@@ -35,16 +35,27 @@
       <observation utc="2026-12-27T09:21:59.758000Z">
         <magnitude type="ml">3.4</magnitude>
         <depth unit="km">16.817</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/379/payload_text/@decoded/features/93">us7000u8sn</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/378/payload_text/@decoded/features/140">us7000u8sn</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/379/payload_text/@decoded/features/93</sourcePath>
-          <sourcePath>/entries/379/payload_json/features/93</sourcePath>
+          <sourcePath>/entries/378/payload_text/@decoded/features/140</sourcePath>
+          <sourcePath>/entries/378/payload_json/features/140</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us7000u8sn" snapshotUtc="2026-12-27T18:39:11.343624+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us7000u8sn" snapshotUtc="2026-12-27T22:40:44.299869+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="us7000u8sn" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-27T22:39:37.278898Z" occurredUtc="2026-12-27T09:21:59.758000+00:00">
+            <title>M 3.4 - 116 km WSW of Captain Cook, Hawaii</title>
+            <latitude>19.0305</latitude>
+            <longitude>-156.9103</longitude>
+            <depthKm>16.817</depthKm>
+            <magnitude>3.4</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8sn</providerUrl>
+            <sourcePath>/entries/378/payload_text/@decoded/features/140</sourcePath>
+            <sourcePath>/entries/378/payload_json/features/140</sourcePath>
+          </record>
           <record provider="USGS" eventId="us7000u8sn" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-27T18:38:03.594418Z" occurredUtc="2026-12-27T09:21:59.758000+00:00">
             <title>M 3.4 - 116 km WSW of Captain Cook, Hawaii</title>
             <latitude>19.0305</latitude>
