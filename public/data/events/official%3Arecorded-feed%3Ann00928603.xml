@@ -35,16 +35,27 @@
       <observation utc="2026-12-26T22:39:15.338000Z">
         <magnitude type="ml">1.91</magnitude>
         <depth unit="km">12.6565</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/381/payload_text/@decoded/features/144">nn00928603</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/379/payload_text/@decoded/features/189">nn00928603</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/381/payload_text/@decoded/features/144</sourcePath>
-          <sourcePath>/entries/381/payload_json/features/144</sourcePath>
+          <sourcePath>/entries/379/payload_text/@decoded/features/189</sourcePath>
+          <sourcePath>/entries/379/payload_json/features/189</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="nn00928603" snapshotUtc="2026-12-27T13:50:07.292749+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="nn00928603" snapshotUtc="2026-12-27T18:39:11.343624+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="nn00928603" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-27T18:38:03.594418Z" occurredUtc="2026-12-26T22:39:15.338000+00:00">
+            <title>M 1.9 - 9 km WNW of Wadsworth, Nevada</title>
+            <latitude>39.664</latitude>
+            <longitude>-119.3943</longitude>
+            <depthKm>12.6565</depthKm>
+            <magnitude>1.91</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/nn00928603</providerUrl>
+            <sourcePath>/entries/379/payload_text/@decoded/features/189</sourcePath>
+            <sourcePath>/entries/379/payload_json/features/189</sourcePath>
+          </record>
           <record provider="USGS" eventId="nn00928603" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-27T13:49:09.876100Z" occurredUtc="2026-12-26T22:39:15.338000+00:00">
             <title>M 1.9 - 9 km WNW of Wadsworth, Nevada</title>
             <latitude>39.664</latitude>

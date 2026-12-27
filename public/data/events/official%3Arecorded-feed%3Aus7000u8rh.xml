@@ -35,16 +35,27 @@
       <observation utc="2026-12-27T03:22:04.166000Z">
         <magnitude type="ml">2.8</magnitude>
         <depth unit="km">35.502</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/381/payload_text/@decoded/features/103">us7000u8rh</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/379/payload_text/@decoded/features/149">us7000u8rh</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/381/payload_text/@decoded/features/103</sourcePath>
-          <sourcePath>/entries/381/payload_json/features/103</sourcePath>
+          <sourcePath>/entries/379/payload_text/@decoded/features/149</sourcePath>
+          <sourcePath>/entries/379/payload_json/features/149</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us7000u8rh" snapshotUtc="2026-12-27T13:50:07.292749+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us7000u8rh" snapshotUtc="2026-12-27T18:39:11.343624+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="us7000u8rh" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-27T18:38:03.594418Z" occurredUtc="2026-12-27T03:22:04.166000+00:00">
+            <title>M 2.8 - 46 km WNW of Queets, Washington</title>
+            <latitude>47.6974</latitude>
+            <longitude>-124.9076</longitude>
+            <depthKm>35.502</depthKm>
+            <magnitude>2.8</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8rh</providerUrl>
+            <sourcePath>/entries/379/payload_text/@decoded/features/149</sourcePath>
+            <sourcePath>/entries/379/payload_json/features/149</sourcePath>
+          </record>
           <record provider="USGS" eventId="us7000u8rh" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-27T13:49:09.876100Z" occurredUtc="2026-12-27T03:22:04.166000+00:00">
             <title>M 2.8 - 46 km WNW of Queets, Washington</title>
             <latitude>47.6974</latitude>

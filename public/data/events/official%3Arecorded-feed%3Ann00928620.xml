@@ -35,18 +35,27 @@
       <observation utc="2026-12-27T12:49:29.696000Z">
         <magnitude type="ml">1.91</magnitude>
         <depth unit="km">15.9961</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/381/payload_text/@decoded/features/13">nn00928620</sourceRef>
-        <retainedOccurrenceCount>4</retainedOccurrenceCount>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/379/payload_text/@decoded/features/58">nn00928620</sourceRef>
+        <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/381/payload_text/@decoded/features/13</sourcePath>
-          <sourcePath>/entries/381/payload_json/features/13</sourcePath>
-          <sourcePath>/entries/382/payload_text/@decoded/features/13</sourcePath>
-          <sourcePath>/entries/382/payload_json/features/13</sourcePath>
+          <sourcePath>/entries/379/payload_text/@decoded/features/58</sourcePath>
+          <sourcePath>/entries/379/payload_json/features/58</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="nn00928620" snapshotUtc="2026-12-27T13:50:07.292749+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="nn00928620" snapshotUtc="2026-12-27T18:39:11.343624+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="nn00928620" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-27T18:38:03.594418Z" occurredUtc="2026-12-27T12:49:29.696000+00:00">
+            <title>M 1.9 - 26 km E of Alamo, Nevada</title>
+            <latitude>37.3472</latitude>
+            <longitude>-114.8623</longitude>
+            <depthKm>15.9961</depthKm>
+            <magnitude>1.91</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/nn00928620</providerUrl>
+            <sourcePath>/entries/379/payload_text/@decoded/features/58</sourcePath>
+            <sourcePath>/entries/379/payload_json/features/58</sourcePath>
+          </record>
           <record provider="USGS" eventId="nn00928620" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-27T13:49:09.876100Z" occurredUtc="2026-12-27T12:49:29.696000+00:00">
             <title>M 1.9 - 26 km E of Alamo, Nevada</title>
             <latitude>37.3472</latitude>

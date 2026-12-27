@@ -35,16 +35,27 @@
       <observation utc="2026-12-27T02:00:26.820000Z">
         <magnitude type="ml">0.88</magnitude>
         <depth unit="km">1.79</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/381/payload_text/@decoded/features/114">uw714153501</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/379/payload_text/@decoded/features/160">uw714153501</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/381/payload_text/@decoded/features/114</sourcePath>
-          <sourcePath>/entries/381/payload_json/features/114</sourcePath>
+          <sourcePath>/entries/379/payload_text/@decoded/features/160</sourcePath>
+          <sourcePath>/entries/379/payload_json/features/160</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="uw714153501" snapshotUtc="2026-12-27T13:50:07.292749+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="uw714153501" snapshotUtc="2026-12-27T18:39:11.343624+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="uw714153501" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-27T18:38:03.594418Z" occurredUtc="2026-12-27T02:00:26.820000+00:00">
+            <title>M 0.9 - 22 km N of Trout Lake, Washington</title>
+            <latitude>46.199</latitude>
+            <longitude>-121.543833333333</longitude>
+            <depthKm>1.79</depthKm>
+            <magnitude>0.88</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/uw714153501</providerUrl>
+            <sourcePath>/entries/379/payload_text/@decoded/features/160</sourcePath>
+            <sourcePath>/entries/379/payload_json/features/160</sourcePath>
+          </record>
           <record provider="USGS" eventId="uw714153501" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-27T13:49:09.876100Z" occurredUtc="2026-12-27T02:00:26.820000+00:00">
             <title>M 0.9 - 22 km N of Trout Lake, Washington</title>
             <latitude>46.199</latitude>
@@ -63,4 +74,4 @@
       </clusteredRecord>
       <lifecycle>official_only</lifecycle>
     <displayState>past</displayState></event>
-  
+    
