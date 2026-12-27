@@ -35,18 +35,27 @@
       <observation utc="2026-12-27T00:33:15.443000Z">
         <magnitude type="ml">1.4</magnitude>
         <depth unit="km">5</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/382/payload_text/@decoded/features/0">aka2026zoyzky</sourceRef>
-        <retainedOccurrenceCount>4</retainedOccurrenceCount>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/382/payload_text/@decoded/features/49">aka2026zoyzky</sourceRef>
+        <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/382/payload_text/@decoded/features/0</sourcePath>
-          <sourcePath>/entries/382/payload_json/features/0</sourcePath>
-          <sourcePath>/entries/383/payload_text/@decoded/features/0</sourcePath>
-          <sourcePath>/entries/383/payload_json/features/0</sourcePath>
+          <sourcePath>/entries/382/payload_text/@decoded/features/49</sourcePath>
+          <sourcePath>/entries/382/payload_json/features/49</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026zoyzky" snapshotUtc="2026-12-27T00:36:03.967507+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026zoyzky" snapshotUtc="2026-12-27T06:28:05.559879+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="aka2026zoyzky" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-27T06:27:12.772944Z" occurredUtc="2026-12-27T00:33:15.443000+00:00">
+            <title>M 1.4 - 7 km E of Fox, Alaska</title>
+            <latitude>64.971</latitude>
+            <longitude>-147.461</longitude>
+            <depthKm>5</depthKm>
+            <magnitude>1.4</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zoyzky</providerUrl>
+            <sourcePath>/entries/382/payload_text/@decoded/features/49</sourcePath>
+            <sourcePath>/entries/382/payload_json/features/49</sourcePath>
+          </record>
           <record provider="USGS" eventId="aka2026zoyzky" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-27T00:35:03.488674Z" occurredUtc="2026-12-27T00:33:15.443000+00:00">
             <title>M 1.4 - 7 km E of Fox, Alaska</title>
             <latitude>64.971</latitude>
@@ -84,7 +93,7 @@
             <member nativeEventId="SEAM — Systemic Empirical Atomic Mode — Systemic Empirical Atomic Mode-a2571cd3e9de2e5348796353" sourceFile="seismic/2026/12/27/USGS-EQ-ALL-DAY/20261227T003503.488674Z_f38c1795e0a991f7.geojson" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-27T00:35:03.488674Z" />
           </cluster>
         </seamClusters>
-        <matchBasis>Exact source-file lineage and first-feature coordinates</matchBasis>
+        <matchBasis>No resolved native identity match in this capture</matchBasis>
         <independence>Native and official sides use the same captured provider evidence; not independent detections.</independence>
       </clusteredRecord>
       <lifecycle>official_only</lifecycle>

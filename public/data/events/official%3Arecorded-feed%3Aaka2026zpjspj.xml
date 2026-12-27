@@ -1,0 +1,79 @@
+<?xml version='1.0' encoding='utf-8'?>
+<event id="official:recorded-feed:aka2026zpjspj" regime="seismic" recordKind="historical-observation" idStatus="provider-identity">
+      <phenomenon>Earthquake</phenomenon>
+      <eventStatus>reported-observation</eventStatus>
+      <localization level="observed-point">
+        <expectation centerRole="epicenter">
+          <region status="unresolved" />
+          <latitude unit="degrees" status="unresolved" />
+          <longitude unit="degrees" status="unresolved" />
+          <radius unit="km" status="unresolved" />
+        </expectation>
+        <eventLocation coordinateRole="epicenter">
+          <region status="unresolved" />
+          <country status="unresolved" />
+          <stateOrProvince status="unresolved" />
+          <cityOrLocality>76 km NW of Ninilchik, Alaska</cityOrLocality>
+          <latitude>60.476</latitude>
+          <longitude>-152.757</longitude>
+        </eventLocation>
+      </localization>
+      <progression>
+        <state status="unresolved" />
+        <publicRating status="unresolved" />
+        <coherence scale="0-1" status="unresolved" />
+        <reinforcementAcceleration status="unresolved" />
+        <trendDirection status="unresolved" />
+        <pointOfNoReturn status="unresolved" />
+        <history status="unavailable" />
+      </progression>
+      <track status="unresolved">
+        <direction status="unresolved" />
+        <speed status="unresolved" />
+        <observedUtc status="unresolved" />
+      </track>
+      <observation utc="2026-12-27T05:55:13.469000Z">
+        <magnitude type="ml">0.5</magnitude>
+        <depth unit="km">5.5</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/382/payload_text/@decoded/features/4">aka2026zpjspj</sourceRef>
+        <retainedOccurrenceCount>4</retainedOccurrenceCount>
+        <retainedReferences>
+          <sourcePath>/entries/382/payload_text/@decoded/features/4</sourcePath>
+          <sourcePath>/entries/382/payload_json/features/4</sourcePath>
+          <sourcePath>/entries/383/payload_text/@decoded/features/4</sourcePath>
+          <sourcePath>/entries/383/payload_json/features/4</sourcePath>
+        </retainedReferences>
+      </observation>
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026zpjspj" snapshotUtc="2026-12-27T06:28:05.559879+00:00">
+        <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
+        <officialRecords>
+          <record provider="USGS" eventId="aka2026zpjspj" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-27T06:27:12.772944Z" occurredUtc="2026-12-27T05:55:13.469000+00:00">
+            <title>M 0.5 - 76 km NW of Ninilchik, Alaska</title>
+            <latitude>60.476</latitude>
+            <longitude>-152.757</longitude>
+            <depthKm>5.5</depthKm>
+            <magnitude>0.5</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zpjspj</providerUrl>
+            <sourcePath>/entries/382/payload_text/@decoded/features/4</sourcePath>
+            <sourcePath>/entries/382/payload_json/features/4</sourcePath>
+          </record>
+          <record provider="USGS" eventId="aka2026zpjspj" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_hour.geojson" capturedUtc="2026-12-27T06:27:12.772722Z" occurredUtc="2026-12-27T05:55:13.469000+00:00">
+            <title>M 0.5 - 76 km NW of Ninilchik, Alaska</title>
+            <latitude>60.476</latitude>
+            <longitude>-152.757</longitude>
+            <depthKm>5.5</depthKm>
+            <magnitude>0.5</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zpjspj</providerUrl>
+            <sourcePath>/entries/383/payload_text/@decoded/features/4</sourcePath>
+            <sourcePath>/entries/383/payload_json/features/4</sourcePath>
+          </record>
+        </officialRecords>
+        <seamClusters />
+        <matchBasis>No resolved native identity match in this capture</matchBasis>
+        <independence>Native and official sides use the same captured provider evidence; not independent detections.</independence>
+      </clusteredRecord>
+      <lifecycle>official_only</lifecycle>
+    <displayState>past</displayState></event>
+    

@@ -35,18 +35,27 @@
       <observation utc="2026-12-27T00:10:58.891000Z">
         <magnitude type="ml">2.4</magnitude>
         <depth unit="km">1</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/382/payload_text/@decoded/features/2">aka2026zoygil</sourceRef>
-        <retainedOccurrenceCount>4</retainedOccurrenceCount>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/382/payload_text/@decoded/features/53">aka2026zoygil</sourceRef>
+        <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/382/payload_text/@decoded/features/2</sourcePath>
-          <sourcePath>/entries/382/payload_json/features/2</sourcePath>
-          <sourcePath>/entries/383/payload_text/@decoded/features/2</sourcePath>
-          <sourcePath>/entries/383/payload_json/features/2</sourcePath>
+          <sourcePath>/entries/382/payload_text/@decoded/features/53</sourcePath>
+          <sourcePath>/entries/382/payload_json/features/53</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026zoygil" snapshotUtc="2026-12-27T00:36:03.967507+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026zoygil" snapshotUtc="2026-12-27T06:28:05.559879+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="aka2026zoygil" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-27T06:27:12.772944Z" occurredUtc="2026-12-27T00:10:58.891000+00:00">
+            <title>M 2.4 - 90 km W of Akhiok, Alaska</title>
+            <latitude>56.815</latitude>
+            <longitude>-155.634</longitude>
+            <depthKm>1</depthKm>
+            <magnitude>2.4</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zoygil</providerUrl>
+            <sourcePath>/entries/382/payload_text/@decoded/features/53</sourcePath>
+            <sourcePath>/entries/382/payload_json/features/53</sourcePath>
+          </record>
           <record provider="USGS" eventId="aka2026zoygil" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-27T00:35:03.488674Z" occurredUtc="2026-12-27T00:10:58.891000+00:00">
             <title>M 2.4 - 90 km W of Akhiok, Alaska</title>
             <latitude>56.815</latitude>

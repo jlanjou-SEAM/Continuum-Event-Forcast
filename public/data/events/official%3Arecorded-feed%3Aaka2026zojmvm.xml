@@ -35,16 +35,27 @@
       <observation utc="2026-12-26T16:49:17.596000Z">
         <magnitude type="ml">1.2</magnitude>
         <depth unit="km">41.8</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/382/payload_text/@decoded/features/58">aka2026zojmvm</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/382/payload_text/@decoded/features/110">aka2026zojmvm</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/382/payload_text/@decoded/features/58</sourcePath>
-          <sourcePath>/entries/382/payload_json/features/58</sourcePath>
+          <sourcePath>/entries/382/payload_text/@decoded/features/110</sourcePath>
+          <sourcePath>/entries/382/payload_json/features/110</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026zojmvm" snapshotUtc="2026-12-27T00:36:03.967507+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026zojmvm" snapshotUtc="2026-12-27T06:28:05.559879+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="aka2026zojmvm" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-27T06:27:12.772944Z" occurredUtc="2026-12-26T16:49:17.596000+00:00">
+            <title>M 1.2 - 6 km WNW of Eureka Roadhouse, Alaska</title>
+            <latitude>61.957</latitude>
+            <longitude>-147.287</longitude>
+            <depthKm>41.8</depthKm>
+            <magnitude>1.2</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zojmvm</providerUrl>
+            <sourcePath>/entries/382/payload_text/@decoded/features/110</sourcePath>
+            <sourcePath>/entries/382/payload_json/features/110</sourcePath>
+          </record>
           <record provider="USGS" eventId="aka2026zojmvm" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-27T00:35:03.488674Z" occurredUtc="2026-12-26T16:49:17.596000+00:00">
             <title>M 1.2 - 6 km WNW of Eureka Roadhouse, Alaska</title>
             <latitude>61.957</latitude>
