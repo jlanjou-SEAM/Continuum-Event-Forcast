@@ -35,18 +35,27 @@
       <observation utc="2026-12-28T09:09:09.519000Z">
         <magnitude type="ml">1.9</magnitude>
         <depth unit="km">88.1</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/378/payload_text/@decoded/features/5">aka2026zrmfid</sourceRef>
-        <retainedOccurrenceCount>4</retainedOccurrenceCount>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/375/payload_text/@decoded/features/98">aka2026zrmfid</sourceRef>
+        <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/378/payload_text/@decoded/features/5</sourcePath>
-          <sourcePath>/entries/378/payload_json/features/5</sourcePath>
-          <sourcePath>/entries/379/payload_text/@decoded/features/5</sourcePath>
-          <sourcePath>/entries/379/payload_json/features/5</sourcePath>
+          <sourcePath>/entries/375/payload_text/@decoded/features/98</sourcePath>
+          <sourcePath>/entries/375/payload_json/features/98</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026zrmfid" snapshotUtc="2026-12-28T10:01:57.819780+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026zrmfid" snapshotUtc="2026-12-28T20:43:59.933055+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="aka2026zrmfid" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-28T20:43:12.912317Z" occurredUtc="2026-12-28T09:09:09.519000+00:00">
+            <title>M 1.9 - 44 km NNE of Petersville, Alaska</title>
+            <latitude>62.884</latitude>
+            <longitude>-150.591</longitude>
+            <depthKm>88.1</depthKm>
+            <magnitude>1.9</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zrmfid</providerUrl>
+            <sourcePath>/entries/375/payload_text/@decoded/features/98</sourcePath>
+            <sourcePath>/entries/375/payload_json/features/98</sourcePath>
+          </record>
           <record provider="USGS" eventId="aka2026zrmfid" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-28T10:01:14.334264Z" occurredUtc="2026-12-28T09:09:09.519000+00:00">
             <title>M 1.9 - 44 km NNE of Petersville, Alaska</title>
             <latitude>62.884</latitude>

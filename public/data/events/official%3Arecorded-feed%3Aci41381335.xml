@@ -35,16 +35,27 @@
       <observation utc="2026-12-28T01:33:18.630000Z">
         <magnitude type="ml">0.7</magnitude>
         <depth unit="km">5.69</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/378/payload_text/@decoded/features/70">ci41381335</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/375/payload_text/@decoded/features/166">ci41381335</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/378/payload_text/@decoded/features/70</sourcePath>
-          <sourcePath>/entries/378/payload_json/features/70</sourcePath>
+          <sourcePath>/entries/375/payload_text/@decoded/features/166</sourcePath>
+          <sourcePath>/entries/375/payload_json/features/166</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41381335" snapshotUtc="2026-12-28T10:01:57.819780+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41381335" snapshotUtc="2026-12-28T20:43:59.933055+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="ci41381335" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-28T20:43:12.912317Z" occurredUtc="2026-12-28T01:33:18.630000+00:00">
+            <title>M 0.7 - 3 km WSW of Anza, CA</title>
+            <latitude>33.54117</latitude>
+            <longitude>-116.70067</longitude>
+            <depthKm>5.69</depthKm>
+            <magnitude>0.7</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/ci41381335</providerUrl>
+            <sourcePath>/entries/375/payload_text/@decoded/features/166</sourcePath>
+            <sourcePath>/entries/375/payload_json/features/166</sourcePath>
+          </record>
           <record provider="USGS" eventId="ci41381335" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-28T10:01:14.334264Z" occurredUtc="2026-12-28T01:33:18.630000+00:00">
             <title>M 0.7 - 3 km WSW of Anza, CA</title>
             <latitude>33.54117</latitude>

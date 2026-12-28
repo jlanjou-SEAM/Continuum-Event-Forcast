@@ -13,9 +13,9 @@
           <region status="unresolved" />
           <country status="unresolved" />
           <stateOrProvince status="unresolved" />
-          <cityOrLocality>12 km NNW of Benton, California</cityOrLocality>
-          <latitude>37.9252</latitude>
-          <longitude>-118.5327</longitude>
+          <cityOrLocality>11 km NNW of Benton, California</cityOrLocality>
+          <latitude>37.9191</latitude>
+          <longitude>-118.5054</longitude>
         </eventLocation>
       </localization>
       <progression>
@@ -32,19 +32,30 @@
         <speed status="unresolved" />
         <observedUtc status="unresolved" />
       </track>
-      <observation utc="2026-12-28T08:31:29.026000Z">
-        <magnitude type="ml">2.1</magnitude>
-        <depth unit="km">2.3742</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/378/payload_text/@decoded/features/9">nn00928659</sourceRef>
+      <observation utc="2026-12-28T08:31:29.614000Z">
+        <magnitude type="ml">2.04</magnitude>
+        <depth unit="km">12.103</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/375/payload_text/@decoded/features/103">nn00928659</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/378/payload_text/@decoded/features/9</sourcePath>
-          <sourcePath>/entries/378/payload_json/features/9</sourcePath>
+          <sourcePath>/entries/375/payload_text/@decoded/features/103</sourcePath>
+          <sourcePath>/entries/375/payload_json/features/103</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="nn00928659" snapshotUtc="2026-12-28T10:01:57.819780+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="nn00928659" snapshotUtc="2026-12-28T20:43:59.933055+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="nn00928659" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-28T20:43:12.912317Z" occurredUtc="2026-12-28T08:31:29.614000+00:00">
+            <title>M 2.0 - 11 km NNW of Benton, California</title>
+            <latitude>37.9191</latitude>
+            <longitude>-118.5054</longitude>
+            <depthKm>12.103</depthKm>
+            <magnitude>2.04</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/nn00928659</providerUrl>
+            <sourcePath>/entries/375/payload_text/@decoded/features/103</sourcePath>
+            <sourcePath>/entries/375/payload_json/features/103</sourcePath>
+          </record>
           <record provider="USGS" eventId="nn00928659" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-28T10:01:14.334264Z" occurredUtc="2026-12-28T08:31:29.026000+00:00">
             <title>M 2.1 - 12 km NNW of Benton, California</title>
             <latitude>37.9252</latitude>

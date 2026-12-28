@@ -35,16 +35,27 @@
       <observation utc="2026-12-27T20:50:27.216000Z">
         <magnitude type="mb">4.3</magnitude>
         <depth unit="km">448.032</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/378/payload_text/@decoded/features/127">us7000u8wc</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/375/payload_text/@decoded/features/227">us7000u8wc</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/378/payload_text/@decoded/features/127</sourcePath>
-          <sourcePath>/entries/378/payload_json/features/127</sourcePath>
+          <sourcePath>/entries/375/payload_text/@decoded/features/227</sourcePath>
+          <sourcePath>/entries/375/payload_json/features/227</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us7000u8wc" snapshotUtc="2026-12-28T10:01:57.819780+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us7000u8wc" snapshotUtc="2026-12-28T20:43:59.933055+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="us7000u8wc" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-28T20:43:12.912317Z" occurredUtc="2026-12-27T20:50:27.216000+00:00">
+            <title>M 4.3 - Kermadec Islands region</title>
+            <latitude>-31.371</latitude>
+            <longitude>179.699</longitude>
+            <depthKm>448.032</depthKm>
+            <magnitude>4.3</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8wc</providerUrl>
+            <sourcePath>/entries/375/payload_text/@decoded/features/227</sourcePath>
+            <sourcePath>/entries/375/payload_json/features/227</sourcePath>
+          </record>
           <record provider="USGS" eventId="us7000u8wc" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-28T10:01:14.334264Z" occurredUtc="2026-12-27T20:50:27.216000+00:00">
             <title>M 4.3 - Kermadec Islands region</title>
             <latitude>-31.371</latitude>

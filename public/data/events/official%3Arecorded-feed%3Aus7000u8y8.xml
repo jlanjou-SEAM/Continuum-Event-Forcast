@@ -35,16 +35,27 @@
       <observation utc="2026-12-28T02:10:39.402000Z">
         <magnitude type="mww">4.6</magnitude>
         <depth unit="km">84.579</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/378/payload_text/@decoded/features/63">us7000u8y8</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/375/payload_text/@decoded/features/159">us7000u8y8</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/378/payload_text/@decoded/features/63</sourcePath>
-          <sourcePath>/entries/378/payload_json/features/63</sourcePath>
+          <sourcePath>/entries/375/payload_text/@decoded/features/159</sourcePath>
+          <sourcePath>/entries/375/payload_json/features/159</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us7000u8y8" snapshotUtc="2026-12-28T10:01:57.819780+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us7000u8y8" snapshotUtc="2026-12-28T20:43:59.933055+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="us7000u8y8" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-28T20:43:12.912317Z" occurredUtc="2026-12-28T02:10:39.402000+00:00">
+            <title>M 4.6 - 24 km WSW of Apongo, Peru</title>
+            <latitude>-14.0998</latitude>
+            <longitude>-74.1448</longitude>
+            <depthKm>84.579</depthKm>
+            <magnitude>4.6</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8y8</providerUrl>
+            <sourcePath>/entries/375/payload_text/@decoded/features/159</sourcePath>
+            <sourcePath>/entries/375/payload_json/features/159</sourcePath>
+          </record>
           <record provider="USGS" eventId="us7000u8y8" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-28T10:01:14.334264Z" occurredUtc="2026-12-28T02:10:39.402000+00:00">
             <title>M 4.6 - 24 km WSW of Apongo, Peru</title>
             <latitude>-14.0998</latitude>

@@ -35,16 +35,27 @@
       <observation utc="2026-12-28T08:23:21.064000Z">
         <magnitude type="ml">1.9</magnitude>
         <depth unit="km">21.5</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/378/payload_text/@decoded/features/12">aka2026zrkrfr</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/375/payload_text/@decoded/features/106">aka2026zrkrfr</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/378/payload_text/@decoded/features/12</sourcePath>
-          <sourcePath>/entries/378/payload_json/features/12</sourcePath>
+          <sourcePath>/entries/375/payload_text/@decoded/features/106</sourcePath>
+          <sourcePath>/entries/375/payload_json/features/106</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026zrkrfr" snapshotUtc="2026-12-28T10:01:57.819780+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026zrkrfr" snapshotUtc="2026-12-28T20:43:59.933055+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="aka2026zrkrfr" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-28T20:43:12.912317Z" occurredUtc="2026-12-28T08:23:21.064000+00:00">
+            <title>M 1.9 - 4 km SSE of Girdwood, Alaska</title>
+            <latitude>60.904</latitude>
+            <longitude>-149.144</longitude>
+            <depthKm>21.5</depthKm>
+            <magnitude>1.9</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zrkrfr</providerUrl>
+            <sourcePath>/entries/375/payload_text/@decoded/features/106</sourcePath>
+            <sourcePath>/entries/375/payload_json/features/106</sourcePath>
+          </record>
           <record provider="USGS" eventId="aka2026zrkrfr" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-28T10:01:14.334264Z" occurredUtc="2026-12-28T08:23:21.064000+00:00">
             <title>M 1.9 - 4 km SSE of Girdwood, Alaska</title>
             <latitude>60.904</latitude>

@@ -35,16 +35,27 @@
       <observation utc="2026-12-28T00:10:02.730000Z">
         <magnitude type="md">2.93</magnitude>
         <depth unit="km">9.1899995803833</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/378/payload_text/@decoded/features/92">nc75484881</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/375/payload_text/@decoded/features/188">nc75484881</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/378/payload_text/@decoded/features/92</sourcePath>
-          <sourcePath>/entries/378/payload_json/features/92</sourcePath>
+          <sourcePath>/entries/375/payload_text/@decoded/features/188</sourcePath>
+          <sourcePath>/entries/375/payload_json/features/188</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="nc75484881" snapshotUtc="2026-12-28T10:01:57.819780+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="nc75484881" snapshotUtc="2026-12-28T20:43:59.933055+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="nc75484881" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-28T20:43:12.912317Z" occurredUtc="2026-12-28T00:10:02.730000+00:00">
+            <title>M 2.9 - 3 km NE of San Ramon, CA</title>
+            <latitude>37.7936668395996</latitude>
+            <longitude>-121.954002380371</longitude>
+            <depthKm>9.1899995803833</depthKm>
+            <magnitude>2.93</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/nc75484881</providerUrl>
+            <sourcePath>/entries/375/payload_text/@decoded/features/188</sourcePath>
+            <sourcePath>/entries/375/payload_json/features/188</sourcePath>
+          </record>
           <record provider="USGS" eventId="nc75484881" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-28T10:01:14.334264Z" occurredUtc="2026-12-28T00:10:02.730000+00:00">
             <title>M 2.9 - 3 km NE of San Ramon, CA</title>
             <latitude>37.7936668395996</latitude>

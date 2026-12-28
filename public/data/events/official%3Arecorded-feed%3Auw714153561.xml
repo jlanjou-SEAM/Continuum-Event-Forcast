@@ -35,16 +35,27 @@
       <observation utc="2026-12-28T00:39:38.220000Z">
         <magnitude type="ml">1.42</magnitude>
         <depth unit="km">11.94</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/378/payload_text/@decoded/features/82">uw714153561</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/375/payload_text/@decoded/features/178">uw714153561</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/378/payload_text/@decoded/features/82</sourcePath>
-          <sourcePath>/entries/378/payload_json/features/82</sourcePath>
+          <sourcePath>/entries/375/payload_text/@decoded/features/178</sourcePath>
+          <sourcePath>/entries/375/payload_json/features/178</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="uw714153561" snapshotUtc="2026-12-28T10:01:57.819780+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="uw714153561" snapshotUtc="2026-12-28T20:43:59.933055+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="uw714153561" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-28T20:43:12.912317Z" occurredUtc="2026-12-28T00:39:38.220000+00:00">
+            <title>M 1.4 - 27 km W of Skokomish, Washington</title>
+            <latitude>47.3215</latitude>
+            <longitude>-123.5265</longitude>
+            <depthKm>11.94</depthKm>
+            <magnitude>1.42</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/uw714153561</providerUrl>
+            <sourcePath>/entries/375/payload_text/@decoded/features/178</sourcePath>
+            <sourcePath>/entries/375/payload_json/features/178</sourcePath>
+          </record>
           <record provider="USGS" eventId="uw714153561" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-28T10:01:14.334264Z" occurredUtc="2026-12-28T00:39:38.220000+00:00">
             <title>M 1.4 - 27 km W of Skokomish, Washington</title>
             <latitude>47.3215</latitude>
@@ -63,4 +74,4 @@
       </clusteredRecord>
       <lifecycle>official_only</lifecycle>
     <displayState>past</displayState></event>
-  
+    
