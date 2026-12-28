@@ -35,18 +35,27 @@
       <observation utc="2026-12-28T01:57:45.410000Z">
         <magnitude type="md">1.5</magnitude>
         <depth unit="km">8.39000034332275</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/379/payload_text/@decoded/features/3">nc75484946</sourceRef>
-        <retainedOccurrenceCount>4</retainedOccurrenceCount>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/378/payload_text/@decoded/features/64">nc75484946</sourceRef>
+        <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/379/payload_text/@decoded/features/3</sourcePath>
-          <sourcePath>/entries/379/payload_json/features/3</sourcePath>
-          <sourcePath>/entries/380/payload_text/@decoded/features/3</sourcePath>
-          <sourcePath>/entries/380/payload_json/features/3</sourcePath>
+          <sourcePath>/entries/378/payload_text/@decoded/features/64</sourcePath>
+          <sourcePath>/entries/378/payload_json/features/64</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="nc75484946" snapshotUtc="2026-12-28T02:24:26.614192+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="nc75484946" snapshotUtc="2026-12-28T10:01:57.819780+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="nc75484946" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-28T10:01:14.334264Z" occurredUtc="2026-12-28T01:57:45.410000+00:00">
+            <title>M 1.5 - 15 km NW of Pinnacles, CA</title>
+            <latitude>36.6213340759277</latitude>
+            <longitude>-121.274002075195</longitude>
+            <depthKm>8.39000034332275</depthKm>
+            <magnitude>1.5</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/nc75484946</providerUrl>
+            <sourcePath>/entries/378/payload_text/@decoded/features/64</sourcePath>
+            <sourcePath>/entries/378/payload_json/features/64</sourcePath>
+          </record>
           <record provider="USGS" eventId="nc75484946" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-28T02:23:39.484622Z" occurredUtc="2026-12-28T01:57:45.410000+00:00">
             <title>M 1.5 - 15 km NW of Pinnacles, CA</title>
             <latitude>36.6213340759277</latitude>
