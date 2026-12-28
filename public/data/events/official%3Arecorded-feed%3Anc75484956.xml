@@ -1,0 +1,92 @@
+<?xml version='1.0' encoding='utf-8'?>
+<event id="official:recorded-feed:nc75484956" regime="seismic" recordKind="historical-observation" idStatus="provider-identity">
+      <phenomenon>Earthquake</phenomenon>
+      <eventStatus>reported-observation</eventStatus>
+      <localization level="observed-point">
+        <expectation centerRole="epicenter">
+          <region status="unresolved" />
+          <latitude unit="degrees" status="unresolved" />
+          <longitude unit="degrees" status="unresolved" />
+          <radius unit="km" status="unresolved" />
+        </expectation>
+        <eventLocation coordinateRole="epicenter">
+          <region status="unresolved" />
+          <country status="unresolved" />
+          <stateOrProvince status="unresolved" />
+          <cityOrLocality>4 km W of Hollister, CA</cityOrLocality>
+          <latitude>36.8506660461426</latitude>
+          <longitude>-121.444831848145</longitude>
+        </eventLocation>
+      </localization>
+      <progression>
+        <state status="unresolved" />
+        <publicRating status="unresolved" />
+        <coherence scale="0-1" status="unresolved" />
+        <reinforcementAcceleration status="unresolved" />
+        <trendDirection status="unresolved" />
+        <pointOfNoReturn status="unresolved" />
+        <history status="unavailable" />
+      </progression>
+      <track status="unresolved">
+        <direction status="unresolved" />
+        <speed status="unresolved" />
+        <observedUtc status="unresolved" />
+      </track>
+      <observation utc="2026-12-28T02:20:30.310000Z">
+        <magnitude type="md">2.11</magnitude>
+        <depth unit="km">11.8500003814697</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/379/payload_text/@decoded/features/0">nc75484956</sourceRef>
+        <retainedOccurrenceCount>4</retainedOccurrenceCount>
+        <retainedReferences>
+          <sourcePath>/entries/379/payload_text/@decoded/features/0</sourcePath>
+          <sourcePath>/entries/379/payload_json/features/0</sourcePath>
+          <sourcePath>/entries/380/payload_text/@decoded/features/0</sourcePath>
+          <sourcePath>/entries/380/payload_json/features/0</sourcePath>
+        </retainedReferences>
+      </observation>
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="nc75484956" snapshotUtc="2026-12-28T02:24:26.614192+00:00">
+        <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
+        <officialRecords>
+          <record provider="USGS" eventId="nc75484956" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-28T02:23:39.484622Z" occurredUtc="2026-12-28T02:20:30.310000+00:00">
+            <title>M 2.1 - 4 km W of Hollister, CA</title>
+            <latitude>36.8506660461426</latitude>
+            <longitude>-121.444831848145</longitude>
+            <depthKm>11.8500003814697</depthKm>
+            <magnitude>2.11</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/nc75484956</providerUrl>
+            <sourcePath>/entries/379/payload_text/@decoded/features/0</sourcePath>
+            <sourcePath>/entries/379/payload_json/features/0</sourcePath>
+          </record>
+          <record provider="USGS" eventId="nc75484956" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_hour.geojson" capturedUtc="2026-12-28T02:23:39.484323Z" occurredUtc="2026-12-28T02:20:30.310000+00:00">
+            <title>M 2.1 - 4 km W of Hollister, CA</title>
+            <latitude>36.8506660461426</latitude>
+            <longitude>-121.444831848145</longitude>
+            <depthKm>11.8500003814697</depthKm>
+            <magnitude>2.11</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/nc75484956</providerUrl>
+            <sourcePath>/entries/380/payload_text/@decoded/features/0</sourcePath>
+            <sourcePath>/entries/380/payload_json/features/0</sourcePath>
+          </record>
+        </officialRecords>
+        <seamClusters>
+          <cluster id="CLUSTER-000045" snapshotUtc="2026-12-28T02:24:26.614192+00:00" nativeMemberCount="2" linkedMemberCount="2">
+            <state>FOLLOW</state>
+            <coherence>0.7086</coherence>
+            <latitude>36.850666</latitude>
+            <longitude>-121.444832</longitude>
+            <firstCapturedUtc>2026-12-28T02:23:39.484323+00:00</firstCapturedUtc>
+            <lastCapturedUtc>2026-12-28T02:23:39.484622+00:00</lastCapturedUtc>
+            <magnitude status="unresolved" />
+            <depthKm status="unresolved" />
+            <member nativeEventId="SEAM — Systemic Empirical Atomic Mode — Systemic Empirical Atomic Mode-b1b2e13ffffc86a1d3703f93" sourceFile="seismic/2026/12/28/USGS-EQ-ALL-HOUR/20261228T022339.484323Z_17534bcda22816a2.geojson" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_hour.geojson" capturedUtc="2026-12-28T02:23:39.484323Z" />
+            <member nativeEventId="SEAM — Systemic Empirical Atomic Mode — Systemic Empirical Atomic Mode-4dc83105bb804e8b430b469f" sourceFile="seismic/2026/12/28/USGS-EQ-ALL-DAY/20261228T022339.484622Z_9041ac7108b17839.geojson" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-28T02:23:39.484622Z" />
+          </cluster>
+        </seamClusters>
+        <matchBasis>Exact source-file lineage and first-feature coordinates</matchBasis>
+        <independence>Native and official sides use the same captured provider evidence; not independent detections.</independence>
+      </clusteredRecord>
+      <lifecycle>official_only</lifecycle>
+    <displayState>past</displayState></event>
+    
