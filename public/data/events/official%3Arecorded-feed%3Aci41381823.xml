@@ -14,8 +14,8 @@
           <country status="unresolved" />
           <stateOrProvince status="unresolved" />
           <cityOrLocality>4 km SSE of Borrego Springs, CA</cityOrLocality>
-          <latitude>33.22517</latitude>
-          <longitude>-116.35683</longitude>
+          <latitude>33.2265</latitude>
+          <longitude>-116.3535</longitude>
         </eventLocation>
       </localization>
       <progression>
@@ -32,19 +32,30 @@
         <speed status="unresolved" />
         <observedUtc status="unresolved" />
       </track>
-      <observation utc="2026-12-29T08:14:30.910000Z">
+      <observation utc="2026-12-29T08:14:30.840000Z">
         <magnitude type="ml">0.99</magnitude>
-        <depth unit="km">11.75</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/375/payload_text/@decoded/features/26">ci41381823</sourceRef>
+        <depth unit="km">12.24</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/376/payload_text/@decoded/features/90">ci41381823</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/375/payload_text/@decoded/features/26</sourcePath>
-          <sourcePath>/entries/375/payload_json/features/26</sourcePath>
+          <sourcePath>/entries/376/payload_text/@decoded/features/90</sourcePath>
+          <sourcePath>/entries/376/payload_json/features/90</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41381823" snapshotUtc="2026-12-29T11:09:12.138874+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41381823" snapshotUtc="2026-12-29T18:47:51.854132+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="ci41381823" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-29T18:46:58.840980Z" occurredUtc="2026-12-29T08:14:30.840000+00:00">
+            <title>M 1.0 - 4 km SSE of Borrego Springs, CA</title>
+            <latitude>33.2265</latitude>
+            <longitude>-116.3535</longitude>
+            <depthKm>12.24</depthKm>
+            <magnitude>0.99</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/ci41381823</providerUrl>
+            <sourcePath>/entries/376/payload_text/@decoded/features/90</sourcePath>
+            <sourcePath>/entries/376/payload_json/features/90</sourcePath>
+          </record>
           <record provider="USGS" eventId="ci41381823" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-29T11:08:09.468561Z" occurredUtc="2026-12-29T08:14:30.910000+00:00">
             <title>M 1.0 - 4 km SSE of Borrego Springs, CA</title>
             <latitude>33.22517</latitude>

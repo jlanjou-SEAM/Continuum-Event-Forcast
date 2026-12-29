@@ -13,9 +13,9 @@
           <region status="unresolved" />
           <country status="unresolved" />
           <stateOrProvince status="unresolved" />
-          <cityOrLocality>0 km NW of Boulevard Park, Washington</cityOrLocality>
-          <latitude>47.4954986572266</latitude>
-          <longitude>-122.32250213623</longitude>
+          <cityOrLocality>1 km E of White Center, Washington</cityOrLocality>
+          <latitude>47.519</latitude>
+          <longitude>-122.338833333333</longitude>
         </eventLocation>
       </localization>
       <progression>
@@ -32,19 +32,30 @@
         <speed status="unresolved" />
         <observedUtc status="unresolved" />
       </track>
-      <observation utc="2026-12-29T08:21:30.740000Z">
-        <magnitude type="ml">2.18638217449188</magnitude>
-        <depth unit="km">24.0900001525879</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/375/payload_text/@decoded/features/23">uw714153671</sourceRef>
+      <observation utc="2026-12-29T08:21:30.030000Z">
+        <magnitude type="ml">1.61</magnitude>
+        <depth unit="km">31.54</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/376/payload_text/@decoded/features/87">uw714153671</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/375/payload_text/@decoded/features/23</sourcePath>
-          <sourcePath>/entries/375/payload_json/features/23</sourcePath>
+          <sourcePath>/entries/376/payload_text/@decoded/features/87</sourcePath>
+          <sourcePath>/entries/376/payload_json/features/87</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="uw714153671" snapshotUtc="2026-12-29T11:09:12.138874+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="uw714153671" snapshotUtc="2026-12-29T18:47:51.854132+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="uw714153671" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-29T18:46:58.840980Z" occurredUtc="2026-12-29T08:21:30.030000+00:00">
+            <title>M 1.6 - 1 km E of White Center, Washington</title>
+            <latitude>47.519</latitude>
+            <longitude>-122.338833333333</longitude>
+            <depthKm>31.54</depthKm>
+            <magnitude>1.61</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/uw714153671</providerUrl>
+            <sourcePath>/entries/376/payload_text/@decoded/features/87</sourcePath>
+            <sourcePath>/entries/376/payload_json/features/87</sourcePath>
+          </record>
           <record provider="USGS" eventId="uw714153671" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-29T11:08:09.468561Z" occurredUtc="2026-12-29T08:21:30.740000+00:00">
             <title>M 2.2 - 0 km NW of Boulevard Park, Washington</title>
             <latitude>47.4954986572266</latitude>
@@ -63,4 +74,4 @@
       </clusteredRecord>
       <lifecycle>official_only</lifecycle>
     <displayState>past</displayState></event>
-  
+    
