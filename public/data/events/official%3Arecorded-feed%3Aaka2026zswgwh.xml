@@ -1,0 +1,92 @@
+<?xml version='1.0' encoding='utf-8'?>
+<event id="official:recorded-feed:aka2026zswgwh" regime="seismic" recordKind="historical-observation" idStatus="provider-identity">
+      <phenomenon>Earthquake</phenomenon>
+      <eventStatus>reported-observation</eventStatus>
+      <localization level="observed-point">
+        <expectation centerRole="epicenter">
+          <region status="unresolved" />
+          <latitude unit="degrees" status="unresolved" />
+          <longitude unit="degrees" status="unresolved" />
+          <radius unit="km" status="unresolved" />
+        </expectation>
+        <eventLocation coordinateRole="epicenter">
+          <region status="unresolved" />
+          <country status="unresolved" />
+          <stateOrProvince status="unresolved" />
+          <cityOrLocality>8 km SW of Happy Valley, Alaska</cityOrLocality>
+          <latitude>59.888</latitude>
+          <longitude>-151.837</longitude>
+        </eventLocation>
+      </localization>
+      <progression>
+        <state status="unresolved" />
+        <publicRating status="unresolved" />
+        <coherence scale="0-1" status="unresolved" />
+        <reinforcementAcceleration status="unresolved" />
+        <trendDirection status="unresolved" />
+        <pointOfNoReturn status="unresolved" />
+        <history status="unavailable" />
+      </progression>
+      <track status="unresolved">
+        <direction status="unresolved" />
+        <speed status="unresolved" />
+        <observedUtc status="unresolved" />
+      </track>
+      <observation utc="2026-12-29T03:10:28.919000Z">
+        <magnitude type="ml">2.2</magnitude>
+        <depth unit="km">75.3</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/376/payload_text/@decoded/features/0">aka2026zswgwh</sourceRef>
+        <retainedOccurrenceCount>4</retainedOccurrenceCount>
+        <retainedReferences>
+          <sourcePath>/entries/376/payload_text/@decoded/features/0</sourcePath>
+          <sourcePath>/entries/376/payload_json/features/0</sourcePath>
+          <sourcePath>/entries/377/payload_text/@decoded/features/0</sourcePath>
+          <sourcePath>/entries/377/payload_json/features/0</sourcePath>
+        </retainedReferences>
+      </observation>
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026zswgwh" snapshotUtc="2026-12-29T03:17:14.072831+00:00">
+        <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
+        <officialRecords>
+          <record provider="USGS" eventId="aka2026zswgwh" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-29T03:16:06.115000Z" occurredUtc="2026-12-29T03:10:28.919000+00:00">
+            <title>M 2.2 - 8 km SW of Happy Valley, Alaska</title>
+            <latitude>59.888</latitude>
+            <longitude>-151.837</longitude>
+            <depthKm>75.3</depthKm>
+            <magnitude>2.2</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zswgwh</providerUrl>
+            <sourcePath>/entries/376/payload_text/@decoded/features/0</sourcePath>
+            <sourcePath>/entries/376/payload_json/features/0</sourcePath>
+          </record>
+          <record provider="USGS" eventId="aka2026zswgwh" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_hour.geojson" capturedUtc="2026-12-29T03:16:06.114826Z" occurredUtc="2026-12-29T03:10:28.919000+00:00">
+            <title>M 2.2 - 8 km SW of Happy Valley, Alaska</title>
+            <latitude>59.888</latitude>
+            <longitude>-151.837</longitude>
+            <depthKm>75.3</depthKm>
+            <magnitude>2.2</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zswgwh</providerUrl>
+            <sourcePath>/entries/377/payload_text/@decoded/features/0</sourcePath>
+            <sourcePath>/entries/377/payload_json/features/0</sourcePath>
+          </record>
+        </officialRecords>
+        <seamClusters>
+          <cluster id="CLUSTER-000044" snapshotUtc="2026-12-29T03:17:14.072831+00:00" nativeMemberCount="2" linkedMemberCount="2">
+            <state>FOLLOW</state>
+            <coherence>0.7086</coherence>
+            <latitude>59.888</latitude>
+            <longitude>-151.837</longitude>
+            <firstCapturedUtc>2026-12-29T03:16:06.114826+00:00</firstCapturedUtc>
+            <lastCapturedUtc>2026-12-29T03:16:06.115000+00:00</lastCapturedUtc>
+            <magnitude status="unresolved" />
+            <depthKm status="unresolved" />
+            <member nativeEventId="SEAM — Systemic Empirical Atomic Mode — Systemic Empirical Atomic Mode-6c29db2419379ebb386d0a96" sourceFile="seismic/2026/12/29/USGS-EQ-ALL-HOUR/20261229T031606.114826Z_c886d648889142a0.geojson" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_hour.geojson" capturedUtc="2026-12-29T03:16:06.114826Z" />
+            <member nativeEventId="SEAM — Systemic Empirical Atomic Mode — Systemic Empirical Atomic Mode-0a401a8523bedde098d5e983" sourceFile="seismic/2026/12/29/USGS-EQ-ALL-DAY/20261229T031606.115000Z_8eeb44d348fd3259.geojson" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-29T03:16:06.115000Z" />
+          </cluster>
+        </seamClusters>
+        <matchBasis>Exact source-file lineage and first-feature coordinates</matchBasis>
+        <independence>Native and official sides use the same captured provider evidence; not independent detections.</independence>
+      </clusteredRecord>
+      <lifecycle>official_only</lifecycle>
+    <displayState>past</displayState></event>
+    

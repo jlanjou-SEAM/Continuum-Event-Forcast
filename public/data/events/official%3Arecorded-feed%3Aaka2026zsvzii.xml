@@ -1,0 +1,79 @@
+<?xml version='1.0' encoding='utf-8'?>
+<event id="official:recorded-feed:aka2026zsvzii" regime="seismic" recordKind="historical-observation" idStatus="provider-identity">
+      <phenomenon>Earthquake</phenomenon>
+      <eventStatus>reported-observation</eventStatus>
+      <localization level="observed-point">
+        <expectation centerRole="epicenter">
+          <region status="unresolved" />
+          <latitude unit="degrees" status="unresolved" />
+          <longitude unit="degrees" status="unresolved" />
+          <radius unit="km" status="unresolved" />
+        </expectation>
+        <eventLocation coordinateRole="epicenter">
+          <region status="unresolved" />
+          <country status="unresolved" />
+          <stateOrProvince status="unresolved" />
+          <cityOrLocality>65 km WNW of Beluga, Alaska</cityOrLocality>
+          <latitude>61.322</latitude>
+          <longitude>-152.236</longitude>
+        </eventLocation>
+      </localization>
+      <progression>
+        <state status="unresolved" />
+        <publicRating status="unresolved" />
+        <coherence scale="0-1" status="unresolved" />
+        <reinforcementAcceleration status="unresolved" />
+        <trendDirection status="unresolved" />
+        <pointOfNoReturn status="unresolved" />
+        <history status="unavailable" />
+      </progression>
+      <track status="unresolved">
+        <direction status="unresolved" />
+        <speed status="unresolved" />
+        <observedUtc status="unresolved" />
+      </track>
+      <observation utc="2026-12-29T03:01:45.515000Z">
+        <magnitude type="ml">0.7</magnitude>
+        <depth unit="km">0.1</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/376/payload_text/@decoded/features/2">aka2026zsvzii</sourceRef>
+        <retainedOccurrenceCount>4</retainedOccurrenceCount>
+        <retainedReferences>
+          <sourcePath>/entries/376/payload_text/@decoded/features/2</sourcePath>
+          <sourcePath>/entries/376/payload_json/features/2</sourcePath>
+          <sourcePath>/entries/377/payload_text/@decoded/features/2</sourcePath>
+          <sourcePath>/entries/377/payload_json/features/2</sourcePath>
+        </retainedReferences>
+      </observation>
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026zsvzii" snapshotUtc="2026-12-29T03:17:14.072831+00:00">
+        <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
+        <officialRecords>
+          <record provider="USGS" eventId="aka2026zsvzii" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-29T03:16:06.115000Z" occurredUtc="2026-12-29T03:01:45.515000+00:00">
+            <title>M 0.7 - 65 km WNW of Beluga, Alaska</title>
+            <latitude>61.322</latitude>
+            <longitude>-152.236</longitude>
+            <depthKm>0.1</depthKm>
+            <magnitude>0.7</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zsvzii</providerUrl>
+            <sourcePath>/entries/376/payload_text/@decoded/features/2</sourcePath>
+            <sourcePath>/entries/376/payload_json/features/2</sourcePath>
+          </record>
+          <record provider="USGS" eventId="aka2026zsvzii" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_hour.geojson" capturedUtc="2026-12-29T03:16:06.114826Z" occurredUtc="2026-12-29T03:01:45.515000+00:00">
+            <title>M 0.7 - 65 km WNW of Beluga, Alaska</title>
+            <latitude>61.322</latitude>
+            <longitude>-152.236</longitude>
+            <depthKm>0.1</depthKm>
+            <magnitude>0.7</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zsvzii</providerUrl>
+            <sourcePath>/entries/377/payload_text/@decoded/features/2</sourcePath>
+            <sourcePath>/entries/377/payload_json/features/2</sourcePath>
+          </record>
+        </officialRecords>
+        <seamClusters />
+        <matchBasis>No resolved native identity match in this capture</matchBasis>
+        <independence>Native and official sides use the same captured provider evidence; not independent detections.</independence>
+      </clusteredRecord>
+      <lifecycle>official_only</lifecycle>
+    <displayState>past</displayState></event>
+    

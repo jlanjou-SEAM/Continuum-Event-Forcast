@@ -35,16 +35,27 @@
       <observation utc="2026-12-28T18:45:33.494000Z">
         <magnitude type="mb">5.1</magnitude>
         <depth unit="km">64.499</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/375/payload_text/@decoded/features/15">us7000u91t</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/376/payload_text/@decoded/features/62">us7000u91t</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/375/payload_text/@decoded/features/15</sourcePath>
-          <sourcePath>/entries/375/payload_json/features/15</sourcePath>
+          <sourcePath>/entries/376/payload_text/@decoded/features/62</sourcePath>
+          <sourcePath>/entries/376/payload_json/features/62</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us7000u91t" snapshotUtc="2026-12-28T20:43:59.933055+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us7000u91t" snapshotUtc="2026-12-29T03:17:14.072831+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="us7000u91t" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-29T03:16:06.115000Z" occurredUtc="2026-12-28T18:45:33.494000+00:00">
+            <title>M 5.1 - 61 km WSW of Ternate, Indonesia</title>
+            <latitude>0.5208</latitude>
+            <longitude>126.9013</longitude>
+            <depthKm>64.499</depthKm>
+            <magnitude>5.1</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/us7000u91t</providerUrl>
+            <sourcePath>/entries/376/payload_text/@decoded/features/62</sourcePath>
+            <sourcePath>/entries/376/payload_json/features/62</sourcePath>
+          </record>
           <record provider="USGS" eventId="us7000u91t" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-28T20:43:12.912317Z" occurredUtc="2026-12-28T18:45:33.494000+00:00">
             <title>M 5.1 - 61 km WSW of Ternate, Indonesia</title>
             <latitude>0.5208</latitude>
