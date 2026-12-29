@@ -35,18 +35,27 @@
       <observation utc="2026-12-29T02:41:27.140000Z">
         <magnitude type="ml">2.54</magnitude>
         <depth unit="km">0.550000011920929</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/376/payload_text/@decoded/features/4">hv75091072</sourceRef>
-        <retainedOccurrenceCount>4</retainedOccurrenceCount>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/375/payload_text/@decoded/features/73">hv75091072</sourceRef>
+        <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/376/payload_text/@decoded/features/4</sourcePath>
-          <sourcePath>/entries/376/payload_json/features/4</sourcePath>
-          <sourcePath>/entries/377/payload_text/@decoded/features/4</sourcePath>
-          <sourcePath>/entries/377/payload_json/features/4</sourcePath>
+          <sourcePath>/entries/375/payload_text/@decoded/features/73</sourcePath>
+          <sourcePath>/entries/375/payload_json/features/73</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="hv75091072" snapshotUtc="2026-12-29T03:17:14.072831+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="hv75091072" snapshotUtc="2026-12-29T11:09:12.138874+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="hv75091072" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-29T11:08:09.468561Z" occurredUtc="2026-12-29T02:41:27.140000+00:00">
+            <title>M 2.5 - 7 km SW of Volcano, Hawaii</title>
+            <latitude>19.3999996185303</latitude>
+            <longitude>-155.294494628906</longitude>
+            <depthKm>0.550000011920929</depthKm>
+            <magnitude>2.54</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/hv75091072</providerUrl>
+            <sourcePath>/entries/375/payload_text/@decoded/features/73</sourcePath>
+            <sourcePath>/entries/375/payload_json/features/73</sourcePath>
+          </record>
           <record provider="USGS" eventId="hv75091072" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-29T03:16:06.115000Z" occurredUtc="2026-12-29T02:41:27.140000+00:00">
             <title>M 2.5 - 7 km SW of Volcano, Hawaii</title>
             <latitude>19.3999996185303</latitude>

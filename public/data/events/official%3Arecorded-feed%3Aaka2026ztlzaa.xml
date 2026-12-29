@@ -1,0 +1,92 @@
+<?xml version='1.0' encoding='utf-8'?>
+<event id="official:recorded-feed:aka2026ztlzaa" regime="seismic" recordKind="historical-observation" idStatus="provider-identity">
+      <phenomenon>Earthquake</phenomenon>
+      <eventStatus>reported-observation</eventStatus>
+      <localization level="observed-point">
+        <expectation centerRole="epicenter">
+          <region status="unresolved" />
+          <latitude unit="degrees" status="unresolved" />
+          <longitude unit="degrees" status="unresolved" />
+          <radius unit="km" status="unresolved" />
+        </expectation>
+        <eventLocation coordinateRole="epicenter">
+          <region status="unresolved" />
+          <country status="unresolved" />
+          <stateOrProvince status="unresolved" />
+          <cityOrLocality>28 km SSE of Minto, Alaska</cityOrLocality>
+          <latitude>64.922</latitude>
+          <longitude>-149.064</longitude>
+        </eventLocation>
+      </localization>
+      <progression>
+        <state status="unresolved" />
+        <publicRating status="unresolved" />
+        <coherence scale="0-1" status="unresolved" />
+        <reinforcementAcceleration status="unresolved" />
+        <trendDirection status="unresolved" />
+        <pointOfNoReturn status="unresolved" />
+        <history status="unavailable" />
+      </progression>
+      <track status="unresolved">
+        <direction status="unresolved" />
+        <speed status="unresolved" />
+        <observedUtc status="unresolved" />
+      </track>
+      <observation utc="2026-12-29T11:01:09.080000Z">
+        <magnitude type="ml">2.4</magnitude>
+        <depth unit="km">2.3</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/375/payload_text/@decoded/features/0">aka2026ztlzaa</sourceRef>
+        <retainedOccurrenceCount>4</retainedOccurrenceCount>
+        <retainedReferences>
+          <sourcePath>/entries/375/payload_text/@decoded/features/0</sourcePath>
+          <sourcePath>/entries/375/payload_json/features/0</sourcePath>
+          <sourcePath>/entries/376/payload_text/@decoded/features/0</sourcePath>
+          <sourcePath>/entries/376/payload_json/features/0</sourcePath>
+        </retainedReferences>
+      </observation>
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026ztlzaa" snapshotUtc="2026-12-29T11:09:12.138874+00:00">
+        <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
+        <officialRecords>
+          <record provider="USGS" eventId="aka2026ztlzaa" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-29T11:08:09.468561Z" occurredUtc="2026-12-29T11:01:09.080000+00:00">
+            <title>M 2.4 - 28 km SSE of Minto, Alaska</title>
+            <latitude>64.922</latitude>
+            <longitude>-149.064</longitude>
+            <depthKm>2.3</depthKm>
+            <magnitude>2.4</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ztlzaa</providerUrl>
+            <sourcePath>/entries/375/payload_text/@decoded/features/0</sourcePath>
+            <sourcePath>/entries/375/payload_json/features/0</sourcePath>
+          </record>
+          <record provider="USGS" eventId="aka2026ztlzaa" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_hour.geojson" capturedUtc="2026-12-29T11:08:09.468410Z" occurredUtc="2026-12-29T11:01:09.080000+00:00">
+            <title>M 2.4 - 28 km SSE of Minto, Alaska</title>
+            <latitude>64.922</latitude>
+            <longitude>-149.064</longitude>
+            <depthKm>2.3</depthKm>
+            <magnitude>2.4</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ztlzaa</providerUrl>
+            <sourcePath>/entries/376/payload_text/@decoded/features/0</sourcePath>
+            <sourcePath>/entries/376/payload_json/features/0</sourcePath>
+          </record>
+        </officialRecords>
+        <seamClusters>
+          <cluster id="CLUSTER-000044" snapshotUtc="2026-12-29T11:09:12.138874+00:00" nativeMemberCount="2" linkedMemberCount="2">
+            <state>FOLLOW</state>
+            <coherence>0.7086</coherence>
+            <latitude>64.922</latitude>
+            <longitude>-149.064</longitude>
+            <firstCapturedUtc>2026-12-29T11:08:09.468410+00:00</firstCapturedUtc>
+            <lastCapturedUtc>2026-12-29T11:08:09.468561+00:00</lastCapturedUtc>
+            <magnitude status="unresolved" />
+            <depthKm status="unresolved" />
+            <member nativeEventId="SEAM — Systemic Empirical Atomic Mode — Systemic Empirical Atomic Mode-d254c5bbdc899563fda682ef" sourceFile="seismic/2026/12/29/USGS-EQ-ALL-HOUR/20261229T110809.468410Z_51c45ab0f4d972ca.geojson" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_hour.geojson" capturedUtc="2026-12-29T11:08:09.468410Z" />
+            <member nativeEventId="SEAM — Systemic Empirical Atomic Mode — Systemic Empirical Atomic Mode-c5b87b407336cfca456cb48b" sourceFile="seismic/2026/12/29/USGS-EQ-ALL-DAY/20261229T110809.468561Z_80043beaa0c61a3c.geojson" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-29T11:08:09.468561Z" />
+          </cluster>
+        </seamClusters>
+        <matchBasis>Exact source-file lineage and first-feature coordinates</matchBasis>
+        <independence>Native and official sides use the same captured provider evidence; not independent detections.</independence>
+      </clusteredRecord>
+      <lifecycle>official_only</lifecycle>
+    <displayState>past</displayState></event>
+    
