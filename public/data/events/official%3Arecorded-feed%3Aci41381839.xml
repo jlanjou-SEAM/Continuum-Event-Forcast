@@ -35,16 +35,27 @@
       <observation utc="2026-12-29T09:34:24.490000Z">
         <magnitude type="ml">1.03</magnitude>
         <depth unit="km">4.45</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/376/payload_text/@decoded/features/73">ci41381839</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/376/payload_text/@decoded/features/102">ci41381839</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/376/payload_text/@decoded/features/73</sourcePath>
-          <sourcePath>/entries/376/payload_json/features/73</sourcePath>
+          <sourcePath>/entries/376/payload_text/@decoded/features/102</sourcePath>
+          <sourcePath>/entries/376/payload_json/features/102</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41381839" snapshotUtc="2026-12-29T18:47:51.854132+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41381839" snapshotUtc="2026-12-29T23:58:53.295784+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="ci41381839" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-29T23:57:47.347782Z" occurredUtc="2026-12-29T09:34:24.490000+00:00">
+            <title>M 1.0 - 2 km W of Sherman Oaks, CA</title>
+            <latitude>34.15183</latitude>
+            <longitude>-118.47133</longitude>
+            <depthKm>4.45</depthKm>
+            <magnitude>1.03</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/ci41381839</providerUrl>
+            <sourcePath>/entries/376/payload_text/@decoded/features/102</sourcePath>
+            <sourcePath>/entries/376/payload_json/features/102</sourcePath>
+          </record>
           <record provider="USGS" eventId="ci41381839" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-29T18:46:58.840980Z" occurredUtc="2026-12-29T09:34:24.490000+00:00">
             <title>M 1.0 - 2 km W of Sherman Oaks, CA</title>
             <latitude>34.15183</latitude>

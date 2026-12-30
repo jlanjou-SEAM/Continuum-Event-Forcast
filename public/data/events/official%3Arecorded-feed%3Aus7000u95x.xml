@@ -35,16 +35,27 @@
       <observation utc="2026-12-29T07:33:25.127000Z">
         <magnitude type="mb">4.4</magnitude>
         <depth unit="km">104.349</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/376/payload_text/@decoded/features/96">us7000u95x</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/376/payload_text/@decoded/features/126">us7000u95x</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/376/payload_text/@decoded/features/96</sourcePath>
-          <sourcePath>/entries/376/payload_json/features/96</sourcePath>
+          <sourcePath>/entries/376/payload_text/@decoded/features/126</sourcePath>
+          <sourcePath>/entries/376/payload_json/features/126</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us7000u95x" snapshotUtc="2026-12-29T18:47:51.854132+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us7000u95x" snapshotUtc="2026-12-29T23:58:53.295784+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="us7000u95x" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-29T23:57:47.347782Z" occurredUtc="2026-12-29T07:33:25.127000+00:00">
+            <title>M 4.4 - 12 km ESE of Puente Alto, Chile</title>
+            <latitude>-33.6588</latitude>
+            <longitude>-70.4546</longitude>
+            <depthKm>104.349</depthKm>
+            <magnitude>4.4</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/us7000u95x</providerUrl>
+            <sourcePath>/entries/376/payload_text/@decoded/features/126</sourcePath>
+            <sourcePath>/entries/376/payload_json/features/126</sourcePath>
+          </record>
           <record provider="USGS" eventId="us7000u95x" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-29T18:46:58.840980Z" occurredUtc="2026-12-29T07:33:25.127000+00:00">
             <title>M 4.4 - 12 km ESE of Puente Alto, Chile</title>
             <latitude>-33.6588</latitude>

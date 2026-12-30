@@ -35,16 +35,27 @@
       <observation utc="2026-12-29T01:08:14.392000Z">
         <magnitude type="mb">4.7</magnitude>
         <depth unit="km">10</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/376/payload_text/@decoded/features/147">us7000u93a</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/376/payload_text/@decoded/features/179">us7000u93a</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/376/payload_text/@decoded/features/147</sourcePath>
-          <sourcePath>/entries/376/payload_json/features/147</sourcePath>
+          <sourcePath>/entries/376/payload_text/@decoded/features/179</sourcePath>
+          <sourcePath>/entries/376/payload_json/features/179</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us7000u93a" snapshotUtc="2026-12-29T18:47:51.854132+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us7000u93a" snapshotUtc="2026-12-29T23:58:53.295784+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="us7000u93a" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-29T23:57:47.347782Z" occurredUtc="2026-12-29T01:08:14.392000+00:00">
+            <title>M 4.7 - Southwest Indian Ridge</title>
+            <latitude>-31.2929</latitude>
+            <longitude>58.3322</longitude>
+            <depthKm>10</depthKm>
+            <magnitude>4.7</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/us7000u93a</providerUrl>
+            <sourcePath>/entries/376/payload_text/@decoded/features/179</sourcePath>
+            <sourcePath>/entries/376/payload_json/features/179</sourcePath>
+          </record>
           <record provider="USGS" eventId="us7000u93a" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-29T18:46:58.840980Z" occurredUtc="2026-12-29T01:08:14.392000+00:00">
             <title>M 4.7 - Southwest Indian Ridge</title>
             <latitude>-31.2929</latitude>

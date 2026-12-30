@@ -13,9 +13,9 @@
           <region status="unresolved" />
           <country status="unresolved" />
           <stateOrProvince status="unresolved" />
-          <cityOrLocality>37 km ESE of Panguipulli, Chile</cityOrLocality>
-          <latitude>-39.826</latitude>
-          <longitude>-71.9652</longitude>
+          <cityOrLocality>36 km SE of Panguipulli, Chile</cityOrLocality>
+          <latitude>-39.8344</latitude>
+          <longitude>-71.9867</longitude>
         </eventLocation>
       </localization>
       <progression>
@@ -32,19 +32,30 @@
         <speed status="unresolved" />
         <observedUtc status="unresolved" />
       </track>
-      <observation utc="2026-12-29T07:21:02.068000Z">
+      <observation utc="2026-12-29T07:21:02.237000Z">
         <magnitude type="ml">3.9</magnitude>
         <depth unit="km">10</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/376/payload_text/@decoded/features/99">us7000u95t</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/376/payload_text/@decoded/features/129">us7000u95t</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/376/payload_text/@decoded/features/99</sourcePath>
-          <sourcePath>/entries/376/payload_json/features/99</sourcePath>
+          <sourcePath>/entries/376/payload_text/@decoded/features/129</sourcePath>
+          <sourcePath>/entries/376/payload_json/features/129</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us7000u95t" snapshotUtc="2026-12-29T18:47:51.854132+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us7000u95t" snapshotUtc="2026-12-29T23:58:53.295784+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="us7000u95t" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-29T23:57:47.347782Z" occurredUtc="2026-12-29T07:21:02.237000+00:00">
+            <title>M 3.9 - 36 km SE of Panguipulli, Chile</title>
+            <latitude>-39.8344</latitude>
+            <longitude>-71.9867</longitude>
+            <depthKm>10</depthKm>
+            <magnitude>3.9</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/us7000u95t</providerUrl>
+            <sourcePath>/entries/376/payload_text/@decoded/features/129</sourcePath>
+            <sourcePath>/entries/376/payload_json/features/129</sourcePath>
+          </record>
           <record provider="USGS" eventId="us7000u95t" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-29T18:46:58.840980Z" occurredUtc="2026-12-29T07:21:02.068000+00:00">
             <title>M 3.9 - 37 km ESE of Panguipulli, Chile</title>
             <latitude>-39.826</latitude>
