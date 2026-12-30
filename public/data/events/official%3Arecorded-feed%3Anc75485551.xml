@@ -35,16 +35,27 @@
       <observation utc="2026-12-29T19:47:27.160000Z">
         <magnitude type="md">2.45</magnitude>
         <depth unit="km">3.19000005722046</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/376/payload_text/@decoded/features/22">nc75485551</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/375/payload_text/@decoded/features/74">nc75485551</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/376/payload_text/@decoded/features/22</sourcePath>
-          <sourcePath>/entries/376/payload_json/features/22</sourcePath>
+          <sourcePath>/entries/375/payload_text/@decoded/features/74</sourcePath>
+          <sourcePath>/entries/375/payload_json/features/74</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="nc75485551" snapshotUtc="2026-12-29T23:58:53.295784+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="nc75485551" snapshotUtc="2026-12-30T05:00:23.429216+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="nc75485551" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-30T04:59:35.329098Z" occurredUtc="2026-12-29T19:47:27.160000+00:00">
+            <title>M 2.5 - 11 km NNW of Hollister, CA</title>
+            <latitude>36.9446678161621</latitude>
+            <longitude>-121.436996459961</longitude>
+            <depthKm>3.19000005722046</depthKm>
+            <magnitude>2.45</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/nc75485551</providerUrl>
+            <sourcePath>/entries/375/payload_text/@decoded/features/74</sourcePath>
+            <sourcePath>/entries/375/payload_json/features/74</sourcePath>
+          </record>
           <record provider="USGS" eventId="nc75485551" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-29T23:57:47.347782Z" occurredUtc="2026-12-29T19:47:27.160000+00:00">
             <title>M 2.5 - 11 km NNW of Hollister, CA</title>
             <latitude>36.9446678161621</latitude>

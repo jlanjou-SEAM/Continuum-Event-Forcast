@@ -35,16 +35,27 @@
       <observation utc="2026-12-29T08:02:36.622000Z">
         <magnitude type="ml">1.6</magnitude>
         <depth unit="km">0.0045</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/376/payload_text/@decoded/features/121">nn00928689</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/375/payload_text/@decoded/features/173">nn00928689</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/376/payload_text/@decoded/features/121</sourcePath>
-          <sourcePath>/entries/376/payload_json/features/121</sourcePath>
+          <sourcePath>/entries/375/payload_text/@decoded/features/173</sourcePath>
+          <sourcePath>/entries/375/payload_json/features/173</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="nn00928689" snapshotUtc="2026-12-29T23:58:53.295784+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="nn00928689" snapshotUtc="2026-12-30T05:00:23.429216+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="nn00928689" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-30T04:59:35.329098Z" occurredUtc="2026-12-29T08:02:36.622000+00:00">
+            <title>M 1.6 - 31 km NNE of Benton, California</title>
+            <latitude>38.0843</latitude>
+            <longitude>-118.3464</longitude>
+            <depthKm>0.0045</depthKm>
+            <magnitude>1.6</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/nn00928689</providerUrl>
+            <sourcePath>/entries/375/payload_text/@decoded/features/173</sourcePath>
+            <sourcePath>/entries/375/payload_json/features/173</sourcePath>
+          </record>
           <record provider="USGS" eventId="nn00928689" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-29T23:57:47.347782Z" occurredUtc="2026-12-29T08:02:36.622000+00:00">
             <title>M 1.6 - 31 km NNE of Benton, California</title>
             <latitude>38.0843</latitude>

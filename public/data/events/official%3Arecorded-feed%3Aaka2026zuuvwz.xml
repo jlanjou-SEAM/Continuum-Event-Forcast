@@ -1,0 +1,79 @@
+<?xml version='1.0' encoding='utf-8'?>
+<event id="official:recorded-feed:aka2026zuuvwz" regime="seismic" recordKind="historical-observation" idStatus="provider-identity">
+      <phenomenon>Earthquake</phenomenon>
+      <eventStatus>reported-observation</eventStatus>
+      <localization level="observed-point">
+        <expectation centerRole="epicenter">
+          <region status="unresolved" />
+          <latitude unit="degrees" status="unresolved" />
+          <longitude unit="degrees" status="unresolved" />
+          <radius unit="km" status="unresolved" />
+        </expectation>
+        <eventLocation coordinateRole="epicenter">
+          <region status="unresolved" />
+          <country status="unresolved" />
+          <stateOrProvince status="unresolved" />
+          <cityOrLocality>94 km SW of Adak, Alaska</cityOrLocality>
+          <latitude>51.395</latitude>
+          <longitude>-177.767</longitude>
+        </eventLocation>
+      </localization>
+      <progression>
+        <state status="unresolved" />
+        <publicRating status="unresolved" />
+        <coherence scale="0-1" status="unresolved" />
+        <reinforcementAcceleration status="unresolved" />
+        <trendDirection status="unresolved" />
+        <pointOfNoReturn status="unresolved" />
+        <history status="unavailable" />
+      </progression>
+      <track status="unresolved">
+        <direction status="unresolved" />
+        <speed status="unresolved" />
+        <observedUtc status="unresolved" />
+      </track>
+      <observation utc="2026-12-30T04:27:05.822000Z">
+        <magnitude type="ml">2.4</magnitude>
+        <depth unit="km">20.5</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/375/payload_text/@decoded/features/4">aka2026zuuvwz</sourceRef>
+        <retainedOccurrenceCount>4</retainedOccurrenceCount>
+        <retainedReferences>
+          <sourcePath>/entries/375/payload_text/@decoded/features/4</sourcePath>
+          <sourcePath>/entries/375/payload_json/features/4</sourcePath>
+          <sourcePath>/entries/376/payload_text/@decoded/features/4</sourcePath>
+          <sourcePath>/entries/376/payload_json/features/4</sourcePath>
+        </retainedReferences>
+      </observation>
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026zuuvwz" snapshotUtc="2026-12-30T05:00:23.429216+00:00">
+        <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
+        <officialRecords>
+          <record provider="USGS" eventId="aka2026zuuvwz" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-30T04:59:35.329098Z" occurredUtc="2026-12-30T04:27:05.822000+00:00">
+            <title>M 2.4 - 94 km SW of Adak, Alaska</title>
+            <latitude>51.395</latitude>
+            <longitude>-177.767</longitude>
+            <depthKm>20.5</depthKm>
+            <magnitude>2.4</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zuuvwz</providerUrl>
+            <sourcePath>/entries/375/payload_text/@decoded/features/4</sourcePath>
+            <sourcePath>/entries/375/payload_json/features/4</sourcePath>
+          </record>
+          <record provider="USGS" eventId="aka2026zuuvwz" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_hour.geojson" capturedUtc="2026-12-30T04:59:35.328859Z" occurredUtc="2026-12-30T04:27:05.822000+00:00">
+            <title>M 2.4 - 94 km SW of Adak, Alaska</title>
+            <latitude>51.395</latitude>
+            <longitude>-177.767</longitude>
+            <depthKm>20.5</depthKm>
+            <magnitude>2.4</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zuuvwz</providerUrl>
+            <sourcePath>/entries/376/payload_text/@decoded/features/4</sourcePath>
+            <sourcePath>/entries/376/payload_json/features/4</sourcePath>
+          </record>
+        </officialRecords>
+        <seamClusters />
+        <matchBasis>No resolved native identity match in this capture</matchBasis>
+        <independence>Native and official sides use the same captured provider evidence; not independent detections.</independence>
+      </clusteredRecord>
+      <lifecycle>official_only</lifecycle>
+    <displayState>past</displayState></event>
+    

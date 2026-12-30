@@ -35,16 +35,27 @@
       <observation utc="2026-12-29T10:21:19.977000Z">
         <magnitude type="ml">2.5</magnitude>
         <depth unit="km">10</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/376/payload_text/@decoded/features/94">us7000u96w</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/375/payload_text/@decoded/features/146">us7000u96w</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/376/payload_text/@decoded/features/94</sourcePath>
-          <sourcePath>/entries/376/payload_json/features/94</sourcePath>
+          <sourcePath>/entries/375/payload_text/@decoded/features/146</sourcePath>
+          <sourcePath>/entries/375/payload_json/features/146</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us7000u96w" snapshotUtc="2026-12-29T23:58:53.295784+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us7000u96w" snapshotUtc="2026-12-30T05:00:23.429216+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="us7000u96w" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-30T04:59:35.329098Z" occurredUtc="2026-12-29T10:21:19.977000+00:00">
+            <title>M 2.5 - 72 km N of Eagle, Alaska</title>
+            <latitude>65.4353</latitude>
+            <longitude>-141.254</longitude>
+            <depthKm>10</depthKm>
+            <magnitude>2.5</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/us7000u96w</providerUrl>
+            <sourcePath>/entries/375/payload_text/@decoded/features/146</sourcePath>
+            <sourcePath>/entries/375/payload_json/features/146</sourcePath>
+          </record>
           <record provider="USGS" eventId="us7000u96w" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-29T23:57:47.347782Z" occurredUtc="2026-12-29T10:21:19.977000+00:00">
             <title>M 2.5 - 72 km N of Eagle, Alaska</title>
             <latitude>65.4353</latitude>
