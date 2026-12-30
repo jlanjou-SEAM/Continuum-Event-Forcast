@@ -13,9 +13,9 @@
           <region status="unresolved" />
           <country status="unresolved" />
           <stateOrProvince status="unresolved" />
-          <cityOrLocality>136 km NW of Yakutat, Alaska</cityOrLocality>
-          <latitude>60.502</latitude>
-          <longitude>-141.257</longitude>
+          <cityOrLocality>135 km SE of McCarthy, Alaska</cityOrLocality>
+          <latitude>60.528</latitude>
+          <longitude>-141.237</longitude>
         </eventLocation>
       </localization>
       <progression>
@@ -32,19 +32,30 @@
         <speed status="unresolved" />
         <observedUtc status="unresolved" />
       </track>
-      <observation utc="2026-12-30T06:33:06.433000Z">
-        <magnitude type="ml">1.8</magnitude>
+      <observation utc="2026-12-30T06:33:06.724000Z">
+        <magnitude type="ml">2</magnitude>
         <depth unit="km">12.2</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/375/payload_text/@decoded/features/46">aka2026zuzbdt</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/374/payload_text/@decoded/features/104">aka2026zuzbdt</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/375/payload_text/@decoded/features/46</sourcePath>
-          <sourcePath>/entries/375/payload_json/features/46</sourcePath>
+          <sourcePath>/entries/374/payload_text/@decoded/features/104</sourcePath>
+          <sourcePath>/entries/374/payload_json/features/104</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026zuzbdt" snapshotUtc="2026-12-30T12:39:16.373915+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026zuzbdt" snapshotUtc="2026-12-30T19:55:02.898930+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="aka2026zuzbdt" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-30T19:54:10.457487Z" occurredUtc="2026-12-30T06:33:06.724000+00:00">
+            <title>M 2.0 - 135 km SE of McCarthy, Alaska</title>
+            <latitude>60.528</latitude>
+            <longitude>-141.237</longitude>
+            <depthKm>12.2</depthKm>
+            <magnitude>2</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zuzbdt</providerUrl>
+            <sourcePath>/entries/374/payload_text/@decoded/features/104</sourcePath>
+            <sourcePath>/entries/374/payload_json/features/104</sourcePath>
+          </record>
           <record provider="USGS" eventId="aka2026zuzbdt" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-30T12:38:25.647789Z" occurredUtc="2026-12-30T06:33:06.433000+00:00">
             <title>M 1.8 - 136 km NW of Yakutat, Alaska</title>
             <latitude>60.502</latitude>

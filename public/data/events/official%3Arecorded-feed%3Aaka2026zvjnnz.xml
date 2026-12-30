@@ -35,18 +35,27 @@
       <observation utc="2026-12-30T11:47:16.144000Z">
         <magnitude type="ml">1.4</magnitude>
         <depth unit="km">5</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/375/payload_text/@decoded/features/0">aka2026zvjnnz</sourceRef>
-        <retainedOccurrenceCount>4</retainedOccurrenceCount>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/374/payload_text/@decoded/features/55">aka2026zvjnnz</sourceRef>
+        <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/375/payload_text/@decoded/features/0</sourcePath>
-          <sourcePath>/entries/375/payload_json/features/0</sourcePath>
-          <sourcePath>/entries/376/payload_text/@decoded/features/0</sourcePath>
-          <sourcePath>/entries/376/payload_json/features/0</sourcePath>
+          <sourcePath>/entries/374/payload_text/@decoded/features/55</sourcePath>
+          <sourcePath>/entries/374/payload_json/features/55</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026zvjnnz" snapshotUtc="2026-12-30T12:39:16.373915+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026zvjnnz" snapshotUtc="2026-12-30T19:55:02.898930+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="aka2026zvjnnz" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-30T19:54:10.457487Z" occurredUtc="2026-12-30T11:47:16.144000+00:00">
+            <title>M 1.4 - 10 km W of Nenana, Alaska</title>
+            <latitude>64.559</latitude>
+            <longitude>-149.31</longitude>
+            <depthKm>5</depthKm>
+            <magnitude>1.4</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zvjnnz</providerUrl>
+            <sourcePath>/entries/374/payload_text/@decoded/features/55</sourcePath>
+            <sourcePath>/entries/374/payload_json/features/55</sourcePath>
+          </record>
           <record provider="USGS" eventId="aka2026zvjnnz" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-30T12:38:25.647789Z" occurredUtc="2026-12-30T11:47:16.144000+00:00">
             <title>M 1.4 - 10 km W of Nenana, Alaska</title>
             <latitude>64.559</latitude>
@@ -84,7 +93,7 @@
             <member nativeEventId="SEAM — Systemic Empirical Atomic Mode — Systemic Empirical Atomic Mode-3c57b877ceb2a7250ea7d8cc" sourceFile="seismic/2026/12/30/USGS-EQ-ALL-DAY/20261230T123825.647789Z_4368dd4d642662d2.geojson" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-30T12:38:25.647789Z" />
           </cluster>
         </seamClusters>
-        <matchBasis>Exact source-file lineage and first-feature coordinates</matchBasis>
+        <matchBasis>No resolved native identity match in this capture</matchBasis>
         <independence>Native and official sides use the same captured provider evidence; not independent detections.</independence>
       </clusteredRecord>
       <lifecycle>official_only</lifecycle>

@@ -35,16 +35,27 @@
       <observation utc="2026-12-30T10:22:08.174000Z">
         <magnitude type="mb">4.2</magnitude>
         <depth unit="km">10</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/375/payload_text/@decoded/features/15">us7000u9cf</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/374/payload_text/@decoded/features/70">us7000u9cf</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/375/payload_text/@decoded/features/15</sourcePath>
-          <sourcePath>/entries/375/payload_json/features/15</sourcePath>
+          <sourcePath>/entries/374/payload_text/@decoded/features/70</sourcePath>
+          <sourcePath>/entries/374/payload_json/features/70</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us7000u9cf" snapshotUtc="2026-12-30T12:39:16.373915+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us7000u9cf" snapshotUtc="2026-12-30T19:55:02.898930+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="us7000u9cf" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-30T19:54:10.457487Z" occurredUtc="2026-12-30T10:22:08.174000+00:00">
+            <title>M 4.2 - 3 km ENE of Shëngjin, Albania</title>
+            <latitude>41.8311</latitude>
+            <longitude>19.6341</longitude>
+            <depthKm>10</depthKm>
+            <magnitude>4.2</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9cf</providerUrl>
+            <sourcePath>/entries/374/payload_text/@decoded/features/70</sourcePath>
+            <sourcePath>/entries/374/payload_json/features/70</sourcePath>
+          </record>
           <record provider="USGS" eventId="us7000u9cf" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-30T12:38:25.647789Z" occurredUtc="2026-12-30T10:22:08.174000+00:00">
             <title>M 4.2 - 3 km ENE of Shëngjin, Albania</title>
             <latitude>41.8311</latitude>
@@ -63,4 +74,4 @@
       </clusteredRecord>
       <lifecycle>official_only</lifecycle>
     <displayState>past</displayState></event>
-  
+    

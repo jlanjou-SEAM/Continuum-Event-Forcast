@@ -33,18 +33,29 @@
         <observedUtc status="unresolved" />
       </track>
       <observation utc="2026-12-30T05:00:24.359000Z">
-        <magnitude type="ml">2.9</magnitude>
+        <magnitude type="ml">3</magnitude>
         <depth unit="km">71.7</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/375/payload_text/@decoded/features/60">aka2026zuvyut</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/374/payload_text/@decoded/features/121">aka2026zuvyut</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/375/payload_text/@decoded/features/60</sourcePath>
-          <sourcePath>/entries/375/payload_json/features/60</sourcePath>
+          <sourcePath>/entries/374/payload_text/@decoded/features/121</sourcePath>
+          <sourcePath>/entries/374/payload_json/features/121</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026zuvyut" snapshotUtc="2026-12-30T12:39:16.373915+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026zuvyut" snapshotUtc="2026-12-30T19:55:02.898930+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="aka2026zuvyut" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-30T19:54:10.457487Z" occurredUtc="2026-12-30T05:00:24.359000+00:00">
+            <title>M 3.0 - 59 km WNW of Aleneva, Alaska</title>
+            <latitude>58.301</latitude>
+            <longitude>-153.817</longitude>
+            <depthKm>71.7</depthKm>
+            <magnitude>3</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zuvyut</providerUrl>
+            <sourcePath>/entries/374/payload_text/@decoded/features/121</sourcePath>
+            <sourcePath>/entries/374/payload_json/features/121</sourcePath>
+          </record>
           <record provider="USGS" eventId="aka2026zuvyut" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-30T12:38:25.647789Z" occurredUtc="2026-12-30T05:00:24.359000+00:00">
             <title>M 2.9 - 59 km WNW of Aleneva, Alaska</title>
             <latitude>58.301</latitude>

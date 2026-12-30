@@ -13,9 +13,9 @@
           <region status="unresolved" />
           <country status="unresolved" />
           <stateOrProvince status="unresolved" />
-          <cityOrLocality>19 km W of Ivanof Bay, Alaska</cityOrLocality>
-          <latitude>55.928</latitude>
-          <longitude>-159.786</longitude>
+          <cityOrLocality>19 km WNW of Ivanof Bay, Alaska</cityOrLocality>
+          <latitude>55.95</latitude>
+          <longitude>-159.775</longitude>
         </eventLocation>
       </localization>
       <progression>
@@ -32,19 +32,30 @@
         <speed status="unresolved" />
         <observedUtc status="unresolved" />
       </track>
-      <observation utc="2026-12-30T09:06:44.884000Z">
-        <magnitude type="ml">2.2</magnitude>
-        <depth unit="km">12</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/375/payload_text/@decoded/features/24">aka2026zveekk</sourceRef>
+      <observation utc="2026-12-30T09:06:45.184000Z">
+        <magnitude type="ml">2.5</magnitude>
+        <depth unit="km">11.3</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/374/payload_text/@decoded/features/83">aka2026zveekk</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/375/payload_text/@decoded/features/24</sourcePath>
-          <sourcePath>/entries/375/payload_json/features/24</sourcePath>
+          <sourcePath>/entries/374/payload_text/@decoded/features/83</sourcePath>
+          <sourcePath>/entries/374/payload_json/features/83</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026zveekk" snapshotUtc="2026-12-30T12:39:16.373915+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026zveekk" snapshotUtc="2026-12-30T19:55:02.898930+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="aka2026zveekk" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-30T19:54:10.457487Z" occurredUtc="2026-12-30T09:06:45.184000+00:00">
+            <title>M 2.5 - 19 km WNW of Ivanof Bay, Alaska</title>
+            <latitude>55.95</latitude>
+            <longitude>-159.775</longitude>
+            <depthKm>11.3</depthKm>
+            <magnitude>2.5</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zveekk</providerUrl>
+            <sourcePath>/entries/374/payload_text/@decoded/features/83</sourcePath>
+            <sourcePath>/entries/374/payload_json/features/83</sourcePath>
+          </record>
           <record provider="USGS" eventId="aka2026zveekk" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-30T12:38:25.647789Z" occurredUtc="2026-12-30T09:06:44.884000+00:00">
             <title>M 2.2 - 19 km W of Ivanof Bay, Alaska</title>
             <latitude>55.928</latitude>

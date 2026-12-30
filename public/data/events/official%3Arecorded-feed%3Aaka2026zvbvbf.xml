@@ -14,8 +14,8 @@
           <country status="unresolved" />
           <stateOrProvince status="unresolved" />
           <cityOrLocality>48 km SSE of Nelchina, Alaska</cityOrLocality>
-          <latitude>61.603</latitude>
-          <longitude>-146.368</longitude>
+          <latitude>61.601</latitude>
+          <longitude>-146.381</longitude>
         </eventLocation>
       </localization>
       <progression>
@@ -32,19 +32,30 @@
         <speed status="unresolved" />
         <observedUtc status="unresolved" />
       </track>
-      <observation utc="2026-12-30T07:56:00.725000Z">
+      <observation utc="2026-12-30T07:56:01.051000Z">
         <magnitude type="ml">2.2</magnitude>
-        <depth unit="km">19.8</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/375/payload_text/@decoded/features/30">aka2026zvbvbf</sourceRef>
+        <depth unit="km">23.8</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/374/payload_text/@decoded/features/91">aka2026zvbvbf</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/375/payload_text/@decoded/features/30</sourcePath>
-          <sourcePath>/entries/375/payload_json/features/30</sourcePath>
+          <sourcePath>/entries/374/payload_text/@decoded/features/91</sourcePath>
+          <sourcePath>/entries/374/payload_json/features/91</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026zvbvbf" snapshotUtc="2026-12-30T12:39:16.373915+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026zvbvbf" snapshotUtc="2026-12-30T19:55:02.898930+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="aka2026zvbvbf" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-30T19:54:10.457487Z" occurredUtc="2026-12-30T07:56:01.051000+00:00">
+            <title>M 2.2 - 48 km SSE of Nelchina, Alaska</title>
+            <latitude>61.601</latitude>
+            <longitude>-146.381</longitude>
+            <depthKm>23.8</depthKm>
+            <magnitude>2.2</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zvbvbf</providerUrl>
+            <sourcePath>/entries/374/payload_text/@decoded/features/91</sourcePath>
+            <sourcePath>/entries/374/payload_json/features/91</sourcePath>
+          </record>
           <record provider="USGS" eventId="aka2026zvbvbf" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-30T12:38:25.647789Z" occurredUtc="2026-12-30T07:56:00.725000+00:00">
             <title>M 2.2 - 48 km SSE of Nelchina, Alaska</title>
             <latitude>61.603</latitude>

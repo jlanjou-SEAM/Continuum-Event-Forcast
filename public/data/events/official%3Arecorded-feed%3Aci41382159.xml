@@ -35,16 +35,27 @@
       <observation utc="2026-12-30T10:56:26.820000Z">
         <magnitude type="ml">0.89</magnitude>
         <depth unit="km">13.56</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/375/payload_text/@decoded/features/10">ci41382159</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/374/payload_text/@decoded/features/65">ci41382159</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/375/payload_text/@decoded/features/10</sourcePath>
-          <sourcePath>/entries/375/payload_json/features/10</sourcePath>
+          <sourcePath>/entries/374/payload_text/@decoded/features/65</sourcePath>
+          <sourcePath>/entries/374/payload_json/features/65</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41382159" snapshotUtc="2026-12-30T12:39:16.373915+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41382159" snapshotUtc="2026-12-30T19:55:02.898930+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="ci41382159" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-30T19:54:10.457487Z" occurredUtc="2026-12-30T10:56:26.820000+00:00">
+            <title>M 0.9 - 1 km ENE of Calimesa, CA</title>
+            <latitude>33.99367</latitude>
+            <longitude>-117.03883</longitude>
+            <depthKm>13.56</depthKm>
+            <magnitude>0.89</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/ci41382159</providerUrl>
+            <sourcePath>/entries/374/payload_text/@decoded/features/65</sourcePath>
+            <sourcePath>/entries/374/payload_json/features/65</sourcePath>
+          </record>
           <record provider="USGS" eventId="ci41382159" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-30T12:38:25.647789Z" occurredUtc="2026-12-30T10:56:26.820000+00:00">
             <title>M 0.9 - 1 km ENE of Calimesa, CA</title>
             <latitude>33.99367</latitude>

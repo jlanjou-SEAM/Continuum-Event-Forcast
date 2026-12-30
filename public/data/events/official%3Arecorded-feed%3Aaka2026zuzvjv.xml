@@ -33,18 +33,29 @@
         <observedUtc status="unresolved" />
       </track>
       <observation utc="2026-12-30T06:57:13.975000Z">
-        <magnitude type="ml">1.8</magnitude>
+        <magnitude type="ml">1.9</magnitude>
         <depth unit="km">87.5</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/375/payload_text/@decoded/features/41">aka2026zuzvjv</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/374/payload_text/@decoded/features/101">aka2026zuzvjv</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/375/payload_text/@decoded/features/41</sourcePath>
-          <sourcePath>/entries/375/payload_json/features/41</sourcePath>
+          <sourcePath>/entries/374/payload_text/@decoded/features/101</sourcePath>
+          <sourcePath>/entries/374/payload_json/features/101</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026zuzvjv" snapshotUtc="2026-12-30T12:39:16.373915+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026zuzvjv" snapshotUtc="2026-12-30T19:55:02.898930+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="aka2026zuzvjv" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-30T19:54:10.457487Z" occurredUtc="2026-12-30T06:57:13.975000+00:00">
+            <title>M 1.9 - 44 km WNW of Beluga, Alaska</title>
+            <latitude>61.275</latitude>
+            <longitude>-151.867</longitude>
+            <depthKm>87.5</depthKm>
+            <magnitude>1.9</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zuzvjv</providerUrl>
+            <sourcePath>/entries/374/payload_text/@decoded/features/101</sourcePath>
+            <sourcePath>/entries/374/payload_json/features/101</sourcePath>
+          </record>
           <record provider="USGS" eventId="aka2026zuzvjv" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-30T12:38:25.647789Z" occurredUtc="2026-12-30T06:57:13.975000+00:00">
             <title>M 1.8 - 44 km WNW of Beluga, Alaska</title>
             <latitude>61.275</latitude>

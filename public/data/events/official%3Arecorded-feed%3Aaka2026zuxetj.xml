@@ -13,8 +13,8 @@
           <region status="unresolved" />
           <country status="unresolved" />
           <stateOrProvince status="unresolved" />
-          <cityOrLocality>5 km SSE of Big Lake, Alaska</cityOrLocality>
-          <latitude>61.479</latitude>
+          <cityOrLocality>6 km SSE of Big Lake, Alaska</cityOrLocality>
+          <latitude>61.473</latitude>
           <longitude>-149.9</longitude>
         </eventLocation>
       </localization>
@@ -32,19 +32,30 @@
         <speed status="unresolved" />
         <observedUtc status="unresolved" />
       </track>
-      <observation utc="2026-12-30T05:37:19.772000Z">
-        <magnitude type="ml">2.2</magnitude>
-        <depth unit="km">62.3</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/375/payload_text/@decoded/features/56">aka2026zuxetj</sourceRef>
+      <observation utc="2026-12-30T05:37:19.885000Z">
+        <magnitude type="ml">2.1</magnitude>
+        <depth unit="km">59.3</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/374/payload_text/@decoded/features/117">aka2026zuxetj</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/375/payload_text/@decoded/features/56</sourcePath>
-          <sourcePath>/entries/375/payload_json/features/56</sourcePath>
+          <sourcePath>/entries/374/payload_text/@decoded/features/117</sourcePath>
+          <sourcePath>/entries/374/payload_json/features/117</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026zuxetj" snapshotUtc="2026-12-30T12:39:16.373915+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026zuxetj" snapshotUtc="2026-12-30T19:55:02.898930+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="aka2026zuxetj" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-30T19:54:10.457487Z" occurredUtc="2026-12-30T05:37:19.885000+00:00">
+            <title>M 2.1 - 6 km SSE of Big Lake, Alaska</title>
+            <latitude>61.473</latitude>
+            <longitude>-149.9</longitude>
+            <depthKm>59.3</depthKm>
+            <magnitude>2.1</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zuxetj</providerUrl>
+            <sourcePath>/entries/374/payload_text/@decoded/features/117</sourcePath>
+            <sourcePath>/entries/374/payload_json/features/117</sourcePath>
+          </record>
           <record provider="USGS" eventId="aka2026zuxetj" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-30T12:38:25.647789Z" occurredUtc="2026-12-30T05:37:19.772000+00:00">
             <title>M 2.2 - 5 km SSE of Big Lake, Alaska</title>
             <latitude>61.479</latitude>
