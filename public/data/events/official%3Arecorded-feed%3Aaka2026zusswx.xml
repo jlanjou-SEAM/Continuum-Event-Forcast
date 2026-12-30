@@ -35,16 +35,27 @@
       <observation utc="2026-12-30T03:23:39.930000Z">
         <magnitude type="ml">1.8</magnitude>
         <depth unit="km">54.1</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/375/payload_text/@decoded/features/14">aka2026zusswx</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/375/payload_text/@decoded/features/75">aka2026zusswx</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/375/payload_text/@decoded/features/14</sourcePath>
-          <sourcePath>/entries/375/payload_json/features/14</sourcePath>
+          <sourcePath>/entries/375/payload_text/@decoded/features/75</sourcePath>
+          <sourcePath>/entries/375/payload_json/features/75</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026zusswx" snapshotUtc="2026-12-30T05:00:23.429216+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026zusswx" snapshotUtc="2026-12-30T12:39:16.373915+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="aka2026zusswx" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-30T12:38:25.647789Z" occurredUtc="2026-12-30T03:23:39.930000+00:00">
+            <title>M 1.8 - 5 km NE of Susitna, Alaska</title>
+            <latitude>61.575</latitude>
+            <longitude>-150.423</longitude>
+            <depthKm>54.1</depthKm>
+            <magnitude>1.8</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zusswx</providerUrl>
+            <sourcePath>/entries/375/payload_text/@decoded/features/75</sourcePath>
+            <sourcePath>/entries/375/payload_json/features/75</sourcePath>
+          </record>
           <record provider="USGS" eventId="aka2026zusswx" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-30T04:59:35.329098Z" occurredUtc="2026-12-30T03:23:39.930000+00:00">
             <title>M 1.8 - 5 km NE of Susitna, Alaska</title>
             <latitude>61.575</latitude>

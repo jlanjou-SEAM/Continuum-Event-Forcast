@@ -35,18 +35,27 @@
       <observation utc="2026-12-30T04:54:06.140000Z">
         <magnitude type="md">0.72</magnitude>
         <depth unit="km">4.1399998664856</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/375/payload_text/@decoded/features/0">nc75485676</sourceRef>
-        <retainedOccurrenceCount>4</retainedOccurrenceCount>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/375/payload_text/@decoded/features/61">nc75485676</sourceRef>
+        <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/375/payload_text/@decoded/features/0</sourcePath>
-          <sourcePath>/entries/375/payload_json/features/0</sourcePath>
-          <sourcePath>/entries/376/payload_text/@decoded/features/0</sourcePath>
-          <sourcePath>/entries/376/payload_json/features/0</sourcePath>
+          <sourcePath>/entries/375/payload_text/@decoded/features/61</sourcePath>
+          <sourcePath>/entries/375/payload_json/features/61</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="nc75485676" snapshotUtc="2026-12-30T05:00:23.429216+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="nc75485676" snapshotUtc="2026-12-30T12:39:16.373915+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="nc75485676" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-30T12:38:25.647789Z" occurredUtc="2026-12-30T04:54:06.140000+00:00">
+            <title>M 0.7 - 3 km NW of The Geysers, CA</title>
+            <latitude>38.7973327636719</latitude>
+            <longitude>-122.77783203125</longitude>
+            <depthKm>4.1399998664856</depthKm>
+            <magnitude>0.72</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/nc75485676</providerUrl>
+            <sourcePath>/entries/375/payload_text/@decoded/features/61</sourcePath>
+            <sourcePath>/entries/375/payload_json/features/61</sourcePath>
+          </record>
           <record provider="USGS" eventId="nc75485676" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-30T04:59:35.329098Z" occurredUtc="2026-12-30T04:54:06.140000+00:00">
             <title>M 0.7 - 3 km NW of The Geysers, CA</title>
             <latitude>38.7973327636719</latitude>
@@ -84,7 +93,7 @@
             <member nativeEventId="SEAM — Systemic Empirical Atomic Mode — Systemic Empirical Atomic Mode-63dc6d3a0080ab12499f129f" sourceFile="seismic/2026/12/30/USGS-EQ-ALL-DAY/20261230T045935.329098Z_86f303bfb742f3f3.geojson" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-30T04:59:35.329098Z" />
           </cluster>
         </seamClusters>
-        <matchBasis>Exact source-file lineage and first-feature coordinates</matchBasis>
+        <matchBasis>No resolved native identity match in this capture</matchBasis>
         <independence>Native and official sides use the same captured provider evidence; not independent detections.</independence>
       </clusteredRecord>
       <lifecycle>official_only</lifecycle>

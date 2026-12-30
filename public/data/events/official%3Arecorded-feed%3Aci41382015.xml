@@ -35,16 +35,27 @@
       <observation utc="2026-12-29T22:16:21.400000Z">
         <magnitude type="ml">1.02</magnitude>
         <depth unit="km">9.91</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/375/payload_text/@decoded/features/61">ci41382015</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/375/payload_text/@decoded/features/122">ci41382015</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/375/payload_text/@decoded/features/61</sourcePath>
-          <sourcePath>/entries/375/payload_json/features/61</sourcePath>
+          <sourcePath>/entries/375/payload_text/@decoded/features/122</sourcePath>
+          <sourcePath>/entries/375/payload_json/features/122</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41382015" snapshotUtc="2026-12-30T05:00:23.429216+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41382015" snapshotUtc="2026-12-30T12:39:16.373915+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="ci41382015" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-30T12:38:25.647789Z" occurredUtc="2026-12-29T22:16:21.400000+00:00">
+            <title>M 1.0 - 11 km NE of Julian, CA</title>
+            <latitude>33.15033</latitude>
+            <longitude>-116.51617</longitude>
+            <depthKm>9.91</depthKm>
+            <magnitude>1.02</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/ci41382015</providerUrl>
+            <sourcePath>/entries/375/payload_text/@decoded/features/122</sourcePath>
+            <sourcePath>/entries/375/payload_json/features/122</sourcePath>
+          </record>
           <record provider="USGS" eventId="ci41382015" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-30T04:59:35.329098Z" occurredUtc="2026-12-29T22:16:21.400000+00:00">
             <title>M 1.0 - 11 km NE of Julian, CA</title>
             <latitude>33.15033</latitude>

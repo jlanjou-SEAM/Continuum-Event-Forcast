@@ -1,0 +1,92 @@
+<?xml version='1.0' encoding='utf-8'?>
+<event id="official:recorded-feed:aka2026zvjnnz" regime="seismic" recordKind="historical-observation" idStatus="provider-identity">
+      <phenomenon>Earthquake</phenomenon>
+      <eventStatus>reported-observation</eventStatus>
+      <localization level="observed-point">
+        <expectation centerRole="epicenter">
+          <region status="unresolved" />
+          <latitude unit="degrees" status="unresolved" />
+          <longitude unit="degrees" status="unresolved" />
+          <radius unit="km" status="unresolved" />
+        </expectation>
+        <eventLocation coordinateRole="epicenter">
+          <region status="unresolved" />
+          <country status="unresolved" />
+          <stateOrProvince status="unresolved" />
+          <cityOrLocality>10 km W of Nenana, Alaska</cityOrLocality>
+          <latitude>64.559</latitude>
+          <longitude>-149.31</longitude>
+        </eventLocation>
+      </localization>
+      <progression>
+        <state status="unresolved" />
+        <publicRating status="unresolved" />
+        <coherence scale="0-1" status="unresolved" />
+        <reinforcementAcceleration status="unresolved" />
+        <trendDirection status="unresolved" />
+        <pointOfNoReturn status="unresolved" />
+        <history status="unavailable" />
+      </progression>
+      <track status="unresolved">
+        <direction status="unresolved" />
+        <speed status="unresolved" />
+        <observedUtc status="unresolved" />
+      </track>
+      <observation utc="2026-12-30T11:47:16.144000Z">
+        <magnitude type="ml">1.4</magnitude>
+        <depth unit="km">5</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/375/payload_text/@decoded/features/0">aka2026zvjnnz</sourceRef>
+        <retainedOccurrenceCount>4</retainedOccurrenceCount>
+        <retainedReferences>
+          <sourcePath>/entries/375/payload_text/@decoded/features/0</sourcePath>
+          <sourcePath>/entries/375/payload_json/features/0</sourcePath>
+          <sourcePath>/entries/376/payload_text/@decoded/features/0</sourcePath>
+          <sourcePath>/entries/376/payload_json/features/0</sourcePath>
+        </retainedReferences>
+      </observation>
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026zvjnnz" snapshotUtc="2026-12-30T12:39:16.373915+00:00">
+        <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
+        <officialRecords>
+          <record provider="USGS" eventId="aka2026zvjnnz" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-30T12:38:25.647789Z" occurredUtc="2026-12-30T11:47:16.144000+00:00">
+            <title>M 1.4 - 10 km W of Nenana, Alaska</title>
+            <latitude>64.559</latitude>
+            <longitude>-149.31</longitude>
+            <depthKm>5</depthKm>
+            <magnitude>1.4</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zvjnnz</providerUrl>
+            <sourcePath>/entries/375/payload_text/@decoded/features/0</sourcePath>
+            <sourcePath>/entries/375/payload_json/features/0</sourcePath>
+          </record>
+          <record provider="USGS" eventId="aka2026zvjnnz" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_hour.geojson" capturedUtc="2026-12-30T12:38:25.647651Z" occurredUtc="2026-12-30T11:47:16.144000+00:00">
+            <title>M 1.4 - 10 km W of Nenana, Alaska</title>
+            <latitude>64.559</latitude>
+            <longitude>-149.31</longitude>
+            <depthKm>5</depthKm>
+            <magnitude>1.4</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zvjnnz</providerUrl>
+            <sourcePath>/entries/376/payload_text/@decoded/features/0</sourcePath>
+            <sourcePath>/entries/376/payload_json/features/0</sourcePath>
+          </record>
+        </officialRecords>
+        <seamClusters>
+          <cluster id="CLUSTER-000045" snapshotUtc="2026-12-30T12:39:16.373915+00:00" nativeMemberCount="2" linkedMemberCount="2">
+            <state>FOLLOW</state>
+            <coherence>0.7086</coherence>
+            <latitude>64.559</latitude>
+            <longitude>-149.31</longitude>
+            <firstCapturedUtc>2026-12-30T12:38:25.647651+00:00</firstCapturedUtc>
+            <lastCapturedUtc>2026-12-30T12:38:25.647789+00:00</lastCapturedUtc>
+            <magnitude status="unresolved" />
+            <depthKm status="unresolved" />
+            <member nativeEventId="SEAM — Systemic Empirical Atomic Mode — Systemic Empirical Atomic Mode-00edd50cd52d883022cd7831" sourceFile="seismic/2026/12/30/USGS-EQ-ALL-HOUR/20261230T123825.647651Z_0cd9c42c720f89d6.geojson" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_hour.geojson" capturedUtc="2026-12-30T12:38:25.647651Z" />
+            <member nativeEventId="SEAM — Systemic Empirical Atomic Mode — Systemic Empirical Atomic Mode-3c57b877ceb2a7250ea7d8cc" sourceFile="seismic/2026/12/30/USGS-EQ-ALL-DAY/20261230T123825.647789Z_4368dd4d642662d2.geojson" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-30T12:38:25.647789Z" />
+          </cluster>
+        </seamClusters>
+        <matchBasis>Exact source-file lineage and first-feature coordinates</matchBasis>
+        <independence>Native and official sides use the same captured provider evidence; not independent detections.</independence>
+      </clusteredRecord>
+      <lifecycle>official_only</lifecycle>
+    <displayState>past</displayState></event>
+    
