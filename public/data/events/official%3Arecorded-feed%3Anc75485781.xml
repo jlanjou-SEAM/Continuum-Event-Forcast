@@ -35,16 +35,27 @@
       <observation utc="2026-12-30T12:59:04.710000Z">
         <magnitude type="md">2.54</magnitude>
         <depth unit="km">2.72000002861023</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/374/payload_text/@decoded/features/48">nc75485781</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/376/payload_text/@decoded/features/100">nc75485781</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/374/payload_text/@decoded/features/48</sourcePath>
-          <sourcePath>/entries/374/payload_json/features/48</sourcePath>
+          <sourcePath>/entries/376/payload_text/@decoded/features/100</sourcePath>
+          <sourcePath>/entries/376/payload_json/features/100</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="nc75485781" snapshotUtc="2026-12-30T19:55:02.898930+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="nc75485781" snapshotUtc="2026-12-31T00:45:14.494508+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="nc75485781" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-31T00:44:29.473735Z" occurredUtc="2026-12-30T12:59:04.710000+00:00">
+            <title>M 2.5 - 11 km NNW of Laytonville, CA</title>
+            <latitude>39.783332824707</latitude>
+            <longitude>-123.532333374023</longitude>
+            <depthKm>2.72000002861023</depthKm>
+            <magnitude>2.54</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/nc75485781</providerUrl>
+            <sourcePath>/entries/376/payload_text/@decoded/features/100</sourcePath>
+            <sourcePath>/entries/376/payload_json/features/100</sourcePath>
+          </record>
           <record provider="USGS" eventId="nc75485781" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-30T19:54:10.457487Z" occurredUtc="2026-12-30T12:59:04.710000+00:00">
             <title>M 2.5 - 11 km NNW of Laytonville, CA</title>
             <latitude>39.783332824707</latitude>

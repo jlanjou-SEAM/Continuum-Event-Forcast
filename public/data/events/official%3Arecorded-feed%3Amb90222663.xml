@@ -35,16 +35,27 @@
       <observation utc="2026-12-30T05:58:24.570000Z">
         <magnitude type="ml">0.04</magnitude>
         <depth unit="km">5.52</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/374/payload_text/@decoded/features/111">mb90222663</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/376/payload_text/@decoded/features/170">mb90222663</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/374/payload_text/@decoded/features/111</sourcePath>
-          <sourcePath>/entries/374/payload_json/features/111</sourcePath>
+          <sourcePath>/entries/376/payload_text/@decoded/features/170</sourcePath>
+          <sourcePath>/entries/376/payload_json/features/170</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="mb90222663" snapshotUtc="2026-12-30T19:55:02.898930+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="mb90222663" snapshotUtc="2026-12-31T00:45:14.494508+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="mb90222663" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-31T00:44:29.473735Z" occurredUtc="2026-12-30T05:58:24.570000+00:00">
+            <title>M 0.0 - 6 km SSW of West Yellowstone, Montana</title>
+            <latitude>44.6051666666667</latitude>
+            <longitude>-111.133666666667</longitude>
+            <depthKm>5.52</depthKm>
+            <magnitude>0.04</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/mb90222663</providerUrl>
+            <sourcePath>/entries/376/payload_text/@decoded/features/170</sourcePath>
+            <sourcePath>/entries/376/payload_json/features/170</sourcePath>
+          </record>
           <record provider="USGS" eventId="mb90222663" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-30T19:54:10.457487Z" occurredUtc="2026-12-30T05:58:24.570000+00:00">
             <title>M 0.0 - 6 km SSW of West Yellowstone, Montana</title>
             <latitude>44.6051666666667</latitude>

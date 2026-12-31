@@ -13,9 +13,9 @@
           <region status="unresolved" />
           <country status="unresolved" />
           <stateOrProvince status="unresolved" />
-          <cityOrLocality>5 km SW of Pāhala, Hawaii</cityOrLocality>
-          <latitude>19.1643333435059</latitude>
-          <longitude>-155.511993408203</longitude>
+          <cityOrLocality>4 km SW of Pāhala, Hawaii</cityOrLocality>
+          <latitude>19.17</latitude>
+          <longitude>-155.503666666667</longitude>
         </eventLocation>
       </localization>
       <progression>
@@ -32,19 +32,30 @@
         <speed status="unresolved" />
         <observedUtc status="unresolved" />
       </track>
-      <observation utc="2026-12-30T10:49:18.660000Z">
-        <magnitude type="md">1.96</magnitude>
-        <depth unit="km">30.0300006866455</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/374/payload_text/@decoded/features/68">hv75091707</sourceRef>
+      <observation utc="2026-12-30T10:49:18.790000Z">
+        <magnitude type="ml">1.52</magnitude>
+        <depth unit="km">30.44</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/376/payload_text/@decoded/features/126">hv75091707</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/374/payload_text/@decoded/features/68</sourcePath>
-          <sourcePath>/entries/374/payload_json/features/68</sourcePath>
+          <sourcePath>/entries/376/payload_text/@decoded/features/126</sourcePath>
+          <sourcePath>/entries/376/payload_json/features/126</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="hv75091707" snapshotUtc="2026-12-30T19:55:02.898930+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="hv75091707" snapshotUtc="2026-12-31T00:45:14.494508+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="hv75091707" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-31T00:44:29.473735Z" occurredUtc="2026-12-30T10:49:18.790000+00:00">
+            <title>M 1.5 - 4 km SW of Pāhala, Hawaii</title>
+            <latitude>19.17</latitude>
+            <longitude>-155.503666666667</longitude>
+            <depthKm>30.44</depthKm>
+            <magnitude>1.52</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/hv75091707</providerUrl>
+            <sourcePath>/entries/376/payload_text/@decoded/features/126</sourcePath>
+            <sourcePath>/entries/376/payload_json/features/126</sourcePath>
+          </record>
           <record provider="USGS" eventId="hv75091707" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-30T19:54:10.457487Z" occurredUtc="2026-12-30T10:49:18.660000+00:00">
             <title>M 2.0 - 5 km SW of Pāhala, Hawaii</title>
             <latitude>19.1643333435059</latitude>

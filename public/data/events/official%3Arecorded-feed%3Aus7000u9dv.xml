@@ -35,16 +35,27 @@
       <observation utc="2026-12-30T16:06:28.759000Z">
         <magnitude type="ml">2.8</magnitude>
         <depth unit="km">35</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/374/payload_text/@decoded/features/21">us7000u9dv</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/376/payload_text/@decoded/features/70">us7000u9dv</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/374/payload_text/@decoded/features/21</sourcePath>
-          <sourcePath>/entries/374/payload_json/features/21</sourcePath>
+          <sourcePath>/entries/376/payload_text/@decoded/features/70</sourcePath>
+          <sourcePath>/entries/376/payload_json/features/70</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us7000u9dv" snapshotUtc="2026-12-30T19:55:02.898930+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us7000u9dv" snapshotUtc="2026-12-31T00:45:14.494508+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="us7000u9dv" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-31T00:44:29.473735Z" occurredUtc="2026-12-30T16:06:28.759000+00:00">
+            <title>M 2.8 - 97 km SSE of Akutan, Alaska</title>
+            <latitude>53.3583</latitude>
+            <longitude>-165.0817</longitude>
+            <depthKm>35</depthKm>
+            <magnitude>2.8</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9dv</providerUrl>
+            <sourcePath>/entries/376/payload_text/@decoded/features/70</sourcePath>
+            <sourcePath>/entries/376/payload_json/features/70</sourcePath>
+          </record>
           <record provider="USGS" eventId="us7000u9dv" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-30T19:54:10.457487Z" occurredUtc="2026-12-30T16:06:28.759000+00:00">
             <title>M 2.8 - 97 km SSE of Akutan, Alaska</title>
             <latitude>53.3583</latitude>

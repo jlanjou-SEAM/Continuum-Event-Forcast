@@ -13,9 +13,9 @@
           <region status="unresolved" />
           <country status="unresolved" />
           <stateOrProvince status="unresolved" />
-          <cityOrLocality>20 km NW of Willow, Alaska</cityOrLocality>
-          <latitude>61.876</latitude>
-          <longitude>-150.306</longitude>
+          <cityOrLocality>19 km NW of Willow, Alaska</cityOrLocality>
+          <latitude>61.877</latitude>
+          <longitude>-150.296</longitude>
         </eventLocation>
       </localization>
       <progression>
@@ -32,19 +32,30 @@
         <speed status="unresolved" />
         <observedUtc status="unresolved" />
       </track>
-      <observation utc="2026-12-30T17:38:13.988000Z">
-        <magnitude type="ml">1.9</magnitude>
-        <depth unit="km">12.5</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/374/payload_text/@decoded/features/15">aka2026zvvfvy</sourceRef>
+      <observation utc="2026-12-30T17:38:13.959000Z">
+        <magnitude type="ml">2.1</magnitude>
+        <depth unit="km">12.1</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/376/payload_text/@decoded/features/59">aka2026zvvfvy</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/374/payload_text/@decoded/features/15</sourcePath>
-          <sourcePath>/entries/374/payload_json/features/15</sourcePath>
+          <sourcePath>/entries/376/payload_text/@decoded/features/59</sourcePath>
+          <sourcePath>/entries/376/payload_json/features/59</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026zvvfvy" snapshotUtc="2026-12-30T19:55:02.898930+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026zvvfvy" snapshotUtc="2026-12-31T00:45:14.494508+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="aka2026zvvfvy" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-31T00:44:29.473735Z" occurredUtc="2026-12-30T17:38:13.959000+00:00">
+            <title>M 2.1 - 19 km NW of Willow, Alaska</title>
+            <latitude>61.877</latitude>
+            <longitude>-150.296</longitude>
+            <depthKm>12.1</depthKm>
+            <magnitude>2.1</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zvvfvy</providerUrl>
+            <sourcePath>/entries/376/payload_text/@decoded/features/59</sourcePath>
+            <sourcePath>/entries/376/payload_json/features/59</sourcePath>
+          </record>
           <record provider="USGS" eventId="aka2026zvvfvy" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-30T19:54:10.457487Z" occurredUtc="2026-12-30T17:38:13.988000+00:00">
             <title>M 1.9 - 20 km NW of Willow, Alaska</title>
             <latitude>61.876</latitude>
