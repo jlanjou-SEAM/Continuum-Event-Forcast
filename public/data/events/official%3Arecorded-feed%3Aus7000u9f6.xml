@@ -35,16 +35,27 @@
       <observation utc="2026-12-30T20:25:18.091000Z">
         <magnitude type="mww">5.4</magnitude>
         <depth unit="km">105.919</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/376/payload_text/@decoded/features/40">us7000u9f6</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/375/payload_text/@decoded/features/98">us7000u9f6</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/376/payload_text/@decoded/features/40</sourcePath>
-          <sourcePath>/entries/376/payload_json/features/40</sourcePath>
+          <sourcePath>/entries/375/payload_text/@decoded/features/98</sourcePath>
+          <sourcePath>/entries/375/payload_json/features/98</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us7000u9f6" snapshotUtc="2026-12-31T00:45:14.494508+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us7000u9f6" snapshotUtc="2026-12-31T07:27:14.569375+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="us7000u9f6" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-31T07:26:33.350111Z" occurredUtc="2026-12-30T20:25:18.091000+00:00">
+            <title>M 5.4 - 62 km NNE of Hihifo, Tonga</title>
+            <latitude>-15.3972</latitude>
+            <longitude>-173.6792</longitude>
+            <depthKm>105.919</depthKm>
+            <magnitude>5.4</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9f6</providerUrl>
+            <sourcePath>/entries/375/payload_text/@decoded/features/98</sourcePath>
+            <sourcePath>/entries/375/payload_json/features/98</sourcePath>
+          </record>
           <record provider="USGS" eventId="us7000u9f6" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-31T00:44:29.473735Z" occurredUtc="2026-12-30T20:25:18.091000+00:00">
             <title>M 5.4 - 62 km NNE of Hihifo, Tonga</title>
             <latitude>-15.3972</latitude>

@@ -35,16 +35,27 @@
       <observation utc="2026-12-30T23:21:39Z">
         <magnitude type="ml">1.33</magnitude>
         <depth unit="km">28.02</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/376/payload_text/@decoded/features/7">hv75091912</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/375/payload_text/@decoded/features/60">hv75091912</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/376/payload_text/@decoded/features/7</sourcePath>
-          <sourcePath>/entries/376/payload_json/features/7</sourcePath>
+          <sourcePath>/entries/375/payload_text/@decoded/features/60</sourcePath>
+          <sourcePath>/entries/375/payload_json/features/60</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="hv75091912" snapshotUtc="2026-12-31T00:45:14.494508+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="hv75091912" snapshotUtc="2026-12-31T07:27:14.569375+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="hv75091912" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-31T07:26:33.350111Z" occurredUtc="2026-12-30T23:21:39+00:00">
+            <title>M 1.3 - 0 km NNW of Volcano, Hawaii</title>
+            <latitude>19.4466666666667</latitude>
+            <longitude>-155.235666666667</longitude>
+            <depthKm>28.02</depthKm>
+            <magnitude>1.33</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/hv75091912</providerUrl>
+            <sourcePath>/entries/375/payload_text/@decoded/features/60</sourcePath>
+            <sourcePath>/entries/375/payload_json/features/60</sourcePath>
+          </record>
           <record provider="USGS" eventId="hv75091912" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-31T00:44:29.473735Z" occurredUtc="2026-12-30T23:21:39+00:00">
             <title>M 1.3 - 0 km NNW of Volcano, Hawaii</title>
             <latitude>19.4466666666667</latitude>
