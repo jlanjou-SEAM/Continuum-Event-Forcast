@@ -13,9 +13,9 @@
           <region status="unresolved" />
           <country status="unresolved" />
           <stateOrProvince status="unresolved" />
-          <cityOrLocality>74 km E of Port Alsworth, Alaska</cityOrLocality>
-          <latitude>60.338</latitude>
-          <longitude>-152.994</longitude>
+          <cityOrLocality>73 km ENE of Port Alsworth, Alaska</cityOrLocality>
+          <latitude>60.341</latitude>
+          <longitude>-153.013</longitude>
         </eventLocation>
       </localization>
       <progression>
@@ -32,19 +32,30 @@
         <speed status="unresolved" />
         <observedUtc status="unresolved" />
       </track>
-      <observation utc="2026-12-31T05:27:52.973000Z">
-        <magnitude type="ml">2.5</magnitude>
-        <depth unit="km">150.9</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/375/payload_text/@decoded/features/9">aka2026zwsxek</sourceRef>
+      <observation utc="2026-12-31T05:27:52.978000Z">
+        <magnitude type="ml">2.6</magnitude>
+        <depth unit="km">149.7</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/373/payload_text/@decoded/features/63">aka2026zwsxek</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/375/payload_text/@decoded/features/9</sourcePath>
-          <sourcePath>/entries/375/payload_json/features/9</sourcePath>
+          <sourcePath>/entries/373/payload_text/@decoded/features/63</sourcePath>
+          <sourcePath>/entries/373/payload_json/features/63</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026zwsxek" snapshotUtc="2026-12-31T07:27:14.569375+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026zwsxek" snapshotUtc="2026-12-31T15:37:11.772655+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="aka2026zwsxek" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-31T15:36:07.198160Z" occurredUtc="2026-12-31T05:27:52.978000+00:00">
+            <title>M 2.6 - 73 km ENE of Port Alsworth, Alaska</title>
+            <latitude>60.341</latitude>
+            <longitude>-153.013</longitude>
+            <depthKm>149.7</depthKm>
+            <magnitude>2.6</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zwsxek</providerUrl>
+            <sourcePath>/entries/373/payload_text/@decoded/features/63</sourcePath>
+            <sourcePath>/entries/373/payload_json/features/63</sourcePath>
+          </record>
           <record provider="USGS" eventId="aka2026zwsxek" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-31T07:26:33.350111Z" occurredUtc="2026-12-31T05:27:52.973000+00:00">
             <title>M 2.5 - 74 km E of Port Alsworth, Alaska</title>
             <latitude>60.338</latitude>
