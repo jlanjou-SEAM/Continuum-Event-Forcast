@@ -1,0 +1,66 @@
+<?xml version='1.0' encoding='utf-8'?>
+<event id="official:recorded-feed:aka2026zxogjp" regime="seismic" recordKind="historical-observation" idStatus="provider-identity">
+      <phenomenon>Earthquake</phenomenon>
+      <eventStatus>reported-observation</eventStatus>
+      <localization level="observed-point">
+        <expectation centerRole="epicenter">
+          <region status="unresolved" />
+          <latitude unit="degrees" status="unresolved" />
+          <longitude unit="degrees" status="unresolved" />
+          <radius unit="km" status="unresolved" />
+        </expectation>
+        <eventLocation coordinateRole="epicenter">
+          <region status="unresolved" />
+          <country status="unresolved" />
+          <stateOrProvince status="unresolved" />
+          <cityOrLocality>72 km WNW of Beluga, Alaska</cityOrLocality>
+          <latitude>61.411</latitude>
+          <longitude>-152.308</longitude>
+        </eventLocation>
+      </localization>
+      <progression>
+        <state status="unresolved" />
+        <publicRating status="unresolved" />
+        <coherence scale="0-1" status="unresolved" />
+        <reinforcementAcceleration status="unresolved" />
+        <trendDirection status="unresolved" />
+        <pointOfNoReturn status="unresolved" />
+        <history status="unavailable" />
+      </progression>
+      <track status="unresolved">
+        <direction status="unresolved" />
+        <speed status="unresolved" />
+        <observedUtc status="unresolved" />
+      </track>
+      <observation utc="2026-12-31T16:08:13.453000Z">
+        <magnitude type="ml">1.3</magnitude>
+        <depth unit="km">5.7</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/369/payload_text/@decoded/features/39">aka2026zxogjp</sourceRef>
+        <retainedOccurrenceCount>2</retainedOccurrenceCount>
+        <retainedReferences>
+          <sourcePath>/entries/369/payload_text/@decoded/features/39</sourcePath>
+          <sourcePath>/entries/369/payload_json/features/39</sourcePath>
+        </retainedReferences>
+      </observation>
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026zxogjp" snapshotUtc="2026-12-31T21:32:29.412877+00:00">
+        <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
+        <officialRecords>
+          <record provider="USGS" eventId="aka2026zxogjp" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-31T21:31:20.540249Z" occurredUtc="2026-12-31T16:08:13.453000+00:00">
+            <title>M 1.3 - 72 km WNW of Beluga, Alaska</title>
+            <latitude>61.411</latitude>
+            <longitude>-152.308</longitude>
+            <depthKm>5.7</depthKm>
+            <magnitude>1.3</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zxogjp</providerUrl>
+            <sourcePath>/entries/369/payload_text/@decoded/features/39</sourcePath>
+            <sourcePath>/entries/369/payload_json/features/39</sourcePath>
+          </record>
+        </officialRecords>
+        <seamClusters />
+        <matchBasis>No resolved native identity match in this capture</matchBasis>
+        <independence>Native and official sides use the same captured provider evidence; not independent detections.</independence>
+      </clusteredRecord>
+      <lifecycle>official_only</lifecycle>
+    <displayState>past</displayState></event>
+    

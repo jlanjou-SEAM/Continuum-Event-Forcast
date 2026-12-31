@@ -1,0 +1,66 @@
+<?xml version='1.0' encoding='utf-8'?>
+<event id="official:recorded-feed:av94573243" regime="seismic" recordKind="historical-observation" idStatus="provider-identity">
+      <phenomenon>Earthquake</phenomenon>
+      <eventStatus>reported-observation</eventStatus>
+      <localization level="observed-point">
+        <expectation centerRole="epicenter">
+          <region status="unresolved" />
+          <latitude unit="degrees" status="unresolved" />
+          <longitude unit="degrees" status="unresolved" />
+          <radius unit="km" status="unresolved" />
+        </expectation>
+        <eventLocation coordinateRole="epicenter">
+          <region status="unresolved" />
+          <country status="unresolved" />
+          <stateOrProvince status="unresolved" />
+          <cityOrLocality>20 km W of Sitka, Alaska</cityOrLocality>
+          <latitude>57.0713333333333</latitude>
+          <longitude>-135.662</longitude>
+        </eventLocation>
+      </localization>
+      <progression>
+        <state status="unresolved" />
+        <publicRating status="unresolved" />
+        <coherence scale="0-1" status="unresolved" />
+        <reinforcementAcceleration status="unresolved" />
+        <trendDirection status="unresolved" />
+        <pointOfNoReturn status="unresolved" />
+        <history status="unavailable" />
+      </progression>
+      <track status="unresolved">
+        <direction status="unresolved" />
+        <speed status="unresolved" />
+        <observedUtc status="unresolved" />
+      </track>
+      <observation utc="2026-12-31T18:23:24.810000Z">
+        <magnitude type="ml">0.26</magnitude>
+        <depth unit="km">5.9</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/369/payload_text/@decoded/features/17">av94573243</sourceRef>
+        <retainedOccurrenceCount>2</retainedOccurrenceCount>
+        <retainedReferences>
+          <sourcePath>/entries/369/payload_text/@decoded/features/17</sourcePath>
+          <sourcePath>/entries/369/payload_json/features/17</sourcePath>
+        </retainedReferences>
+      </observation>
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="av94573243" snapshotUtc="2026-12-31T21:32:29.412877+00:00">
+        <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
+        <officialRecords>
+          <record provider="USGS" eventId="av94573243" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-31T21:31:20.540249Z" occurredUtc="2026-12-31T18:23:24.810000+00:00">
+            <title>M 0.3 - 20 km W of Sitka, Alaska</title>
+            <latitude>57.0713333333333</latitude>
+            <longitude>-135.662</longitude>
+            <depthKm>5.9</depthKm>
+            <magnitude>0.26</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/av94573243</providerUrl>
+            <sourcePath>/entries/369/payload_text/@decoded/features/17</sourcePath>
+            <sourcePath>/entries/369/payload_json/features/17</sourcePath>
+          </record>
+        </officialRecords>
+        <seamClusters />
+        <matchBasis>No resolved native identity match in this capture</matchBasis>
+        <independence>Native and official sides use the same captured provider evidence; not independent detections.</independence>
+      </clusteredRecord>
+      <lifecycle>official_only</lifecycle>
+    <displayState>past</displayState></event>
+    

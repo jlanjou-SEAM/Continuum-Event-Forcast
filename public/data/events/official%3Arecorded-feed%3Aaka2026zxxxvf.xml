@@ -1,0 +1,79 @@
+<?xml version='1.0' encoding='utf-8'?>
+<event id="official:recorded-feed:aka2026zxxxvf" regime="seismic" recordKind="historical-observation" idStatus="provider-identity">
+      <phenomenon>Earthquake</phenomenon>
+      <eventStatus>reported-observation</eventStatus>
+      <localization level="observed-point">
+        <expectation centerRole="epicenter">
+          <region status="unresolved" />
+          <latitude unit="degrees" status="unresolved" />
+          <longitude unit="degrees" status="unresolved" />
+          <radius unit="km" status="unresolved" />
+        </expectation>
+        <eventLocation coordinateRole="epicenter">
+          <region status="unresolved" />
+          <country status="unresolved" />
+          <stateOrProvince status="unresolved" />
+          <cityOrLocality>78 km SE of Perryville, Alaska</cityOrLocality>
+          <latitude>55.374</latitude>
+          <longitude>-158.331</longitude>
+        </eventLocation>
+      </localization>
+      <progression>
+        <state status="unresolved" />
+        <publicRating status="unresolved" />
+        <coherence scale="0-1" status="unresolved" />
+        <reinforcementAcceleration status="unresolved" />
+        <trendDirection status="unresolved" />
+        <pointOfNoReturn status="unresolved" />
+        <history status="unavailable" />
+      </progression>
+      <track status="unresolved">
+        <direction status="unresolved" />
+        <speed status="unresolved" />
+        <observedUtc status="unresolved" />
+      </track>
+      <observation utc="2026-12-31T20:58:10.883000Z">
+        <magnitude type="ml">3.3</magnitude>
+        <depth unit="km">11</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/369/payload_text/@decoded/features/1">aka2026zxxxvf</sourceRef>
+        <retainedOccurrenceCount>4</retainedOccurrenceCount>
+        <retainedReferences>
+          <sourcePath>/entries/369/payload_text/@decoded/features/1</sourcePath>
+          <sourcePath>/entries/369/payload_json/features/1</sourcePath>
+          <sourcePath>/entries/370/payload_text/@decoded/features/1</sourcePath>
+          <sourcePath>/entries/370/payload_json/features/1</sourcePath>
+        </retainedReferences>
+      </observation>
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026zxxxvf" snapshotUtc="2026-12-31T21:32:29.412877+00:00">
+        <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
+        <officialRecords>
+          <record provider="USGS" eventId="aka2026zxxxvf" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-31T21:31:20.540249Z" occurredUtc="2026-12-31T20:58:10.883000+00:00">
+            <title>M 3.3 - 78 km SE of Perryville, Alaska</title>
+            <latitude>55.374</latitude>
+            <longitude>-158.331</longitude>
+            <depthKm>11</depthKm>
+            <magnitude>3.3</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zxxxvf</providerUrl>
+            <sourcePath>/entries/369/payload_text/@decoded/features/1</sourcePath>
+            <sourcePath>/entries/369/payload_json/features/1</sourcePath>
+          </record>
+          <record provider="USGS" eventId="aka2026zxxxvf" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_hour.geojson" capturedUtc="2026-12-31T21:31:20.540101Z" occurredUtc="2026-12-31T20:58:10.883000+00:00">
+            <title>M 3.3 - 78 km SE of Perryville, Alaska</title>
+            <latitude>55.374</latitude>
+            <longitude>-158.331</longitude>
+            <depthKm>11</depthKm>
+            <magnitude>3.3</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zxxxvf</providerUrl>
+            <sourcePath>/entries/370/payload_text/@decoded/features/1</sourcePath>
+            <sourcePath>/entries/370/payload_json/features/1</sourcePath>
+          </record>
+        </officialRecords>
+        <seamClusters />
+        <matchBasis>No resolved native identity match in this capture</matchBasis>
+        <independence>Native and official sides use the same captured provider evidence; not independent detections.</independence>
+      </clusteredRecord>
+      <lifecycle>official_only</lifecycle>
+    <displayState>past</displayState></event>
+    

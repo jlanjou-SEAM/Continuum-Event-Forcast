@@ -1,0 +1,79 @@
+<?xml version='1.0' encoding='utf-8'?>
+<event id="official:recorded-feed:nc75486326" regime="seismic" recordKind="historical-observation" idStatus="provider-identity">
+      <phenomenon>Earthquake</phenomenon>
+      <eventStatus>reported-observation</eventStatus>
+      <localization level="observed-point">
+        <expectation centerRole="epicenter">
+          <region status="unresolved" />
+          <latitude unit="degrees" status="unresolved" />
+          <longitude unit="degrees" status="unresolved" />
+          <radius unit="km" status="unresolved" />
+        </expectation>
+        <eventLocation coordinateRole="epicenter">
+          <region status="unresolved" />
+          <country status="unresolved" />
+          <stateOrProvince status="unresolved" />
+          <cityOrLocality>2 km NE of The Geysers, CA</cityOrLocality>
+          <latitude>38.788501739502</latitude>
+          <longitude>-122.745834350586</longitude>
+        </eventLocation>
+      </localization>
+      <progression>
+        <state status="unresolved" />
+        <publicRating status="unresolved" />
+        <coherence scale="0-1" status="unresolved" />
+        <reinforcementAcceleration status="unresolved" />
+        <trendDirection status="unresolved" />
+        <pointOfNoReturn status="unresolved" />
+        <history status="unavailable" />
+      </progression>
+      <track status="unresolved">
+        <direction status="unresolved" />
+        <speed status="unresolved" />
+        <observedUtc status="unresolved" />
+      </track>
+      <observation utc="2026-12-31T20:44:04.350000Z">
+        <magnitude type="md">1.52</magnitude>
+        <depth unit="km">1.42999994754791</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/369/payload_text/@decoded/features/2">nc75486326</sourceRef>
+        <retainedOccurrenceCount>4</retainedOccurrenceCount>
+        <retainedReferences>
+          <sourcePath>/entries/369/payload_text/@decoded/features/2</sourcePath>
+          <sourcePath>/entries/369/payload_json/features/2</sourcePath>
+          <sourcePath>/entries/370/payload_text/@decoded/features/2</sourcePath>
+          <sourcePath>/entries/370/payload_json/features/2</sourcePath>
+        </retainedReferences>
+      </observation>
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="nc75486326" snapshotUtc="2026-12-31T21:32:29.412877+00:00">
+        <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
+        <officialRecords>
+          <record provider="USGS" eventId="nc75486326" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-31T21:31:20.540249Z" occurredUtc="2026-12-31T20:44:04.350000+00:00">
+            <title>M 1.5 - 2 km NE of The Geysers, CA</title>
+            <latitude>38.788501739502</latitude>
+            <longitude>-122.745834350586</longitude>
+            <depthKm>1.42999994754791</depthKm>
+            <magnitude>1.52</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/nc75486326</providerUrl>
+            <sourcePath>/entries/369/payload_text/@decoded/features/2</sourcePath>
+            <sourcePath>/entries/369/payload_json/features/2</sourcePath>
+          </record>
+          <record provider="USGS" eventId="nc75486326" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_hour.geojson" capturedUtc="2026-12-31T21:31:20.540101Z" occurredUtc="2026-12-31T20:44:04.350000+00:00">
+            <title>M 1.5 - 2 km NE of The Geysers, CA</title>
+            <latitude>38.788501739502</latitude>
+            <longitude>-122.745834350586</longitude>
+            <depthKm>1.42999994754791</depthKm>
+            <magnitude>1.52</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/nc75486326</providerUrl>
+            <sourcePath>/entries/370/payload_text/@decoded/features/2</sourcePath>
+            <sourcePath>/entries/370/payload_json/features/2</sourcePath>
+          </record>
+        </officialRecords>
+        <seamClusters />
+        <matchBasis>No resolved native identity match in this capture</matchBasis>
+        <independence>Native and official sides use the same captured provider evidence; not independent detections.</independence>
+      </clusteredRecord>
+      <lifecycle>official_only</lifecycle>
+    <displayState>past</displayState></event>
+    
