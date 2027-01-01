@@ -1,0 +1,92 @@
+<?xml version='1.0' encoding='utf-8'?>
+<event id="official:recorded-feed:ci41382863" regime="seismic" recordKind="historical-observation" idStatus="provider-identity">
+      <phenomenon>Earthquake</phenomenon>
+      <eventStatus>reported-observation</eventStatus>
+      <localization level="observed-point">
+        <expectation centerRole="epicenter">
+          <region status="unresolved" />
+          <latitude unit="degrees" status="unresolved" />
+          <longitude unit="degrees" status="unresolved" />
+          <radius unit="km" status="unresolved" />
+        </expectation>
+        <eventLocation coordinateRole="epicenter">
+          <region status="unresolved" />
+          <country status="unresolved" />
+          <stateOrProvince status="unresolved" />
+          <cityOrLocality>8 km WSW of Hermosa Beach, CA</cityOrLocality>
+          <latitude>33.84233</latitude>
+          <longitude>-118.47967</longitude>
+        </eventLocation>
+      </localization>
+      <progression>
+        <state status="unresolved" />
+        <publicRating status="unresolved" />
+        <coherence scale="0-1" status="unresolved" />
+        <reinforcementAcceleration status="unresolved" />
+        <trendDirection status="unresolved" />
+        <pointOfNoReturn status="unresolved" />
+        <history status="unavailable" />
+      </progression>
+      <track status="unresolved">
+        <direction status="unresolved" />
+        <speed status="unresolved" />
+        <observedUtc status="unresolved" />
+      </track>
+      <observation utc="2027-01-01T22:45:01.890000Z">
+        <magnitude type="ml">2.96</magnitude>
+        <depth unit="km">9.84</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/371/payload_text/@decoded/features/0">ci41382863</sourceRef>
+        <retainedOccurrenceCount>4</retainedOccurrenceCount>
+        <retainedReferences>
+          <sourcePath>/entries/371/payload_text/@decoded/features/0</sourcePath>
+          <sourcePath>/entries/371/payload_json/features/0</sourcePath>
+          <sourcePath>/entries/372/payload_text/@decoded/features/0</sourcePath>
+          <sourcePath>/entries/372/payload_json/features/0</sourcePath>
+        </retainedReferences>
+      </observation>
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41382863" snapshotUtc="2027-01-01T22:56:04.156648+00:00">
+        <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
+        <officialRecords>
+          <record provider="USGS" eventId="ci41382863" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2027-01-01T22:55:02.184968Z" occurredUtc="2027-01-01T22:45:01.890000+00:00">
+            <title>M 3.0 - 8 km WSW of Hermosa Beach, CA</title>
+            <latitude>33.84233</latitude>
+            <longitude>-118.47967</longitude>
+            <depthKm>9.84</depthKm>
+            <magnitude>2.96</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/ci41382863</providerUrl>
+            <sourcePath>/entries/371/payload_text/@decoded/features/0</sourcePath>
+            <sourcePath>/entries/371/payload_json/features/0</sourcePath>
+          </record>
+          <record provider="USGS" eventId="ci41382863" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_hour.geojson" capturedUtc="2027-01-01T22:55:02.184787Z" occurredUtc="2027-01-01T22:45:01.890000+00:00">
+            <title>M 3.0 - 8 km WSW of Hermosa Beach, CA</title>
+            <latitude>33.84233</latitude>
+            <longitude>-118.47967</longitude>
+            <depthKm>9.84</depthKm>
+            <magnitude>2.96</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/ci41382863</providerUrl>
+            <sourcePath>/entries/372/payload_text/@decoded/features/0</sourcePath>
+            <sourcePath>/entries/372/payload_json/features/0</sourcePath>
+          </record>
+        </officialRecords>
+        <seamClusters>
+          <cluster id="CLUSTER-000044" snapshotUtc="2027-01-01T22:56:04.156648+00:00" nativeMemberCount="2" linkedMemberCount="2">
+            <state>FOLLOW</state>
+            <coherence>0.7086</coherence>
+            <latitude>33.84233</latitude>
+            <longitude>-118.47967</longitude>
+            <firstCapturedUtc>2027-01-01T22:55:02.184787+00:00</firstCapturedUtc>
+            <lastCapturedUtc>2027-01-01T22:55:02.184968+00:00</lastCapturedUtc>
+            <magnitude status="unresolved" />
+            <depthKm status="unresolved" />
+            <member nativeEventId="SEAM — Systemic Empirical Atomic Mode — Systemic Empirical Atomic Mode-7367226c8c548b2ecfe9bf18" sourceFile="seismic/2027/01/01/USGS-EQ-ALL-HOUR/20270101T225502.184787Z_ec429c0fd03e99e5.geojson" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_hour.geojson" capturedUtc="2027-01-01T22:55:02.184787Z" />
+            <member nativeEventId="SEAM — Systemic Empirical Atomic Mode — Systemic Empirical Atomic Mode-a33e94c567d9deb4a760359f" sourceFile="seismic/2027/01/01/USGS-EQ-ALL-DAY/20270101T225502.184968Z_d451a3f4cf65f277.geojson" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2027-01-01T22:55:02.184968Z" />
+          </cluster>
+        </seamClusters>
+        <matchBasis>Exact source-file lineage and first-feature coordinates</matchBasis>
+        <independence>Native and official sides use the same captured provider evidence; not independent detections.</independence>
+      </clusteredRecord>
+      <lifecycle>official_only</lifecycle>
+    <displayState>past</displayState></event>
+    
