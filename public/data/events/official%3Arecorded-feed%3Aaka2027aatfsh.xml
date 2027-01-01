@@ -35,18 +35,27 @@
       <observation utc="2027-01-01T09:36:19.492000Z">
         <magnitude type="ml">0.8</magnitude>
         <depth unit="km">4.3</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/371/payload_text/@decoded/features/0">aka2027aatfsh</sourceRef>
-        <retainedOccurrenceCount>4</retainedOccurrenceCount>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/372/payload_text/@decoded/features/45">aka2027aatfsh</sourceRef>
+        <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/371/payload_text/@decoded/features/0</sourcePath>
-          <sourcePath>/entries/371/payload_json/features/0</sourcePath>
-          <sourcePath>/entries/372/payload_text/@decoded/features/0</sourcePath>
-          <sourcePath>/entries/372/payload_json/features/0</sourcePath>
+          <sourcePath>/entries/372/payload_text/@decoded/features/45</sourcePath>
+          <sourcePath>/entries/372/payload_json/features/45</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2027aatfsh" snapshotUtc="2027-01-01T09:40:29.705140+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2027aatfsh" snapshotUtc="2027-01-01T17:44:15.545364+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="aka2027aatfsh" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2027-01-01T17:43:27.101690Z" occurredUtc="2027-01-01T09:36:19.492000+00:00">
+            <title>M 0.8 - 68 km WNW of Beluga, Alaska</title>
+            <latitude>61.308</latitude>
+            <longitude>-152.31</longitude>
+            <depthKm>4.3</depthKm>
+            <magnitude>0.8</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2027aatfsh</providerUrl>
+            <sourcePath>/entries/372/payload_text/@decoded/features/45</sourcePath>
+            <sourcePath>/entries/372/payload_json/features/45</sourcePath>
+          </record>
           <record provider="USGS" eventId="aka2027aatfsh" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2027-01-01T09:39:29.782681Z" occurredUtc="2027-01-01T09:36:19.492000+00:00">
             <title>M 0.8 - 68 km WNW of Beluga, Alaska</title>
             <latitude>61.308</latitude>
@@ -84,7 +93,7 @@
             <member nativeEventId="SEAM — Systemic Empirical Atomic Mode — Systemic Empirical Atomic Mode-ca0867a176bea682bfae4be9" sourceFile="seismic/2027/01/01/USGS-EQ-ALL-DAY/20270101T093929.782681Z_22ac6104fce68feb.geojson" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2027-01-01T09:39:29.782681Z" />
           </cluster>
         </seamClusters>
-        <matchBasis>Exact source-file lineage and first-feature coordinates</matchBasis>
+        <matchBasis>No resolved native identity match in this capture</matchBasis>
         <independence>Native and official sides use the same captured provider evidence; not independent detections.</independence>
       </clusteredRecord>
       <lifecycle>official_only</lifecycle>

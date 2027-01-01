@@ -1,0 +1,92 @@
+<?xml version='1.0' encoding='utf-8'?>
+<event id="official:recorded-feed:nc75486701" regime="seismic" recordKind="historical-observation" idStatus="provider-identity">
+      <phenomenon>Earthquake</phenomenon>
+      <eventStatus>reported-observation</eventStatus>
+      <localization level="observed-point">
+        <expectation centerRole="epicenter">
+          <region status="unresolved" />
+          <latitude unit="degrees" status="unresolved" />
+          <longitude unit="degrees" status="unresolved" />
+          <radius unit="km" status="unresolved" />
+        </expectation>
+        <eventLocation coordinateRole="epicenter">
+          <region status="unresolved" />
+          <country status="unresolved" />
+          <stateOrProvince status="unresolved" />
+          <cityOrLocality>11 km SE of Pinnacles, CA</cityOrLocality>
+          <latitude>36.4630012512207</latitude>
+          <longitude>-121.049331665039</longitude>
+        </eventLocation>
+      </localization>
+      <progression>
+        <state status="unresolved" />
+        <publicRating status="unresolved" />
+        <coherence scale="0-1" status="unresolved" />
+        <reinforcementAcceleration status="unresolved" />
+        <trendDirection status="unresolved" />
+        <pointOfNoReturn status="unresolved" />
+        <history status="unavailable" />
+      </progression>
+      <track status="unresolved">
+        <direction status="unresolved" />
+        <speed status="unresolved" />
+        <observedUtc status="unresolved" />
+      </track>
+      <observation utc="2027-01-01T17:30:21.730000Z">
+        <magnitude type="md">2.44</magnitude>
+        <depth unit="km">8.52000045776367</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/372/payload_text/@decoded/features/0">nc75486701</sourceRef>
+        <retainedOccurrenceCount>4</retainedOccurrenceCount>
+        <retainedReferences>
+          <sourcePath>/entries/372/payload_text/@decoded/features/0</sourcePath>
+          <sourcePath>/entries/372/payload_json/features/0</sourcePath>
+          <sourcePath>/entries/373/payload_text/@decoded/features/0</sourcePath>
+          <sourcePath>/entries/373/payload_json/features/0</sourcePath>
+        </retainedReferences>
+      </observation>
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="nc75486701" snapshotUtc="2027-01-01T17:44:15.545364+00:00">
+        <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
+        <officialRecords>
+          <record provider="USGS" eventId="nc75486701" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2027-01-01T17:43:27.101690Z" occurredUtc="2027-01-01T17:30:21.730000+00:00">
+            <title>M 2.4 - 11 km SE of Pinnacles, CA</title>
+            <latitude>36.4630012512207</latitude>
+            <longitude>-121.049331665039</longitude>
+            <depthKm>8.52000045776367</depthKm>
+            <magnitude>2.44</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/nc75486701</providerUrl>
+            <sourcePath>/entries/372/payload_text/@decoded/features/0</sourcePath>
+            <sourcePath>/entries/372/payload_json/features/0</sourcePath>
+          </record>
+          <record provider="USGS" eventId="nc75486701" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_hour.geojson" capturedUtc="2027-01-01T17:43:27.101434Z" occurredUtc="2027-01-01T17:30:21.730000+00:00">
+            <title>M 2.4 - 11 km SE of Pinnacles, CA</title>
+            <latitude>36.4630012512207</latitude>
+            <longitude>-121.049331665039</longitude>
+            <depthKm>8.52000045776367</depthKm>
+            <magnitude>2.44</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/nc75486701</providerUrl>
+            <sourcePath>/entries/373/payload_text/@decoded/features/0</sourcePath>
+            <sourcePath>/entries/373/payload_json/features/0</sourcePath>
+          </record>
+        </officialRecords>
+        <seamClusters>
+          <cluster id="CLUSTER-000043" snapshotUtc="2027-01-01T17:44:15.545364+00:00" nativeMemberCount="2" linkedMemberCount="2">
+            <state>FOLLOW</state>
+            <coherence>0.7086</coherence>
+            <latitude>36.463001</latitude>
+            <longitude>-121.049332</longitude>
+            <firstCapturedUtc>2027-01-01T17:43:27.101434+00:00</firstCapturedUtc>
+            <lastCapturedUtc>2027-01-01T17:43:27.101690+00:00</lastCapturedUtc>
+            <magnitude status="unresolved" />
+            <depthKm status="unresolved" />
+            <member nativeEventId="SEAM — Systemic Empirical Atomic Mode — Systemic Empirical Atomic Mode-67598979c3a692a03fa895a8" sourceFile="seismic/2027/01/01/USGS-EQ-ALL-HOUR/20270101T174327.101434Z_b798531d8c05739f.geojson" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_hour.geojson" capturedUtc="2027-01-01T17:43:27.101434Z" />
+            <member nativeEventId="SEAM — Systemic Empirical Atomic Mode — Systemic Empirical Atomic Mode-0bcd2729674696e0e8f2db5e" sourceFile="seismic/2027/01/01/USGS-EQ-ALL-DAY/20270101T174327.101690Z_9a8bd072f2008291.geojson" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2027-01-01T17:43:27.101690Z" />
+          </cluster>
+        </seamClusters>
+        <matchBasis>Exact source-file lineage and first-feature coordinates</matchBasis>
+        <independence>Native and official sides use the same captured provider evidence; not independent detections.</independence>
+      </clusteredRecord>
+      <lifecycle>official_only</lifecycle>
+    <displayState>past</displayState></event>
+    

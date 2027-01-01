@@ -35,16 +35,27 @@
       <observation utc="2027-01-01T01:39:35.561000Z">
         <magnitude type="ml">3.4</magnitude>
         <depth unit="km">3</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/371/payload_text/@decoded/features/64">aka2027aadiko</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/372/payload_text/@decoded/features/111">aka2027aadiko</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/371/payload_text/@decoded/features/64</sourcePath>
-          <sourcePath>/entries/371/payload_json/features/64</sourcePath>
+          <sourcePath>/entries/372/payload_text/@decoded/features/111</sourcePath>
+          <sourcePath>/entries/372/payload_json/features/111</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2027aadiko" snapshotUtc="2027-01-01T09:40:29.705140+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2027aadiko" snapshotUtc="2027-01-01T17:44:15.545364+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="aka2027aadiko" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2027-01-01T17:43:27.101690Z" occurredUtc="2027-01-01T01:39:35.561000+00:00">
+            <title>M 3.4 - 90 km SSE of Akutan, Alaska</title>
+            <latitude>53.414</latitude>
+            <longitude>-165.15</longitude>
+            <depthKm>3</depthKm>
+            <magnitude>3.4</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2027aadiko</providerUrl>
+            <sourcePath>/entries/372/payload_text/@decoded/features/111</sourcePath>
+            <sourcePath>/entries/372/payload_json/features/111</sourcePath>
+          </record>
           <record provider="USGS" eventId="aka2027aadiko" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2027-01-01T09:39:29.782681Z" occurredUtc="2027-01-01T01:39:35.561000+00:00">
             <title>M 3.4 - 90 km SSE of Akutan, Alaska</title>
             <latitude>53.414</latitude>

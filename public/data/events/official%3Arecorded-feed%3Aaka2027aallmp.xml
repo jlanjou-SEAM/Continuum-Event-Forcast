@@ -35,16 +35,27 @@
       <observation utc="2027-01-01T05:43:06.630000Z">
         <magnitude type="ml">2.8</magnitude>
         <depth unit="km">65.6</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/371/payload_text/@decoded/features/37">aka2027aallmp</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/372/payload_text/@decoded/features/83">aka2027aallmp</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/371/payload_text/@decoded/features/37</sourcePath>
-          <sourcePath>/entries/371/payload_json/features/37</sourcePath>
+          <sourcePath>/entries/372/payload_text/@decoded/features/83</sourcePath>
+          <sourcePath>/entries/372/payload_json/features/83</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2027aallmp" snapshotUtc="2027-01-01T09:40:29.705140+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2027aallmp" snapshotUtc="2027-01-01T17:44:15.545364+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="aka2027aallmp" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2027-01-01T17:43:27.101690Z" occurredUtc="2027-01-01T05:43:06.630000+00:00">
+            <title>M 2.8 - 57 km W of Karluk, Alaska</title>
+            <latitude>57.569</latitude>
+            <longitude>-155.413</longitude>
+            <depthKm>65.6</depthKm>
+            <magnitude>2.8</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2027aallmp</providerUrl>
+            <sourcePath>/entries/372/payload_text/@decoded/features/83</sourcePath>
+            <sourcePath>/entries/372/payload_json/features/83</sourcePath>
+          </record>
           <record provider="USGS" eventId="aka2027aallmp" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2027-01-01T09:39:29.782681Z" occurredUtc="2027-01-01T05:43:06.630000+00:00">
             <title>M 2.8 - 57 km W of Karluk, Alaska</title>
             <latitude>57.569</latitude>

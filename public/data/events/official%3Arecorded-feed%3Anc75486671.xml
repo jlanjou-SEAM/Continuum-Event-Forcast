@@ -1,0 +1,79 @@
+<?xml version='1.0' encoding='utf-8'?>
+<event id="official:recorded-feed:nc75486671" regime="seismic" recordKind="historical-observation" idStatus="provider-identity">
+      <phenomenon>Earthquake</phenomenon>
+      <eventStatus>reported-observation</eventStatus>
+      <localization level="observed-point">
+        <expectation centerRole="epicenter">
+          <region status="unresolved" />
+          <latitude unit="degrees" status="unresolved" />
+          <longitude unit="degrees" status="unresolved" />
+          <radius unit="km" status="unresolved" />
+        </expectation>
+        <eventLocation coordinateRole="epicenter">
+          <region status="unresolved" />
+          <country status="unresolved" />
+          <stateOrProvince status="unresolved" />
+          <cityOrLocality>20 km NW of Ferndale, CA</cityOrLocality>
+          <latitude>40.6980018615723</latitude>
+          <longitude>-124.438163757324</longitude>
+        </eventLocation>
+      </localization>
+      <progression>
+        <state status="unresolved" />
+        <publicRating status="unresolved" />
+        <coherence scale="0-1" status="unresolved" />
+        <reinforcementAcceleration status="unresolved" />
+        <trendDirection status="unresolved" />
+        <pointOfNoReturn status="unresolved" />
+        <history status="unavailable" />
+      </progression>
+      <track status="unresolved">
+        <direction status="unresolved" />
+        <speed status="unresolved" />
+        <observedUtc status="unresolved" />
+      </track>
+      <observation utc="2027-01-01T17:02:22.230000Z">
+        <magnitude type="md">2.48</magnitude>
+        <depth unit="km">12.3699998855591</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/372/payload_text/@decoded/features/4">nc75486671</sourceRef>
+        <retainedOccurrenceCount>4</retainedOccurrenceCount>
+        <retainedReferences>
+          <sourcePath>/entries/372/payload_text/@decoded/features/4</sourcePath>
+          <sourcePath>/entries/372/payload_json/features/4</sourcePath>
+          <sourcePath>/entries/373/payload_text/@decoded/features/4</sourcePath>
+          <sourcePath>/entries/373/payload_json/features/4</sourcePath>
+        </retainedReferences>
+      </observation>
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="nc75486671" snapshotUtc="2027-01-01T17:44:15.545364+00:00">
+        <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
+        <officialRecords>
+          <record provider="USGS" eventId="nc75486671" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2027-01-01T17:43:27.101690Z" occurredUtc="2027-01-01T17:02:22.230000+00:00">
+            <title>M 2.5 - 20 km NW of Ferndale, CA</title>
+            <latitude>40.6980018615723</latitude>
+            <longitude>-124.438163757324</longitude>
+            <depthKm>12.3699998855591</depthKm>
+            <magnitude>2.48</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/nc75486671</providerUrl>
+            <sourcePath>/entries/372/payload_text/@decoded/features/4</sourcePath>
+            <sourcePath>/entries/372/payload_json/features/4</sourcePath>
+          </record>
+          <record provider="USGS" eventId="nc75486671" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_hour.geojson" capturedUtc="2027-01-01T17:43:27.101434Z" occurredUtc="2027-01-01T17:02:22.230000+00:00">
+            <title>M 2.5 - 20 km NW of Ferndale, CA</title>
+            <latitude>40.6980018615723</latitude>
+            <longitude>-124.438163757324</longitude>
+            <depthKm>12.3699998855591</depthKm>
+            <magnitude>2.48</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/nc75486671</providerUrl>
+            <sourcePath>/entries/373/payload_text/@decoded/features/4</sourcePath>
+            <sourcePath>/entries/373/payload_json/features/4</sourcePath>
+          </record>
+        </officialRecords>
+        <seamClusters />
+        <matchBasis>No resolved native identity match in this capture</matchBasis>
+        <independence>Native and official sides use the same captured provider evidence; not independent detections.</independence>
+      </clusteredRecord>
+      <lifecycle>official_only</lifecycle>
+    <displayState>past</displayState></event>
+    
