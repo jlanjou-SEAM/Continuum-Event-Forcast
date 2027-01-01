@@ -33,20 +33,29 @@
         <observedUtc status="unresolved" />
       </track>
       <observation utc="2027-01-01T01:11:07.581000Z">
-        <magnitude type="ml">2.1</magnitude>
+        <magnitude type="ml">2.3</magnitude>
         <depth unit="km">110.2</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/371/payload_text/@decoded/features/4">aka2027aacjow</sourceRef>
-        <retainedOccurrenceCount>4</retainedOccurrenceCount>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/371/payload_text/@decoded/features/68">aka2027aacjow</sourceRef>
+        <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/371/payload_text/@decoded/features/4</sourcePath>
-          <sourcePath>/entries/371/payload_json/features/4</sourcePath>
-          <sourcePath>/entries/372/payload_text/@decoded/features/4</sourcePath>
-          <sourcePath>/entries/372/payload_json/features/4</sourcePath>
+          <sourcePath>/entries/371/payload_text/@decoded/features/68</sourcePath>
+          <sourcePath>/entries/371/payload_json/features/68</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2027aacjow" snapshotUtc="2027-01-01T02:05:23.104209+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2027aacjow" snapshotUtc="2027-01-01T09:40:29.705140+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="aka2027aacjow" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2027-01-01T09:39:29.782681Z" occurredUtc="2027-01-01T01:11:07.581000+00:00">
+            <title>M 2.3 - 55 km WNW of Tyonek, Alaska</title>
+            <latitude>61.187</latitude>
+            <longitude>-152.138</longitude>
+            <depthKm>110.2</depthKm>
+            <magnitude>2.3</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2027aacjow</providerUrl>
+            <sourcePath>/entries/371/payload_text/@decoded/features/68</sourcePath>
+            <sourcePath>/entries/371/payload_json/features/68</sourcePath>
+          </record>
           <record provider="USGS" eventId="aka2027aacjow" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2027-01-01T02:04:29.773059Z" occurredUtc="2027-01-01T01:11:07.581000+00:00">
             <title>M 2.1 - 55 km WNW of Tyonek, Alaska</title>
             <latitude>61.187</latitude>

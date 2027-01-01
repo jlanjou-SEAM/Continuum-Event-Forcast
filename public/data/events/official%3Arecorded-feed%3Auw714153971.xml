@@ -35,16 +35,27 @@
       <observation utc="2026-12-31T12:50:29.850000Z">
         <magnitude type="ml">0.7</magnitude>
         <depth unit="km">-0.31</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/371/payload_text/@decoded/features/104">uw714153971</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/371/payload_text/@decoded/features/168">uw714153971</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/371/payload_text/@decoded/features/104</sourcePath>
-          <sourcePath>/entries/371/payload_json/features/104</sourcePath>
+          <sourcePath>/entries/371/payload_text/@decoded/features/168</sourcePath>
+          <sourcePath>/entries/371/payload_json/features/168</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="uw714153971" snapshotUtc="2027-01-01T02:05:23.104209+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="uw714153971" snapshotUtc="2027-01-01T09:40:29.705140+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="uw714153971" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2027-01-01T09:39:29.782681Z" occurredUtc="2026-12-31T12:50:29.850000+00:00">
+            <title>M 0.7 - 3 km NNW of Entiat, Washington</title>
+            <latitude>47.7046666666667</latitude>
+            <longitude>-120.231666666667</longitude>
+            <depthKm>-0.31</depthKm>
+            <magnitude>0.7</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/uw714153971</providerUrl>
+            <sourcePath>/entries/371/payload_text/@decoded/features/168</sourcePath>
+            <sourcePath>/entries/371/payload_json/features/168</sourcePath>
+          </record>
           <record provider="USGS" eventId="uw714153971" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2027-01-01T02:04:29.773059Z" occurredUtc="2026-12-31T12:50:29.850000+00:00">
             <title>M 0.7 - 3 km NNW of Entiat, Washington</title>
             <latitude>47.7046666666667</latitude>
@@ -63,4 +74,4 @@
       </clusteredRecord>
       <lifecycle>official_only</lifecycle>
     <displayState>past</displayState></event>
-  
+    

@@ -35,16 +35,27 @@
       <observation utc="2026-12-31T23:03:47.890000Z">
         <magnitude type="ml">1.8</magnitude>
         <depth unit="km">4.19</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/371/payload_text/@decoded/features/16">ci41382615</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/371/payload_text/@decoded/features/80">ci41382615</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/371/payload_text/@decoded/features/16</sourcePath>
-          <sourcePath>/entries/371/payload_json/features/16</sourcePath>
+          <sourcePath>/entries/371/payload_text/@decoded/features/80</sourcePath>
+          <sourcePath>/entries/371/payload_json/features/80</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41382615" snapshotUtc="2027-01-01T02:05:23.104209+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="ci41382615" snapshotUtc="2027-01-01T09:40:29.705140+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="ci41382615" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2027-01-01T09:39:29.782681Z" occurredUtc="2026-12-31T23:03:47.890000+00:00">
+            <title>M 1.8 - 11 km WSW of Hermosa Beach, CA</title>
+            <latitude>33.83167</latitude>
+            <longitude>-118.5095</longitude>
+            <depthKm>4.19</depthKm>
+            <magnitude>1.8</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/ci41382615</providerUrl>
+            <sourcePath>/entries/371/payload_text/@decoded/features/80</sourcePath>
+            <sourcePath>/entries/371/payload_json/features/80</sourcePath>
+          </record>
           <record provider="USGS" eventId="ci41382615" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2027-01-01T02:04:29.773059Z" occurredUtc="2026-12-31T23:03:47.890000+00:00">
             <title>M 1.8 - 11 km WSW of Hermosa Beach, CA</title>
             <latitude>33.83167</latitude>

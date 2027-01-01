@@ -35,16 +35,27 @@
       <observation utc="2026-12-31T23:48:33.061000Z">
         <magnitude type="mb">4.3</magnitude>
         <depth unit="km">10</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/371/payload_text/@decoded/features/10">us7000u9pg</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/371/payload_text/@decoded/features/74">us7000u9pg</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/371/payload_text/@decoded/features/10</sourcePath>
-          <sourcePath>/entries/371/payload_json/features/10</sourcePath>
+          <sourcePath>/entries/371/payload_text/@decoded/features/74</sourcePath>
+          <sourcePath>/entries/371/payload_json/features/74</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us7000u9pg" snapshotUtc="2027-01-01T02:05:23.104209+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us7000u9pg" snapshotUtc="2027-01-01T09:40:29.705140+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="us7000u9pg" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2027-01-01T09:39:29.782681Z" occurredUtc="2026-12-31T23:48:33.061000+00:00">
+            <title>M 4.3 - 48 km SE of Kastrí, Greece</title>
+            <latitude>34.5871</latitude>
+            <longitude>24.5221</longitude>
+            <depthKm>10</depthKm>
+            <magnitude>4.3</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9pg</providerUrl>
+            <sourcePath>/entries/371/payload_text/@decoded/features/74</sourcePath>
+            <sourcePath>/entries/371/payload_json/features/74</sourcePath>
+          </record>
           <record provider="USGS" eventId="us7000u9pg" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2027-01-01T02:04:29.773059Z" occurredUtc="2026-12-31T23:48:33.061000+00:00">
             <title>M 4.3 - 48 km SE of Kastrí, Greece</title>
             <latitude>34.5871</latitude>

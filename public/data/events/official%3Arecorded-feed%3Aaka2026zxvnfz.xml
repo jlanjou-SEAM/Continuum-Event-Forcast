@@ -35,16 +35,27 @@
       <observation utc="2026-12-31T19:46:04.151000Z">
         <magnitude type="ml">2.6</magnitude>
         <depth unit="km">125.8</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/371/payload_text/@decoded/features/40">aka2026zxvnfz</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/371/payload_text/@decoded/features/104">aka2026zxvnfz</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/371/payload_text/@decoded/features/40</sourcePath>
-          <sourcePath>/entries/371/payload_json/features/40</sourcePath>
+          <sourcePath>/entries/371/payload_text/@decoded/features/104</sourcePath>
+          <sourcePath>/entries/371/payload_json/features/104</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026zxvnfz" snapshotUtc="2027-01-01T02:05:23.104209+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2026zxvnfz" snapshotUtc="2027-01-01T09:40:29.705140+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="aka2026zxvnfz" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2027-01-01T09:39:29.782681Z" occurredUtc="2026-12-31T19:46:04.151000+00:00">
+            <title>M 2.6 - 36 km E of Pedro Bay, Alaska</title>
+            <latitude>59.791</latitude>
+            <longitude>-153.45</longitude>
+            <depthKm>125.8</depthKm>
+            <magnitude>2.6</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zxvnfz</providerUrl>
+            <sourcePath>/entries/371/payload_text/@decoded/features/104</sourcePath>
+            <sourcePath>/entries/371/payload_json/features/104</sourcePath>
+          </record>
           <record provider="USGS" eventId="aka2026zxvnfz" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2027-01-01T02:04:29.773059Z" occurredUtc="2026-12-31T19:46:04.151000+00:00">
             <title>M 2.6 - 36 km E of Pedro Bay, Alaska</title>
             <latitude>59.791</latitude>
