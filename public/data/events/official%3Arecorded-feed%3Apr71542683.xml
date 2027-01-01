@@ -35,16 +35,27 @@
       <observation utc="2026-12-31T18:58:40Z">
         <magnitude type="md">1.9</magnitude>
         <depth unit="km">14.76</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/369/payload_text/@decoded/features/12">pr71542683</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/371/payload_text/@decoded/features/45">pr71542683</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/369/payload_text/@decoded/features/12</sourcePath>
-          <sourcePath>/entries/369/payload_json/features/12</sourcePath>
+          <sourcePath>/entries/371/payload_text/@decoded/features/45</sourcePath>
+          <sourcePath>/entries/371/payload_json/features/45</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="pr71542683" snapshotUtc="2026-12-31T21:32:29.412877+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="pr71542683" snapshotUtc="2027-01-01T02:05:23.104209+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="pr71542683" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2027-01-01T02:04:29.773059Z" occurredUtc="2026-12-31T18:58:40+00:00">
+            <title>M 1.9 - 1 km SSE of Parcelas Peñuelas, Puerto Rico</title>
+            <latitude>17.9866666666667</latitude>
+            <longitude>-66.3375</longitude>
+            <depthKm>14.76</depthKm>
+            <magnitude>1.9</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/pr71542683</providerUrl>
+            <sourcePath>/entries/371/payload_text/@decoded/features/45</sourcePath>
+            <sourcePath>/entries/371/payload_json/features/45</sourcePath>
+          </record>
           <record provider="USGS" eventId="pr71542683" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2026-12-31T21:31:20.540249Z" occurredUtc="2026-12-31T18:58:40+00:00">
             <title>M 1.9 - 1 km SSE of Parcelas Peñuelas, Puerto Rico</title>
             <latitude>17.9866666666667</latitude>
@@ -63,4 +74,4 @@
       </clusteredRecord>
       <lifecycle>official_only</lifecycle>
     <displayState>past</displayState></event>
-  
+    

@@ -1,0 +1,92 @@
+<?xml version='1.0' encoding='utf-8'?>
+<event id="official:recorded-feed:aka2027aaebvb" regime="seismic" recordKind="historical-observation" idStatus="provider-identity">
+      <phenomenon>Earthquake</phenomenon>
+      <eventStatus>reported-observation</eventStatus>
+      <localization level="observed-point">
+        <expectation centerRole="epicenter">
+          <region status="unresolved" />
+          <latitude unit="degrees" status="unresolved" />
+          <longitude unit="degrees" status="unresolved" />
+          <radius unit="km" status="unresolved" />
+        </expectation>
+        <eventLocation coordinateRole="epicenter">
+          <region status="unresolved" />
+          <country status="unresolved" />
+          <stateOrProvince status="unresolved" />
+          <cityOrLocality>91 km NNW of Aleneva, Alaska</cityOrLocality>
+          <latitude>58.779</latitude>
+          <longitude>-153.666</longitude>
+        </eventLocation>
+      </localization>
+      <progression>
+        <state status="unresolved" />
+        <publicRating status="unresolved" />
+        <coherence scale="0-1" status="unresolved" />
+        <reinforcementAcceleration status="unresolved" />
+        <trendDirection status="unresolved" />
+        <pointOfNoReturn status="unresolved" />
+        <history status="unavailable" />
+      </progression>
+      <track status="unresolved">
+        <direction status="unresolved" />
+        <speed status="unresolved" />
+        <observedUtc status="unresolved" />
+      </track>
+      <observation utc="2027-01-01T02:02:02.166000Z">
+        <magnitude type="ml">2.2</magnitude>
+        <depth unit="km">5</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/371/payload_text/@decoded/features/0">aka2027aaebvb</sourceRef>
+        <retainedOccurrenceCount>4</retainedOccurrenceCount>
+        <retainedReferences>
+          <sourcePath>/entries/371/payload_text/@decoded/features/0</sourcePath>
+          <sourcePath>/entries/371/payload_json/features/0</sourcePath>
+          <sourcePath>/entries/372/payload_text/@decoded/features/0</sourcePath>
+          <sourcePath>/entries/372/payload_json/features/0</sourcePath>
+        </retainedReferences>
+      </observation>
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2027aaebvb" snapshotUtc="2027-01-01T02:05:23.104209+00:00">
+        <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
+        <officialRecords>
+          <record provider="USGS" eventId="aka2027aaebvb" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2027-01-01T02:04:29.773059Z" occurredUtc="2027-01-01T02:02:02.166000+00:00">
+            <title>M 2.2 - 91 km NNW of Aleneva, Alaska</title>
+            <latitude>58.779</latitude>
+            <longitude>-153.666</longitude>
+            <depthKm>5</depthKm>
+            <magnitude>2.2</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2027aaebvb</providerUrl>
+            <sourcePath>/entries/371/payload_text/@decoded/features/0</sourcePath>
+            <sourcePath>/entries/371/payload_json/features/0</sourcePath>
+          </record>
+          <record provider="USGS" eventId="aka2027aaebvb" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_hour.geojson" capturedUtc="2027-01-01T02:04:29.772772Z" occurredUtc="2027-01-01T02:02:02.166000+00:00">
+            <title>M 2.2 - 91 km NNW of Aleneva, Alaska</title>
+            <latitude>58.779</latitude>
+            <longitude>-153.666</longitude>
+            <depthKm>5</depthKm>
+            <magnitude>2.2</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2027aaebvb</providerUrl>
+            <sourcePath>/entries/372/payload_text/@decoded/features/0</sourcePath>
+            <sourcePath>/entries/372/payload_json/features/0</sourcePath>
+          </record>
+        </officialRecords>
+        <seamClusters>
+          <cluster id="CLUSTER-000043" snapshotUtc="2027-01-01T02:05:23.104209+00:00" nativeMemberCount="2" linkedMemberCount="2">
+            <state>FOLLOW</state>
+            <coherence>0.7086</coherence>
+            <latitude>58.779</latitude>
+            <longitude>-153.666</longitude>
+            <firstCapturedUtc>2027-01-01T02:04:29.772772+00:00</firstCapturedUtc>
+            <lastCapturedUtc>2027-01-01T02:04:29.773059+00:00</lastCapturedUtc>
+            <magnitude status="unresolved" />
+            <depthKm status="unresolved" />
+            <member nativeEventId="SEAM — Systemic Empirical Atomic Mode — Systemic Empirical Atomic Mode-a8536a2414c1d907ec8005ba" sourceFile="seismic/2027/01/01/USGS-EQ-ALL-HOUR/20270101T020429.772772Z_8fbbb0826ac9110d.geojson" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_hour.geojson" capturedUtc="2027-01-01T02:04:29.772772Z" />
+            <member nativeEventId="SEAM — Systemic Empirical Atomic Mode — Systemic Empirical Atomic Mode-a0ce75d336b5ae0c8562ce2a" sourceFile="seismic/2027/01/01/USGS-EQ-ALL-DAY/20270101T020429.773059Z_a2b55b58113c6ea1.geojson" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2027-01-01T02:04:29.773059Z" />
+          </cluster>
+        </seamClusters>
+        <matchBasis>Exact source-file lineage and first-feature coordinates</matchBasis>
+        <independence>Native and official sides use the same captured provider evidence; not independent detections.</independence>
+      </clusteredRecord>
+      <lifecycle>official_only</lifecycle>
+    <displayState>past</displayState></event>
+    
