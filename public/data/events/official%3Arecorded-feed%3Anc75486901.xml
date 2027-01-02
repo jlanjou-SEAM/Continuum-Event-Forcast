@@ -35,16 +35,27 @@
       <observation utc="2027-01-02T01:59:54.160000Z">
         <magnitude type="md">0.25</magnitude>
         <depth unit="km">4.21999979019165</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/372/payload_text/@decoded/features/9">nc75486901</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/370/payload_text/@decoded/features/58">nc75486901</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/372/payload_text/@decoded/features/9</sourcePath>
-          <sourcePath>/entries/372/payload_json/features/9</sourcePath>
+          <sourcePath>/entries/370/payload_text/@decoded/features/58</sourcePath>
+          <sourcePath>/entries/370/payload_json/features/58</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="nc75486901" snapshotUtc="2027-01-02T03:02:43.534804+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="nc75486901" snapshotUtc="2027-01-02T10:08:42.115669+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="nc75486901" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2027-01-02T10:07:48.391700Z" occurredUtc="2027-01-02T01:59:54.160000+00:00">
+            <title>M 0.3 - 3 km NNW of The Geysers, CA</title>
+            <latitude>38.8009986877441</latitude>
+            <longitude>-122.764663696289</longitude>
+            <depthKm>4.21999979019165</depthKm>
+            <magnitude>0.25</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/nc75486901</providerUrl>
+            <sourcePath>/entries/370/payload_text/@decoded/features/58</sourcePath>
+            <sourcePath>/entries/370/payload_json/features/58</sourcePath>
+          </record>
           <record provider="USGS" eventId="nc75486901" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2027-01-02T03:01:34.106563Z" occurredUtc="2027-01-02T01:59:54.160000+00:00">
             <title>M 0.3 - 3 km NNW of The Geysers, CA</title>
             <latitude>38.8009986877441</latitude>

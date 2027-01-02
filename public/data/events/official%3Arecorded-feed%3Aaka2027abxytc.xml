@@ -35,16 +35,27 @@
       <observation utc="2027-01-02T00:57:50.999000Z">
         <magnitude type="ml">1.8</magnitude>
         <depth unit="km">15.6</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/372/payload_text/@decoded/features/14">aka2027abxytc</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/370/payload_text/@decoded/features/63">aka2027abxytc</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/372/payload_text/@decoded/features/14</sourcePath>
-          <sourcePath>/entries/372/payload_json/features/14</sourcePath>
+          <sourcePath>/entries/370/payload_text/@decoded/features/63</sourcePath>
+          <sourcePath>/entries/370/payload_json/features/63</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2027abxytc" snapshotUtc="2027-01-02T03:02:43.534804+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2027abxytc" snapshotUtc="2027-01-02T10:08:42.115669+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="aka2027abxytc" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2027-01-02T10:07:48.391700Z" occurredUtc="2027-01-02T00:57:50.999000+00:00">
+            <title>M 1.8 - 81 km ENE of Ugashik, Alaska</title>
+            <latitude>57.816</latitude>
+            <longitude>-156.147</longitude>
+            <depthKm>15.6</depthKm>
+            <magnitude>1.8</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2027abxytc</providerUrl>
+            <sourcePath>/entries/370/payload_text/@decoded/features/63</sourcePath>
+            <sourcePath>/entries/370/payload_json/features/63</sourcePath>
+          </record>
           <record provider="USGS" eventId="aka2027abxytc" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2027-01-02T03:01:34.106563Z" occurredUtc="2027-01-02T00:57:50.999000+00:00">
             <title>M 1.8 - 81 km ENE of Ugashik, Alaska</title>
             <latitude>57.816</latitude>

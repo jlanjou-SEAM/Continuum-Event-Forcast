@@ -35,16 +35,27 @@
       <observation utc="2027-01-01T15:23:58.040000Z">
         <magnitude type="md">1.92</magnitude>
         <depth unit="km">8.10999965667725</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/372/payload_text/@decoded/features/87">nc75486646</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/370/payload_text/@decoded/features/139">nc75486646</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/372/payload_text/@decoded/features/87</sourcePath>
-          <sourcePath>/entries/372/payload_json/features/87</sourcePath>
+          <sourcePath>/entries/370/payload_text/@decoded/features/139</sourcePath>
+          <sourcePath>/entries/370/payload_json/features/139</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="nc75486646" snapshotUtc="2027-01-02T03:02:43.534804+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="nc75486646" snapshotUtc="2027-01-02T10:08:42.115669+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="nc75486646" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2027-01-02T10:07:48.391700Z" occurredUtc="2027-01-01T15:23:58.040000+00:00">
+            <title>M 1.9 - 4 km WSW of San Francisco Zoo, CA</title>
+            <latitude>37.7174987792969</latitude>
+            <longitude>-122.541168212891</longitude>
+            <depthKm>8.10999965667725</depthKm>
+            <magnitude>1.92</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/nc75486646</providerUrl>
+            <sourcePath>/entries/370/payload_text/@decoded/features/139</sourcePath>
+            <sourcePath>/entries/370/payload_json/features/139</sourcePath>
+          </record>
           <record provider="USGS" eventId="nc75486646" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2027-01-02T03:01:34.106563Z" occurredUtc="2027-01-01T15:23:58.040000+00:00">
             <title>M 1.9 - 4 km WSW of San Francisco Zoo, CA</title>
             <latitude>37.7174987792969</latitude>

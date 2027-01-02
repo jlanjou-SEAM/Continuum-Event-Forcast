@@ -35,16 +35,27 @@
       <observation utc="2027-01-01T14:07:09.200000Z">
         <magnitude type="md">0.99</magnitude>
         <depth unit="km">5.07000017166138</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/372/payload_text/@decoded/features/94">nc75486631</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/370/payload_text/@decoded/features/146">nc75486631</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/372/payload_text/@decoded/features/94</sourcePath>
-          <sourcePath>/entries/372/payload_json/features/94</sourcePath>
+          <sourcePath>/entries/370/payload_text/@decoded/features/146</sourcePath>
+          <sourcePath>/entries/370/payload_json/features/146</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="nc75486631" snapshotUtc="2027-01-02T03:02:43.534804+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="nc75486631" snapshotUtc="2027-01-02T10:08:42.115669+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="nc75486631" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2027-01-02T10:07:48.391700Z" occurredUtc="2027-01-01T14:07:09.200000+00:00">
+            <title>M 1.0 - 6 km NNW of Pinnacles, CA</title>
+            <latitude>36.5803337097168</latitude>
+            <longitude>-121.182502746582</longitude>
+            <depthKm>5.07000017166138</depthKm>
+            <magnitude>0.99</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/nc75486631</providerUrl>
+            <sourcePath>/entries/370/payload_text/@decoded/features/146</sourcePath>
+            <sourcePath>/entries/370/payload_json/features/146</sourcePath>
+          </record>
           <record provider="USGS" eventId="nc75486631" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2027-01-02T03:01:34.106563Z" occurredUtc="2027-01-01T14:07:09.200000+00:00">
             <title>M 1.0 - 6 km NNW of Pinnacles, CA</title>
             <latitude>36.5803337097168</latitude>
