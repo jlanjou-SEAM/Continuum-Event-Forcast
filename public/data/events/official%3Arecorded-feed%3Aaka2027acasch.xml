@@ -1,0 +1,79 @@
+<?xml version='1.0' encoding='utf-8'?>
+<event id="official:recorded-feed:aka2027acasch" regime="seismic" recordKind="historical-observation" idStatus="provider-identity">
+      <phenomenon>Earthquake</phenomenon>
+      <eventStatus>reported-observation</eventStatus>
+      <localization level="observed-point">
+        <expectation centerRole="epicenter">
+          <region status="unresolved" />
+          <latitude unit="degrees" status="unresolved" />
+          <longitude unit="degrees" status="unresolved" />
+          <radius unit="km" status="unresolved" />
+        </expectation>
+        <eventLocation coordinateRole="epicenter">
+          <region status="unresolved" />
+          <country status="unresolved" />
+          <stateOrProvince status="unresolved" />
+          <cityOrLocality>112 km ESE of Yakutat, Alaska</cityOrLocality>
+          <latitude>59.01</latitude>
+          <longitude>-138.05</longitude>
+        </eventLocation>
+      </localization>
+      <progression>
+        <state status="unresolved" />
+        <publicRating status="unresolved" />
+        <coherence scale="0-1" status="unresolved" />
+        <reinforcementAcceleration status="unresolved" />
+        <trendDirection status="unresolved" />
+        <pointOfNoReturn status="unresolved" />
+        <history status="unavailable" />
+      </progression>
+      <track status="unresolved">
+        <direction status="unresolved" />
+        <speed status="unresolved" />
+        <observedUtc status="unresolved" />
+      </track>
+      <observation utc="2027-01-02T02:20:37.616000Z">
+        <magnitude type="ml">3.5</magnitude>
+        <depth unit="km">5</depth>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/372/payload_text/@decoded/features/3">aka2027acasch</sourceRef>
+        <retainedOccurrenceCount>4</retainedOccurrenceCount>
+        <retainedReferences>
+          <sourcePath>/entries/372/payload_text/@decoded/features/3</sourcePath>
+          <sourcePath>/entries/372/payload_json/features/3</sourcePath>
+          <sourcePath>/entries/373/payload_text/@decoded/features/3</sourcePath>
+          <sourcePath>/entries/373/payload_json/features/3</sourcePath>
+        </retainedReferences>
+      </observation>
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2027acasch" snapshotUtc="2027-01-02T03:02:43.534804+00:00">
+        <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
+        <officialRecords>
+          <record provider="USGS" eventId="aka2027acasch" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2027-01-02T03:01:34.106563Z" occurredUtc="2027-01-02T02:20:37.616000+00:00">
+            <title>M 3.5 - 112 km ESE of Yakutat, Alaska</title>
+            <latitude>59.01</latitude>
+            <longitude>-138.05</longitude>
+            <depthKm>5</depthKm>
+            <magnitude>3.5</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2027acasch</providerUrl>
+            <sourcePath>/entries/372/payload_text/@decoded/features/3</sourcePath>
+            <sourcePath>/entries/372/payload_json/features/3</sourcePath>
+          </record>
+          <record provider="USGS" eventId="aka2027acasch" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_hour.geojson" capturedUtc="2027-01-02T03:01:34.106440Z" occurredUtc="2027-01-02T02:20:37.616000+00:00">
+            <title>M 3.5 - 112 km ESE of Yakutat, Alaska</title>
+            <latitude>59.01</latitude>
+            <longitude>-138.05</longitude>
+            <depthKm>5</depthKm>
+            <magnitude>3.5</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2027acasch</providerUrl>
+            <sourcePath>/entries/373/payload_text/@decoded/features/3</sourcePath>
+            <sourcePath>/entries/373/payload_json/features/3</sourcePath>
+          </record>
+        </officialRecords>
+        <seamClusters />
+        <matchBasis>No resolved native identity match in this capture</matchBasis>
+        <independence>Native and official sides use the same captured provider evidence; not independent detections.</independence>
+      </clusteredRecord>
+      <lifecycle>official_only</lifecycle>
+    <displayState>past</displayState></event>
+    

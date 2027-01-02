@@ -35,16 +35,27 @@
       <observation utc="2027-01-01T21:47:52.440000Z">
         <magnitude type="mb">4.9</magnitude>
         <depth unit="km">10</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/371/payload_text/@decoded/features/6">us7000u9td</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/372/payload_text/@decoded/features/40">us7000u9td</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/371/payload_text/@decoded/features/6</sourcePath>
-          <sourcePath>/entries/371/payload_json/features/6</sourcePath>
+          <sourcePath>/entries/372/payload_text/@decoded/features/40</sourcePath>
+          <sourcePath>/entries/372/payload_json/features/40</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us7000u9td" snapshotUtc="2027-01-01T22:56:04.156648+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="us7000u9td" snapshotUtc="2027-01-02T03:02:43.534804+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="us7000u9td" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2027-01-02T03:01:34.106563Z" occurredUtc="2027-01-01T21:47:52.440000+00:00">
+            <title>M 4.9 - 202 km NW of Oula Xiuma, China</title>
+            <latitude>35.4575</latitude>
+            <longitude>99.4624</longitude>
+            <depthKm>10</depthKm>
+            <magnitude>4.9</magnitude>
+            <reviewStatus>reviewed</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9td</providerUrl>
+            <sourcePath>/entries/372/payload_text/@decoded/features/40</sourcePath>
+            <sourcePath>/entries/372/payload_json/features/40</sourcePath>
+          </record>
           <record provider="USGS" eventId="us7000u9td" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2027-01-01T22:55:02.184968Z" occurredUtc="2027-01-01T21:47:52.440000+00:00">
             <title>M 4.9 - 202 km NW of Oula Xiuma, China</title>
             <latitude>35.4575</latitude>
@@ -63,4 +74,4 @@
       </clusteredRecord>
       <lifecycle>official_only</lifecycle>
     <displayState>past</displayState></event>
-  
+    

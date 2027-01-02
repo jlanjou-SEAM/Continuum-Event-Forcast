@@ -35,16 +35,27 @@
       <observation utc="2027-01-01T16:39:03.090000Z">
         <magnitude type="md">1.27</magnitude>
         <depth unit="km">10.5</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/371/payload_text/@decoded/features/41">nc75486661</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/372/payload_text/@decoded/features/78">nc75486661</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/371/payload_text/@decoded/features/41</sourcePath>
-          <sourcePath>/entries/371/payload_json/features/41</sourcePath>
+          <sourcePath>/entries/372/payload_text/@decoded/features/78</sourcePath>
+          <sourcePath>/entries/372/payload_json/features/78</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="nc75486661" snapshotUtc="2027-01-01T22:56:04.156648+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="nc75486661" snapshotUtc="2027-01-02T03:02:43.534804+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="nc75486661" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2027-01-02T03:01:34.106563Z" occurredUtc="2027-01-01T16:39:03.090000+00:00">
+            <title>M 1.3 - 6 km SSE of San Juan Bautista, CA</title>
+            <latitude>36.7985000610352</latitude>
+            <longitude>-121.508331298828</longitude>
+            <depthKm>10.5</depthKm>
+            <magnitude>1.27</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/nc75486661</providerUrl>
+            <sourcePath>/entries/372/payload_text/@decoded/features/78</sourcePath>
+            <sourcePath>/entries/372/payload_json/features/78</sourcePath>
+          </record>
           <record provider="USGS" eventId="nc75486661" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2027-01-01T22:55:02.184968Z" occurredUtc="2027-01-01T16:39:03.090000+00:00">
             <title>M 1.3 - 6 km SSE of San Juan Bautista, CA</title>
             <latitude>36.7985000610352</latitude>

@@ -35,16 +35,27 @@
       <observation utc="2027-01-01T14:19:26.333000Z">
         <magnitude type="ml">3.1</magnitude>
         <depth unit="km">164.3</depth>
-        <sourceRef provider="recorded-feed" manifoldPath="/entries/371/payload_text/@decoded/features/54">aka2027abcrej</sourceRef>
+        <sourceRef provider="recorded-feed" manifoldPath="/entries/372/payload_text/@decoded/features/91">aka2027abcrej</sourceRef>
         <retainedOccurrenceCount>2</retainedOccurrenceCount>
         <retainedReferences>
-          <sourcePath>/entries/371/payload_text/@decoded/features/54</sourcePath>
-          <sourcePath>/entries/371/payload_json/features/54</sourcePath>
+          <sourcePath>/entries/372/payload_text/@decoded/features/91</sourcePath>
+          <sourcePath>/entries/372/payload_json/features/91</sourcePath>
         </retainedReferences>
       </observation>
-      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2027abcrej" snapshotUtc="2027-01-01T22:56:04.156648+00:00">
+      <clusteredRecord schema="SEAM_OFFICIAL_CLUSTER_V1" eventId="aka2027abcrej" snapshotUtc="2027-01-02T03:02:43.534804+00:00">
         <identityPolicy>One provider event identity; repeated feed records are representations, not independent events.</identityPolicy>
         <officialRecords>
+          <record provider="USGS" eventId="aka2027abcrej" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2027-01-02T03:01:34.106563Z" occurredUtc="2027-01-01T14:19:26.333000+00:00">
+            <title>M 3.1 - 58 km SSE of King Salmon, Alaska</title>
+            <latitude>58.204</latitude>
+            <longitude>-156.273</longitude>
+            <depthKm>164.3</depthKm>
+            <magnitude>3.1</magnitude>
+            <reviewStatus>automatic</reviewStatus>
+            <providerUrl>https://earthquake.usgs.gov/earthquakes/eventpage/aka2027abcrej</providerUrl>
+            <sourcePath>/entries/372/payload_text/@decoded/features/91</sourcePath>
+            <sourcePath>/entries/372/payload_json/features/91</sourcePath>
+          </record>
           <record provider="USGS" eventId="aka2027abcrej" sourceUrl="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson" capturedUtc="2027-01-01T22:55:02.184968Z" occurredUtc="2027-01-01T14:19:26.333000+00:00">
             <title>M 3.1 - 58 km SSE of King Salmon, Alaska</title>
             <latitude>58.204</latitude>
